@@ -1,0 +1,60 @@
+{
+  "lesson": 6,
+  "labels": [
+    {
+      "label": "名词を动词",
+      "pattern": "NをVます",
+      "description": "用「を」标记动作对象。"
+    },
+    {
+      "label": "名词をします",
+      "pattern": "Nをします",
+      "description": "表示做某项活动、运动或事情。"
+    },
+    {
+      "label": "地点へ行きます",
+      "pattern": "場所へ行きます",
+      "description": "用「へ」表示移动方向。"
+    },
+    {
+      "label": "地点で动词",
+      "pattern": "場所でVます",
+      "description": "用「で」表示动作发生地点。"
+    },
+    {
+      "label": "地点で动词过去式",
+      "pattern": "場所でVました",
+      "description": "动作地点加过去式表达。"
+    },
+    {
+      "label": "过去式疑问句",
+      "pattern": "何をしましたか",
+      "description": "询问过去做了什么。"
+    },
+    {
+      "label": "何をしますか",
+      "pattern": "何をVますか",
+      "description": "询问动作对象。"
+    },
+    {
+      "label": "动词ませんか",
+      "pattern": "Vませんか",
+      "description": "邀请对方一起做某事。"
+    },
+    {
+      "label": "动词ましょう",
+      "pattern": "Vましょう",
+      "description": "提议或回应一起做某事。"
+    },
+    {
+      "label": "过去式",
+      "pattern": "Vました",
+      "description": "表示过去发生的动作。"
+    },
+    {
+      "label": "回应表达",
+      "pattern": "いいですね",
+      "description": "表示赞同、附和或觉得不错。"
+    }
+  ]
+}

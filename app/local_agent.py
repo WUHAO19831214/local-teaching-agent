@@ -1,0 +1,131 @@
+from __future__ import annotations
+
+from dataclasses import dataclass
+from pathlib import Path
+from typing import Any
+
+import joblib
+import pandas as pd
+import tensorflow as tf
+
+from app.ollama_client import DEFAULT_MODEL, ask_gemma, ask_gemma_stream
+
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+MODELS_DIR = PROJECT_ROOT / "models"
+DATA_PATH = PROJECT_ROOT / "data" / "training.csv"
+
+
+@dataclass
+class Prediction:
+    label: str
+    confidence: float
+
+
+class LocalTeachingAgent:
+    def __init__(
+        self,
+        model_path: Path | None = None,
+        vectorizer_path: Path | None = None,
+        label_encoder_path: Path | None = None,
+        data_path: Path | None = None,
+        ollama_model: str = DEFAULT_MODEL,
+    ) -> None:
+        self.model_path = model_path or MODELS_DIR / "ann_model.keras"
+        self.vectorizer_path = vectorizer_path or MODELS_DIR / "vectorizer.pkl"
+        self.label_encoder_path = label_encoder_path or MODELS_DIR / "label_encoder.pkl"
+        self.data_path = data_path or DATA_PATH
+        self.ollama_model = ollama_model
+
+        self.model = self._load_model()
+        self.vectorizer = joblib.load(self.vectorizer_path)
+        self.label_encoder = joblib.load(self.label_encoder_path)
+        self.examples = pd.read_csv(self.data_path)
+        self.label_explanations = (
+            self.examples.drop_duplicates("label").set_index("label")["explanation"].to_dict()
+        )
+
+    def _load_model(self) -> tf.keras.Model:
+        if not self.model_path.exists():
+            raise FileNotFoundError(
+                f"ANN 模型不存在：{self.model_path}。请先运行 python scripts/train_ann.py"
+            )
+        return tf.keras.models.load_model(self.model_path)
+
+    def predict(self, sentence: str) -> Prediction:
+        features = self.vectorizer.transform([sentence]).toarray()
+        probabilities = self.model.predict(features, verbose=0)[0]
+        class_index = int(probabilities.argmax())
+        label = str(self.label_encoder.inverse_transform([class_index])[0])
+        confidence = float(probabilities[class_index])
+        return Prediction(label=label, confidence=confidence)
+
+    def lookup_explanation(self, label: str) -> str:
+        return self.label_explanations.get(label, "暂无基础解释。")
+
+    def rule_based_diagnosis(self, sentence: str, predicted_label: str) -> str:
+        messages: list[str] = []
+
+        if predicted_label == "地点へ行きます" and (
+            "を行きます" in sentence or "を行きました" in sentence
+        ):
+            messages.append(
+                "这里可能把助词「を」用错了。表示去某地时，一般用「へ」或「に」，如「京都へ行きます」。"
+            )
+
+        if "名词を动词" in predicted_label and "を" not in sentence:
+            messages.append("这个句型通常需要用「を」标记动作对象。")
+
+        if predicted_label == "过去式疑问句" and "何しましたか" in sentence:
+            messages.append("更自然的表达是「何をしましたか」，这里「何」后面通常加「を」。")
+
+        return "\n".join(messages) if messages else "未发现明显基础错误。"
+
+    def explain(self, sentence: str, use_ollama: bool = True) -> dict[str, Any]:
+        prediction = self.predict(sentence)
+        explanation = self.lookup_explanation(prediction.label)
+        diagnosis = self.rule_based_diagnosis(sentence, prediction.label)
+
+        gemma = None
+        if use_ollama:
+            gemma = ask_gemma(
+                sentence=sentence,
+                label=prediction.label,
+                explanation=explanation,
+                diagnosis=diagnosis,
+                confidence=prediction.confidence,
+                model=self.ollama_model,
+            )
+
+        return {
+            "sentence": sentence,
+            "label": prediction.label,
+            "confidence": prediction.confidence,
+            "explanation": explanation,
+            "diagnosis": diagnosis,
+            "gemma": gemma,
+        }
+
+    def explain_stream(self, sentence: str, use_ollama: bool = True) -> dict[str, Any]:
+        prediction = self.predict(sentence)
+        explanation = self.lookup_explanation(prediction.label)
+        diagnosis = self.rule_based_diagnosis(sentence, prediction.label)
+
+        gemma_stream = None
+        if use_ollama:
+            gemma_stream = ask_gemma_stream(
+                sentence=sentence,
+                label=prediction.label,
+                explanation=explanation,
+                diagnosis=diagnosis,
+                model=self.ollama_model,
+            )
+
+        return {
+            "sentence": sentence,
+            "label": prediction.label,
+            "confidence": prediction.confidence,
+            "explanation": explanation,
+            "diagnosis": diagnosis,
+            "gemma_stream": gemma_stream,
+        }

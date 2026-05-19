@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.py[cod]
+.DS_Store
+*.log
+models/*.tmp
+data/imports/
+data/students/
+data/sessions/
+data/training.generated.csv

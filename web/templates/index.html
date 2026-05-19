@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>本地日语导学 Agent</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <h1>本地日语导学 Agent</h1>
+          <p>ANN 识别、规则诊断、Gemma 教学解释和学情档案都在本机离线运行。</p>
+        </div>
+        <div id="status" class="status">就绪</div>
+      </header>
+
+      <section class="layout">
+        <section class="panel input-panel" aria-labelledby="input-title">
+          <h2 id="input-title">学生输入</h2>
+          <div class="field-grid">
+            <label>
+              学生 ID
+              <input id="studentId" value="default_student" autocomplete="off" />
+            </label>
+            <label>
+              学科
+              <input id="subject" value="japanese" autocomplete="off" />
+            </label>
+            <label>
+              课程
+              <input id="course" value="minna_no_nihongo" autocomplete="off" />
+            </label>
+            <label>
+              课次
+              <input id="lesson" value="006" autocomplete="off" />
+            </label>
+          </div>
+          <label class="sentence-field">
+            日语句子
+            <textarea id="sentence" rows="4" placeholder="例：京都へ行きます"></textarea>
+          </label>
+          <div class="actions">
+            <button id="annBtn" type="button">ANN-only 诊断</button>
+            <button id="gemmaBtn" type="button">Gemma 完整解释</button>
+            <button id="clearBtn" type="button" class="secondary">清空</button>
+          </div>
+        </section>
+
+        <section class="panel output-panel" aria-labelledby="output-title">
+          <h2 id="output-title">输出</h2>
+          <dl class="result-grid">
+            <div>
+              <dt>ANN 识别标签</dt>
+              <dd id="label">-</dd>
+            </div>
+            <div>
+              <dt>置信度</dt>
+              <dd id="confidence">-</dd>
+            </div>
+            <div>
+              <dt>基础解释</dt>
+              <dd id="explanation">-</dd>
+            </div>
+            <div>
+              <dt>错误诊断</dt>
+              <dd id="diagnosis">-</dd>
+            </div>
+          </dl>
+          <h3>Gemma 教学解释</h3>
+          <pre id="gemma" class="gemma-output">-</pre>
+        </section>
+      </section>
+
+      <section class="layout lower-layout">
+        <section class="panel summary-panel" aria-labelledby="summary-title">
+          <h2 id="summary-title">学情摘要</h2>
+          <div id="summary" class="summary-list">正在读取学情...</div>
+        </section>
+
+        <section class="panel review-panel" aria-labelledby="review-title">
+          <h2 id="review-title">错误复习</h2>
+          <div id="reviewQueue" class="review-list">正在读取复习队列...</div>
+        </section>
+      </section>
+    </main>
+    <script src="/static/app.js"></script>
+  </body>
+</html>

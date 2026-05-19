@@ -1,0 +1,334 @@
+# minna-no-nihongo-agent
+
+本项目是一个“人机协同导学”视域下的本地化教学智能体原型。第一阶段用《大家的日语 初级1 第6课》做小样本验证：ANN 小模型快速识别学生输入句子的语法点/学习标签，规则诊断层识别基础错误，本地 Ollama 模型 `gemma4:e4b` 生成中文教学解释、例句和小练习。
+
+第一版只做 CLI，不做网页、不做数据库、不做多用户，目标是在 Mac mini M4 上完全离线运行。
+
+## 本机目录约定
+
+项目放在：
+
+```bash
+/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent
+```
+
+选择 `/Users/wuhao/LocalProjects/Codex/macmini/` 是为了和已有本机工程保持一致，也便于把 Mac mini 作为本地算力与教学实验工作区管理。
+
+不要放在 iCloud、桌面、文稿或网盘同步目录中开发，原因是：
+
+- Python 虚拟环境和 TensorFlow 依赖文件很多，同步目录容易变慢。
+- 模型文件、缓存文件、训练输出会频繁变化，容易触发不必要的云同步。
+- 离线教学 Agent 的数据和模型应尽量留在本机，减少同步冲突和隐私风险。
+
+## 创建虚拟环境
+
+```bash
+cd /Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+如果本机默认 `python3` 不是 3.11+，可改用 Homebrew Python：
+
+```bash
+/opt/homebrew/bin/python3.11 -m venv .venv
+```
+
+如果 Homebrew Python 遇到 PyPI 证书校验问题，可临时使用：
+
+```bash
+pip install --trusted-host pypi.org --trusted-host files.pythonhosted.org -r requirements.txt
+```
+
+## 训练 ANN
+
+```bash
+python scripts/train_ann.py
+```
+
+训练脚本使用：
+
+- `TfidfVectorizer(analyzer="char", ngram_range=(1, 3))`
+- TensorFlow/Keras 简单 ANN 分类器
+
+输出文件：
+
+```text
+models/ann_model.keras
+models/vectorizer.pkl
+models/label_encoder.pkl
+```
+
+## 评估
+
+```bash
+python scripts/evaluate.py
+```
+
+评估会输出 accuracy、逐条预测结果和按 label 汇总。当前数据量很小，所以这是训练集内评估，只能验证流程是否跑通，不能代表真实泛化能力。
+
+## ANN-only 测试
+
+交互模式：
+
+```bash
+python scripts/chat_cli.py --ann-only
+```
+
+直接测试一句：
+
+```bash
+python scripts/chat_cli.py --ann-only --sentence 京都へ行きます
+python scripts/chat_cli.py --ann-only --sentence 京都を行きます
+python scripts/chat_cli.py --ann-only --sentence きのう何しましたか
+```
+
+## Ollama + gemma4:e4b 完整测试
+
+先检查 Ollama：
+
+```bash
+ollama list
+```
+
+如果没有 `gemma4:e4b`，请执行：
+
+```bash
+ollama pull gemma4:e4b
+```
+
+完整模式：
+
+```bash
+python scripts/chat_cli.py
+```
+
+默认完整模式会使用 Ollama 流式输出，Gemma 内容会边生成边显示，减少等待整段回答返回的停顿感。
+
+或直接测试一句：
+
+```bash
+python scripts/chat_cli.py --sentence 京都へ行きます
+```
+
+如需回退到旧的一次性输出模式：
+
+```bash
+python scripts/chat_cli.py --no-stream
+```
+
+如果未检测到 Ollama 或本地模型不可用，CLI 会自动降级为 ANN-only，并提示：
+
+```text
+未检测到 Ollama，当前使用 ANN-only 模式。
+```
+
+## 接入 data/raw_md/ 中的 MD 文件
+
+把新的 `.md` 文件放入：
+
+```text
+data/raw_md/
+```
+
+然后运行：
+
+```bash
+python scripts/build_dataset.py
+```
+
+脚本会尝试从 Markdown 中提取包含日文字符的候选句子。如果 `data/training.csv` 已存在，不会覆盖原文件，而是写入：
+
+```text
+data/training.generated.csv
+```
+
+第一版只做简单抽取，生成后仍需要人工补充 `label`、`explanation`、`pattern`、`lesson` 字段。
+
+## OCR/MD/JSON 教材导入
+
+OCR 工具输出目录一般包含 `XX.md`、`XX.json` 和 `images/`。先把 OCR 输出临时放入 `data/imports/` 或其他本机非同步目录，再运行：
+
+```bash
+python scripts/import_ocr_package.py --source /path/to/ocr_output --subject japanese --course minna_no_nihongo --lesson 006
+```
+
+导入后会生成教材档案：
+
+```text
+data/materials/japanese/minna_no_nihongo/lesson_006/
+├── material.json
+├── source.md
+├── source.json
+├── vocabulary.csv
+├── grammar.csv
+└── sentences.csv
+```
+
+第一版抽取规则很简单：含「を」「へ」「に」「で」「ます」「ました」「ませんか」「ましょう」的行进入 `sentences.csv`；含“语法”“文法”“句型”“例文”的段落进入 `grammar.csv`；无法判断的内容先进入 `sentences.csv`，后续人工修正。
+
+## 教材样本审核
+
+从教材档案生成候选训练样本：
+
+```bash
+python scripts/build_training_from_materials.py
+```
+
+输出：
+
+```text
+data/review/candidate_training_samples.csv
+```
+
+学生错误和互动记录不会自动进入训练集。老师必须人工审核候选样本，整理为：
+
+```text
+data/review/approved_training_samples.csv
+```
+
+然后才能追加到正式训练集：
+
+```bash
+python scripts/approve_training_samples.py
+```
+
+脚本只追加审核通过的样本，并按 `text + label` 去重，不会直接覆盖 `data/training.csv`。
+
+## 学生档案结构
+
+默认学生档案位于：
+
+```text
+data/students/default_student/
+├── profile.json
+├── interaction_log.jsonl
+├── error_log.csv
+├── mastery.json
+├── review_queue.json
+└── progress.json
+```
+
+同时，每次学习会话也会写入：
+
+```text
+data/sessions/<session_id>.jsonl
+```
+
+CLI 默认记录学情，可指定学生和课次：
+
+```bash
+python scripts/chat_cli.py --ann-only --sentence 京都を行きます --student default_student --subject japanese --course minna_no_nihongo --lesson 006
+```
+
+如果只是临时测试、不想记录：
+
+```bash
+python scripts/chat_cli.py --ann-only --sentence 京都を行きます --no-log
+```
+
+当规则诊断发现错误时，会写入 `error_log.csv`，并加入 `review_queue.json`。无错误输入会更新 `mastery.json` 和 `progress.json`，但不会增加错误数。
+
+## 错误巩固
+
+复习待巩固错误：
+
+```bash
+python scripts/review_errors.py --student default_student
+```
+
+学生重做后会再次调用 ANN + 规则诊断。若没有诊断错误，记为一次正确复习；连续 2 次正确后，该错误在 `review_queue.json` 中标记为 `mastered`，并同步更新 `mastery.json` 和 `error_log.csv`。
+
+## 学习进度续接
+
+查看当前课次、最近学习时间、最需要巩固的标签和下一步建议：
+
+```bash
+python scripts/continue_learning.py --student default_student
+```
+
+## 学情报告
+
+终端查看：
+
+```bash
+python scripts/student_report.py --student default_student
+```
+
+导出 Markdown：
+
+```bash
+python scripts/export_student_report.py --student default_student --format md
+```
+
+输出：
+
+```text
+data/students/default_student/report.md
+```
+
+## 本地 Web UI
+
+第一版 UI 使用 Flask + 原生 HTML/CSS/JS，不使用复杂前端框架，仍然完全离线运行。
+
+启动：
+
+```bash
+source .venv/bin/activate
+python web/app.py
+```
+
+浏览器访问：
+
+```text
+http://127.0.0.1:7860
+```
+
+UI 包含：
+
+- 学生输入区：学生 ID、学科、课程、课次、日语句子。
+- 输出区：ANN 标签、置信度、基础解释、错误诊断、Gemma 教学解释。
+- 学情摘要区：当前进度、总交互次数、高频错误、未掌握错误数、下一步建议。
+- 错误复习区：读取 `review_queue.json` 中的错误和 mastered 状态。
+
+也可以使用启动脚本：
+
+```bash
+scripts/run_ui.sh
+```
+
+后续封装 macOS App 可参考：
+
+```text
+scripts/make_macos_launcher.md
+```
+
+## GitHub 备份
+
+`.gitignore` 已排除 `.venv/`、`__pycache__/`、学生档案、会话日志、临时 OCR 导入目录和日志文件。不要提交 Ollama 模型或其他大模型文件。
+
+如果 GitHub CLI 不可用，可手动推送：
+
+```bash
+git remote add origin git@github.com:finalfantasyxme/local-teaching-agent.git
+git branch -M main
+git push -u origin main
+```
+
+## 后续迁移到高中物理
+
+迁移路径可以保持三层结构不变：
+
+1. ANN 小模型：从“日语语法标签”替换为“物理概念标签”，例如匀变速直线运动、牛顿第三定律、受力分析、功和能。
+2. 规则诊断层：从助词和句型错误替换为常见错因规则，例如把速度和加速度混淆、漏画重力、把作用力和反作用力画在同一物体上。
+3. 本地 Ollama 教学解释：系统提示词从“日语初级教师”替换为“高中物理预学习导师”，要求输出概念解释、错因定位、反例、微练习。
+
+数据层仍可沿用：
+
+```text
+text,label,explanation,pattern,lesson
+```
+
+其中 `pattern` 可改为知识点表达式、题型结构或错因模式，`lesson` 可改为章节编号。
