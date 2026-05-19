@@ -292,6 +292,7 @@ UI 包含：
 - 输出区：ANN 标签、置信度、基础解释、错误诊断、Gemma 教学解释。
 - 学情摘要区：当前进度、总交互次数、高频错误、未掌握错误数、下一步建议。
 - 错误复习区：读取 `review_queue.json` 中的错误和 mastered 状态。
+- 教材资源区：查看已导入课程，选择课程后自动填充学科、课程和课次。
 
 也可以使用启动脚本：
 
@@ -304,6 +305,58 @@ scripts/run_ui.sh
 ```text
 scripts/make_macos_launcher.md
 ```
+
+### 在 UI 中选择课程资源
+
+页面加载后会自动读取：
+
+```text
+data/materials/
+```
+
+教材资源按 `subject / course / lesson` 展示，例如：
+
+```text
+japanese / minna_no_nihongo / lesson_006
+```
+
+点击某个课程资源后，UI 会自动填充学生输入区中的 `subject`、`course`、`lesson`，并显示 `source.md` 前 1000 字摘要，以及 `vocabulary.csv`、`grammar.csv`、`sentences.csv` 的条数。
+
+### 在 UI 中导入 OCR 工具输出目录
+
+在“本机 OCR/教材目录路径”中输入本机目录，例如：
+
+```text
+/Users/wuhao/LocalProjects/Codex/macmini/local-ocr-dataset-builder/output/lesson6
+```
+
+然后点击“导入 OCR/MD 资源”。目录中应包含 `.md` 文件，可选包含 `.json` 和 `images/`。导入结果会保存到：
+
+```text
+data/materials/{subject}/{course}/lesson_{lesson}/
+```
+
+### 临时添加补充练习材料
+
+在“临时补充练习材料”中粘贴若干句日语或语法说明，然后点击“保存为临时资源”。内容会写入：
+
+```text
+data/materials/{subject}/{course}/lesson_{lesson}/temp_resources/temp_时间戳.md
+```
+
+系统会把每一行可能的日语句子追加到：
+
+```text
+data/materials/{subject}/{course}/lesson_{lesson}/temp_sentences.csv
+```
+
+临时材料不会自动进入正式训练集。如果要进入训练，仍然必须走：
+
+```text
+candidate_training_samples.csv → approved_training_samples.csv → data/training.csv
+```
+
+也就是先生成候选样本，再由老师审核通过，最后才追加到正式训练集。
 
 ## GitHub 备份
 

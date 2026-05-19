@@ -7,14 +7,20 @@ const els = {
   annBtn: document.querySelector("#annBtn"),
   gemmaBtn: document.querySelector("#gemmaBtn"),
   clearBtn: document.querySelector("#clearBtn"),
+  refreshMaterialsBtn: document.querySelector("#refreshMaterialsBtn"),
+  saveTempBtn: document.querySelector("#saveTempBtn"),
+  importMaterialBtn: document.querySelector("#importMaterialBtn"),
   status: document.querySelector("#status"),
-  label: document.querySelector("#label"),
-  confidence: document.querySelector("#confidence"),
+  annMeta: document.querySelector("#annMeta"),
   explanation: document.querySelector("#explanation"),
   diagnosis: document.querySelector("#diagnosis"),
   gemma: document.querySelector("#gemma"),
   summary: document.querySelector("#summary"),
   reviewQueue: document.querySelector("#reviewQueue"),
+  materialsList: document.querySelector("#materialsList"),
+  materialDetail: document.querySelector("#materialDetail"),
+  tempResource: document.querySelector("#tempResource"),
+  importPath: document.querySelector("#importPath"),
 };
 
 function formPayload(useOllama) {
@@ -35,9 +41,8 @@ function setBusy(isBusy, text = "处理中") {
 }
 
 function setResult(data) {
-  els.label.textContent = data.label || "-";
-  els.confidence.textContent =
-    typeof data.confidence === "number" ? data.confidence.toFixed(3) : "-";
+  const confidence = typeof data.confidence === "number" ? data.confidence.toFixed(3) : "-";
+  els.annMeta.textContent = `ANN：${data.label || "-"}　｜　置信度：${confidence}`;
   els.explanation.textContent = data.explanation || "-";
   els.diagnosis.textContent = data.diagnosis || "-";
   els.gemma.textContent = data.gemma || "ANN-only 模式未调用 Gemma。";
@@ -83,6 +88,145 @@ async function loadReport() {
   } catch (error) {
     els.summary.textContent = "学情读取失败";
     els.reviewQueue.textContent = error.message;
+  }
+}
+
+async function loadMaterials() {
+  try {
+    const response = await fetch("/api/materials");
+    const materials = await response.json();
+    renderMaterials(materials);
+  } catch (error) {
+    els.materialsList.textContent = "教材资源读取失败";
+    els.materialDetail.textContent = error.message;
+  }
+}
+
+function renderMaterials(materials) {
+  if (!Array.isArray(materials) || !materials.length) {
+    els.materialsList.innerHTML = `<div class="metric muted">暂无教材资源。可输入本机目录路径导入。</div>`;
+    return;
+  }
+
+  els.materialsList.innerHTML = materials
+    .map((item) => {
+      const label = `${item.subject} / ${item.course} / lesson_${item.lesson}`;
+      return `
+        <button class="material-item" type="button"
+          data-subject="${escapeHtml(item.subject)}"
+          data-course="${escapeHtml(item.course)}"
+          data-lesson="${escapeHtml(item.lesson)}">
+          <strong>${escapeHtml(label)}</strong>
+          <span>${item.vocabulary_count} 词汇 · ${item.grammar_count} 语法 · ${item.sentences_count} 句子</span>
+        </button>
+      `;
+    })
+    .join("");
+
+  document.querySelectorAll(".material-item").forEach((button) => {
+    button.addEventListener("click", () => selectMaterial(button.dataset));
+  });
+}
+
+async function selectMaterial(dataset) {
+  els.subject.value = dataset.subject || "japanese";
+  els.course.value = dataset.course || "minna_no_nihongo";
+  els.lesson.value = dataset.lesson || "006";
+  await loadMaterialDetail(els.subject.value, els.course.value, els.lesson.value);
+}
+
+async function loadMaterialDetail(subject, course, lesson) {
+  els.materialDetail.textContent = "正在读取课程摘要...";
+  const params = new URLSearchParams({ subject, course, lesson });
+  try {
+    const response = await fetch(`/api/material_detail?${params.toString()}`);
+    const data = await response.json();
+    if (!response.ok) {
+      throw new Error(data.error || "课程摘要读取失败");
+    }
+    renderMaterialDetail(data);
+  } catch (error) {
+    els.materialDetail.textContent = error.message;
+  }
+}
+
+function renderMaterialDetail(data) {
+  els.materialDetail.innerHTML = `
+    <div class="material-counts">
+      <span>词汇：${data.vocabulary_count || 0}</span>
+      <span>语法：${data.grammar_count || 0}</span>
+      <span>句子：${data.sentences_count || 0}</span>
+    </div>
+    <pre>${escapeHtml(data.source_excerpt || "暂无 source.md 摘要。")}</pre>
+  `;
+}
+
+async function saveTempResource() {
+  const content = els.tempResource.value.trim();
+  if (!content) {
+    els.status.textContent = "请粘贴材料";
+    els.tempResource.focus();
+    return;
+  }
+  setBusy(true, "保存材料");
+  try {
+    const response = await fetch("/api/save_temp_resource", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        subject: els.subject.value.trim() || "japanese",
+        course: els.course.value.trim() || "minna_no_nihongo",
+        lesson: els.lesson.value.trim() || "006",
+        content,
+      }),
+    });
+    const data = await response.json();
+    if (!response.ok) {
+      throw new Error(data.error || "保存失败");
+    }
+    els.status.textContent = `已保存 ${data.sentence_count || 0} 句`;
+    els.tempResource.value = "";
+    await loadMaterialDetail(els.subject.value, els.course.value, els.lesson.value);
+    await loadMaterials();
+  } catch (error) {
+    els.status.textContent = "保存失败";
+    els.materialDetail.textContent = error.message;
+  } finally {
+    setBusy(false);
+  }
+}
+
+async function importMaterialPath() {
+  const sourcePath = els.importPath.value.trim();
+  if (!sourcePath) {
+    els.status.textContent = "请输入路径";
+    els.importPath.focus();
+    return;
+  }
+  setBusy(true, "导入资源");
+  try {
+    const response = await fetch("/api/import_material_path", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        source_path: sourcePath,
+        subject: els.subject.value.trim() || "japanese",
+        course: els.course.value.trim() || "minna_no_nihongo",
+        lesson: els.lesson.value.trim() || "006",
+      }),
+    });
+    const data = await response.json();
+    if (!response.ok) {
+      throw new Error(data.error || "导入失败");
+    }
+    els.status.textContent = "导入成功";
+    await loadMaterials();
+    await loadMaterialDetail(els.subject.value, els.course.value, els.lesson.value);
+  } catch (error) {
+    els.status.textContent = "导入失败";
+    els.materialDetail.textContent = error.message;
+  } finally {
+    setBusy(false);
   }
 }
 
@@ -140,13 +284,16 @@ els.annBtn.addEventListener("click", () => analyze(false));
 els.gemmaBtn.addEventListener("click", () => analyze(true));
 els.clearBtn.addEventListener("click", () => {
   els.sentence.value = "";
-  els.label.textContent = "-";
-  els.confidence.textContent = "-";
+  els.annMeta.textContent = "ANN：-　｜　置信度：-";
   els.explanation.textContent = "-";
   els.diagnosis.textContent = "-";
   els.gemma.textContent = "-";
   els.status.textContent = "就绪";
 });
 els.studentId.addEventListener("change", loadReport);
+els.refreshMaterialsBtn.addEventListener("click", loadMaterials);
+els.saveTempBtn.addEventListener("click", saveTempResource);
+els.importMaterialBtn.addEventListener("click", importMaterialPath);
 
 loadReport();
+loadMaterials();

@@ -106,18 +106,20 @@ def write_csv(path: Path, fieldnames: list[str], rows: list[dict[str, str]]) -> 
         writer.writerows(rows)
 
 
-def main() -> None:
-    parser = argparse.ArgumentParser(description="Import OCR Markdown/JSON package as local material.")
-    parser.add_argument("--source", required=True, help="OCR 输出目录。")
-    parser.add_argument("--subject", required=True)
-    parser.add_argument("--course", required=True)
-    parser.add_argument("--lesson", required=True)
-    args = parser.parse_args()
+def import_ocr_package(
+    source: str | Path,
+    subject: str,
+    course: str,
+    lesson: str,
+) -> dict[str, object]:
+    source_path = Path(source).expanduser().resolve()
+    if not source_path.exists() or not source_path.is_dir():
+        raise FileNotFoundError(f"本机路径不存在或不是目录：{source_path}")
 
-    source = Path(args.source).expanduser().resolve()
-    target = MATERIALS_DIR / args.subject / args.course / f"lesson_{args.lesson}"
-    source_md, source_json, files = copy_source_files(source, target)
-    grammar_rows, sentence_rows = extract_material_rows(source_md, args.lesson)
+    lesson_value = lesson.removeprefix("lesson_")
+    target = MATERIALS_DIR / subject / course / f"lesson_{lesson_value}"
+    source_md, source_json, files = copy_source_files(source_path, target)
+    grammar_rows, sentence_rows = extract_material_rows(source_md, lesson_value)
 
     write_csv(
         target / "vocabulary.csv",
@@ -136,10 +138,10 @@ def main() -> None:
     )
 
     material = {
-        "subject": args.subject,
-        "course": args.course,
-        "lesson": args.lesson,
-        "source_path": str(source),
+        "subject": subject,
+        "course": course,
+        "lesson": lesson_value,
+        "source_path": str(source_path),
         "imported_at": now_iso(),
         "files": files,
         "notes": "First-pass OCR import. Please review vocabulary.csv, grammar.csv, and sentences.csv manually.",
@@ -149,9 +151,27 @@ def main() -> None:
         encoding="utf-8",
     )
 
-    print(f"Imported material to: {target}")
-    print(f"Grammar rows: {len(grammar_rows)}")
-    print(f"Sentence rows: {len(sentence_rows)}")
+    return {
+        "target": str(target),
+        "grammar_count": len(grammar_rows),
+        "sentences_count": len(sentence_rows),
+        "material": material,
+        "source_json": str(source_json),
+    }
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Import OCR Markdown/JSON package as local material.")
+    parser.add_argument("--source", required=True, help="OCR 输出目录。")
+    parser.add_argument("--subject", required=True)
+    parser.add_argument("--course", required=True)
+    parser.add_argument("--lesson", required=True)
+    args = parser.parse_args()
+
+    result = import_ocr_package(args.source, args.subject, args.course, args.lesson)
+    print(f"Imported material to: {result['target']}")
+    print(f"Grammar rows: {result['grammar_count']}")
+    print(f"Sentence rows: {result['sentences_count']}")
 
 
 if __name__ == "__main__":
