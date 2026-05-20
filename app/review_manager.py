@@ -43,14 +43,20 @@ def record_error_if_needed(
     subject: str = "japanese",
     course: str = "minna_no_nihongo",
     lesson: str = "006",
+    ann_label: str | None = None,
+    final_label: str | None = None,
+    final_diagnosis: str | None = None,
+    archive_status: str = "safe",
 ) -> dict[str, Any] | None:
-    if not has_error_diagnosis(diagnosis):
+    label_value = final_label or predicted_label
+    diagnosis_value = final_diagnosis if final_diagnosis is not None else diagnosis
+    if archive_status != "safe" or not has_error_diagnosis(diagnosis_value):
         return None
 
     ensure_student_profile(student_id, subject, course, lesson)
     timestamp = now_iso()
     error_id = str(uuid.uuid4())
-    error_type = infer_error_type(diagnosis)
+    error_type = infer_error_type(diagnosis_value)
 
     append_csv_row(
         student_dir(student_id) / "error_log.csv",
@@ -59,8 +65,11 @@ def record_error_if_needed(
             "timestamp": timestamp,
             "session_id": session_id,
             "sentence": sentence,
-            "predicted_label": predicted_label,
-            "diagnosis": diagnosis,
+            "ann_label": ann_label or predicted_label,
+            "final_label": label_value,
+            "predicted_label": label_value,
+            "diagnosis": diagnosis_value,
+            "final_diagnosis": diagnosis_value,
             "error_type": error_type,
             "status": "new",
             "review_count": 0,
@@ -75,9 +84,10 @@ def record_error_if_needed(
     review_item = {
         "error_id": error_id,
         "sentence": sentence,
-        "correct_sentence": suggest_correct_sentence(sentence, diagnosis),
-        "label": predicted_label,
-        "diagnosis": diagnosis,
+        "correct_sentence": suggest_correct_sentence(sentence, diagnosis_value),
+        "label": label_value,
+        "ann_label": ann_label or predicted_label,
+        "diagnosis": diagnosis_value,
         "review_count": 0,
         "correct_review_count": 0,
         "next_review_at": timestamp,
@@ -100,6 +110,8 @@ def suggest_correct_sentence(sentence: str, diagnosis: str) -> str:
         return sentence.replace("何しましたか", "何をしましたか")
     if "京都へ行きます" in diagnosis:
         return sentence.replace("を行きます", "へ行きます").replace("を行きました", "へ行きました")
+    if "学校へ行きます" in diagnosis:
+        return sentence.replace("学校行きます", "学校へ行きます").replace("学校行きました", "学校へ行きました")
     return ""
 
 
@@ -162,7 +174,8 @@ def sync_error_log_status(student_id: str, review_item: dict[str, Any]) -> None:
         rows = list(csv.DictReader(file))
 
     for row in reversed(rows):
-        if row.get("sentence") == review_item.get("sentence") and row.get("predicted_label") == review_item.get("label"):
+        row_label = row.get("final_label") or row.get("predicted_label")
+        if row.get("sentence") == review_item.get("sentence") and row_label == review_item.get("label"):
             row["status"] = review_item.get("status", row.get("status", ""))
             row["review_count"] = review_item.get("review_count", row.get("review_count", ""))
             row["last_reviewed"] = review_item.get("last_reviewed", row.get("last_reviewed", ""))

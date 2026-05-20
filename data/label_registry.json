@@ -86,5 +86,17 @@
     "subject": "japanese",
     "course": "minna_no_nihongo",
     "examples": ["サントスさんは学生じゃありません"]
+  },
+  {
+    "label": "存在句",
+    "pattern": "場所にNがいます/あります",
+    "description": "表示某人或某物在某地。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "わたしはがっこうにいます",
+      "机の上に本があります",
+      "教室に先生がいます"
+    ]
   }
 ]

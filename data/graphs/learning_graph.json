@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-05-20T10:47:13+08:00",
+  "built_at": "2026-05-20T15:23:31+08:00",
   "student_id": "default_student",
   "nodes": [
     {
@@ -30,6 +30,22 @@
       "course": "",
       "error_type": "particle",
       "diagnosis": "这里可能缺少表示移动目的地的助词。表示去某地时，一般用「へ」或「に」，如「学校へ行きます」。",
+      "source_file": "",
+      "sentence": "",
+      "answer": ""
+    },
+    {
+      "node_id": "error:particle:地点へ行きます:这里可能缺少表示移动目的地的助词。表示去某地时，一般用「へ」或「に」，如「学校へ行きます」。_这",
+      "node_type": "error",
+      "student_id": "",
+      "name": "",
+      "label": "地点へ行きます",
+      "pattern": "",
+      "lesson": "",
+      "subject": "",
+      "course": "",
+      "error_type": "particle",
+      "diagnosis": "这里可能缺少表示移动目的地的助词。表示去某地时，一般用「へ」或「に」，如「学校へ行きます」。\n这里可能把助词「を」用错了。表示去某地时，一般用「へ」或「に」，如「京都へ行きます」。",
       "source_file": "",
       "sentence": "",
       "answer": ""
@@ -467,6 +483,22 @@
       "answer": ""
     },
     {
+      "node_id": "knowledge:japanese:minna_no_nihongo:006:存在句",
+      "node_type": "knowledge",
+      "student_id": "",
+      "name": "",
+      "label": "存在句",
+      "pattern": "",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "error_type": "",
+      "diagnosis": "",
+      "source_file": "",
+      "sentence": "",
+      "answer": ""
+    },
+    {
       "node_id": "knowledge:japanese:minna_no_nihongo:006:过去式",
       "node_type": "knowledge",
       "student_id": "",
@@ -723,6 +755,13 @@
       "metadata": "{}"
     },
     {
+      "source": "error:particle:地点へ行きます:这里可能缺少表示移动目的地的助词。表示去某地时，一般用「へ」或「に」，如「学校へ行きます」。_这",
+      "target": "knowledge:japanese:minna_no_nihongo:006:地点へ行きます",
+      "edge_type": "error_related_to_knowledge",
+      "weight": "1.0000",
+      "metadata": "{}"
+    },
+    {
       "source": "error:particle:过去式疑问句:更自然的表达是「何をしましたか」，这里「何」后面通常加「を」。",
       "target": "knowledge:japanese:minna_no_nihongo:006:过去式疑问句",
       "edge_type": "error_related_to_knowledge",
@@ -880,14 +919,21 @@
       "source": "student:default_student",
       "target": "error:particle:地点へ行きます:这里可能把助词「を」用错了。表示去某地时，一般用「へ」或「に」，如「京都へ行きます」。",
       "edge_type": "student_made_error",
-      "weight": "11.0000",
+      "weight": "12.0000",
       "metadata": "{}"
     },
     {
       "source": "student:default_student",
       "target": "error:particle:地点へ行きます:这里可能缺少表示移动目的地的助词。表示去某地时，一般用「へ」或「に」，如「学校へ行きます」。",
       "edge_type": "student_made_error",
-      "weight": "1.0000",
+      "weight": "2.0000",
+      "metadata": "{}"
+    },
+    {
+      "source": "student:default_student",
+      "target": "error:particle:地点へ行きます:这里可能缺少表示移动目的地的助词。表示去某地时，一般用「へ」或「に」，如「学校へ行きます」。_这",
+      "edge_type": "student_made_error",
+      "weight": "3.0000",
       "metadata": "{}"
     },
     {
@@ -920,10 +966,24 @@
     },
     {
       "source": "student:default_student",
+      "target": "knowledge:japanese:minna_no_nihongo:006:地点で动词",
+      "edge_type": "student_practiced_knowledge",
+      "weight": "8.0000",
+      "metadata": "{'correct_count': 4, 'error_count': 0, 'mastery_level': 5}"
+    },
+    {
+      "source": "student:default_student",
       "target": "knowledge:japanese:minna_no_nihongo:006:地点へ行きます",
       "edge_type": "student_practiced_knowledge",
-      "weight": "72.0000",
-      "metadata": "{'correct_count': 23, 'error_count': 12, 'mastery_level': 5}"
+      "weight": "82.0000",
+      "metadata": "{'correct_count': 23, 'error_count': 17, 'mastery_level': 5}"
+    },
+    {
+      "source": "student:default_student",
+      "target": "knowledge:japanese:minna_no_nihongo:006:存在句",
+      "edge_type": "student_practiced_knowledge",
+      "weight": "5.0000",
+      "metadata": "{'correct_count': 2, 'error_count': 0, 'mastery_level': 1}"
     },
     {
       "source": "student:default_student",
@@ -933,6 +993,6 @@
       "metadata": "{'correct_count': 2, 'error_count': 3, 'mastery_level': 2}"
     }
   ],
-  "node_count": 44,
-  "edge_count": 32
+  "node_count": 46,
+  "edge_count": 36
 }

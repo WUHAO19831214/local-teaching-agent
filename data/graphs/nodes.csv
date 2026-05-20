@@ -1,6 +1,8 @@
 node_id,node_type,student_id,name,label,pattern,lesson,subject,course,error_type,diagnosis,source_file,sentence,answer
 error:particle:地点へ行きます:这里可能把助词「を」用错了。表示去某地时，一般用「へ」或「に」，如「京都へ行きます」。,error,,,地点へ行きます,,,,,particle,这里可能把助词「を」用错了。表示去某地时，一般用「へ」或「に」，如「京都へ行きます」。,,,
 error:particle:地点へ行きます:这里可能缺少表示移动目的地的助词。表示去某地时，一般用「へ」或「に」，如「学校へ行きます」。,error,,,地点へ行きます,,,,,particle,这里可能缺少表示移动目的地的助词。表示去某地时，一般用「へ」或「に」，如「学校へ行きます」。,,,
+error:particle:地点へ行きます:这里可能缺少表示移动目的地的助词。表示去某地时，一般用「へ」或「に」，如「学校へ行きます」。_这,error,,,地点へ行きます,,,,,particle,"这里可能缺少表示移动目的地的助词。表示去某地时，一般用「へ」或「に」，如「学校へ行きます」。
+这里可能把助词「を」用错了。表示去某地时，一般用「へ」或「に」，如「京都へ行きます」。",,,
 error:particle:过去式疑问句:更自然的表达是「何をしましたか」，这里「何」后面通常加「を」。,error,,,过去式疑问句,,,,,particle,更自然的表达是「何をしましたか」，这里「何」后面通常加「を」。,,,
 exercise:006:名词否定:サントスさんは学生じゃありません,exercise,,,名词否定,,006,,,,,,サントスさんは学生じゃありません,サントスさんは学生じゃありません
 exercise:6:何をしますか:何を食べますか,exercise,,,何をしますか,,6,,,,,,何を食べますか,何を食べますか
@@ -28,6 +30,7 @@ knowledge:japanese:minna_no_nihongo:006:名词を动词,knowledge,,,名词を动
 knowledge:japanese:minna_no_nihongo:006:名词否定,knowledge,,,名词否定,NはNじゃありません,006,japanese,minna_no_nihongo,,,,,
 knowledge:japanese:minna_no_nihongo:006:地点で动词,knowledge,,,地点で动词,場所でVます,006,japanese,minna_no_nihongo,,,,,
 knowledge:japanese:minna_no_nihongo:006:地点へ行きます,knowledge,,,地点へ行きます,場所へ行きます,006,japanese,minna_no_nihongo,,,,,
+knowledge:japanese:minna_no_nihongo:006:存在句,knowledge,,,存在句,,006,japanese,minna_no_nihongo,,,,,
 knowledge:japanese:minna_no_nihongo:006:过去式,knowledge,,,过去式,Vました,006,japanese,minna_no_nihongo,,,,,
 knowledge:japanese:minna_no_nihongo:006:过去式疑问句,knowledge,,,过去式疑问句,何をしましたか,006,japanese,minna_no_nihongo,,,,,
 knowledge:japanese:minna_no_nihongo:6:何をしますか,knowledge,,,何をしますか,何をVますか,6,japanese,minna_no_nihongo,,,,,

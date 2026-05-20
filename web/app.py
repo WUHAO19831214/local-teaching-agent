@@ -62,6 +62,12 @@ APPROVED_FIELDS = CANDIDATE_FIELDS + ["approved_at"]
 
 NORMALIZATION_RULES = [
     {
+        "checks_any": ("にいます", "にあります"),
+        "label": "存在句",
+        "pattern": "場所にNがいます/あります",
+        "explanation": "表示某人或某物在某地。",
+    },
+    {
         "checks": ("じゃありません",),
         "label": "名词否定",
         "pattern": "NはNじゃありません",
@@ -441,7 +447,7 @@ def build_student_report(student_id: str) -> dict[str, Any]:
     review_queue = read_json(base / "review_queue.json", [])
     active_reviews = [item for item in review_queue if item.get("status") in {"new", "reviewing"}]
 
-    error_counter = Counter(row.get("predicted_label", "") for row in errors if row.get("predicted_label"))
+    error_counter = Counter((row.get("final_label") or row.get("predicted_label", "")) for row in errors if (row.get("final_label") or row.get("predicted_label")))
     mastery_summary = {
         "total_interactions": len(interactions),
         "high_frequency_errors": [
@@ -560,7 +566,7 @@ def label_dictionary() -> list[dict[str, Any]]:
 
     for student_path in (PROJECT_ROOT / "data" / "students").glob("*/error_log.csv"):
         for row in read_csv_rows(student_path):
-            label = row.get("predicted_label", "").strip()
+            label = (row.get("final_label") or row.get("predicted_label", "")).strip()
             diagnosis = row.get("diagnosis", "").strip()
             if label and label in labels and diagnosis:
                 labels[label]["related_errors"].add(diagnosis)
@@ -645,6 +651,14 @@ def analyze():
         course=course,
         lesson=lesson,
         agent_response_summary=str(gemma)[:300],
+        ann_label=str(result.get("ann_label") or result["label"]),
+        ann_confidence=float(result.get("ann_confidence") or result["confidence"]),
+        final_label=str(result.get("final_label") or result["label"]),
+        final_diagnosis=str(result.get("final_diagnosis") or result["diagnosis"]),
+        archive_status=str(result.get("archive_status") or "safe"),
+        arbitration_reason=str(result.get("arbitration_reason") or ""),
+        rule_diagnosis=str(result.get("rule_diagnosis") or result["diagnosis"]),
+        gemma_suggested_label=str(result.get("gemma_suggested_label") or ""),
     )
     record_error_if_needed(
         student_id=student_id,
@@ -655,6 +669,10 @@ def analyze():
         subject=subject,
         course=course,
         lesson=lesson,
+        ann_label=str(result.get("ann_label") or result["label"]),
+        final_label=str(result.get("final_label") or result["label"]),
+        final_diagnosis=str(result.get("final_diagnosis") or result["diagnosis"]),
+        archive_status=str(result.get("archive_status") or "safe"),
     )
 
     return jsonify(
@@ -664,6 +682,14 @@ def analyze():
             "confidence": result["confidence"],
             "explanation": result["explanation"],
             "diagnosis": result["diagnosis"],
+            "ann_label": result.get("ann_label", result["label"]),
+            "ann_confidence": result.get("ann_confidence", result["confidence"]),
+            "rule_diagnosis": result.get("rule_diagnosis", result["diagnosis"]),
+            "final_label": result.get("final_label", result["label"]),
+            "final_diagnosis": result.get("final_diagnosis", result["diagnosis"]),
+            "archive_status": result.get("archive_status", "safe"),
+            "arbitration_reason": result.get("arbitration_reason", ""),
+            "gemma_suggested_label": result.get("gemma_suggested_label", ""),
             "gemma": gemma or ("Gemma 未返回内容，当前结果来自 ANN + 规则诊断。" if use_ollama else ""),
             "student_report": build_student_report(student_id),
         }

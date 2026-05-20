@@ -14,6 +14,25 @@
 
 当前 GNN 是规则图传播 baseline：使用 `networkx + numpy` 构建本地学习图，依据错误次数、掌握度和先修关系计算 `risk_score`，生成可解释推荐。后续可以升级为 PyTorch Geometric 或 DGL 的真实 GNN，但第一版先保持离线、轻量、可解释。
 
+## 诊断仲裁层
+
+ANN 是快速初判，不再直接作为学情事实入档。一次分析会同时保留：
+
+- `ann_label`：ANN 初步识别标签。
+- `rule_diagnosis`：规则层诊断。
+- `gemma_review`：Gemma 教学解释中的语义复核信号。
+- `final_label`：最终进入学情档案和 GNN 的标签。
+- `final_diagnosis`：最终进入错误复习队列的诊断。
+- `archive_status`：`safe`、`conflict` 或 `needs_review`。
+
+只有 `safe` 状态会自动更新 mastery、error_log、review_queue 和 GNN 图谱。`conflict` 与 `needs_review` 会写入：
+
+```text
+data/review/diagnosis_conflicts.csv
+```
+
+等待教师审核，不会自动进入正式错误复习队列。这样可以避免 ANN 把“わたしはがっこうにいます”误判为其他标签后污染学情统计和 GNN 推荐。
+
 相关命令：
 
 ```bash

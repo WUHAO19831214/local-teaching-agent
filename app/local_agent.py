@@ -8,6 +8,7 @@ import joblib
 import pandas as pd
 import tensorflow as tf
 
+from app.diagnosis_arbitrator import arbitrate_diagnosis
 from app.ollama_client import DEFAULT_MODEL, ask_gemma, ask_gemma_stream
 
 
@@ -61,12 +62,20 @@ class LocalTeachingAgent:
         return Prediction(label=label, confidence=confidence)
 
     def lookup_explanation(self, label: str) -> str:
+        if label == "存在句":
+            return "表示某人或某物在某地。"
         return self.label_explanations.get(label, "暂无基础解释。")
 
     def rule_based_diagnosis(self, sentence: str, predicted_label: str) -> str:
         messages: list[str] = []
 
-        if ("行きます" in sentence or "行きました" in sentence) and "へ" not in sentence and "に" not in sentence:
+        if (
+            ("行きます" in sentence or "行きました" in sentence)
+            and "へ" not in sentence
+            and "に" not in sentence
+            and "を行きます" not in sentence
+            and "を行きました" not in sentence
+        ):
             messages.append(
                 "这里可能缺少表示移动目的地的助词。表示去某地时，一般用「へ」或「に」，如「学校へ行きます」。"
             )
@@ -89,7 +98,7 @@ class LocalTeachingAgent:
     def explain(self, sentence: str, use_ollama: bool = True) -> dict[str, Any]:
         prediction = self.predict(sentence)
         explanation = self.lookup_explanation(prediction.label)
-        diagnosis = self.rule_based_diagnosis(sentence, prediction.label)
+        rule_diagnosis = self.rule_based_diagnosis(sentence, prediction.label)
 
         gemma = None
         if use_ollama:
@@ -97,24 +106,47 @@ class LocalTeachingAgent:
                 sentence=sentence,
                 label=prediction.label,
                 explanation=explanation,
-                diagnosis=diagnosis,
+                diagnosis=rule_diagnosis,
                 confidence=prediction.confidence,
                 model=self.ollama_model,
             )
+        arbitration = arbitrate_diagnosis(
+            sentence=sentence,
+            ann_label=prediction.label,
+            ann_confidence=prediction.confidence,
+            rule_diagnosis=rule_diagnosis,
+            gemma_text=gemma,
+        )
+        final_explanation = self.lookup_explanation(str(arbitration["final_label"]))
 
         return {
             "sentence": sentence,
-            "label": prediction.label,
+            "label": arbitration["final_label"],
             "confidence": prediction.confidence,
-            "explanation": explanation,
-            "diagnosis": diagnosis,
+            "explanation": final_explanation,
+            "diagnosis": arbitration["final_diagnosis"],
+            "ann_label": prediction.label,
+            "ann_confidence": prediction.confidence,
+            "rule_diagnosis": rule_diagnosis,
+            "final_label": arbitration["final_label"],
+            "final_diagnosis": arbitration["final_diagnosis"],
+            "archive_status": arbitration["archive_status"],
+            "arbitration_reason": arbitration["reason"],
+            "gemma_suggested_label": arbitration["gemma_suggested_label"],
             "gemma": gemma,
         }
 
     def explain_stream(self, sentence: str, use_ollama: bool = True) -> dict[str, Any]:
         prediction = self.predict(sentence)
         explanation = self.lookup_explanation(prediction.label)
-        diagnosis = self.rule_based_diagnosis(sentence, prediction.label)
+        rule_diagnosis = self.rule_based_diagnosis(sentence, prediction.label)
+        arbitration = arbitrate_diagnosis(
+            sentence=sentence,
+            ann_label=prediction.label,
+            ann_confidence=prediction.confidence,
+            rule_diagnosis=rule_diagnosis,
+        )
+        final_explanation = self.lookup_explanation(str(arbitration["final_label"]))
 
         gemma_stream = None
         if use_ollama:
@@ -122,15 +154,23 @@ class LocalTeachingAgent:
                 sentence=sentence,
                 label=prediction.label,
                 explanation=explanation,
-                diagnosis=diagnosis,
+                diagnosis=rule_diagnosis,
                 model=self.ollama_model,
             )
 
         return {
             "sentence": sentence,
-            "label": prediction.label,
+            "label": arbitration["final_label"],
             "confidence": prediction.confidence,
-            "explanation": explanation,
-            "diagnosis": diagnosis,
+            "explanation": final_explanation,
+            "diagnosis": arbitration["final_diagnosis"],
+            "ann_label": prediction.label,
+            "ann_confidence": prediction.confidence,
+            "rule_diagnosis": rule_diagnosis,
+            "final_label": arbitration["final_label"],
+            "final_diagnosis": arbitration["final_diagnosis"],
+            "archive_status": arbitration["archive_status"],
+            "arbitration_reason": arbitration["reason"],
+            "gemma_suggested_label": arbitration["gemma_suggested_label"],
             "gemma_stream": gemma_stream,
         }

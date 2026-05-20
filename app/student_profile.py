@@ -6,6 +6,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+from app.diagnosis_arbitrator import append_diagnosis_conflict
+
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = PROJECT_ROOT / "data"
@@ -16,8 +18,11 @@ ERROR_LOG_FIELDS = [
     "timestamp",
     "session_id",
     "sentence",
+    "ann_label",
+    "final_label",
     "predicted_label",
     "diagnosis",
+    "final_diagnosis",
     "error_type",
     "status",
     "review_count",
@@ -140,6 +145,21 @@ def read_csv_rows(path: Path) -> list[dict[str, str]]:
 
 def append_csv_row(path: Path, fieldnames: list[str], row: dict[str, Any]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
+    if path.exists():
+        with path.open("r", encoding="utf-8", newline="") as existing_file:
+            reader = csv.DictReader(existing_file)
+            existing_fields = list(reader.fieldnames or [])
+            existing_rows = list(reader)
+        if existing_fields and existing_fields != fieldnames:
+            merged_fields = list(fieldnames)
+            for field in existing_fields:
+                if field not in merged_fields:
+                    merged_fields.append(field)
+            with path.open("w", encoding="utf-8", newline="") as rewrite_file:
+                writer = csv.DictWriter(rewrite_file, fieldnames=merged_fields)
+                writer.writeheader()
+                writer.writerows(existing_rows)
+            fieldnames = merged_fields
     exists = path.exists()
     with path.open("a", encoding="utf-8", newline="") as file:
         writer = csv.DictWriter(file, fieldnames=fieldnames)
@@ -254,17 +274,36 @@ def log_interaction(
     lesson: str,
     agent_response_summary: str = "",
     update_mastery_stats: bool = True,
+    ann_label: str | None = None,
+    ann_confidence: float | None = None,
+    final_label: str | None = None,
+    final_diagnosis: str | None = None,
+    archive_status: str = "safe",
+    arbitration_reason: str = "",
+    rule_diagnosis: str = "",
+    gemma_suggested_label: str = "",
 ) -> dict[str, Any]:
     ensure_student_profile(student_id, subject, course, lesson)
-    is_correct_input = not has_error_diagnosis(diagnosis)
+    ann_label_value = ann_label or predicted_label
+    final_label_value = final_label or predicted_label
+    final_diagnosis_value = final_diagnosis if final_diagnosis is not None else diagnosis
+    is_correct_input = not has_error_diagnosis(final_diagnosis_value)
     record = {
         "timestamp": now_iso(),
         "session_id": session_id,
         "student_id": student_id,
         "sentence": sentence,
-        "predicted_label": predicted_label,
+        "ann_label": ann_label_value,
+        "ann_confidence": ann_confidence if ann_confidence is not None else confidence,
+        "predicted_label": ann_label_value,
         "confidence": confidence,
-        "diagnosis": diagnosis,
+        "rule_diagnosis": rule_diagnosis or diagnosis,
+        "diagnosis": final_diagnosis_value,
+        "final_label": final_label_value,
+        "final_diagnosis": final_diagnosis_value,
+        "archive_status": archive_status,
+        "arbitration_reason": arbitration_reason,
+        "gemma_suggested_label": gemma_suggested_label,
         "is_correct_input": is_correct_input,
         "use_ollama": use_ollama,
         "subject": subject,
@@ -274,7 +313,19 @@ def log_interaction(
     }
     append_jsonl(student_dir(student_id) / "interaction_log.jsonl", record)
     append_jsonl(DATA_DIR / "sessions" / f"{session_id}.jsonl", record)
-    if update_mastery_stats:
-        update_mastery(student_id, predicted_label, confidence, is_correct_input)
+    if archive_status != "safe":
+        append_diagnosis_conflict(
+            {
+                "sentence": sentence,
+                "ann_label": ann_label_value,
+                "ann_confidence": ann_confidence if ann_confidence is not None else confidence,
+                "rule_diagnosis": rule_diagnosis or diagnosis,
+                "gemma_suggested_label": gemma_suggested_label,
+                "final_label": final_label_value,
+                "reason": arbitration_reason,
+            }
+        )
+    elif update_mastery_stats:
+        update_mastery(student_id, final_label_value, confidence, is_correct_input)
     update_progress(student_id, subject, course, lesson, session_id)
     return record

@@ -474,6 +474,44 @@ button.secondary {
   font-weight: 700;
 }
 
+.archive-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  margin-bottom: 10px;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fbfcfd;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.archive-safe {
+  border-color: #9bd0b1;
+  background: #eef9f2;
+  color: var(--good);
+}
+
+.archive-conflict,
+.archive-needs_review {
+  border-color: #f0c36a;
+  background: #fff8db;
+  color: #7a5c00;
+}
+
+.archive-warning {
+  margin-bottom: 10px;
+  border: 1px solid #f0c36a;
+  border-radius: 6px;
+  padding: 9px 10px;
+  background: #fff8db;
+  color: #7a5c00;
+  font-size: 13px;
+  font-weight: 700;
+}
+
 .confidence-help {
   display: inline-grid;
   place-items: center;

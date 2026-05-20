@@ -1,6 +1,7 @@
 source,target,edge_type,weight,metadata
 error:particle:地点へ行きます:这里可能把助词「を」用错了。表示去某地时，一般用「へ」或「に」，如「京都へ行きます」。,knowledge:japanese:minna_no_nihongo:006:地点へ行きます,error_related_to_knowledge,1.0000,{}
 error:particle:地点へ行きます:这里可能缺少表示移动目的地的助词。表示去某地时，一般用「へ」或「に」，如「学校へ行きます」。,knowledge:japanese:minna_no_nihongo:006:地点へ行きます,error_related_to_knowledge,1.0000,{}
+error:particle:地点へ行きます:这里可能缺少表示移动目的地的助词。表示去某地时，一般用「へ」或「に」，如「学校へ行きます」。_这,knowledge:japanese:minna_no_nihongo:006:地点へ行きます,error_related_to_knowledge,1.0000,{}
 error:particle:过去式疑问句:更自然的表达是「何をしましたか」，这里「何」后面通常加「を」。,knowledge:japanese:minna_no_nihongo:006:过去式疑问句,error_related_to_knowledge,1.0000,{}
 exercise:006:名词否定:サントスさんは学生じゃありません,knowledge:japanese:minna_no_nihongo:006:名词否定,exercise_targets_knowledge,1.0000,{}
 exercise:6:何をしますか:何を食べますか,knowledge:japanese:minna_no_nihongo:6:何をしますか,exercise_targets_knowledge,1.0000,{}
@@ -23,11 +24,14 @@ exercise:6:过去式疑问句:きのう何をしましたか,knowledge:japanese:
 knowledge:japanese:minna_no_nihongo:006:名词を动词,knowledge:japanese:minna_no_nihongo:006:何をしますか,knowledge_prerequisite,1.0000,{}
 knowledge:japanese:minna_no_nihongo:006:地点へ行きます,knowledge:japanese:minna_no_nihongo:006:动词ませんか,knowledge_prerequisite,1.0000,{}
 knowledge:japanese:minna_no_nihongo:006:过去式,knowledge:japanese:minna_no_nihongo:006:过去式疑问句,knowledge_prerequisite,1.0000,{}
-student:default_student,error:particle:地点へ行きます:这里可能把助词「を」用错了。表示去某地时，一般用「へ」或「に」，如「京都へ行きます」。,student_made_error,11.0000,{}
-student:default_student,error:particle:地点へ行きます:这里可能缺少表示移动目的地的助词。表示去某地时，一般用「へ」或「に」，如「学校へ行きます」。,student_made_error,1.0000,{}
+student:default_student,error:particle:地点へ行きます:这里可能把助词「を」用错了。表示去某地时，一般用「へ」或「に」，如「京都へ行きます」。,student_made_error,12.0000,{}
+student:default_student,error:particle:地点へ行きます:这里可能缺少表示移动目的地的助词。表示去某地时，一般用「へ」或「に」，如「学校へ行きます」。,student_made_error,2.0000,{}
+student:default_student,error:particle:地点へ行きます:这里可能缺少表示移动目的地的助词。表示去某地时，一般用「へ」或「に」，如「学校へ行きます」。_这,student_made_error,3.0000,{}
 student:default_student,error:particle:过去式疑问句:更自然的表达是「何をしましたか」，这里「何」后面通常加「を」。,student_made_error,3.0000,{}
 student:default_student,knowledge:japanese:minna_no_nihongo:006:动词ましょう,student_practiced_knowledge,4.0000,"{'correct_count': 2, 'error_count': 0, 'mastery_level': 1}"
 student:default_student,knowledge:japanese:minna_no_nihongo:006:动词ませんか,student_practiced_knowledge,4.0000,"{'correct_count': 2, 'error_count': 0, 'mastery_level': 1}"
 student:default_student,knowledge:japanese:minna_no_nihongo:006:名词否定,student_practiced_knowledge,4.0000,"{'correct_count': 2, 'error_count': 0, 'mastery_level': 1}"
-student:default_student,knowledge:japanese:minna_no_nihongo:006:地点へ行きます,student_practiced_knowledge,72.0000,"{'correct_count': 23, 'error_count': 12, 'mastery_level': 5}"
+student:default_student,knowledge:japanese:minna_no_nihongo:006:地点で动词,student_practiced_knowledge,8.0000,"{'correct_count': 4, 'error_count': 0, 'mastery_level': 5}"
+student:default_student,knowledge:japanese:minna_no_nihongo:006:地点へ行きます,student_practiced_knowledge,82.0000,"{'correct_count': 23, 'error_count': 17, 'mastery_level': 5}"
+student:default_student,knowledge:japanese:minna_no_nihongo:006:存在句,student_practiced_knowledge,5.0000,"{'correct_count': 2, 'error_count': 0, 'mastery_level': 1}"
 student:default_student,knowledge:japanese:minna_no_nihongo:006:过去式疑问句,student_practiced_knowledge,10.0000,"{'correct_count': 2, 'error_count': 3, 'mastery_level': 2}"

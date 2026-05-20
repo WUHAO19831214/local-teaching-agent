@@ -45,8 +45,8 @@ def main() -> None:
     progress = read_json(base / "progress.json", {})
     queue = read_json(base / "review_queue.json", [])
 
-    label_counter = Counter(str(row.get("predicted_label", "")) for row in interactions)
-    error_counter = Counter(row.get("predicted_label", "") for row in errors)
+    label_counter = Counter(str(row.get("final_label") or row.get("predicted_label", "")) for row in interactions)
+    error_counter = Counter(row.get("final_label") or row.get("predicted_label", "") for row in errors)
     unmastered = [item for item in queue if item.get("status") in {"new", "reviewing"}]
     mastered = [item for item in queue if item.get("status") == "mastered"]
 

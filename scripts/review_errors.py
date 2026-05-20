@@ -58,7 +58,10 @@ def main() -> None:
             continue
 
         result = agent.explain(answer, use_ollama=False)
-        is_correct = not has_error_diagnosis(str(result["diagnosis"]))
+        is_correct = (
+            str(result.get("archive_status", "safe")) == "safe"
+            and not has_error_diagnosis(str(result.get("final_diagnosis") or result.get("diagnosis") or ""))
+        )
         log_interaction(
             student_id=args.student,
             session_id=session_id,
@@ -72,6 +75,14 @@ def main() -> None:
             lesson=args.lesson,
             agent_response_summary="review_errors",
             update_mastery_stats=False,
+            ann_label=str(result.get("ann_label") or result["label"]),
+            ann_confidence=float(result.get("ann_confidence") or result["confidence"]),
+            final_label=str(result.get("final_label") or result["label"]),
+            final_diagnosis=str(result.get("final_diagnosis") or result["diagnosis"]),
+            archive_status=str(result.get("archive_status") or "safe"),
+            arbitration_reason=str(result.get("arbitration_reason") or ""),
+            rule_diagnosis=str(result.get("rule_diagnosis") or result["diagnosis"]),
+            gemma_suggested_label=str(result.get("gemma_suggested_label") or ""),
         )
         updated = update_review_result(
             student_id=args.student,
@@ -90,7 +101,7 @@ def main() -> None:
         elif is_correct:
             print("复习正确，再正确 1 次即可标记 mastered。")
         else:
-            print(f"仍需巩固：{result['diagnosis']}")
+            print(f"仍需巩固：{result.get('final_diagnosis') or result['diagnosis']}")
 
 
 if __name__ == "__main__":

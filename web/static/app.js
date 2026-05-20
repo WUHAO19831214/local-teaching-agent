@@ -25,6 +25,8 @@ const els = {
   saveLabelBtn: document.querySelector("#saveLabelBtn"),
   status: document.querySelector("#status"),
   annMeta: document.querySelector("#annMeta"),
+  archiveMeta: document.querySelector("#archiveMeta"),
+  archiveWarning: document.querySelector("#archiveWarning"),
   analyzedSentence: document.querySelector("#analyzedSentence"),
   explanation: document.querySelector("#explanation"),
   diagnosisBox: document.querySelector("#diagnosisBox"),
@@ -133,11 +135,24 @@ function scrollGemmaToBottom(force = false) {
 }
 
 function setResult(data) {
-  const confidence = typeof data.confidence === "number" ? data.confidence.toFixed(3) : "-";
+  const confidence = typeof data.ann_confidence === "number"
+    ? data.ann_confidence.toFixed(3)
+    : typeof data.confidence === "number" ? data.confidence.toFixed(3) : "-";
+  const archiveStatus = data.archive_status || "safe";
   els.analyzedSentence.textContent = data.sentence || "-";
-  els.annMeta.textContent = `ANN：${data.label || "-"}　｜　置信度：${confidence}`;
+  els.annMeta.textContent = `ANN：${data.ann_label || data.label || "-"}　｜　置信度：${confidence}`;
+  els.archiveMeta.className = `archive-line archive-${archiveStatus}`;
+  els.archiveMeta.innerHTML = `
+    <span>最终标签：${escapeHtml(data.final_label || data.label || "-")}</span>
+    <span>归档状态：${escapeHtml(archiveStatus)}</span>
+    ${data.arbitration_reason ? `<span>原因：${escapeHtml(data.arbitration_reason)}</span>` : ""}
+  `;
+  els.archiveWarning.textContent = archiveStatus === "needs_review"
+    ? "ANN 置信度较低，本次不自动进入错误复习队列，等待教师审核。"
+    : "ANN 与 Gemma/规则复核不一致，本次不自动进入错误复习队列，等待教师审核。";
+  els.archiveWarning.hidden = archiveStatus === "safe";
   els.explanation.textContent = data.explanation || "-";
-  renderDiagnosis(data.diagnosis);
+  renderDiagnosis(data.final_diagnosis || data.diagnosis);
   els.gemma.textContent = data.gemma || "ANN-only 模式未调用 Gemma。";
   scrollGemmaToBottom(true);
 }
@@ -899,6 +914,9 @@ els.clearBtn.addEventListener("click", () => {
   els.sentence.value = "";
   els.analyzedSentence.textContent = "-";
   els.annMeta.textContent = "ANN：-　｜　置信度：-";
+  els.archiveMeta.className = "archive-line";
+  els.archiveMeta.innerHTML = "<span>最终标签：-</span><span>归档状态：-</span>";
+  els.archiveWarning.hidden = true;
   els.explanation.textContent = "-";
   els.diagnosisBox.className = "diagnosis-box neutral";
   els.diagnosisIcon.textContent = "-";

@@ -1,0 +1,2 @@
+timestamp,sentence,ann_label,ann_confidence,rule_diagnosis,gemma_suggested_label,final_label,reason,status
+2026-05-20T15:13:57+08:00,テスト文です,地点で动词,0.4200,未发现明显基础错误。,,地点で动词,ANN标签为地点で动词，但句子不符合「で」表示动作发生地点的条件,pending

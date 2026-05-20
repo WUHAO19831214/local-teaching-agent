@@ -13,6 +13,7 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from app.local_agent import LocalTeachingAgent
+from app.diagnosis_arbitrator import arbitrate_diagnosis
 from app.ollama_client import DEFAULT_MODEL, check_ollama_available, is_model_available
 from app.review_manager import record_error_if_needed
 from app.student_profile import ensure_student_profile, log_interaction
@@ -21,12 +22,40 @@ from app.student_profile import ensure_student_profile, log_interaction
 def print_ann_sections(result: dict[str, object]) -> None:
     print("\n【ANN识别结果】", flush=True)
     print(f"句子：{result['sentence']}", flush=True)
-    print(f"标签：{result['label']}", flush=True)
-    print(f"置信度：{float(result['confidence']):.3f}", flush=True)
+    print(f"ANN初判：{result.get('ann_label', result['label'])}", flush=True)
+    print(f"置信度：{float(result.get('ann_confidence', result['confidence'])):.3f}", flush=True)
+    print("【最终归档】", flush=True)
+    print(f"最终标签：{result.get('final_label', result['label'])}", flush=True)
+    print(f"归档状态：{result.get('archive_status', 'safe')}", flush=True)
+    reason = str(result.get("arbitration_reason") or "")
+    if reason:
+        print(f"仲裁原因：{reason}", flush=True)
     print(f"基础解释：{result['explanation']}", flush=True)
     print("【错误诊断】", flush=True)
-    print(result["diagnosis"], flush=True)
+    print(result.get("final_diagnosis") or result.get("diagnosis") or "未发现明显基础错误。", flush=True)
     print("【Gemma教学解释】", flush=True)
+
+
+def update_result_with_gemma_review(agent: LocalTeachingAgent, result: dict[str, object], gemma_text: str) -> None:
+    arbitration = arbitrate_diagnosis(
+        sentence=str(result["sentence"]),
+        ann_label=str(result.get("ann_label") or result["label"]),
+        ann_confidence=float(result.get("ann_confidence") or result["confidence"]),
+        rule_diagnosis=str(result.get("rule_diagnosis") or result.get("diagnosis") or ""),
+        gemma_text=gemma_text,
+    )
+    result.update(
+        {
+            "label": arbitration["final_label"],
+            "diagnosis": arbitration["final_diagnosis"],
+            "explanation": agent.lookup_explanation(str(arbitration["final_label"])),
+            "final_label": arbitration["final_label"],
+            "final_diagnosis": arbitration["final_diagnosis"],
+            "archive_status": arbitration["archive_status"],
+            "arbitration_reason": arbitration["reason"],
+            "gemma_suggested_label": arbitration["gemma_suggested_label"],
+        }
+    )
 
 
 def print_result(result: dict[str, object], ann_only: bool) -> None:
@@ -87,6 +116,15 @@ def explain_sentence(
         chunks.append(str(chunk))
         print(chunk, end="", flush=True)
     print(flush=True)
+    gemma_text = "".join(chunks)
+    before_status = str(result.get("archive_status", "safe"))
+    before_label = str(result.get("final_label", result.get("label", "")))
+    update_result_with_gemma_review(agent, result, gemma_text)
+    if before_status != result.get("archive_status") or before_label != result.get("final_label"):
+        print("【Gemma复核后的最终归档】", flush=True)
+        print(f"最终标签：{result.get('final_label')}", flush=True)
+        print(f"归档状态：{result.get('archive_status')}", flush=True)
+        print(f"仲裁原因：{result.get('arbitration_reason')}", flush=True)
     log_result_if_needed(
         result=result,
         student_id=student_id,
@@ -96,7 +134,7 @@ def explain_sentence(
         session_id=session_id,
         use_ollama=True,
         no_log=no_log,
-        agent_response_summary="".join(chunks)[:300],
+        agent_response_summary=gemma_text[:300],
     )
 
 
@@ -125,6 +163,14 @@ def log_result_if_needed(
         course=course,
         lesson=lesson,
         agent_response_summary=agent_response_summary,
+        ann_label=str(result.get("ann_label") or result["label"]),
+        ann_confidence=float(result.get("ann_confidence") or result["confidence"]),
+        final_label=str(result.get("final_label") or result["label"]),
+        final_diagnosis=str(result.get("final_diagnosis") or result["diagnosis"]),
+        archive_status=str(result.get("archive_status") or "safe"),
+        arbitration_reason=str(result.get("arbitration_reason") or ""),
+        rule_diagnosis=str(result.get("rule_diagnosis") or result["diagnosis"]),
+        gemma_suggested_label=str(result.get("gemma_suggested_label") or ""),
     )
     record_error_if_needed(
         student_id=student_id,
@@ -135,6 +181,10 @@ def log_result_if_needed(
         subject=subject,
         course=course,
         lesson=lesson,
+        ann_label=str(result.get("ann_label") or result["label"]),
+        final_label=str(result.get("final_label") or result["label"]),
+        final_diagnosis=str(result.get("final_diagnosis") or result["diagnosis"]),
+        archive_status=str(result.get("archive_status") or "safe"),
     )
 
 
