@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-05-20T08:57:46+08:00",
+  "built_at": "2026-05-20T09:13:40+08:00",
   "student_id": "default_student",
   "nodes": [
     {
@@ -33,6 +33,22 @@
       "source_file": "",
       "sentence": "",
       "answer": ""
+    },
+    {
+      "node_id": "exercise:006:名词否定:サントスさんは学生じゃありません",
+      "node_type": "exercise",
+      "student_id": "",
+      "name": "",
+      "label": "名词否定",
+      "pattern": "",
+      "lesson": "006",
+      "subject": "",
+      "course": "",
+      "error_type": "",
+      "diagnosis": "",
+      "source_file": "",
+      "sentence": "サントスさんは学生じゃありません",
+      "answer": "サントスさんは学生じゃありません"
     },
     {
       "node_id": "exercise:6:何をしますか:何を食べますか",
@@ -387,6 +403,22 @@
       "answer": ""
     },
     {
+      "node_id": "knowledge:japanese:minna_no_nihongo:006:名词否定",
+      "node_type": "knowledge",
+      "student_id": "",
+      "name": "",
+      "label": "名词否定",
+      "pattern": "NはNじゃありません",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "error_type": "",
+      "diagnosis": "",
+      "source_file": "",
+      "sentence": "",
+      "answer": ""
+    },
+    {
       "node_id": "knowledge:japanese:minna_no_nihongo:006:地点で动词",
       "node_type": "knowledge",
       "student_id": "",
@@ -675,6 +707,13 @@
       "metadata": "{}"
     },
     {
+      "source": "exercise:006:名词否定:サントスさんは学生じゃありません",
+      "target": "knowledge:japanese:minna_no_nihongo:006:名词否定",
+      "edge_type": "exercise_targets_knowledge",
+      "weight": "1.0000",
+      "metadata": "{}"
+    },
+    {
       "source": "exercise:6:何をしますか:何を食べますか",
       "target": "knowledge:japanese:minna_no_nihongo:6:何をしますか",
       "edge_type": "exercise_targets_knowledge",
@@ -844,6 +883,13 @@
     },
     {
       "source": "student:default_student",
+      "target": "knowledge:japanese:minna_no_nihongo:006:名词否定",
+      "edge_type": "student_practiced_knowledge",
+      "weight": "2.0000",
+      "metadata": "{'correct_count': 1, 'error_count': 0, 'mastery_level': 1}"
+    },
+    {
+      "source": "student:default_student",
       "target": "knowledge:japanese:minna_no_nihongo:006:地点へ行きます",
       "edge_type": "student_practiced_knowledge",
       "weight": "41.0000",
@@ -857,6 +903,6 @@
       "metadata": "{'correct_count': 0, 'error_count': 1, 'mastery_level': 2}"
     }
   ],
-  "node_count": 41,
-  "edge_count": 28
+  "node_count": 43,
+  "edge_count": 30
 }

@@ -110,6 +110,119 @@
         </div>
         <div id="gnnSummary" class="gnn-summary">正在读取 GNN 推荐...</div>
       </section>
+
+      <section class="panel training-panel" aria-labelledby="training-title">
+        <div class="section-head">
+          <h2 id="training-title">训练数据审核</h2>
+          <div class="toolbar">
+            <button id="refreshCandidatesBtn" type="button" class="secondary small">刷新候选样本</button>
+            <button id="approveSelectedBtn" type="button" class="secondary small">批准选中样本</button>
+            <button id="ignoreSelectedBtn" type="button" class="secondary small">忽略选中样本</button>
+            <button id="approveAllBtn" type="button" class="secondary small">批准全部 pending</button>
+            <button id="applyApprovedBtn" type="button" class="small">应用 approved 到 training.csv</button>
+            <button id="retrainBtn" type="button" class="small">重新训练 ANN</button>
+          </div>
+        </div>
+        <div class="status-legend">
+          <span><strong>pending</strong> 待审核</span>
+          <span><strong>approved</strong> 已批准，尚未进入 training.csv</span>
+          <span><strong>applied</strong> 已进入 training.csv</span>
+          <span><strong>ignored</strong> 忽略</span>
+        </div>
+        <div id="candidateMessage" class="message muted">候选样本只进入审核池，不会自动写入训练集。</div>
+        <div class="table-wrap">
+          <table class="candidate-table">
+            <thead>
+              <tr>
+                <th>选中</th>
+                <th>text</th>
+                <th>label</th>
+                <th>pattern</th>
+                <th>explanation</th>
+                <th>lesson</th>
+                <th>subject</th>
+                <th>course</th>
+                <th>status</th>
+                <th>操作</th>
+              </tr>
+            </thead>
+            <tbody id="candidateRows">
+              <tr><td colspan="10">正在读取候选样本...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="layout training-edit-layout">
+        <section class="panel manual-sample-panel" aria-labelledby="manual-sample-title">
+          <h2 id="manual-sample-title">手动新增语法点 / 样本</h2>
+          <label>
+            text
+            <textarea id="candidateText" rows="3" placeholder="サントスさんは学生じゃありません"></textarea>
+          </label>
+          <div class="field-grid">
+            <label>
+              label
+              <input id="candidateLabel" list="labelOptions" placeholder="名词否定" autocomplete="off" />
+              <datalist id="labelOptions"></datalist>
+            </label>
+            <label>
+              pattern
+              <input id="candidatePattern" placeholder="NはNじゃありません" autocomplete="off" />
+            </label>
+          </div>
+          <label class="material-field">
+            explanation
+            <textarea id="candidateExplanation" rows="3" placeholder="表示“不是……”"></textarea>
+          </label>
+          <div class="field-grid">
+            <label>
+              subject
+              <input id="candidateSubject" value="japanese" autocomplete="off" />
+            </label>
+            <label>
+              course
+              <input id="candidateCourse" value="minna_no_nihongo" autocomplete="off" />
+            </label>
+            <label>
+              lesson
+              <input id="candidateLesson" value="006" autocomplete="off" />
+            </label>
+          </div>
+          <div class="actions">
+            <button id="addCandidateBtn" type="button">加入候选样本</button>
+          </div>
+        </section>
+
+        <section class="panel label-registry-panel" aria-labelledby="label-registry-title">
+          <div class="section-head">
+            <h2 id="label-registry-title">标签字典</h2>
+            <button id="refreshLabelsBtn" type="button" class="secondary small">刷新标签</button>
+          </div>
+          <div id="labelRegistryList" class="label-list">正在读取标签字典...</div>
+          <div class="field-grid">
+            <label>
+              label
+              <input id="registryLabel" placeholder="名词否定" autocomplete="off" />
+            </label>
+            <label>
+              pattern
+              <input id="registryPattern" placeholder="NはNじゃありません" autocomplete="off" />
+            </label>
+          </div>
+          <label class="material-field">
+            description
+            <textarea id="registryDescription" rows="3" placeholder="表示“不是……”。"></textarea>
+          </label>
+          <label class="material-field">
+            examples
+            <textarea id="registryExamples" rows="3" placeholder="每行一个例句"></textarea>
+          </label>
+          <div class="actions">
+            <button id="saveLabelBtn" type="button">保存标签</button>
+          </div>
+        </section>
+      </section>
     </main>
     <script src="/static/app.js"></script>
   </body>

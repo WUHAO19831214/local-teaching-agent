@@ -290,6 +290,39 @@ python scripts/approve_training_samples.py
 
 脚本只追加审核通过的样本，并按 `text + label` 去重，不会直接覆盖 `data/training.csv`。
 
+## 新增语法点的标准流程
+
+推荐通过网页审核流程管理训练数据，不要长期直接手工修改 `data/training.csv`，除非是临时应急。
+
+1. 导入教材/OCR/MD：
+
+```bash
+python scripts/import_ocr_package.py --source /path/to/ocr_output --subject japanese --course minna_no_nihongo --lesson 006
+python scripts/structure_textbook.py --source /path/to/ocr_output --subject japanese --course minna_no_nihongo --lesson 006
+python scripts/import_training_candidates.py --subject japanese --course minna_no_nihongo --lesson 006
+```
+
+2. 启动网页：
+
+```bash
+python web/app.py
+```
+
+3. 打开：
+
+```text
+http://127.0.0.1:7860
+```
+
+4. 在 UI 的“训练数据审核”区域检查 `data/review/candidate_training_samples.csv`。
+5. 直接在网页里修改错误的 `text`、`label`、`pattern`、`explanation`。
+6. 对确认无误的样本点击“批准”，样本会进入 `data/review/approved_training_samples.csv`。
+7. 点击“应用 approved 到 training.csv”，审核通过的样本才会追加到 `data/training.csv`，并按 `text + label` 去重。
+8. 点击“重新训练 ANN”。
+9. 在网页顶部输入句子测试新语法点是否能被识别。
+
+网页中还提供“手动新增语法点 / 样本”和“标签字典”区域。新增样本会先以 `pending` 状态进入候选池，不会自动加入训练集；新标签建议先写入 `data/label_registry.json`，方便后续用下拉框统一管理。
+
 ## 学生档案结构
 
 默认学生档案位于：

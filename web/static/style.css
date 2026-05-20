@@ -89,6 +89,11 @@ h3 {
   margin-top: 16px;
 }
 
+.training-panel,
+.training-edit-layout {
+  margin-top: 16px;
+}
+
 .panel {
   background: var(--panel);
   border: 1px solid var(--line);
@@ -119,6 +124,17 @@ textarea {
   color: var(--ink);
   font: inherit;
   background: #fff;
+}
+
+table input,
+table textarea {
+  min-width: 130px;
+  padding: 7px 8px;
+  font-size: 13px;
+}
+
+table textarea {
+  min-height: 54px;
 }
 
 textarea {
@@ -184,6 +200,13 @@ button.secondary {
 
 .section-head h2 {
   margin-bottom: 0;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: flex-end;
 }
 
 .material-panel {
@@ -330,7 +353,8 @@ dd {
 
 .metric,
 .review-item,
-.recommendation-item {
+.recommendation-item,
+.label-item {
   border: 1px solid var(--line);
   border-radius: 6px;
   padding: 10px;
@@ -348,6 +372,129 @@ dd {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 10px;
+}
+
+.status-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin-bottom: 10px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.message {
+  margin-bottom: 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 9px 10px;
+  background: #fbfcfd;
+  font-size: 13px;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.candidate-table {
+  width: 100%;
+  min-width: 1180px;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.candidate-table th,
+.candidate-table td {
+  border-bottom: 1px solid var(--line);
+  padding: 8px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.candidate-table th {
+  background: #eef3f4;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.candidate-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.candidate-select {
+  min-width: auto;
+  width: 18px;
+  height: 18px;
+}
+
+.row-actions {
+  display: grid;
+  gap: 6px;
+  min-width: 72px;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  border-radius: 999px;
+  padding: 3px 8px;
+  background: #eef3f4;
+  color: var(--muted);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.status-pending {
+  background: #fff5e8;
+  color: var(--warn);
+}
+
+.status-approved {
+  background: #e8f2ff;
+  color: #245a93;
+}
+
+.status-applied {
+  background: #e8f6ef;
+  color: var(--good);
+}
+
+.status-ignored {
+  background: #f1f2f4;
+  color: #6b7280;
+}
+
+.label-list {
+  display: grid;
+  gap: 8px;
+  max-height: 260px;
+  overflow: auto;
+  margin-bottom: 12px;
+}
+
+.label-item {
+  width: 100%;
+  display: grid;
+  gap: 3px;
+  border-color: var(--line);
+  color: var(--ink);
+  text-align: left;
+  font-weight: 500;
+}
+
+.label-item:hover {
+  background: #eef7f6;
+  border-color: var(--accent);
+  color: var(--ink);
+}
+
+.label-item span,
+.label-item small {
+  color: var(--muted);
 }
 
 .muted {

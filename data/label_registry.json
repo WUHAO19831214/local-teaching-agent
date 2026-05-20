@@ -1,0 +1,90 @@
+[
+  {
+    "label": "名词を动词",
+    "pattern": "NをVます",
+    "description": "「を」表示动作对象。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": ["ジュースを飲みます"]
+  },
+  {
+    "label": "名词をします",
+    "pattern": "Nをします",
+    "description": "表示做某项活动、运动或事情。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": ["サッカーをします"]
+  },
+  {
+    "label": "地点へ行きます",
+    "pattern": "場所へ行きます",
+    "description": "用「へ」表示移动方向。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": ["京都へ行きます"]
+  },
+  {
+    "label": "地点で动词",
+    "pattern": "場所でVます",
+    "description": "用「で」表示动作发生地点。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": ["駅で新聞を買います"]
+  },
+  {
+    "label": "过去式疑问句",
+    "pattern": "何をしましたか",
+    "description": "询问过去做了什么。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": ["きのう何をしましたか"]
+  },
+  {
+    "label": "何をしますか",
+    "pattern": "何をVますか",
+    "description": "询问动作对象。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": ["何を食べますか"]
+  },
+  {
+    "label": "动词ませんか",
+    "pattern": "Vませんか",
+    "description": "邀请对方一起做某事。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": ["いっしょに京都へ行きませんか"]
+  },
+  {
+    "label": "动词ましょう",
+    "pattern": "Vましょう",
+    "description": "提议或回应一起做某事。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": ["ちょっと休みましょう"]
+  },
+  {
+    "label": "过去式",
+    "pattern": "Vました",
+    "description": "表示过去发生的动作。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": ["京都へ行きました"]
+  },
+  {
+    "label": "回应表达",
+    "pattern": "いいですね",
+    "description": "表示赞同、附和或觉得不错。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": ["京都ですか。いいですね"]
+  },
+  {
+    "label": "名词否定",
+    "pattern": "NはNじゃありません",
+    "description": "表示“不是……”。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": ["サントスさんは学生じゃありません"]
+  }
+]

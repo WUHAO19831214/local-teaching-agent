@@ -21,16 +21,20 @@ def read_csv(path: Path) -> list[dict[str, str]]:
         return list(csv.DictReader(file))
 
 
-def main() -> None:
-    approved_rows = read_csv(APPROVED_PATH)
-    training_rows = read_csv(TRAINING_PATH)
+def approve_samples(
+    approved_path: Path = APPROVED_PATH,
+    training_path: Path = TRAINING_PATH,
+) -> dict[str, int | str]:
+    approved_rows = read_csv(approved_path)
+    training_rows = read_csv(training_path)
     existing = {(row.get("text", ""), row.get("label", "")) for row in training_rows}
     added = 0
     duplicates = 0
 
-    with TRAINING_PATH.open("a", encoding="utf-8", newline="") as file:
+    training_path.parent.mkdir(parents=True, exist_ok=True)
+    with training_path.open("a", encoding="utf-8", newline="") as file:
         writer = csv.DictWriter(file, fieldnames=TRAINING_FIELDS)
-        if TRAINING_PATH.stat().st_size == 0:
+        if training_path.stat().st_size == 0:
             writer.writeheader()
         for row in approved_rows:
             key = (row.get("text", ""), row.get("label", ""))
@@ -41,8 +45,18 @@ def main() -> None:
             existing.add(key)
             added += 1
 
-    print(f"新增训练样本：{added}")
-    print(f"重复或无效样本：{duplicates}")
+    return {
+        "added": added,
+        "duplicates": duplicates,
+        "approved_path": str(approved_path),
+        "training_path": str(training_path),
+    }
+
+
+def main() -> None:
+    result = approve_samples()
+    print(f"新增训练样本：{result['added']}")
+    print(f"重复或无效样本：{result['duplicates']}")
     print("已按 text + label 去重。")
 
 

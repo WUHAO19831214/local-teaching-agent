@@ -11,6 +11,15 @@ const els = {
   refreshGnnBtn: document.querySelector("#refreshGnnBtn"),
   saveTempBtn: document.querySelector("#saveTempBtn"),
   importMaterialBtn: document.querySelector("#importMaterialBtn"),
+  refreshCandidatesBtn: document.querySelector("#refreshCandidatesBtn"),
+  approveSelectedBtn: document.querySelector("#approveSelectedBtn"),
+  ignoreSelectedBtn: document.querySelector("#ignoreSelectedBtn"),
+  approveAllBtn: document.querySelector("#approveAllBtn"),
+  applyApprovedBtn: document.querySelector("#applyApprovedBtn"),
+  retrainBtn: document.querySelector("#retrainBtn"),
+  addCandidateBtn: document.querySelector("#addCandidateBtn"),
+  refreshLabelsBtn: document.querySelector("#refreshLabelsBtn"),
+  saveLabelBtn: document.querySelector("#saveLabelBtn"),
   status: document.querySelector("#status"),
   annMeta: document.querySelector("#annMeta"),
   explanation: document.querySelector("#explanation"),
@@ -23,7 +32,24 @@ const els = {
   gnnSummary: document.querySelector("#gnnSummary"),
   tempResource: document.querySelector("#tempResource"),
   importPath: document.querySelector("#importPath"),
+  candidateRows: document.querySelector("#candidateRows"),
+  candidateMessage: document.querySelector("#candidateMessage"),
+  candidateText: document.querySelector("#candidateText"),
+  candidateLabel: document.querySelector("#candidateLabel"),
+  candidatePattern: document.querySelector("#candidatePattern"),
+  candidateExplanation: document.querySelector("#candidateExplanation"),
+  candidateSubject: document.querySelector("#candidateSubject"),
+  candidateCourse: document.querySelector("#candidateCourse"),
+  candidateLesson: document.querySelector("#candidateLesson"),
+  labelOptions: document.querySelector("#labelOptions"),
+  labelRegistryList: document.querySelector("#labelRegistryList"),
+  registryLabel: document.querySelector("#registryLabel"),
+  registryPattern: document.querySelector("#registryPattern"),
+  registryDescription: document.querySelector("#registryDescription"),
+  registryExamples: document.querySelector("#registryExamples"),
 };
+
+let labelRegistry = [];
 
 function formPayload(useOllama) {
   return {
@@ -40,6 +66,11 @@ function setBusy(isBusy, text = "处理中") {
   els.status.textContent = isBusy ? text : "就绪";
   els.annBtn.disabled = isBusy;
   els.gemmaBtn.disabled = isBusy;
+}
+
+function setCandidateMessage(message, kind = "muted") {
+  els.candidateMessage.className = `message ${kind}`;
+  els.candidateMessage.textContent = message;
 }
 
 function setResult(data) {
@@ -239,11 +270,307 @@ async function importMaterialPath() {
     els.status.textContent = "导入成功";
     await loadMaterials();
     await loadMaterialDetail(els.subject.value, els.course.value, els.lesson.value);
+    await loadCandidates();
   } catch (error) {
     els.status.textContent = "导入失败";
     els.materialDetail.textContent = error.message;
   } finally {
     setBusy(false);
+  }
+}
+
+async function apiPost(url, payload = {}) {
+  const response = await fetch(url, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload),
+  });
+  const data = await response.json();
+  if (!response.ok) {
+    throw new Error(data.error || "操作失败");
+  }
+  return data;
+}
+
+async function loadCandidates() {
+  setCandidateMessage("正在读取候选样本...");
+  try {
+    const response = await fetch("/api/training_candidates");
+    const data = await response.json();
+    if (!response.ok) {
+      throw new Error(data.error || "候选样本读取失败");
+    }
+    labelRegistry = data.label_registry || labelRegistry;
+    renderLabelOptions();
+    renderCandidates(data.candidates || []);
+    setCandidateMessage(`已读取 ${(data.candidates || []).length} 条候选样本。`);
+  } catch (error) {
+    els.candidateRows.innerHTML = `<tr><td colspan="10">${escapeHtml(error.message)}</td></tr>`;
+    setCandidateMessage("候选样本读取失败", "warn");
+  }
+}
+
+async function loadLabelRegistry() {
+  try {
+    const response = await fetch("/api/label_registry");
+    const data = await response.json();
+    if (!response.ok) {
+      throw new Error(data.error || "标签字典读取失败");
+    }
+    labelRegistry = data.labels || [];
+    renderLabelOptions();
+    renderLabelRegistry();
+  } catch (error) {
+    els.labelRegistryList.textContent = error.message;
+  }
+}
+
+function renderLabelOptions() {
+  els.labelOptions.innerHTML = labelRegistry
+    .map((item) => `<option value="${escapeHtml(item.label || "")}"></option>`)
+    .join("");
+}
+
+function renderCandidates(candidates) {
+  if (!Array.isArray(candidates) || !candidates.length) {
+    els.candidateRows.innerHTML = `<tr><td colspan="10">暂无候选样本。</td></tr>`;
+    return;
+  }
+  els.candidateRows.innerHTML = candidates
+    .map((row) => {
+      const index = Number(row._index || 0);
+      const status = row.status || "pending";
+      return `
+        <tr data-index="${index}">
+          <td><input class="candidate-select" type="checkbox" data-index="${index}" /></td>
+          <td><textarea class="row-text" rows="2">${escapeHtml(row.text || "")}</textarea></td>
+          <td><input class="row-label" list="labelOptions" value="${escapeHtml(row.label || "")}" /></td>
+          <td><input class="row-pattern" value="${escapeHtml(row.pattern || "")}" /></td>
+          <td><textarea class="row-explanation" rows="2">${escapeHtml(row.explanation || "")}</textarea></td>
+          <td><input class="row-lesson" value="${escapeHtml(row.lesson || "")}" /></td>
+          <td><input class="row-subject" value="${escapeHtml(row.subject || "")}" /></td>
+          <td><input class="row-course" value="${escapeHtml(row.course || "")}" /></td>
+          <td><span class="status-badge status-${escapeHtml(status)}">${escapeHtml(status)}</span></td>
+          <td>
+            <div class="row-actions">
+              <button type="button" class="secondary small save-row-btn">编辑</button>
+              <button type="button" class="secondary small approve-row-btn">批准</button>
+              <button type="button" class="secondary small ignore-row-btn">忽略</button>
+              <button type="button" class="secondary small delete-row-btn">删除</button>
+            </div>
+          </td>
+        </tr>
+      `;
+    })
+    .join("");
+
+  document.querySelectorAll(".save-row-btn").forEach((button) => {
+    button.addEventListener("click", () => updateCandidate(rowPayload(button.closest("tr"))));
+  });
+  document.querySelectorAll(".approve-row-btn").forEach((button) => {
+    button.addEventListener("click", () => approveCandidate(button.closest("tr").dataset.index));
+  });
+  document.querySelectorAll(".ignore-row-btn").forEach((button) => {
+    button.addEventListener("click", () => ignoreCandidate(button.closest("tr").dataset.index));
+  });
+  document.querySelectorAll(".delete-row-btn").forEach((button) => {
+    button.addEventListener("click", () => deleteCandidate(button.closest("tr").dataset.index));
+  });
+}
+
+function rowPayload(row) {
+  return {
+    index: Number(row.dataset.index),
+    text: row.querySelector(".row-text").value.trim(),
+    label: row.querySelector(".row-label").value.trim(),
+    pattern: row.querySelector(".row-pattern").value.trim(),
+    explanation: row.querySelector(".row-explanation").value.trim(),
+    lesson: row.querySelector(".row-lesson").value.trim(),
+    subject: row.querySelector(".row-subject").value.trim(),
+    course: row.querySelector(".row-course").value.trim(),
+  };
+}
+
+function selectedCandidateIndexes() {
+  return Array.from(document.querySelectorAll(".candidate-select:checked")).map((input) => input.dataset.index);
+}
+
+async function addCandidate() {
+  const payload = {
+    text: els.candidateText.value.trim(),
+    label: els.candidateLabel.value.trim(),
+    pattern: els.candidatePattern.value.trim(),
+    explanation: els.candidateExplanation.value.trim(),
+    subject: els.candidateSubject.value.trim() || "japanese",
+    course: els.candidateCourse.value.trim() || "minna_no_nihongo",
+    lesson: els.candidateLesson.value.trim() || els.lesson.value.trim() || "006",
+    status: "pending",
+  };
+  try {
+    const data = await apiPost("/api/training_candidate", payload);
+    renderCandidates(data.candidates || []);
+    setCandidateMessage(data.warning || "已加入候选样本，状态为 pending。", data.warning ? "warn" : "good");
+  } catch (error) {
+    setCandidateMessage(error.message, "warn");
+  }
+}
+
+async function updateCandidate(payload) {
+  try {
+    const data = await apiPost("/api/update_training_candidate", payload);
+    renderCandidates(data.candidates || []);
+    setCandidateMessage("候选样本已更新。", "good");
+  } catch (error) {
+    setCandidateMessage(error.message, "warn");
+  }
+}
+
+async function approveCandidate(index) {
+  try {
+    const data = await apiPost("/api/approve_training_candidate", { index: Number(index) });
+    renderCandidates(data.candidates || []);
+    setCandidateMessage("样本已批准，已写入 approved_training_samples.csv。", "good");
+  } catch (error) {
+    setCandidateMessage(error.message, "warn");
+  }
+}
+
+async function ignoreCandidate(index) {
+  try {
+    const data = await apiPost("/api/ignore_training_candidate", { index: Number(index) });
+    renderCandidates(data.candidates || []);
+    setCandidateMessage("样本已标记为 ignored。", "good");
+  } catch (error) {
+    setCandidateMessage(error.message, "warn");
+  }
+}
+
+async function deleteCandidate(index) {
+  try {
+    const data = await apiPost("/api/delete_training_candidate", { index: Number(index) });
+    renderCandidates(data.candidates || []);
+    setCandidateMessage("样本已从候选池删除。", "good");
+  } catch (error) {
+    setCandidateMessage(error.message, "warn");
+  }
+}
+
+async function approveSelectedCandidates() {
+  const indexes = selectedCandidateIndexes();
+  if (!indexes.length) {
+    setCandidateMessage("请先选中样本。", "warn");
+    return;
+  }
+  for (const index of indexes.sort((a, b) => Number(b) - Number(a))) {
+    await apiPost("/api/approve_training_candidate", { index: Number(index) });
+  }
+  await loadCandidates();
+  setCandidateMessage(`已批准 ${indexes.length} 条选中样本。`, "good");
+}
+
+async function ignoreSelectedCandidates() {
+  const indexes = selectedCandidateIndexes();
+  if (!indexes.length) {
+    setCandidateMessage("请先选中样本。", "warn");
+    return;
+  }
+  for (const index of indexes.sort((a, b) => Number(b) - Number(a))) {
+    await apiPost("/api/ignore_training_candidate", { index: Number(index) });
+  }
+  await loadCandidates();
+  setCandidateMessage(`已忽略 ${indexes.length} 条选中样本。`, "good");
+}
+
+async function approveAllCandidates() {
+  try {
+    const data = await apiPost("/api/approve_all_candidates");
+    renderCandidates(data.candidates || []);
+    setCandidateMessage(`已批准 ${data.approved_count || 0} 条 pending 样本。`, "good");
+  } catch (error) {
+    setCandidateMessage(error.message, "warn");
+  }
+}
+
+async function applyApprovedTraining() {
+  setCandidateMessage("正在追加 approved 样本到 training.csv...");
+  try {
+    const data = await apiPost("/api/apply_approved_training");
+    renderCandidates(data.candidates || []);
+    const result = data.result || {};
+    setCandidateMessage(`已应用：新增 ${result.added || 0} 条，重复或无效 ${result.duplicates || 0} 条。`, "good");
+  } catch (error) {
+    setCandidateMessage(error.message, "warn");
+  }
+}
+
+async function retrainAnn() {
+  setCandidateMessage("ANN 重新训练中，请稍候...");
+  els.retrainBtn.disabled = true;
+  try {
+    const data = await apiPost("/api/retrain_ann");
+    const result = data.result || {};
+    setCandidateMessage(`训练完成：样本 ${result.samples || 0}，标签 ${result.labels || 0}，accuracy ${Number(result.accuracy || 0).toFixed(4)}。`, "good");
+  } catch (error) {
+    setCandidateMessage(error.message, "warn");
+  } finally {
+    els.retrainBtn.disabled = false;
+  }
+}
+
+function renderLabelRegistry() {
+  if (!labelRegistry.length) {
+    els.labelRegistryList.innerHTML = `<div class="metric muted">暂无标签。</div>`;
+    return;
+  }
+  els.labelRegistryList.innerHTML = labelRegistry
+    .map(
+      (item, index) => `
+        <button class="label-item" type="button" data-index="${index}">
+          <strong>${escapeHtml(item.label || "")}</strong>
+          <span>${escapeHtml(item.pattern || "")}</span>
+          <small>${escapeHtml(item.description || "")}</small>
+        </button>
+      `
+    )
+    .join("");
+  document.querySelectorAll(".label-item").forEach((button) => {
+    button.addEventListener("click", () => fillRegistryForm(labelRegistry[Number(button.dataset.index)]));
+  });
+}
+
+function fillRegistryForm(item) {
+  els.registryLabel.value = item.label || "";
+  els.registryPattern.value = item.pattern || "";
+  els.registryDescription.value = item.description || "";
+  els.registryExamples.value = (item.examples || []).join("\n");
+}
+
+function autofillCandidateFromLabel() {
+  const item = labelRegistry.find((entry) => entry.label === els.candidateLabel.value.trim());
+  if (!item) {
+    setCandidateMessage("这是新标签，建议先加入标签字典。", "warn");
+    return;
+  }
+  if (!els.candidatePattern.value.trim()) els.candidatePattern.value = item.pattern || "";
+  if (!els.candidateExplanation.value.trim()) els.candidateExplanation.value = item.description || "";
+}
+
+async function saveLabelRegistry() {
+  try {
+    const data = await apiPost("/api/label_registry", {
+      label: els.registryLabel.value.trim(),
+      pattern: els.registryPattern.value.trim(),
+      description: els.registryDescription.value.trim(),
+      subject: els.subject.value.trim() || "japanese",
+      course: els.course.value.trim() || "minna_no_nihongo",
+      examples: els.registryExamples.value,
+    });
+    labelRegistry = data.labels || [];
+    renderLabelOptions();
+    renderLabelRegistry();
+    setCandidateMessage(data.updated ? "标签已更新。" : "新标签已加入标签字典。", "good");
+  } catch (error) {
+    setCandidateMessage(error.message, "warn");
   }
 }
 
@@ -350,7 +677,19 @@ els.refreshMaterialsBtn.addEventListener("click", loadMaterials);
 els.refreshGnnBtn.addEventListener("click", loadGnnSummary);
 els.saveTempBtn.addEventListener("click", saveTempResource);
 els.importMaterialBtn.addEventListener("click", importMaterialPath);
+els.refreshCandidatesBtn.addEventListener("click", loadCandidates);
+els.approveSelectedBtn.addEventListener("click", approveSelectedCandidates);
+els.ignoreSelectedBtn.addEventListener("click", ignoreSelectedCandidates);
+els.approveAllBtn.addEventListener("click", approveAllCandidates);
+els.applyApprovedBtn.addEventListener("click", applyApprovedTraining);
+els.retrainBtn.addEventListener("click", retrainAnn);
+els.addCandidateBtn.addEventListener("click", addCandidate);
+els.refreshLabelsBtn.addEventListener("click", loadLabelRegistry);
+els.saveLabelBtn.addEventListener("click", saveLabelRegistry);
+els.candidateLabel.addEventListener("change", autofillCandidateFromLabel);
 
 loadReport();
 loadMaterials();
 loadGnnSummary();
+loadLabelRegistry();
+loadCandidates();

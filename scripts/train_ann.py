@@ -47,11 +47,15 @@ def build_model(input_dim: int, output_dim: int) -> tf.keras.Model:
     return model
 
 
-def main() -> None:
+def train_ann(
+    data_path: Path = DATA_PATH,
+    models_dir: Path = MODELS_DIR,
+    epochs: int = 260,
+) -> dict[str, object]:
     set_seed()
-    MODELS_DIR.mkdir(parents=True, exist_ok=True)
+    models_dir.mkdir(parents=True, exist_ok=True)
 
-    df = pd.read_csv(DATA_PATH)
+    df = pd.read_csv(data_path)
     required_columns = {"text", "label", "explanation", "pattern", "lesson"}
     missing = required_columns.difference(df.columns)
     if missing:
@@ -64,20 +68,37 @@ def main() -> None:
     y = label_encoder.fit_transform(df["label"].astype(str))
 
     model = build_model(input_dim=x.shape[1], output_dim=len(label_encoder.classes_))
-    model.fit(x, y, epochs=260, batch_size=4, verbose=0)
+    model.fit(x, y, epochs=epochs, batch_size=4, verbose=0)
 
     loss, accuracy = model.evaluate(x, y, verbose=0)
-    model.save(MODELS_DIR / "ann_model.keras")
-    joblib.dump(vectorizer, MODELS_DIR / "vectorizer.pkl")
-    joblib.dump(label_encoder, MODELS_DIR / "label_encoder.pkl")
+    model_path = models_dir / "ann_model.keras"
+    vectorizer_path = models_dir / "vectorizer.pkl"
+    label_encoder_path = models_dir / "label_encoder.pkl"
+    model.save(model_path)
+    joblib.dump(vectorizer, vectorizer_path)
+    joblib.dump(label_encoder, label_encoder_path)
+
+    return {
+        "samples": int(len(df)),
+        "labels": int(len(label_encoder.classes_)),
+        "accuracy": float(accuracy),
+        "loss": float(loss),
+        "model_path": str(model_path),
+        "vectorizer_path": str(vectorizer_path),
+        "label_encoder_path": str(label_encoder_path),
+    }
+
+
+def main() -> None:
+    result = train_ann()
 
     print("ANN training complete.")
-    print(f"Samples: {len(df)}")
-    print(f"Labels: {len(label_encoder.classes_)}")
-    print(f"Training accuracy: {accuracy:.4f}")
-    print(f"Saved model: {MODELS_DIR / 'ann_model.keras'}")
-    print(f"Saved vectorizer: {MODELS_DIR / 'vectorizer.pkl'}")
-    print(f"Saved label encoder: {MODELS_DIR / 'label_encoder.pkl'}")
+    print(f"Samples: {result['samples']}")
+    print(f"Labels: {result['labels']}")
+    print(f"Training accuracy: {result['accuracy']:.4f}")
+    print(f"Saved model: {result['model_path']}")
+    print(f"Saved vectorizer: {result['vectorizer_path']}")
+    print(f"Saved label encoder: {result['label_encoder_path']}")
 
 
 if __name__ == "__main__":
