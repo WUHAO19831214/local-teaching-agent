@@ -437,6 +437,18 @@ scripts/run_ui.sh
 scripts/make_macos_launcher.md
 ```
 
+### 多页签 ITS 工作台
+
+当前 Web UI 已升级为多页签教学工作台，不再把所有功能堆在一个超长页面中：
+
+1. `教学分析`：面向学生输入与即时反馈，集中显示 ANN 标签、置信度、规则诊断和 Gemma 教学解释，也保留教材资源选择与临时候选样本录入。
+2. `学情与错误复习`：面向学习追踪，展示学习进度、总交互次数、高频错误、mastery、最近错误和 review_queue 中的复习项。
+3. `GNN 学习路径推荐`：面向关系建模与推荐，刷新时会重新构建学习图并生成下一步学习重点，显示节点数、边数、风险知识点、先修链和推荐练习。
+4. `训练数据审核`：面向教师控制层，读取 `data/review/candidate_training_samples.csv`，支持搜索、状态过滤、分页、approve 和 ignore。approve 只写入 `approved_training_samples.csv`，不会直接进入 `data/training.csv`。
+5. `标签字典`：从 `data/training.csv` 和候选样本汇总当前系统支持的 label，显示 pattern、example_count、lessons、例句、相关错误和 prerequisite。
+
+页签切换在前端完成，不刷新页面；浏览器会尽量记住上一次停留的页签。
+
 ### 在 UI 中选择课程资源
 
 页面加载后会自动读取：

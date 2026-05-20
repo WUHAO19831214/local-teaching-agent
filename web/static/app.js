@@ -1,4 +1,6 @@
 const els = {
+  tabButtons: document.querySelectorAll(".tab-button"),
+  tabPanels: document.querySelectorAll(".tab-panel"),
   studentId: document.querySelector("#studentId"),
   subject: document.querySelector("#subject"),
   course: document.querySelector("#course"),
@@ -23,12 +25,15 @@ const els = {
   saveLabelBtn: document.querySelector("#saveLabelBtn"),
   status: document.querySelector("#status"),
   annMeta: document.querySelector("#annMeta"),
+  analyzedSentence: document.querySelector("#analyzedSentence"),
   explanation: document.querySelector("#explanation"),
   diagnosisBox: document.querySelector("#diagnosisBox"),
   diagnosisIcon: document.querySelector("#diagnosisIcon"),
   diagnosis: document.querySelector("#diagnosis"),
   gemma: document.querySelector("#gemma"),
   summary: document.querySelector("#summary"),
+  masterySummary: document.querySelector("#masterySummary"),
+  recentErrors: document.querySelector("#recentErrors"),
   reviewQueue: document.querySelector("#reviewQueue"),
   materialsList: document.querySelector("#materialsList"),
   materialDetail: document.querySelector("#materialDetail"),
@@ -36,6 +41,9 @@ const els = {
   importPath: document.querySelector("#importPath"),
   candidateRows: document.querySelector("#candidateRows"),
   candidateMessage: document.querySelector("#candidateMessage"),
+  candidateSearch: document.querySelector("#candidateSearch"),
+  candidateStatusFilter: document.querySelector("#candidateStatusFilter"),
+  candidatePager: document.querySelector("#candidatePager"),
   candidateText: document.querySelector("#candidateText"),
   candidateLabel: document.querySelector("#candidateLabel"),
   candidatePattern: document.querySelector("#candidatePattern"),
@@ -44,6 +52,8 @@ const els = {
   candidateCourse: document.querySelector("#candidateCourse"),
   candidateLesson: document.querySelector("#candidateLesson"),
   labelOptions: document.querySelector("#labelOptions"),
+  labelSearch: document.querySelector("#labelSearch"),
+  labelDictionaryList: document.querySelector("#labelDictionaryList"),
   labelRegistryList: document.querySelector("#labelRegistryList"),
   registryLabel: document.querySelector("#registryLabel"),
   registryPattern: document.querySelector("#registryPattern"),
@@ -52,8 +62,23 @@ const els = {
 };
 
 let labelRegistry = [];
+let labelDictionary = [];
+let allCandidates = [];
+let candidatePage = 1;
+const candidatePageSize = 20;
 let gemmaShouldStickToBottom = true;
 let gemmaGenerationActive = false;
+
+function activateTab(tabName) {
+  const target = tabName || "analysis";
+  els.tabButtons.forEach((button) => {
+    button.classList.toggle("active", button.dataset.tab === target);
+  });
+  els.tabPanels.forEach((panel) => {
+    panel.classList.toggle("active", panel.dataset.tabPanel === target);
+  });
+  localStorage.setItem("its-active-tab", target);
+}
 
 function formPayload(useOllama) {
   return {
@@ -109,6 +134,7 @@ function scrollGemmaToBottom(force = false) {
 
 function setResult(data) {
   const confidence = typeof data.confidence === "number" ? data.confidence.toFixed(3) : "-";
+  els.analyzedSentence.textContent = data.sentence || "-";
   els.annMeta.textContent = `ANN：${data.label || "-"}　｜　置信度：${confidence}`;
   els.explanation.textContent = data.explanation || "-";
   renderDiagnosis(data.diagnosis);
@@ -163,18 +189,26 @@ async function loadReport() {
   }
 }
 
-async function loadGnnSummary() {
+async function loadGnnSummary(refresh = false) {
   const studentId = els.studentId.value.trim() || "default_student";
   els.gnnSummary.textContent = "正在构建学习图并生成推荐...";
   try {
-    const response = await fetch(`/api/graph_summary?student_id=${encodeURIComponent(studentId)}`);
+    const response = refresh
+      ? await fetch("/api/refresh_gnn", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ student_id: studentId }),
+        })
+      : await fetch(`/api/graph_summary?student_id=${encodeURIComponent(studentId)}`);
     const data = await response.json();
     if (!response.ok) {
-      throw new Error(data.error || "GNN 推荐生成失败");
+      throw new Error(`${data.error || "GNN 推荐生成失败"}${data.stderr ? `\n${data.stderr}` : ""}`);
     }
     renderGnnSummary(data);
   } catch (error) {
-    els.gnnSummary.textContent = error.message;
+    els.gnnSummary.innerHTML = `
+      <div class="message warn"><strong>GNN 构建失败</strong><pre>${escapeHtml(error.message)}</pre></div>
+    `;
   }
 }
 
@@ -307,10 +341,12 @@ async function loadCandidates() {
     }
     labelRegistry = data.label_registry || labelRegistry;
     renderLabelOptions();
-    renderCandidates(data.candidates || []);
+    allCandidates = data.candidates || [];
+    candidatePage = 1;
+    renderCandidates();
     setCandidateMessage(`已读取 ${(data.candidates || []).length} 条候选样本。`);
   } catch (error) {
-    els.candidateRows.innerHTML = `<tr><td colspan="10">${escapeHtml(error.message)}</td></tr>`;
+    els.candidateRows.innerHTML = `<tr><td colspan="7">${escapeHtml(error.message)}</td></tr>`;
     setCandidateMessage("候选样本读取失败", "warn");
   }
 }
@@ -325,8 +361,23 @@ async function loadLabelRegistry() {
     labelRegistry = data.labels || [];
     renderLabelOptions();
     renderLabelRegistry();
+    await loadLabelDictionary();
   } catch (error) {
     els.labelRegistryList.textContent = error.message;
+  }
+}
+
+async function loadLabelDictionary() {
+  try {
+    const response = await fetch("/api/label_dictionary");
+    const data = await response.json();
+    if (!response.ok) {
+      throw new Error(data.error || "标签字典读取失败");
+    }
+    labelDictionary = data.labels || [];
+    renderLabelDictionary();
+  } catch (error) {
+    els.labelDictionaryList.textContent = error.message;
   }
 }
 
@@ -336,32 +387,47 @@ function renderLabelOptions() {
     .join("");
 }
 
+function filteredCandidates() {
+  const query = (els.candidateSearch.value || "").trim().toLowerCase();
+  const statusFilter = els.candidateStatusFilter.value || "all";
+  return allCandidates.filter((row) => {
+    const statusMatches = statusFilter === "all" || (row.status || "pending") === statusFilter;
+    const text = `${row.text || ""} ${row.label || ""}`.toLowerCase();
+    return statusMatches && (!query || text.includes(query));
+  });
+}
+
 function renderCandidates(candidates) {
-  if (!Array.isArray(candidates) || !candidates.length) {
-    els.candidateRows.innerHTML = `<tr><td colspan="10">暂无候选样本。</td></tr>`;
+  if (Array.isArray(candidates)) {
+    allCandidates = candidates;
+  }
+  const filtered = filteredCandidates();
+  const totalPages = Math.max(1, Math.ceil(filtered.length / candidatePageSize));
+  candidatePage = Math.min(Math.max(1, candidatePage), totalPages);
+  const start = (candidatePage - 1) * candidatePageSize;
+  const pageRows = filtered.slice(start, start + candidatePageSize);
+
+  if (!pageRows.length) {
+    els.candidateRows.innerHTML = `<tr><td colspan="7">暂无候选样本。</td></tr>`;
+    renderCandidatePager(filtered.length, totalPages);
     return;
   }
-  els.candidateRows.innerHTML = candidates
+  els.candidateRows.innerHTML = pageRows
     .map((row) => {
       const index = Number(row._index || 0);
       const status = row.status || "pending";
       return `
         <tr data-index="${index}">
           <td><input class="candidate-select" type="checkbox" data-index="${index}" /></td>
-          <td><textarea class="row-text" rows="2">${escapeHtml(row.text || "")}</textarea></td>
-          <td><input class="row-label" list="labelOptions" value="${escapeHtml(row.label || "")}" /></td>
-          <td><input class="row-pattern" value="${escapeHtml(row.pattern || "")}" /></td>
-          <td><textarea class="row-explanation" rows="2">${escapeHtml(row.explanation || "")}</textarea></td>
-          <td><input class="row-lesson" value="${escapeHtml(row.lesson || "")}" /></td>
-          <td><input class="row-subject" value="${escapeHtml(row.subject || "")}" /></td>
-          <td><input class="row-course" value="${escapeHtml(row.course || "")}" /></td>
+          <td class="sample-text">${escapeHtml(row.text || "")}</td>
+          <td>${escapeHtml(row.label || "")}</td>
+          <td>${escapeHtml(row.pattern || "")}</td>
+          <td class="sample-explanation">${escapeHtml(row.explanation || "")}</td>
           <td><span class="status-badge status-${escapeHtml(status)}">${escapeHtml(status)}</span></td>
           <td>
             <div class="row-actions">
-              <button type="button" class="secondary small save-row-btn">编辑</button>
               <button type="button" class="secondary small approve-row-btn">批准</button>
               <button type="button" class="secondary small ignore-row-btn">忽略</button>
-              <button type="button" class="secondary small delete-row-btn">删除</button>
             </div>
           </td>
         </tr>
@@ -369,17 +435,31 @@ function renderCandidates(candidates) {
     })
     .join("");
 
-  document.querySelectorAll(".save-row-btn").forEach((button) => {
-    button.addEventListener("click", () => updateCandidate(rowPayload(button.closest("tr"))));
-  });
   document.querySelectorAll(".approve-row-btn").forEach((button) => {
     button.addEventListener("click", () => approveCandidate(button.closest("tr").dataset.index));
   });
   document.querySelectorAll(".ignore-row-btn").forEach((button) => {
     button.addEventListener("click", () => ignoreCandidate(button.closest("tr").dataset.index));
   });
-  document.querySelectorAll(".delete-row-btn").forEach((button) => {
-    button.addEventListener("click", () => deleteCandidate(button.closest("tr").dataset.index));
+  renderCandidatePager(filtered.length, totalPages);
+}
+
+function renderCandidatePager(totalCount, totalPages) {
+  const start = totalCount ? (candidatePage - 1) * candidatePageSize + 1 : 0;
+  const end = Math.min(candidatePage * candidatePageSize, totalCount);
+  els.candidatePager.innerHTML = `
+    <span>${start}-${end} / ${totalCount} 条</span>
+    <button id="prevCandidatePage" type="button" class="secondary small" ${candidatePage <= 1 ? "disabled" : ""}>上一页</button>
+    <span>第 ${candidatePage} / ${totalPages} 页</span>
+    <button id="nextCandidatePage" type="button" class="secondary small" ${candidatePage >= totalPages ? "disabled" : ""}>下一页</button>
+  `;
+  document.querySelector("#prevCandidatePage")?.addEventListener("click", () => {
+    candidatePage -= 1;
+    renderCandidates();
+  });
+  document.querySelector("#nextCandidatePage")?.addEventListener("click", () => {
+    candidatePage += 1;
+    renderCandidates();
   });
 }
 
@@ -627,10 +707,49 @@ async function saveLabelRegistry() {
     labelRegistry = data.labels || [];
     renderLabelOptions();
     renderLabelRegistry();
+    await loadLabelDictionary();
     setCandidateMessage(data.updated ? "标签已更新。" : "新标签已加入标签字典。", "good");
   } catch (error) {
     setCandidateMessage(error.message, "warn");
   }
+}
+
+function renderLabelDictionary() {
+  const query = (els.labelSearch.value || "").trim().toLowerCase();
+  const rows = labelDictionary.filter((item) => {
+    const text = `${item.label || ""} ${item.pattern || ""}`.toLowerCase();
+    return !query || text.includes(query);
+  });
+  if (!rows.length) {
+    els.labelDictionaryList.innerHTML = `<div class="metric muted">暂无匹配标签。</div>`;
+    return;
+  }
+  els.labelDictionaryList.innerHTML = rows
+    .map((item) => {
+      const examples = (item.examples || []).map((example) => `<li>${escapeHtml(example)}</li>`).join("");
+      const errors = (item.related_errors || []).map((error) => `<li>${escapeHtml(error)}</li>`).join("");
+      const prereqs = (item.prerequisites || []).length ? item.prerequisites.join("，") : "暂无";
+      const unlocks = (item.unlocks || []).length ? item.unlocks.join("，") : "暂无";
+      const lessons = (item.lessons || []).length ? item.lessons.join("，") : "暂无";
+      return `
+        <details class="label-card">
+          <summary>
+            <span>
+              <strong>${escapeHtml(item.label || "")}</strong>
+              <small>${escapeHtml(item.pattern || "暂无 pattern")}</small>
+            </span>
+            <span>${Number(item.example_count || 0)} examples · ${escapeHtml(lessons)}</span>
+          </summary>
+          <div class="label-card-body">
+            <div><strong>例句</strong><ul>${examples || "<li>暂无</li>"}</ul></div>
+            <div><strong>相关错误</strong><ul>${errors || "<li>暂无</li>"}</ul></div>
+            <div><strong>prerequisite</strong><span>${escapeHtml(prereqs)}</span></div>
+            <div><strong>unlocks</strong><span>${escapeHtml(unlocks)}</span></div>
+          </div>
+        </details>
+      `;
+    })
+    .join("");
 }
 
 function renderReport(report) {
@@ -647,9 +766,50 @@ function renderReport(report) {
     <div class="metric"><strong>当前学习进度</strong><span>${escapeHtml(current)}</span></div>
     <div class="metric"><strong>总交互次数</strong><span>${summary.total_interactions || 0}</span></div>
     <div class="metric"><strong>高频错误</strong><span>${escapeHtml(highErrorText)}</span></div>
-    <div class="metric"><strong>未掌握错误数量</strong><span class="${summary.active_error_count ? "warn" : "good"}">${summary.active_error_count || 0}</span></div>
+    <div class="metric ${summary.active_error_count ? "high-risk-card" : ""}"><strong>未掌握错误数量</strong><span class="${summary.active_error_count ? "high-risk" : "good"}">${summary.active_error_count || 0}</span></div>
     <div class="metric"><strong>下一步建议</strong><span>${escapeHtml(summary.next_suggestion || "继续当前课")}</span></div>
   `;
+
+  const masteryEntries = Object.entries(summary.labels || {}).sort(
+    ([, a], [, b]) => Number(b.error_count || 0) - Number(a.error_count || 0)
+  );
+  els.masterySummary.innerHTML = masteryEntries.length
+    ? masteryEntries
+        .map(([label, item]) => {
+          const level = Number(item.mastery_level || 0);
+          const riskClass = Number(item.error_count || 0) > 0 && level < 4 ? "high-risk-card" : "";
+          return `
+            <article class="mastery-item ${riskClass}">
+              <strong>${escapeHtml(label)}</strong>
+              <div>mastery_level：${level}</div>
+              <div>正确：${Number(item.correct_count || 0)} ｜ 错误：${Number(item.error_count || 0)} ｜ 复习：${Number(item.review_count || 0)}</div>
+              <div>平均置信度：${Number(item.avg_confidence || 0).toFixed(3)}</div>
+            </article>
+          `;
+        })
+        .join("")
+    : `<div class="metric muted">暂无 mastery 记录。</div>`;
+
+  const recentErrors = report.recent_errors || [];
+  els.recentErrors.innerHTML = recentErrors.length
+    ? recentErrors
+        .slice()
+        .reverse()
+        .map(
+          (item) => `
+            <details class="review-item high-risk-card">
+              <summary>
+                <strong>${escapeHtml(item.sentence || "")}</strong>
+                <span class="status-badge high-risk">high risk</span>
+              </summary>
+              <div>标签：${escapeHtml(item.predicted_label || "")}</div>
+              <div>诊断：${escapeHtml(item.diagnosis || "")}</div>
+              <div>时间：${escapeHtml(item.timestamp || "")}</div>
+            </details>
+          `
+        )
+        .join("")
+    : `<div class="metric muted">暂无最近错误。</div>`;
 
   const queue = (report.review_queue || []).filter((item) =>
     ["new", "reviewing", "mastered"].includes(item.status)
@@ -661,14 +821,17 @@ function renderReport(report) {
   els.reviewQueue.innerHTML = queue
     .map((item) => {
       const mastered = item.status === "mastered" ? "是" : "否";
+      const statusClass = item.status === "mastered" ? "status-mastered" : item.status === "new" ? "status-new" : "status-reviewing";
       return `
-        <article class="review-item">
-          <strong>${escapeHtml(item.sentence || "")}</strong>
+        <details class="review-item">
+          <summary>
+            <strong>${escapeHtml(item.sentence || "")}</strong>
+            <span class="status-badge ${statusClass}">${escapeHtml(item.status || "")}</span>
+          </summary>
           <div>诊断：${escapeHtml(item.diagnosis || "")}</div>
-          <div>状态：${escapeHtml(item.status || "")}</div>
           <div>复习次数：${Number(item.review_count || 0)}</div>
           <div>是否 mastered：${mastered}</div>
-        </article>
+        </details>
       `;
     })
     .join("");
@@ -688,16 +851,21 @@ function renderGnnSummary(data) {
         .map(
           (item) => `
             <article class="recommendation-item">
-              <strong>${escapeHtml(item.target_label || "")}</strong>
-              <div>优先级：${Number(item.priority_score || 0).toFixed(3)}</div>
-              <div>推荐理由：${escapeHtml(item.reason || "")}</div>
-              <div>下一步：${escapeHtml(item.recommended_action || "")}</div>
-              <div>练习：${escapeHtml(item.example_exercise || "")}</div>
+              <div><span>目标知识点</span><strong>${escapeHtml(item.target_label || "")}</strong></div>
+              <div><span>风险</span><strong>${Number(item.priority_score || 0).toFixed(3)}</strong></div>
+              <div><span>原因</span>${escapeHtml(item.reason || "")}</div>
+              <div><span>建议</span>${escapeHtml(item.recommended_action || "")}</div>
+              <div><span>例题</span>${escapeHtml(item.example_exercise || "")}</div>
             </article>
           `
         )
         .join("")
     : `<div class="metric muted">暂无推荐。</div>`;
+  const prerequisiteHtml = (data.prerequisite_chain || []).length
+    ? (data.prerequisite_chain || [])
+        .map((item) => `<span class="chain-chip">${escapeHtml(item.prerequisite)} → ${escapeHtml(item.target)}</span>`)
+        .join("")
+    : `<span class="muted">暂无 prerequisite chain。</span>`;
 
   els.gnnSummary.innerHTML = `
     <div class="gnn-metrics">
@@ -707,6 +875,7 @@ function renderGnnSummary(data) {
       <div class="metric"><strong>错误节点</strong><span>${data.error_count || 0}</span></div>
     </div>
     <div class="metric"><strong>当前风险最高知识点</strong><span>${escapeHtml(riskText)}</span></div>
+    <div class="metric"><strong>prerequisite chain</strong><div class="chain-list">${prerequisiteHtml}</div></div>
     <div class="recommendation-list">${recommendationHtml}</div>
   `;
 }
@@ -728,6 +897,7 @@ els.annBtn.addEventListener("click", () => analyze(false));
 els.gemmaBtn.addEventListener("click", () => analyze(true));
 els.clearBtn.addEventListener("click", () => {
   els.sentence.value = "";
+  els.analyzedSentence.textContent = "-";
   els.annMeta.textContent = "ANN：-　｜　置信度：-";
   els.explanation.textContent = "-";
   els.diagnosisBox.className = "diagnosis-box neutral";
@@ -737,14 +907,22 @@ els.clearBtn.addEventListener("click", () => {
   els.status.textContent = "就绪";
 });
 els.studentId.addEventListener("change", loadReport);
-els.studentId.addEventListener("change", loadGnnSummary);
+els.studentId.addEventListener("change", () => loadGnnSummary(false));
 els.subject.addEventListener("change", () => syncCandidateContext(true));
 els.course.addEventListener("change", () => syncCandidateContext(true));
 els.lesson.addEventListener("change", () => syncCandidateContext(true));
 els.refreshMaterialsBtn.addEventListener("click", loadMaterials);
-els.refreshGnnBtn.addEventListener("click", loadGnnSummary);
+els.refreshGnnBtn.addEventListener("click", () => loadGnnSummary(true));
 els.importMaterialBtn.addEventListener("click", importMaterialPath);
 els.refreshCandidatesBtn.addEventListener("click", loadCandidates);
+els.candidateSearch.addEventListener("input", () => {
+  candidatePage = 1;
+  renderCandidates();
+});
+els.candidateStatusFilter.addEventListener("change", () => {
+  candidatePage = 1;
+  renderCandidates();
+});
 els.approveSelectedBtn.addEventListener("click", approveSelectedCandidates);
 els.ignoreSelectedBtn.addEventListener("click", ignoreSelectedCandidates);
 els.approveAllBtn.addEventListener("click", approveAllCandidates);
@@ -755,6 +933,7 @@ els.addCandidateBtn.addEventListener("click", addCandidate);
 els.clearSampleBtn.addEventListener("click", clearSampleForm);
 els.refreshLabelsBtn.addEventListener("click", loadLabelRegistry);
 els.saveLabelBtn.addEventListener("click", saveLabelRegistry);
+els.labelSearch.addEventListener("input", renderLabelDictionary);
 els.candidateLabel.addEventListener("change", autofillCandidateFromLabel);
 els.gemma.addEventListener("scroll", () => {
   const remaining = els.gemma.scrollHeight - els.gemma.scrollTop - els.gemma.clientHeight;
@@ -763,7 +942,9 @@ els.gemma.addEventListener("scroll", () => {
 
 loadReport();
 loadMaterials();
-loadGnnSummary();
+els.tabButtons.forEach((button) => button.addEventListener("click", () => activateTab(button.dataset.tab)));
+activateTab(localStorage.getItem("its-active-tab") || "analysis");
+loadGnnSummary(false);
 loadLabelRegistry();
 loadCandidates();
 syncCandidateContext(true);

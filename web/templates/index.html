@@ -8,195 +8,262 @@
   </head>
   <body>
     <main class="shell">
-      <header class="topbar">
-        <div>
-          <h1>本地日语导学 Agent</h1>
-          <p>ANN 识别、规则诊断、Gemma 教学解释和学情档案都在本机离线运行。</p>
-        </div>
-        <div id="status" class="status">就绪</div>
-      </header>
+      <nav class="workspace-tabs" aria-label="ITS 教学工作台页签">
+        <button class="tab-button active" type="button" data-tab="analysis">教学分析</button>
+        <button class="tab-button" type="button" data-tab="learning">学情与错误复习</button>
+        <button class="tab-button" type="button" data-tab="gnn">GNN 学习路径推荐</button>
+        <button class="tab-button" type="button" data-tab="training">训练数据审核</button>
+        <button class="tab-button" type="button" data-tab="labels">标签字典</button>
+      </nav>
 
-      <section class="layout">
-        <section class="panel input-panel" aria-labelledby="input-title">
-          <h2 id="input-title">学生输入</h2>
-          <div class="student-meta-line" aria-label="学习上下文">
-            <label>
-              <span>学生：</span>
-              <input id="studentId" value="default_student" autocomplete="off" />
-            </label>
-            <label>
-              <span>学科：</span>
-              <input id="subject" value="japanese" autocomplete="off" />
-            </label>
-            <label>
-              <span>课程：</span>
-              <input id="course" value="minna_no_nihongo" autocomplete="off" />
-            </label>
-            <label>
-              <span>课次：</span>
-              <input id="lesson" value="006" autocomplete="off" />
-            </label>
+      <section class="tab-panel active" id="tab-analysis" data-tab-panel="analysis">
+        <header class="topbar">
+          <div>
+            <h1>本地日语导学 Agent</h1>
+            <p>ANN 识别、规则诊断、Gemma 教学解释和学情档案都在本机离线运行。</p>
           </div>
-          <label class="sentence-field">
-            日语句子
-            <textarea id="sentence" rows="4" placeholder="例：京都へ行きます"></textarea>
-          </label>
-          <div class="actions">
-            <button id="annBtn" type="button">ANN-only 诊断</button>
-            <button id="gemmaBtn" type="button">Gemma 完整解释</button>
-            <button id="clearBtn" type="button" class="secondary">清空</button>
-          </div>
+          <div id="status" class="status">就绪</div>
+        </header>
 
-          <section class="material-panel" aria-labelledby="material-title">
-            <div class="section-head">
-              <h2 id="material-title">教材资源</h2>
-              <button id="refreshMaterialsBtn" type="button" class="secondary small">刷新</button>
-            </div>
-            <div id="materialsList" class="materials-list">正在读取教材资源...</div>
-            <div id="materialDetail" class="material-detail muted">选择一个课程资源查看摘要。</div>
-
-            <section class="structured-sample-panel" aria-labelledby="structured-sample-title">
-              <h3 id="structured-sample-title">临时新增语法点 / 练习样本</h3>
+        <section class="layout analysis-layout">
+          <section class="panel input-panel" aria-labelledby="input-title">
+            <h2 id="input-title">学生输入</h2>
+            <div class="student-meta-grid" aria-label="学习上下文">
               <label>
-                例句 text
-                <textarea id="candidateText" rows="2" placeholder="サントスさんは学生じゃありません"></textarea>
+                <span>学生：</span>
+                <input id="studentId" value="default_student" autocomplete="off" />
               </label>
-              <div class="field-grid tight-grid">
-                <label>
-                  语法标签 label
-                  <input id="candidateLabel" list="labelOptions" placeholder="名词否定" autocomplete="off" />
-                  <datalist id="labelOptions"></datalist>
-                </label>
-                <label>
-                  句型 pattern
-                  <input id="candidatePattern" placeholder="NはNじゃありません" autocomplete="off" />
-                </label>
-              </div>
-              <label class="material-field">
-                中文解释 explanation
-                <textarea id="candidateExplanation" rows="2" placeholder="表示“不是……”。"></textarea>
+              <label>
+                <span>学科：</span>
+                <input id="subject" value="japanese" autocomplete="off" />
               </label>
-              <div class="field-grid tight-grid">
-                <label>
-                  学科 subject
-                  <input id="candidateSubject" value="japanese" autocomplete="off" />
-                </label>
-                <label>
-                  课程 course
-                  <input id="candidateCourse" value="minna_no_nihongo" autocomplete="off" />
-                </label>
-                <label>
-                  课次 lesson
-                  <input id="candidateLesson" value="006" autocomplete="off" />
-                </label>
-              </div>
-              <div class="actions compact-actions">
-                <button id="normalizeSampleBtn" type="button" class="secondary">自动规范化</button>
-                <button id="addCandidateBtn" type="button">加入候选样本</button>
-                <button id="clearSampleBtn" type="button" class="secondary">清空</button>
-              </div>
-            </section>
-
-            <label class="material-field">
-              本机 OCR/教材目录路径
-              <input id="importPath" placeholder="/Users/wuhao/LocalProjects/Codex/macmini/local-ocr-dataset-builder/output/lesson6" />
+              <label>
+                <span>课程：</span>
+                <input id="course" value="minna_no_nihongo" autocomplete="off" />
+              </label>
+              <label>
+                <span>课次：</span>
+                <input id="lesson" value="006" autocomplete="off" />
+              </label>
+            </div>
+            <label class="sentence-field">
+              <span class="sentence-title">日语句子</span>
+              <textarea id="sentence" rows="5" placeholder="请输入一句日语，例如：&#10;京都へ行きます"></textarea>
             </label>
-            <button id="importMaterialBtn" type="button" class="secondary">导入 OCR/MD 资源</button>
+            <div class="actions">
+              <button id="annBtn" type="button">ANN-only 诊断</button>
+              <button id="gemmaBtn" type="button">Gemma 完整解释</button>
+              <button id="clearBtn" type="button" class="secondary">清空</button>
+            </div>
+
+            <section class="material-panel" aria-labelledby="material-title">
+              <div class="section-head">
+                <h2 id="material-title">教材资源</h2>
+                <button id="refreshMaterialsBtn" type="button" class="secondary small">刷新</button>
+              </div>
+              <div id="materialsList" class="materials-list">正在读取教材资源...</div>
+              <div id="materialDetail" class="material-detail muted">选择一个课程资源查看摘要。</div>
+
+              <section class="structured-sample-panel" aria-labelledby="structured-sample-title">
+                <h3 id="structured-sample-title">临时新增语法点 / 练习样本</h3>
+                <label>
+                  例句 text
+                  <textarea id="candidateText" rows="2" placeholder="サントスさんは学生じゃありません"></textarea>
+                </label>
+                <div class="field-grid tight-grid">
+                  <label>
+                    语法标签 label
+                    <input id="candidateLabel" list="labelOptions" placeholder="名词否定" autocomplete="off" />
+                    <datalist id="labelOptions"></datalist>
+                  </label>
+                  <label>
+                    句型 pattern
+                    <input id="candidatePattern" placeholder="NはNじゃありません" autocomplete="off" />
+                  </label>
+                </div>
+                <label class="material-field">
+                  中文解释 explanation
+                  <textarea id="candidateExplanation" rows="2" placeholder="表示“不是……”。"></textarea>
+                </label>
+                <div class="field-grid tight-grid">
+                  <label>
+                    学科 subject
+                    <input id="candidateSubject" value="japanese" autocomplete="off" />
+                  </label>
+                  <label>
+                    课程 course
+                    <input id="candidateCourse" value="minna_no_nihongo" autocomplete="off" />
+                  </label>
+                  <label>
+                    课次 lesson
+                    <input id="candidateLesson" value="006" autocomplete="off" />
+                  </label>
+                </div>
+                <div class="actions compact-actions">
+                  <button id="normalizeSampleBtn" type="button" class="secondary">自动规范化</button>
+                  <button id="addCandidateBtn" type="button">加入候选样本</button>
+                  <button id="clearSampleBtn" type="button" class="secondary">清空</button>
+                </div>
+              </section>
+
+              <label class="material-field">
+                本机 OCR/教材目录路径
+                <input id="importPath" placeholder="/Users/wuhao/LocalProjects/Codex/macmini/local-ocr-dataset-builder/output/lesson6" />
+              </label>
+              <button id="importMaterialBtn" type="button" class="secondary">导入 OCR/MD 资源</button>
+            </section>
+          </section>
+
+          <section class="panel output-panel" aria-labelledby="output-title">
+            <h2 id="output-title">输出</h2>
+            <dl class="result-grid compact-result">
+              <div>
+                <dt>本次分析句子</dt>
+                <dd id="analyzedSentence">-</dd>
+              </div>
+            </dl>
+            <div class="ann-line">
+              <span id="annMeta">ANN：-　｜　置信度：-</span>
+              <span class="confidence-help" title="置信度表示模型对当前语法标签判断的把握程度，不等于绝对正确率。">?</span>
+              <span class="confidence-note">置信度表示模型对当前语法标签判断的把握程度，不等于绝对正确率。</span>
+            </div>
+            <dl class="result-grid compact-result">
+              <div>
+                <dt>基础解释</dt>
+                <dd id="explanation">-</dd>
+              </div>
+              <div>
+                <dt>错误诊断</dt>
+                <dd id="diagnosisBox" class="diagnosis-box neutral">
+                  <span id="diagnosisIcon" class="diagnosis-icon">-</span>
+                  <span id="diagnosis">-</span>
+                </dd>
+              </div>
+            </dl>
+            <h3>Gemma 教学解释</h3>
+            <pre id="gemma" class="gemma-output">-</pre>
           </section>
         </section>
-
-        <section class="panel output-panel" aria-labelledby="output-title">
-          <h2 id="output-title">输出</h2>
-          <div class="ann-line">
-            <span id="annMeta">ANN：-　｜　置信度：-</span>
-            <span class="confidence-help" title="置信度表示模型对当前语法标签判断的把握程度，不等于绝对正确率。">?</span>
-            <span class="confidence-note">置信度表示模型对当前语法标签判断的把握程度，不等于绝对正确率。</span>
-          </div>
-          <dl class="result-grid compact-result">
-            <div>
-              <dt>基础解释</dt>
-              <dd id="explanation">-</dd>
-            </div>
-            <div>
-              <dt>错误诊断</dt>
-              <dd id="diagnosisBox" class="diagnosis-box neutral">
-                <span id="diagnosisIcon" class="diagnosis-icon">-</span>
-                <span id="diagnosis">-</span>
-              </dd>
-            </div>
-          </dl>
-          <h3>Gemma 教学解释</h3>
-          <pre id="gemma" class="gemma-output">-</pre>
-        </section>
       </section>
 
-      <section class="layout lower-layout">
-        <section class="panel summary-panel" aria-labelledby="summary-title">
-          <h2 id="summary-title">学情摘要</h2>
-          <div id="summary" class="summary-list">正在读取学情...</div>
-        </section>
-
-        <section class="panel review-panel" aria-labelledby="review-title">
-          <h2 id="review-title">错误复习</h2>
-          <div id="reviewQueue" class="review-list">正在读取复习队列...</div>
-        </section>
-      </section>
-
-      <section class="panel gnn-panel" aria-labelledby="gnn-title">
-        <div class="section-head">
-          <h2 id="gnn-title">GNN 学习路径推荐</h2>
-          <button id="refreshGnnBtn" type="button" class="secondary small">刷新 GNN 推荐</button>
+      <section class="tab-panel" id="tab-learning" data-tab-panel="learning">
+        <div class="page-head">
+          <h1>学情与错误复习</h1>
+          <p>集中查看学习进度、掌握度、最近错误和待复习队列。</p>
         </div>
-        <div id="gnnSummary" class="gnn-summary">正在读取 GNN 推荐...</div>
+        <section class="dashboard-grid">
+          <section class="panel summary-panel" aria-labelledby="summary-title">
+            <h2 id="summary-title">学情摘要</h2>
+            <div id="summary" class="summary-list">正在读取学情...</div>
+          </section>
+          <section class="panel mastery-panel" aria-labelledby="mastery-title">
+            <h2 id="mastery-title">mastery</h2>
+            <div id="masterySummary" class="mastery-list">正在读取掌握情况...</div>
+          </section>
+          <section class="panel recent-error-panel" aria-labelledby="recent-errors-title">
+            <h2 id="recent-errors-title">最近错误</h2>
+            <div id="recentErrors" class="review-list">正在读取最近错误...</div>
+          </section>
+          <section class="panel review-panel" aria-labelledby="review-title">
+            <h2 id="review-title">错误复习</h2>
+            <div id="reviewQueue" class="review-list">正在读取复习队列...</div>
+          </section>
+        </section>
       </section>
 
-      <section class="panel training-panel" aria-labelledby="training-title">
-        <div class="section-head">
-          <h2 id="training-title">训练数据审核</h2>
-          <div class="toolbar">
+      <section class="tab-panel" id="tab-gnn" data-tab-panel="gnn">
+        <section class="panel gnn-panel" aria-labelledby="gnn-title">
+          <div class="section-head page-section-head">
+            <div>
+              <h1 id="gnn-title">GNN 学习路径推荐</h1>
+              <p>用学生、知识点、错误、资源和练习之间的关系生成下一步建议。</p>
+            </div>
+            <button id="refreshGnnBtn" type="button">刷新 GNN 推荐</button>
+          </div>
+          <div id="gnnSummary" class="gnn-summary">正在读取 GNN 推荐...</div>
+        </section>
+      </section>
+
+      <section class="tab-panel" id="tab-training" data-tab-panel="training">
+        <section class="panel training-panel" aria-labelledby="training-title">
+          <div class="section-head page-section-head">
+            <div>
+              <h1 id="training-title">训练数据审核</h1>
+              <p>候选样本只进入审核池；approve 后写入 approved_training_samples.csv，不直接进入 training.csv。</p>
+            </div>
             <button id="refreshCandidatesBtn" type="button" class="secondary small">刷新候选样本</button>
-            <button id="approveSelectedBtn" type="button" class="secondary small">批准选中样本</button>
-            <button id="ignoreSelectedBtn" type="button" class="secondary small">忽略选中样本</button>
-            <button id="approveAllBtn" type="button" class="secondary small">批准全部 pending</button>
-            <button id="applyApprovedBtn" type="button" class="small">应用 approved 到 training.csv</button>
-            <button id="retrainBtn" type="button" class="small">重新训练 ANN</button>
           </div>
-        </div>
-        <div class="status-legend">
-          <span><strong>pending</strong> 待审核</span>
-          <span><strong>approved</strong> 已批准，尚未进入 training.csv</span>
-          <span><strong>applied</strong> 已进入 training.csv</span>
-          <span><strong>ignored</strong> 忽略</span>
-        </div>
-        <div id="candidateMessage" class="message muted">候选样本只进入审核池，不会自动写入训练集。</div>
-        <div class="table-wrap">
-          <table class="candidate-table">
-            <thead>
-              <tr>
-                <th>选中</th>
-                <th>text</th>
-                <th>label</th>
-                <th>pattern</th>
-                <th>explanation</th>
-                <th>lesson</th>
-                <th>subject</th>
-                <th>course</th>
-                <th>status</th>
-                <th>操作</th>
-              </tr>
-            </thead>
-            <tbody id="candidateRows">
-              <tr><td colspan="10">正在读取候选样本...</td></tr>
-            </tbody>
-          </table>
-        </div>
+          <div class="training-controls">
+            <label>
+              搜索 label/text
+              <input id="candidateSearch" placeholder="输入 label 或 text" autocomplete="off" />
+            </label>
+            <label>
+              状态过滤
+              <select id="candidateStatusFilter">
+                <option value="all">全部</option>
+                <option value="pending">pending</option>
+                <option value="approved">approved</option>
+                <option value="ignored">ignored</option>
+              </select>
+            </label>
+            <div class="toolbar">
+              <button id="approveSelectedBtn" type="button" class="secondary small">批准选中样本</button>
+              <button id="ignoreSelectedBtn" type="button" class="secondary small">忽略选中样本</button>
+              <button id="approveAllBtn" type="button" class="secondary small">批准全部 pending</button>
+              <button id="applyApprovedBtn" type="button" class="small maintenance-action">应用 approved 到 training.csv</button>
+              <button id="retrainBtn" type="button" class="small maintenance-action">重新训练 ANN</button>
+            </div>
+          </div>
+          <div class="status-legend">
+            <span><strong>pending</strong> 待审核</span>
+            <span><strong>approved</strong> 已批准，尚未进入 training.csv</span>
+            <span><strong>applied</strong> 已进入 training.csv</span>
+            <span><strong>ignored</strong> 忽略</span>
+          </div>
+          <div id="candidateMessage" class="message muted">候选样本只进入审核池，不会自动写入训练集。</div>
+          <div class="table-wrap">
+            <table class="candidate-table">
+              <thead>
+                <tr>
+                  <th>选中</th>
+                  <th>text</th>
+                  <th>label</th>
+                  <th>pattern</th>
+                  <th>explanation</th>
+                  <th>status</th>
+                  <th>操作</th>
+                </tr>
+              </thead>
+              <tbody id="candidateRows">
+                <tr><td colspan="7">正在读取候选样本...</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div id="candidatePager" class="pager"></div>
+        </section>
       </section>
 
-      <section class="layout training-edit-layout">
+      <section class="tab-panel" id="tab-labels" data-tab-panel="labels">
+        <section class="panel label-dictionary-panel" aria-labelledby="label-dictionary-title">
+          <div class="section-head page-section-head">
+            <div>
+              <h1 id="label-dictionary-title">标签字典</h1>
+              <p>从 training.csv 和候选样本汇总当前支持的语法标签、例句、相关错误与先修关系。</p>
+            </div>
+            <button id="refreshLabelsBtn" type="button" class="secondary small">刷新标签</button>
+          </div>
+          <label class="label-search">
+            搜索 label / pattern
+            <input id="labelSearch" placeholder="例如：地点へ行きます" autocomplete="off" />
+          </label>
+          <div id="labelDictionaryList" class="label-dictionary-list">正在读取标签字典...</div>
+        </section>
+
         <section class="panel label-registry-panel" aria-labelledby="label-registry-title">
           <div class="section-head">
-            <h2 id="label-registry-title">标签字典</h2>
-            <button id="refreshLabelsBtn" type="button" class="secondary small">刷新标签</button>
+            <h2 id="label-registry-title">标签维护</h2>
+            <span class="muted">用于补充新标签说明，不会自动训练 ANN。</span>
           </div>
           <div id="labelRegistryList" class="label-list">正在读取标签字典...</div>
           <div class="field-grid">

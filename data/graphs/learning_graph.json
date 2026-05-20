@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-05-20T09:59:34+08:00",
+  "built_at": "2026-05-20T10:47:13+08:00",
   "student_id": "default_student",
   "nodes": [
     {
@@ -14,6 +14,22 @@
       "course": "",
       "error_type": "particle",
       "diagnosis": "这里可能把助词「を」用错了。表示去某地时，一般用「へ」或「に」，如「京都へ行きます」。",
+      "source_file": "",
+      "sentence": "",
+      "answer": ""
+    },
+    {
+      "node_id": "error:particle:地点へ行きます:这里可能缺少表示移动目的地的助词。表示去某地时，一般用「へ」或「に」，如「学校へ行きます」。",
+      "node_type": "error",
+      "student_id": "",
+      "name": "",
+      "label": "地点へ行きます",
+      "pattern": "",
+      "lesson": "",
+      "subject": "",
+      "course": "",
+      "error_type": "particle",
+      "diagnosis": "这里可能缺少表示移动目的地的助词。表示去某地时，一般用「へ」或「に」，如「学校へ行きます」。",
       "source_file": "",
       "sentence": "",
       "answer": ""
@@ -700,6 +716,13 @@
       "metadata": "{}"
     },
     {
+      "source": "error:particle:地点へ行きます:这里可能缺少表示移动目的地的助词。表示去某地时，一般用「へ」或「に」，如「学校へ行きます」。",
+      "target": "knowledge:japanese:minna_no_nihongo:006:地点へ行きます",
+      "edge_type": "error_related_to_knowledge",
+      "weight": "1.0000",
+      "metadata": "{}"
+    },
+    {
       "source": "error:particle:过去式疑问句:更自然的表达是「何をしましたか」，这里「何」后面通常加「を」。",
       "target": "knowledge:japanese:minna_no_nihongo:006:过去式疑问句",
       "edge_type": "error_related_to_knowledge",
@@ -862,6 +885,13 @@
     },
     {
       "source": "student:default_student",
+      "target": "error:particle:地点へ行きます:这里可能缺少表示移动目的地的助词。表示去某地时，一般用「へ」或「に」，如「学校へ行きます」。",
+      "edge_type": "student_made_error",
+      "weight": "1.0000",
+      "metadata": "{}"
+    },
+    {
+      "source": "student:default_student",
       "target": "error:particle:过去式疑问句:更自然的表达是「何をしましたか」，这里「何」后面通常加「を」。",
       "edge_type": "student_made_error",
       "weight": "3.0000",
@@ -892,8 +922,8 @@
       "source": "student:default_student",
       "target": "knowledge:japanese:minna_no_nihongo:006:地点へ行きます",
       "edge_type": "student_practiced_knowledge",
-      "weight": "58.0000",
-      "metadata": "{'correct_count': 17, 'error_count': 11, 'mastery_level': 5}"
+      "weight": "72.0000",
+      "metadata": "{'correct_count': 23, 'error_count': 12, 'mastery_level': 5}"
     },
     {
       "source": "student:default_student",
@@ -903,6 +933,6 @@
       "metadata": "{'correct_count': 2, 'error_count': 3, 'mastery_level': 2}"
     }
   ],
-  "node_count": 43,
-  "edge_count": 30
+  "node_count": 44,
+  "edge_count": 32
 }

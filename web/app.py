@@ -6,6 +6,7 @@ import io
 import json
 import os
 import re
+import subprocess
 import sys
 import uuid
 from collections import Counter
@@ -27,6 +28,7 @@ from app.review_manager import record_error_if_needed
 from app.student_profile import ensure_student_profile, log_interaction, read_json, student_dir
 from gnn.build_learning_graph import build_learning_graph
 from gnn.graph_recommender import recommend_next
+from gnn.graph_schema import PREREQUISITES
 from scripts.approve_training_samples import approve_samples
 from scripts.import_ocr_package import import_ocr_package
 from scripts.import_training_candidates import import_training_candidates
@@ -42,6 +44,7 @@ CANDIDATE_PATH = REVIEW_DIR / "candidate_training_samples.csv"
 APPROVED_PATH = REVIEW_DIR / "approved_training_samples.csv"
 TRAINING_PATH = PROJECT_ROOT / "data" / "training.csv"
 LABEL_REGISTRY_PATH = PROJECT_ROOT / "data" / "label_registry.json"
+GRAPHS_DIR = PROJECT_ROOT / "data" / "graphs"
 JAPANESE_RE = re.compile(r"[\u3040-\u30ff\u3400-\u9fff]")
 TEMP_SENTENCE_FIELDS = ["sentence", "meaning", "label", "pattern", "lesson", "source"]
 CANDIDATE_FIELDS = [
@@ -468,8 +471,143 @@ def build_graph_summary(student_id: str) -> dict[str, Any]:
         "knowledge_count": len([node for node in nodes if node.get("node_type") == "knowledge"]),
         "error_count": len([node for node in nodes if node.get("node_type") == "error"]),
         "top_risk_knowledge": recommendations.get("top_risk_knowledge", [])[:5],
+        "prerequisite_chain": [
+            {"prerequisite": prerequisite, "target": target} for prerequisite, target in PREREQUISITES
+        ],
         "recommendations": recommendations.get("recommendations", []),
     }
+
+
+def run_gnn_scripts(student_id: str) -> dict[str, Any]:
+    commands = [
+        [sys.executable, "scripts/build_learning_graph.py", "--student", student_id],
+        [sys.executable, "scripts/recommend_next.py", "--student", student_id],
+    ]
+    stdout_parts: list[str] = []
+    stderr_parts: list[str] = []
+    for command in commands:
+        result = subprocess.run(
+            command,
+            cwd=PROJECT_ROOT,
+            text=True,
+            capture_output=True,
+            check=False,
+        )
+        stdout_parts.append(result.stdout)
+        stderr_parts.append(result.stderr)
+        if result.returncode != 0:
+            raise RuntimeError("\n".join(part for part in stderr_parts if part).strip() or "GNN 构建失败")
+    summary = build_graph_summary(student_id)
+    summary["stdout"] = "\n".join(part for part in stdout_parts if part).strip()
+    summary["stderr"] = "\n".join(part for part in stderr_parts if part).strip()
+    return summary
+
+
+def lesson_text(value: str) -> str:
+    value = str(value or "").strip()
+    return f"lesson {value}" if value else ""
+
+
+def label_dictionary() -> list[dict[str, Any]]:
+    labels: dict[str, dict[str, Any]] = {}
+    for row in read_csv_rows(TRAINING_PATH) + read_candidates():
+        label = row.get("label", "").strip()
+        if not label:
+            continue
+        item = labels.setdefault(
+            label,
+            {
+                "label": label,
+                "pattern": "",
+                "example_count": 0,
+                "lessons": set(),
+                "examples": [],
+                "related_errors": set(),
+                "prerequisites": [],
+                "unlocks": [],
+            },
+        )
+        if not item["pattern"] and row.get("pattern"):
+            item["pattern"] = row.get("pattern", "")
+        item["example_count"] += 1
+        if row.get("lesson"):
+            item["lessons"].add(lesson_text(row.get("lesson", "")))
+        if row.get("text") and len(item["examples"]) < 8:
+            item["examples"].append(row.get("text", ""))
+
+    for registry_item in read_label_registry():
+        label = str(registry_item.get("label") or "").strip()
+        if not label:
+            continue
+        item = labels.setdefault(
+            label,
+            {
+                "label": label,
+                "pattern": "",
+                "example_count": 0,
+                "lessons": set(),
+                "examples": [],
+                "related_errors": set(),
+                "prerequisites": [],
+                "unlocks": [],
+            },
+        )
+        if not item["pattern"]:
+            item["pattern"] = str(registry_item.get("pattern") or "")
+        for example in registry_item.get("examples", []):
+            if example and example not in item["examples"] and len(item["examples"]) < 8:
+                item["examples"].append(str(example))
+
+    for student_path in (PROJECT_ROOT / "data" / "students").glob("*/error_log.csv"):
+        for row in read_csv_rows(student_path):
+            label = row.get("predicted_label", "").strip()
+            diagnosis = row.get("diagnosis", "").strip()
+            if label and label in labels and diagnosis:
+                labels[label]["related_errors"].add(diagnosis)
+
+    for prerequisite, target in PREREQUISITES:
+        labels.setdefault(
+            prerequisite,
+            {
+                "label": prerequisite,
+                "pattern": "",
+                "example_count": 0,
+                "lessons": set(),
+                "examples": [],
+                "related_errors": set(),
+                "prerequisites": [],
+                "unlocks": [],
+            },
+        )["unlocks"].append(target)
+        labels.setdefault(
+            target,
+            {
+                "label": target,
+                "pattern": "",
+                "example_count": 0,
+                "lessons": set(),
+                "examples": [],
+                "related_errors": set(),
+                "prerequisites": [],
+                "unlocks": [],
+            },
+        )["prerequisites"].append(prerequisite)
+
+    result: list[dict[str, Any]] = []
+    for item in labels.values():
+        result.append(
+            {
+                "label": item["label"],
+                "pattern": item["pattern"],
+                "example_count": item["example_count"],
+                "lessons": sorted(item["lessons"]),
+                "examples": item["examples"],
+                "related_errors": sorted(item["related_errors"])[:5],
+                "prerequisites": item["prerequisites"],
+                "unlocks": item["unlocks"],
+            }
+        )
+    return sorted(result, key=lambda row: row["label"])
 
 
 @app.get("/")
@@ -542,6 +680,16 @@ def student_report():
 def graph_summary():
     student_id = request.args.get("student_id", "default_student")
     return jsonify(build_graph_summary(student_id))
+
+
+@app.post("/api/refresh_gnn")
+def refresh_gnn():
+    payload = request.get_json(silent=True) or {}
+    student_id = str(payload.get("student_id") or request.args.get("student_id") or "default_student")
+    try:
+        return jsonify(run_gnn_scripts(student_id))
+    except RuntimeError as exc:
+        return jsonify({"error": "GNN 构建失败", "stderr": str(exc)}), 500
 
 
 @app.get("/api/materials")
@@ -826,6 +974,11 @@ def retrain_ann_api():
 @app.get("/api/label_registry")
 def label_registry_api():
     return jsonify({"labels": read_label_registry()})
+
+
+@app.get("/api/label_dictionary")
+def label_dictionary_api():
+    return jsonify({"labels": label_dictionary()})
 
 
 @app.post("/api/label_registry")

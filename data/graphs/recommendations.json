@@ -4,15 +4,15 @@
   "recommendations": [
     {
       "target_label": "地点へ行きます",
-      "reason": "该学生在「地点へ行きます」相关练习中累计出现 11 次错误。",
-      "priority_score": 0.7961,
+      "reason": "该学生在「地点へ行きます」相关练习中累计出现 12 次错误。",
+      "priority_score": 0.7855,
       "recommended_action": "先复习「地点へ行きます」的核心用法，再做 3 道替换练习。",
       "example_exercise": "私は学校___行きます。"
     },
     {
       "target_label": "过去式",
       "reason": "该学生在「过去式疑问句」相关练习中累计出现 3 次错误；其先修知识「过去式」尚未稳定掌握。",
-      "priority_score": 0.4547,
+      "priority_score": 0.4376,
       "recommended_action": "先复习「过去式」的核心用法，再做 3 道替换练习。",
       "example_exercise": "日曜日京都へ行きました"
     },
@@ -45,9 +45,9 @@
       "lesson": "006",
       "subject": "japanese",
       "course": "minna_no_nihongo",
-      "risk_score": 0.7961,
-      "raw_error_signal": 11.0,
-      "mastery_signal": 4.0775
+      "risk_score": 0.7855,
+      "raw_error_signal": 12.0,
+      "mastery_signal": 4.2905
     },
     {
       "node_id": "knowledge:japanese:minna_no_nihongo:006:过去式疑问句",
@@ -55,7 +55,7 @@
       "lesson": "006",
       "subject": "japanese",
       "course": "minna_no_nihongo",
-      "risk_score": 0.3347,
+      "risk_score": 0.3176,
       "raw_error_signal": 3.0,
       "mastery_signal": 2.3979
     },
@@ -65,7 +65,7 @@
       "lesson": "006",
       "subject": "japanese",
       "course": "minna_no_nihongo",
-      "risk_score": 0.3216,
+      "risk_score": 0.3156,
       "raw_error_signal": 1.05,
       "mastery_signal": 0.0
     },

@@ -66,6 +66,11 @@ class LocalTeachingAgent:
     def rule_based_diagnosis(self, sentence: str, predicted_label: str) -> str:
         messages: list[str] = []
 
+        if ("行きます" in sentence or "行きました" in sentence) and "へ" not in sentence and "に" not in sentence:
+            messages.append(
+                "这里可能缺少表示移动目的地的助词。表示去某地时，一般用「へ」或「に」，如「学校へ行きます」。"
+            )
+
         if predicted_label == "地点へ行きます" and (
             "を行きます" in sentence or "を行きました" in sentence
         ):
