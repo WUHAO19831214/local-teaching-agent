@@ -321,7 +321,11 @@ http://127.0.0.1:7860
 8. 点击“重新训练 ANN”。
 9. 在网页顶部输入句子测试新语法点是否能被识别。
 
-网页中还提供“手动新增语法点 / 样本”和“标签字典”区域。新增样本会先以 `pending` 状态进入候选池，不会自动加入训练集；新标签建议先写入 `data/label_registry.json`，方便后续用下拉框统一管理。
+网页中还提供“临时新增语法点 / 练习样本”和“标签字典”区域。新增样本会先以 `pending` 状态进入候选池，不会自动加入训练集；新标签建议先写入 `data/label_registry.json`，方便后续用下拉框统一管理。
+
+“自动规范化”会根据例句补全常见语法标签、句型和基础中文解释。例如只输入 `サントスさんは学生じゃありません`，系统会尝试补全为 `名词否定`、`NはNじゃありません`、`表示“不是……”。`。如果识别到新标签或重复样本，UI 会给出提示。
+
+注意：新增语法点不会直接进入 ANN 训练集。它必须先进入 `candidate_training_samples.csv`，经教师审核进入 `approved_training_samples.csv`，再应用到 `data/training.csv`，最后重新训练 ANN，模型才会真正识别新语法。
 
 ## 学生档案结构
 
@@ -463,21 +467,29 @@ japanese / minna_no_nihongo / lesson_006
 data/materials/{subject}/{course}/lesson_{lesson}/
 ```
 
-### 临时添加补充练习材料
+### 通过 UI 新增语法点
 
-在“临时补充练习材料”中粘贴若干句日语或语法说明，然后点击“保存为临时资源”。内容会写入：
-
-```text
-data/materials/{subject}/{course}/lesson_{lesson}/temp_resources/temp_时间戳.md
-```
-
-系统会把每一行可能的日语句子追加到：
+在“临时新增语法点 / 练习样本”中填写：
 
 ```text
-data/materials/{subject}/{course}/lesson_{lesson}/temp_sentences.csv
+例句 text
+语法标签 label
+句型 pattern
+中文解释 explanation
+学科 subject
+课程 course
+课次 lesson
 ```
 
-临时材料不会自动进入正式训练集。如果要进入训练，仍然必须走：
+可以先只填 `text`，点击“自动规范化”。系统会按内置规则自动补全常见标签，例如 `じゃありません`、`ませんか`、`ましょう`、`何をしましたか`、`ました`、`へ行きます`、`で...ます`、`をします`、`を...ます`。
+
+点击“加入候选样本”后，样本只会写入：
+
+```text
+data/review/candidate_training_samples.csv
+```
+
+状态为 `pending`，不会直接进入正式训练集。如果要进入训练，仍然必须走：
 
 ```text
 candidate_training_samples.csv → approved_training_samples.csv → data/training.csv

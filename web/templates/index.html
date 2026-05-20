@@ -19,21 +19,21 @@
       <section class="layout">
         <section class="panel input-panel" aria-labelledby="input-title">
           <h2 id="input-title">学生输入</h2>
-          <div class="field-grid">
+          <div class="student-meta-line" aria-label="学习上下文">
             <label>
-              学生 ID
+              <span>学生：</span>
               <input id="studentId" value="default_student" autocomplete="off" />
             </label>
             <label>
-              学科
+              <span>学科：</span>
               <input id="subject" value="japanese" autocomplete="off" />
             </label>
             <label>
-              课程
+              <span>课程：</span>
               <input id="course" value="minna_no_nihongo" autocomplete="off" />
             </label>
             <label>
-              课次
+              <span>课次：</span>
               <input id="lesson" value="006" autocomplete="off" />
             </label>
           </div>
@@ -55,11 +55,47 @@
             <div id="materialsList" class="materials-list">正在读取教材资源...</div>
             <div id="materialDetail" class="material-detail muted">选择一个课程资源查看摘要。</div>
 
-            <label class="material-field">
-              临时补充练习材料
-              <textarea id="tempResource" rows="4" placeholder="每行粘贴一句日语或一条语法说明"></textarea>
-            </label>
-            <button id="saveTempBtn" type="button" class="secondary">保存为临时资源</button>
+            <section class="structured-sample-panel" aria-labelledby="structured-sample-title">
+              <h3 id="structured-sample-title">临时新增语法点 / 练习样本</h3>
+              <label>
+                例句 text
+                <textarea id="candidateText" rows="2" placeholder="サントスさんは学生じゃありません"></textarea>
+              </label>
+              <div class="field-grid tight-grid">
+                <label>
+                  语法标签 label
+                  <input id="candidateLabel" list="labelOptions" placeholder="名词否定" autocomplete="off" />
+                  <datalist id="labelOptions"></datalist>
+                </label>
+                <label>
+                  句型 pattern
+                  <input id="candidatePattern" placeholder="NはNじゃありません" autocomplete="off" />
+                </label>
+              </div>
+              <label class="material-field">
+                中文解释 explanation
+                <textarea id="candidateExplanation" rows="2" placeholder="表示“不是……”。"></textarea>
+              </label>
+              <div class="field-grid tight-grid">
+                <label>
+                  学科 subject
+                  <input id="candidateSubject" value="japanese" autocomplete="off" />
+                </label>
+                <label>
+                  课程 course
+                  <input id="candidateCourse" value="minna_no_nihongo" autocomplete="off" />
+                </label>
+                <label>
+                  课次 lesson
+                  <input id="candidateLesson" value="006" autocomplete="off" />
+                </label>
+              </div>
+              <div class="actions compact-actions">
+                <button id="normalizeSampleBtn" type="button" class="secondary">自动规范化</button>
+                <button id="addCandidateBtn" type="button">加入候选样本</button>
+                <button id="clearSampleBtn" type="button" class="secondary">清空</button>
+              </div>
+            </section>
 
             <label class="material-field">
               本机 OCR/教材目录路径
@@ -83,7 +119,10 @@
             </div>
             <div>
               <dt>错误诊断</dt>
-              <dd id="diagnosis">-</dd>
+              <dd id="diagnosisBox" class="diagnosis-box neutral">
+                <span id="diagnosisIcon" class="diagnosis-icon">-</span>
+                <span id="diagnosis">-</span>
+              </dd>
             </div>
           </dl>
           <h3>Gemma 教学解释</h3>
@@ -154,46 +193,6 @@
       </section>
 
       <section class="layout training-edit-layout">
-        <section class="panel manual-sample-panel" aria-labelledby="manual-sample-title">
-          <h2 id="manual-sample-title">手动新增语法点 / 样本</h2>
-          <label>
-            text
-            <textarea id="candidateText" rows="3" placeholder="サントスさんは学生じゃありません"></textarea>
-          </label>
-          <div class="field-grid">
-            <label>
-              label
-              <input id="candidateLabel" list="labelOptions" placeholder="名词否定" autocomplete="off" />
-              <datalist id="labelOptions"></datalist>
-            </label>
-            <label>
-              pattern
-              <input id="candidatePattern" placeholder="NはNじゃありません" autocomplete="off" />
-            </label>
-          </div>
-          <label class="material-field">
-            explanation
-            <textarea id="candidateExplanation" rows="3" placeholder="表示“不是……”"></textarea>
-          </label>
-          <div class="field-grid">
-            <label>
-              subject
-              <input id="candidateSubject" value="japanese" autocomplete="off" />
-            </label>
-            <label>
-              course
-              <input id="candidateCourse" value="minna_no_nihongo" autocomplete="off" />
-            </label>
-            <label>
-              lesson
-              <input id="candidateLesson" value="006" autocomplete="off" />
-            </label>
-          </div>
-          <div class="actions">
-            <button id="addCandidateBtn" type="button">加入候选样本</button>
-          </div>
-        </section>
-
         <section class="panel label-registry-panel" aria-labelledby="label-registry-title">
           <div class="section-head">
             <h2 id="label-registry-title">标签字典</h2>

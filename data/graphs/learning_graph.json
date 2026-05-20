@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-05-20T09:13:40+08:00",
+  "built_at": "2026-05-20T09:59:34+08:00",
   "student_id": "default_student",
   "nodes": [
     {
@@ -857,14 +857,14 @@
       "source": "student:default_student",
       "target": "error:particle:地点へ行きます:这里可能把助词「を」用错了。表示去某地时，一般用「へ」或「に」，如「京都へ行きます」。",
       "edge_type": "student_made_error",
-      "weight": "7.0000",
+      "weight": "11.0000",
       "metadata": "{}"
     },
     {
       "source": "student:default_student",
       "target": "error:particle:过去式疑问句:更自然的表达是「何をしましたか」，这里「何」后面通常加「を」。",
       "edge_type": "student_made_error",
-      "weight": "1.0000",
+      "weight": "3.0000",
       "metadata": "{}"
     },
     {
@@ -885,22 +885,22 @@
       "source": "student:default_student",
       "target": "knowledge:japanese:minna_no_nihongo:006:名词否定",
       "edge_type": "student_practiced_knowledge",
-      "weight": "2.0000",
-      "metadata": "{'correct_count': 1, 'error_count': 0, 'mastery_level': 1}"
+      "weight": "4.0000",
+      "metadata": "{'correct_count': 2, 'error_count': 0, 'mastery_level': 1}"
     },
     {
       "source": "student:default_student",
       "target": "knowledge:japanese:minna_no_nihongo:006:地点へ行きます",
       "edge_type": "student_practiced_knowledge",
-      "weight": "41.0000",
-      "metadata": "{'correct_count': 13, 'error_count': 7, 'mastery_level': 5}"
+      "weight": "58.0000",
+      "metadata": "{'correct_count': 17, 'error_count': 11, 'mastery_level': 5}"
     },
     {
       "source": "student:default_student",
       "target": "knowledge:japanese:minna_no_nihongo:006:过去式疑问句",
       "edge_type": "student_practiced_knowledge",
-      "weight": "2.0000",
-      "metadata": "{'correct_count': 0, 'error_count': 1, 'mastery_level': 2}"
+      "weight": "10.0000",
+      "metadata": "{'correct_count': 2, 'error_count': 3, 'mastery_level': 2}"
     }
   ],
   "node_count": 43,

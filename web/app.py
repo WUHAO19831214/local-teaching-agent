@@ -57,6 +57,63 @@ CANDIDATE_FIELDS = [
 ]
 APPROVED_FIELDS = CANDIDATE_FIELDS + ["approved_at"]
 
+NORMALIZATION_RULES = [
+    {
+        "checks": ("じゃありません",),
+        "label": "名词否定",
+        "pattern": "NはNじゃありません",
+        "explanation": "表示“不是……”。",
+    },
+    {
+        "checks": ("ませんか",),
+        "label": "动词ませんか",
+        "pattern": "Vませんか",
+        "explanation": "表示邀请对方一起做某事。",
+    },
+    {
+        "checks": ("ましょう",),
+        "label": "动词ましょう",
+        "pattern": "Vましょう",
+        "explanation": "表示提议一起做某事。",
+    },
+    {
+        "checks": ("何を", "しましたか"),
+        "label": "过去式疑问句",
+        "pattern": "何をしましたか",
+        "explanation": "询问过去做了什么。",
+    },
+    {
+        "checks": ("ました",),
+        "label": "过去式",
+        "pattern": "Vました",
+        "explanation": "表示过去发生的动作。",
+    },
+    {
+        "checks_any": ("へ行きます", "に行きます"),
+        "label": "地点へ行きます",
+        "pattern": "場所へ行きます",
+        "explanation": "表示去某地。",
+    },
+    {
+        "checks": ("で", "ます"),
+        "label": "地点で动词",
+        "pattern": "場所でVます",
+        "explanation": "表示动作发生的地点。",
+    },
+    {
+        "checks": ("をします",),
+        "label": "名词をします",
+        "pattern": "Nをします",
+        "explanation": "表示进行某项活动。",
+    },
+    {
+        "checks": ("を", "ます"),
+        "label": "名词を动词",
+        "pattern": "NをVます",
+        "explanation": "「を」表示动作对象。",
+    },
+]
+
 
 def read_jsonl(path: Path) -> list[dict[str, Any]]:
     if not path.exists():
@@ -195,6 +252,13 @@ def registry_labels() -> set[str]:
     return {item.get("label", "") for item in read_label_registry() if item.get("label", "")}
 
 
+def known_labels() -> set[str]:
+    labels = set(registry_labels())
+    labels.update(row.get("label", "").strip() for row in read_csv_rows(TRAINING_PATH))
+    labels.update(row.get("label", "").strip() for row in read_candidates())
+    return {label for label in labels if label}
+
+
 def read_label_registry() -> list[dict[str, Any]]:
     if not LABEL_REGISTRY_PATH.exists():
         return []
@@ -254,6 +318,104 @@ def training_keys() -> set[tuple[str, str]]:
         for row in read_csv_rows(TRAINING_PATH)
         if row.get("text", "").strip() and row.get("label", "").strip()
     }
+
+
+def rule_matches(text: str, rule: dict[str, Any]) -> bool:
+    if "checks_any" in rule:
+        return any(check in text for check in rule["checks_any"])
+    return all(check in text for check in rule.get("checks", ()))
+
+
+def infer_sample_rule(text: str, label: str = "") -> dict[str, str] | None:
+    if label:
+        for rule in NORMALIZATION_RULES:
+            if rule["label"] == label:
+                return rule
+    for rule in NORMALIZATION_RULES:
+        if rule_matches(text, rule):
+            return rule
+    return None
+
+
+def label_registry_item(label: str) -> dict[str, Any] | None:
+    for item in read_label_registry():
+        if item.get("label") == label:
+            return item
+    return None
+
+
+def normalize_training_sample_payload(payload: dict[str, Any]) -> dict[str, Any]:
+    text = str(payload.get("text") or "").strip()
+    label = str(payload.get("label") or "").strip()
+    pattern = str(payload.get("pattern") or "").strip()
+    explanation = str(payload.get("explanation") or "").strip()
+    subject = str(payload.get("subject") or "japanese").strip() or "japanese"
+    course = str(payload.get("course") or "minna_no_nihongo").strip() or "minna_no_nihongo"
+    lesson = str(payload.get("lesson") or "006").strip() or "006"
+    warnings: list[str] = []
+
+    if not text:
+        raise ValueError("text 不能为空。")
+
+    rule = infer_sample_rule(text, label)
+    if not label and rule:
+        label = rule["label"]
+    registry_item = label_registry_item(label) if label else None
+    if not pattern:
+        if rule:
+            pattern = rule["pattern"]
+        elif registry_item:
+            pattern = str(registry_item.get("pattern") or "").strip()
+    if not explanation:
+        if rule:
+            explanation = rule["explanation"]
+        elif registry_item:
+            explanation = str(registry_item.get("description") or "").strip()
+
+    if label and label not in known_labels():
+        warnings.append("这是新标签，建议加入标签字典。")
+
+    duplicate_key = (text, label)
+    if label and duplicate_key in training_keys():
+        warnings.append("text + label 已存在于 data/training.csv。")
+    candidate_keys = {row_key(row) for row in read_candidates()}
+    if label and duplicate_key in candidate_keys:
+        warnings.append("text + label 已存在于 candidate_training_samples.csv。")
+
+    status = "ready" if all((text, label, pattern, explanation)) else "incomplete"
+    return {
+        "text": text,
+        "label": label,
+        "pattern": pattern,
+        "explanation": explanation,
+        "subject": subject,
+        "course": course,
+        "lesson": lesson.removeprefix("lesson_"),
+        "status": status,
+        "warnings": warnings,
+    }
+
+
+def validate_normalized_sample(sample: dict[str, Any]) -> dict[str, str]:
+    missing = [field for field in ("text", "label", "pattern", "explanation") if not str(sample.get(field) or "").strip()]
+    if missing:
+        raise ValueError(f"字段不完整，不能加入候选池：{', '.join(missing)}")
+    warnings = sample.get("warnings", [])
+    if any("已存在" in warning for warning in warnings):
+        raise ValueError("候选样本重复，未写入。")
+    return normalize_candidate(
+        {
+            "text": sample["text"],
+            "label": sample["label"],
+            "pattern": sample["pattern"],
+            "explanation": sample["explanation"],
+            "subject": sample["subject"],
+            "course": sample["course"],
+            "lesson": sample["lesson"],
+            "source": "web_structured_sample",
+            "status": "pending",
+        }
+    )
 
 
 def append_temp_sentences(csv_path: Path, rows: list[dict[str, str]]) -> None:
@@ -485,25 +647,37 @@ def training_candidates():
     )
 
 
+@app.post("/api/normalize_training_sample")
+def normalize_training_sample_api():
+    payload = request.get_json(force=True) or {}
+    try:
+        sample = normalize_training_sample_payload(payload)
+    except ValueError as exc:
+        return jsonify({"error": str(exc)}), 400
+    return jsonify({"normalized_sample": sample})
+
+
 @app.post("/api/training_candidate")
 def add_training_candidate():
     payload = request.get_json(force=True) or {}
-    rows = read_candidates()
     try:
-        row = validate_candidate_payload(payload, rows)
+        sample = normalize_training_sample_payload(payload)
+        row = validate_normalized_sample(sample)
     except ValueError as exc:
         return jsonify({"error": str(exc)}), 400
 
+    rows = read_candidates()
     row["status"] = "pending"
+    label_known = row["label"] in known_labels()
     rows.append(row)
     save_candidates(rows)
-    label_known = row["label"] in registry_labels()
     audit_event("candidate_added", {"text": row["text"], "label": row["label"]})
     return jsonify(
         {
             "saved": True,
             "label_known": label_known,
-            "warning": "" if label_known else "这是新标签，建议先加入标签字典。",
+            "warning": "；".join(sample.get("warnings", [])) if sample.get("warnings") else "",
+            "normalized_sample": sample,
             "candidates": candidate_response(rows),
         }
     )

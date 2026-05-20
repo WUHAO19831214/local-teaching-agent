@@ -16,3 +16,4 @@ text,label,pattern,explanation,lesson,subject,course,source,status,source_file
 ええ、食べましょう,动词ましょう,Vましょう,「ましょう」用于提出一起做某事或回应提议。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv
 日曜日京都へ行きました,过去式,Vました,「ました」表示过去发生的动作。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv
 サントスさんは学生じゃありません,名词否定,NはNじゃありません,表示“不是……”,006,japanese,minna_no_nihongo,,applied,
+サントスさんは先生じゃありません,名词否定,NはNじゃありません,表示“不是……”。,006,japanese,minna_no_nihongo,web_structured_sample,pending,

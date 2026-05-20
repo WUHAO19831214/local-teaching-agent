@@ -9,6 +9,7 @@
   --accent-strong: #125a5a;
   --warn: #9a4c00;
   --good: #17643a;
+  --bad: #b42318;
 }
 
 * {
@@ -94,6 +95,10 @@ h3 {
   margin-top: 16px;
 }
 
+.training-edit-layout {
+  grid-template-columns: 1fr;
+}
+
 .panel {
   background: var(--panel);
   border: 1px solid var(--line);
@@ -105,6 +110,51 @@ h3 {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
+}
+
+.tight-grid {
+  gap: 8px;
+}
+
+.student-meta-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin-bottom: 12px;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fbfcfd;
+  font-size: 12px;
+}
+
+.student-meta-line label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.student-meta-line label:not(:last-child)::after {
+  content: "｜";
+  color: #a7b0bc;
+  margin-left: 6px;
+}
+
+.student-meta-line input {
+  width: auto;
+  min-width: 84px;
+  max-width: 180px;
+  padding: 4px 6px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.student-meta-line #course {
+  min-width: 138px;
 }
 
 label {
@@ -273,6 +323,28 @@ button.secondary {
   margin-top: 12px;
 }
 
+.structured-sample-panel {
+  display: grid;
+  gap: 9px;
+  margin-top: 14px;
+  padding: 12px;
+  border: 1px dashed #cbd3dc;
+  border-radius: 6px;
+  background: #fcfdfd;
+}
+
+.structured-sample-panel h3 {
+  margin: 0;
+}
+
+.structured-sample-panel textarea {
+  min-height: 72px;
+}
+
+.compact-actions {
+  margin-top: 2px;
+}
+
 .result-grid {
   display: grid;
   gap: 8px;
@@ -330,10 +402,47 @@ dd {
   white-space: pre-wrap;
 }
 
+.diagnosis-box {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  min-height: 42px;
+  padding: 9px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fbfcfd;
+}
+
+.diagnosis-box.good-state {
+  border-color: #9bd0b1;
+  background: #eef9f2;
+  color: var(--good);
+}
+
+.diagnosis-box.warn-state {
+  border-color: #f4b4ab;
+  background: #fff2f0;
+  color: #7a271a;
+}
+
+.diagnosis-icon {
+  flex: 0 0 auto;
+  line-height: 1.4;
+}
+
+.grammar-highlight {
+  color: var(--bad);
+  font-weight: 800;
+  background: #ffe6e2;
+  border-radius: 3px;
+  padding: 0 2px;
+}
+
 .gemma-output {
-  min-height: 130px;
-  max-height: 320px;
-  overflow: auto;
+  height: 448px;
+  max-height: 448px;
+  overflow-y: scroll;
+  overflow-x: auto;
   border: 1px solid var(--line);
   border-radius: 6px;
   padding: 10px;
@@ -341,6 +450,22 @@ dd {
   white-space: pre-wrap;
   word-break: break-word;
   font: 14px/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  scrollbar-color: #8ca0a0 #e7ecec;
+  scrollbar-width: thin;
+}
+
+.gemma-output::-webkit-scrollbar {
+  width: 10px;
+}
+
+.gemma-output::-webkit-scrollbar-track {
+  background: #e7ecec;
+  border-radius: 6px;
+}
+
+.gemma-output::-webkit-scrollbar-thumb {
+  background: #8ca0a0;
+  border-radius: 6px;
 }
 
 .summary-list,

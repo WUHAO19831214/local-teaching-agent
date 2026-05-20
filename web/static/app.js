@@ -9,7 +9,6 @@ const els = {
   clearBtn: document.querySelector("#clearBtn"),
   refreshMaterialsBtn: document.querySelector("#refreshMaterialsBtn"),
   refreshGnnBtn: document.querySelector("#refreshGnnBtn"),
-  saveTempBtn: document.querySelector("#saveTempBtn"),
   importMaterialBtn: document.querySelector("#importMaterialBtn"),
   refreshCandidatesBtn: document.querySelector("#refreshCandidatesBtn"),
   approveSelectedBtn: document.querySelector("#approveSelectedBtn"),
@@ -17,12 +16,16 @@ const els = {
   approveAllBtn: document.querySelector("#approveAllBtn"),
   applyApprovedBtn: document.querySelector("#applyApprovedBtn"),
   retrainBtn: document.querySelector("#retrainBtn"),
+  normalizeSampleBtn: document.querySelector("#normalizeSampleBtn"),
   addCandidateBtn: document.querySelector("#addCandidateBtn"),
+  clearSampleBtn: document.querySelector("#clearSampleBtn"),
   refreshLabelsBtn: document.querySelector("#refreshLabelsBtn"),
   saveLabelBtn: document.querySelector("#saveLabelBtn"),
   status: document.querySelector("#status"),
   annMeta: document.querySelector("#annMeta"),
   explanation: document.querySelector("#explanation"),
+  diagnosisBox: document.querySelector("#diagnosisBox"),
+  diagnosisIcon: document.querySelector("#diagnosisIcon"),
   diagnosis: document.querySelector("#diagnosis"),
   gemma: document.querySelector("#gemma"),
   summary: document.querySelector("#summary"),
@@ -30,7 +33,6 @@ const els = {
   materialsList: document.querySelector("#materialsList"),
   materialDetail: document.querySelector("#materialDetail"),
   gnnSummary: document.querySelector("#gnnSummary"),
-  tempResource: document.querySelector("#tempResource"),
   importPath: document.querySelector("#importPath"),
   candidateRows: document.querySelector("#candidateRows"),
   candidateMessage: document.querySelector("#candidateMessage"),
@@ -50,6 +52,8 @@ const els = {
 };
 
 let labelRegistry = [];
+let gemmaShouldStickToBottom = true;
+let gemmaGenerationActive = false;
 
 function formPayload(useOllama) {
   return {
@@ -73,12 +77,43 @@ function setCandidateMessage(message, kind = "muted") {
   els.candidateMessage.textContent = message;
 }
 
+function isCleanDiagnosis(value) {
+  const normalized = String(value || "").trim();
+  return !normalized || normalized === "-" || normalized === "未发现明显基础错误。" || normalized === "未发现明显基础错误";
+}
+
+function highlightGrammarPoints(value) {
+  const terms = ["何を", "じゃありません", "ませんか", "ましょう", "ました", "を", "へ", "に"];
+  const pattern = new RegExp(`(${terms.map(escapeRegExp).join("|")})`, "g");
+  return escapeHtml(value).replace(pattern, '<span class="grammar-highlight">$1</span>');
+}
+
+function renderDiagnosis(diagnosis) {
+  if (isCleanDiagnosis(diagnosis)) {
+    els.diagnosisBox.className = "diagnosis-box good-state";
+    els.diagnosisIcon.textContent = "✅";
+    els.diagnosis.textContent = "未发现明显基础错误";
+    return;
+  }
+  els.diagnosisBox.className = "diagnosis-box warn-state";
+  els.diagnosisIcon.textContent = "⚠️";
+  els.diagnosis.innerHTML = highlightGrammarPoints(diagnosis);
+}
+
+function scrollGemmaToBottom(force = false) {
+  if (!els.gemma) return;
+  if (force || gemmaShouldStickToBottom || gemmaGenerationActive) {
+    els.gemma.scrollTop = els.gemma.scrollHeight;
+  }
+}
+
 function setResult(data) {
   const confidence = typeof data.confidence === "number" ? data.confidence.toFixed(3) : "-";
   els.annMeta.textContent = `ANN：${data.label || "-"}　｜　置信度：${confidence}`;
   els.explanation.textContent = data.explanation || "-";
-  els.diagnosis.textContent = data.diagnosis || "-";
+  renderDiagnosis(data.diagnosis);
   els.gemma.textContent = data.gemma || "ANN-only 模式未调用 Gemma。";
+  scrollGemmaToBottom(true);
 }
 
 async function analyze(useOllama) {
@@ -90,7 +125,10 @@ async function analyze(useOllama) {
   }
 
   setBusy(true, useOllama ? "Gemma 生成中" : "ANN 诊断中");
+  gemmaGenerationActive = true;
+  gemmaShouldStickToBottom = true;
   els.gemma.textContent = useOllama ? "Gemma 正在生成，请稍候..." : "ANN-only 模式未调用 Gemma。";
+  scrollGemmaToBottom(true);
 
   try {
     const response = await fetch("/api/analyze", {
@@ -108,6 +146,7 @@ async function analyze(useOllama) {
     els.status.textContent = "出错";
     els.gemma.textContent = error.message;
   } finally {
+    gemmaGenerationActive = false;
     setBusy(false);
   }
 }
@@ -180,6 +219,7 @@ async function selectMaterial(dataset) {
   els.subject.value = dataset.subject || "japanese";
   els.course.value = dataset.course || "minna_no_nihongo";
   els.lesson.value = dataset.lesson || "006";
+  syncCandidateContext(true);
   await loadMaterialDetail(els.subject.value, els.course.value, els.lesson.value);
 }
 
@@ -207,41 +247,6 @@ function renderMaterialDetail(data) {
     </div>
     <pre>${escapeHtml(data.source_excerpt || "暂无 source.md 摘要。")}</pre>
   `;
-}
-
-async function saveTempResource() {
-  const content = els.tempResource.value.trim();
-  if (!content) {
-    els.status.textContent = "请粘贴材料";
-    els.tempResource.focus();
-    return;
-  }
-  setBusy(true, "保存材料");
-  try {
-    const response = await fetch("/api/save_temp_resource", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        subject: els.subject.value.trim() || "japanese",
-        course: els.course.value.trim() || "minna_no_nihongo",
-        lesson: els.lesson.value.trim() || "006",
-        content,
-      }),
-    });
-    const data = await response.json();
-    if (!response.ok) {
-      throw new Error(data.error || "保存失败");
-    }
-    els.status.textContent = `已保存 ${data.sentence_count || 0} 句`;
-    els.tempResource.value = "";
-    await loadMaterialDetail(els.subject.value, els.course.value, els.lesson.value);
-    await loadMaterials();
-  } catch (error) {
-    els.status.textContent = "保存失败";
-    els.materialDetail.textContent = error.message;
-  } finally {
-    setBusy(false);
-  }
 }
 
 async function importMaterialPath() {
@@ -395,8 +400,22 @@ function selectedCandidateIndexes() {
   return Array.from(document.querySelectorAll(".candidate-select:checked")).map((input) => input.dataset.index);
 }
 
-async function addCandidate() {
-  const payload = {
+function syncCandidateContext(force = false) {
+  if (!els.candidateSubject || !els.candidateCourse || !els.candidateLesson) return;
+  if (force || !els.candidateSubject.value.trim()) {
+    els.candidateSubject.value = els.subject.value.trim() || "japanese";
+  }
+  if (force || !els.candidateCourse.value.trim()) {
+    els.candidateCourse.value = els.course.value.trim() || "minna_no_nihongo";
+  }
+  if (force || !els.candidateLesson.value.trim()) {
+    els.candidateLesson.value = els.lesson.value.trim() || "006";
+  }
+}
+
+function candidatePayload() {
+  syncCandidateContext();
+  return {
     text: els.candidateText.value.trim(),
     label: els.candidateLabel.value.trim(),
     pattern: els.candidatePattern.value.trim(),
@@ -406,13 +425,53 @@ async function addCandidate() {
     lesson: els.candidateLesson.value.trim() || els.lesson.value.trim() || "006",
     status: "pending",
   };
+}
+
+function applyNormalizedSample(sample) {
+  els.candidateText.value = sample.text || "";
+  els.candidateLabel.value = sample.label || "";
+  els.candidatePattern.value = sample.pattern || "";
+  els.candidateExplanation.value = sample.explanation || "";
+  els.candidateSubject.value = sample.subject || "japanese";
+  els.candidateCourse.value = sample.course || "minna_no_nihongo";
+  els.candidateLesson.value = sample.lesson || "006";
+}
+
+async function normalizeSample() {
   try {
-    const data = await apiPost("/api/training_candidate", payload);
+    const data = await apiPost("/api/normalize_training_sample", candidatePayload());
+    const sample = data.normalized_sample || {};
+    applyNormalizedSample(sample);
+    const warnings = sample.warnings || [];
+    setCandidateMessage(
+      warnings.length ? `已规范化。${warnings.join("；")}` : "已自动规范化样本，可加入候选池。",
+      warnings.length ? "warn" : "good"
+    );
+  } catch (error) {
+    setCandidateMessage(error.message, "warn");
+  }
+}
+
+async function addCandidate() {
+  try {
+    const data = await apiPost("/api/training_candidate", candidatePayload());
+    if (data.normalized_sample) {
+      applyNormalizedSample(data.normalized_sample);
+    }
     renderCandidates(data.candidates || []);
     setCandidateMessage(data.warning || "已加入候选样本，状态为 pending。", data.warning ? "warn" : "good");
   } catch (error) {
     setCandidateMessage(error.message, "warn");
   }
+}
+
+function clearSampleForm() {
+  els.candidateText.value = "";
+  els.candidateLabel.value = "";
+  els.candidatePattern.value = "";
+  els.candidateExplanation.value = "";
+  syncCandidateContext(true);
+  setCandidateMessage("结构化样本表单已清空。");
 }
 
 async function updateCandidate(payload) {
@@ -661,21 +720,29 @@ function escapeHtml(value) {
     .replaceAll("'", "&#039;");
 }
 
+function escapeRegExp(value) {
+  return String(value).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
 els.annBtn.addEventListener("click", () => analyze(false));
 els.gemmaBtn.addEventListener("click", () => analyze(true));
 els.clearBtn.addEventListener("click", () => {
   els.sentence.value = "";
   els.annMeta.textContent = "ANN：-　｜　置信度：-";
   els.explanation.textContent = "-";
+  els.diagnosisBox.className = "diagnosis-box neutral";
+  els.diagnosisIcon.textContent = "-";
   els.diagnosis.textContent = "-";
   els.gemma.textContent = "-";
   els.status.textContent = "就绪";
 });
 els.studentId.addEventListener("change", loadReport);
 els.studentId.addEventListener("change", loadGnnSummary);
+els.subject.addEventListener("change", () => syncCandidateContext(true));
+els.course.addEventListener("change", () => syncCandidateContext(true));
+els.lesson.addEventListener("change", () => syncCandidateContext(true));
 els.refreshMaterialsBtn.addEventListener("click", loadMaterials);
 els.refreshGnnBtn.addEventListener("click", loadGnnSummary);
-els.saveTempBtn.addEventListener("click", saveTempResource);
 els.importMaterialBtn.addEventListener("click", importMaterialPath);
 els.refreshCandidatesBtn.addEventListener("click", loadCandidates);
 els.approveSelectedBtn.addEventListener("click", approveSelectedCandidates);
@@ -683,13 +750,20 @@ els.ignoreSelectedBtn.addEventListener("click", ignoreSelectedCandidates);
 els.approveAllBtn.addEventListener("click", approveAllCandidates);
 els.applyApprovedBtn.addEventListener("click", applyApprovedTraining);
 els.retrainBtn.addEventListener("click", retrainAnn);
+els.normalizeSampleBtn.addEventListener("click", normalizeSample);
 els.addCandidateBtn.addEventListener("click", addCandidate);
+els.clearSampleBtn.addEventListener("click", clearSampleForm);
 els.refreshLabelsBtn.addEventListener("click", loadLabelRegistry);
 els.saveLabelBtn.addEventListener("click", saveLabelRegistry);
 els.candidateLabel.addEventListener("change", autofillCandidateFromLabel);
+els.gemma.addEventListener("scroll", () => {
+  const remaining = els.gemma.scrollHeight - els.gemma.scrollTop - els.gemma.clientHeight;
+  gemmaShouldStickToBottom = remaining < 24;
+});
 
 loadReport();
 loadMaterials();
 loadGnnSummary();
 loadLabelRegistry();
 loadCandidates();
+syncCandidateContext(true);
