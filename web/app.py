@@ -41,6 +41,7 @@ from textbook_parser.parse_minna import structure_textbook
 app = Flask(__name__)
 agent = LocalTeachingAgent()
 MATERIALS_DIR = PROJECT_ROOT / "data" / "materials"
+STRUCTURED_DIR = PROJECT_ROOT / "data" / "structured"
 REVIEW_DIR = PROJECT_ROOT / "data" / "review"
 CANDIDATE_PATH = REVIEW_DIR / "candidate_training_samples.csv"
 APPROVED_PATH = REVIEW_DIR / "approved_training_samples.csv"
@@ -207,6 +208,159 @@ def material_detail(subject: str, course: str, lesson: str) -> dict[str, Any]:
         "grammar_count": count_csv_rows(lesson_dir / "grammar.csv"),
         "sentences_count": count_csv_rows(lesson_dir / "sentences.csv"),
     }
+
+
+def lesson_folder(value: str) -> str:
+    return f"lesson_{str(value or '').strip().removeprefix('lesson_')}"
+
+
+def first_value(row: dict[str, str], names: list[str]) -> str:
+    for name in names:
+        value = str(row.get(name) or "").strip()
+        if value:
+            return value
+    return ""
+
+
+def infer_meaning(sentence: str) -> str:
+    exact = {
+        "京都へ行きます": "去京都。",
+        "京都に行きます": "去京都。",
+        "ジュースを飲みます": "喝果汁。",
+        "パンを食べます": "吃面包。",
+        "サッカーをします": "踢足球。",
+        "テニスをします": "打网球。",
+        "宿題をします": "做作业。",
+        "電話をします": "打电话。",
+        "きのう何をしましたか": "昨天做了什么？",
+        "何を食べますか": "吃什么？",
+        "いっしょに京都へ行きませんか": "一起去京都吗？",
+        "ちょっと休みましょう": "稍微休息一下吧。",
+        "それは辞書ですか。": "那是词典吗？",
+        "この本はわたしのです。": "这本书是我的。",
+        "サントスさんは学生じゃありません": "桑托斯先生不是学生。",
+    }
+    normalized = sentence.strip()
+    return exact.get(normalized, "")
+
+
+def read_material_sentences(subject: str, course: str, lessons: list[str]) -> list[dict[str, str]]:
+    rows: list[dict[str, str]] = []
+    seen: set[str] = set()
+    for lesson in lessons:
+        lesson_value = lesson.removeprefix("lesson_")
+        sources = [
+            STRUCTURED_DIR / subject / course / lesson_folder(lesson_value) / "examples.csv",
+            STRUCTURED_DIR / subject / course / lesson_folder(lesson_value) / "training_candidates.csv",
+            MATERIALS_DIR / subject / course / lesson_folder(lesson_value) / "sentences.csv",
+        ]
+        for source in sources:
+            for row in read_csv_rows(source):
+                sentence = first_value(row, ["sentence", "text", "example", "ja", "japanese"]).strip()
+                if not sentence or sentence in seen or not JAPANESE_RE.search(sentence):
+                    continue
+                seen.add(sentence)
+                meaning = first_value(row, ["meaning", "zh", "translation", "chinese"])
+                rows.append(
+                    {
+                        "subject": subject,
+                        "course": course,
+                        "lesson": lesson_value,
+                        "sentence": sentence,
+                        "meaning": meaning or infer_meaning(sentence),
+                        "label": first_value(row, ["label", "grammar_label"]),
+                        "pattern": first_value(row, ["pattern", "grammar_pattern"]),
+                        "source_file": source.name,
+                    }
+                )
+    return rows
+
+
+def correction_variant(item: dict[str, str]) -> str:
+    sentence = item.get("sentence", "")
+    label = item.get("label", "")
+    if label == "地点へ行きます" or "へ行きます" in sentence or "に行きます" in sentence:
+        return sentence.replace("へ行きます", "を行きます").replace("に行きます", "を行きます")
+    if label == "过去式疑问句" and "何をしましたか" in sentence:
+        return sentence.replace("何をしましたか", "何しましたか")
+    if label == "名词否定" and "じゃありません" in sentence:
+        return sentence.replace("じゃありません", "ありません")
+    if label == "指示连体词" and sentence.startswith("この"):
+        return sentence.replace("この", "これ", 1)
+    if label == "指示代词" and sentence.startswith("それ"):
+        return sentence.replace("それ", "その", 1)
+    return ""
+
+
+def fill_blank_variant(item: dict[str, str]) -> tuple[str, str]:
+    sentence = item.get("sentence", "")
+    replacements = [
+        ("ませんか", "ませんか"),
+        ("ましょう", "ましょう"),
+        ("じゃありません", "じゃありません"),
+        ("この", "この"),
+        ("それ", "それ"),
+        ("へ", "へ"),
+        ("に", "に"),
+        ("を", "を"),
+    ]
+    for token, answer in replacements:
+        if token in sentence:
+            return sentence.replace(token, "（　）", 1), answer
+    return "", ""
+
+
+def normalize_answer(value: str) -> str:
+    return re.sub(r"[\s　。．、，！？!?\u300c\u300d『』\"'（）()]", "", value or "")
+
+
+def answer_exact_match(sentence: str, expected_answer: str, source_sentence: str = "") -> bool | None:
+    if not expected_answer:
+        return None
+    answer = normalize_answer(sentence)
+    expected = normalize_answer(expected_answer)
+    source = normalize_answer(source_sentence)
+    return bool(answer and (answer == expected or (source and answer == source)))
+
+
+def build_exercise(mode: str, subject: str, course: str, lessons: list[str]) -> dict[str, str] | None:
+    rows = read_material_sentences(subject, course, lessons)
+    if mode == "translate_zh_to_ja":
+        for item in rows:
+            if item.get("meaning"):
+                return {
+                    **item,
+                    "mode": mode,
+                    "prompt": f"请把下面中文翻译成日语：\n“{item['meaning']}”",
+                    "expected_answer": item["sentence"],
+                    "source_sentence": item["sentence"],
+                    "hint": item.get("pattern") or item.get("label") or "",
+                }
+    if mode == "correction":
+        for item in rows:
+            wrong = correction_variant(item)
+            if wrong and wrong != item.get("sentence"):
+                return {
+                    **item,
+                    "mode": mode,
+                    "prompt": f"请改正下面句子：\n{wrong}",
+                    "expected_answer": item["sentence"],
+                    "source_sentence": item["sentence"],
+                    "hint": item.get("pattern") or item.get("label") or "",
+                }
+    if mode == "fill_blank":
+        for item in rows:
+            prompt_sentence, answer = fill_blank_variant(item)
+            if prompt_sentence and answer:
+                return {
+                    **item,
+                    "mode": mode,
+                    "prompt": f"请填写括号中的关键语法：\n{prompt_sentence}",
+                    "expected_answer": answer,
+                    "source_sentence": item["sentence"],
+                    "hint": f"可以只写「{answer}」，也可以写完整句。",
+                }
+    return None
 
 
 def now_stamp() -> str:
@@ -711,19 +865,30 @@ def analyze():
     lesson = str(payload.get("lesson") or "006")
     sentence = str(payload.get("sentence") or "").strip()
     use_ollama = bool(payload.get("use_ollama"))
+    exercise_mode = str(payload.get("exercise_mode") or "").strip()
+    exercise_prompt = str(payload.get("exercise_prompt") or "").strip()
+    expected_answer = str(payload.get("expected_answer") or "").strip()
+    source_sentence = str(payload.get("source_sentence") or "").strip()
+    source_lesson = str(payload.get("source_lesson") or "").strip()
+    target_label = str(payload.get("target_label") or "").strip()
+    target_pattern = str(payload.get("target_pattern") or "").strip()
+    exact_match = answer_exact_match(sentence, expected_answer, source_sentence)
 
     if not sentence:
         return jsonify({"error": "请输入日语句子。"}), 400
 
     ensure_student_profile(student_id, subject, course, lesson)
-    result = agent.explain(sentence, use_ollama=use_ollama)
+    analysis_sentence = sentence
+    if exercise_mode == "fill_blank" and exact_match is True and source_sentence:
+        analysis_sentence = source_sentence
+    result = agent.explain(analysis_sentence, use_ollama=use_ollama)
     session_id = str(uuid.uuid4())
     gemma = result.get("gemma") or ""
 
     log_interaction(
         student_id=student_id,
         session_id=session_id,
-        sentence=str(result["sentence"]),
+        sentence=sentence,
         predicted_label=str(result["label"]),
         confidence=float(result["confidence"]),
         diagnosis=str(result["diagnosis"]),
@@ -740,11 +905,19 @@ def analyze():
         arbitration_reason=str(result.get("arbitration_reason") or ""),
         rule_diagnosis=str(result.get("rule_diagnosis") or result["diagnosis"]),
         gemma_suggested_label=str(result.get("gemma_suggested_label") or ""),
+        exercise_mode=exercise_mode,
+        exercise_prompt=exercise_prompt,
+        expected_answer=expected_answer,
+        source_sentence=source_sentence,
+        source_lesson=source_lesson,
+        target_label=target_label,
+        target_pattern=target_pattern,
+        answer_exact_match=exact_match,
     )
     record_error_if_needed(
         student_id=student_id,
         session_id=session_id,
-        sentence=str(result["sentence"]),
+        sentence=sentence,
         predicted_label=str(result["label"]),
         diagnosis=str(result["diagnosis"]),
         subject=subject,
@@ -758,7 +931,8 @@ def analyze():
 
     return jsonify(
         {
-            "sentence": result["sentence"],
+            "sentence": sentence,
+            "analyzed_sentence": result["sentence"],
             "label": result["label"],
             "confidence": result["confidence"],
             "explanation": result["explanation"],
@@ -771,6 +945,16 @@ def analyze():
             "archive_status": result.get("archive_status", "safe"),
             "arbitration_reason": result.get("arbitration_reason", ""),
             "gemma_suggested_label": result.get("gemma_suggested_label", ""),
+            "exercise_context": {
+                "exercise_mode": exercise_mode,
+                "exercise_prompt": exercise_prompt,
+                "expected_answer": expected_answer,
+                "source_sentence": source_sentence,
+                "source_lesson": source_lesson,
+                "target_label": target_label,
+                "target_pattern": target_pattern,
+                "answer_exact_match": exact_match,
+            } if exercise_mode else None,
             "gemma": gemma or ("Gemma 未返回内容，当前结果来自 ANN + 规则诊断。" if use_ollama else ""),
             "student_report": build_student_report(student_id),
         }
@@ -802,6 +986,39 @@ def refresh_gnn():
 @app.get("/api/materials")
 def materials():
     return jsonify(list_materials())
+
+
+@app.get("/api/material_sentences")
+def material_sentences_api():
+    subject = request.args.get("subject", "japanese")
+    course = request.args.get("course", "minna_no_nihongo")
+    lessons_arg = request.args.get("lessons", request.args.get("lesson", "006"))
+    lessons = [item.strip().removeprefix("lesson_") for item in lessons_arg.split(",") if item.strip()]
+    return jsonify(read_material_sentences(subject, course, lessons or ["006"]))
+
+
+@app.post("/api/generate_exercise")
+def generate_exercise_api():
+    payload = request.get_json(force=True) or {}
+    mode = str(payload.get("mode") or "").strip()
+    subject = str(payload.get("subject") or "japanese").strip() or "japanese"
+    course = str(payload.get("course") or "minna_no_nihongo").strip() or "minna_no_nihongo"
+    lessons_value = payload.get("lessons") or []
+    if isinstance(lessons_value, str):
+        lessons = [item.strip().removeprefix("lesson_") for item in lessons_value.split(",") if item.strip()]
+    else:
+        lessons = [str(item).strip().removeprefix("lesson_") for item in lessons_value if str(item).strip()]
+    if mode not in {"translate_zh_to_ja", "correction", "fill_blank"}:
+        return jsonify({"error": "练习模式无效。"}), 400
+    if not lessons:
+        return jsonify({"error": "请先选择至少一个教材资源。"}), 400
+    exercise = build_exercise(mode, subject, course, lessons)
+    if not exercise:
+        message = "暂无可生成的练习，请检查所选课文是否有例句。"
+        if mode == "correction":
+            message = "暂无可生成的纠错题。"
+        return jsonify({"error": message}), 404
+    return jsonify(exercise)
 
 
 @app.get("/api/material_detail")

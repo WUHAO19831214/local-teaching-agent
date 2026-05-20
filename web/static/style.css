@@ -173,6 +173,85 @@ h3 {
   gap: 12px;
 }
 
+.exercise-panel {
+  margin: 12px 0;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 10px;
+  background: #fbfcfd;
+}
+
+.exercise-mode-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.exercise-mode-grid label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 30px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 5px 8px;
+  background: #fff;
+}
+
+.exercise-mode-grid input {
+  min-width: auto;
+}
+
+.exercise-card,
+.exercise-result {
+  border: 1px solid #c7d8d8;
+  border-radius: 6px;
+  padding: 10px;
+  background: #f4fbfa;
+}
+
+.exercise-card-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+}
+
+.exercise-card pre {
+  margin: 8px 0;
+  white-space: pre-wrap;
+  font-size: 15px;
+}
+
+.exercise-meta,
+.exercise-result-grid {
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.exercise-meta {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.exercise-answer {
+  margin-top: 8px;
+  color: var(--accent-strong);
+  font-weight: 700;
+}
+
+.exercise-result {
+  margin-bottom: 12px;
+}
+
+.exercise-result-grid div {
+  display: grid;
+  grid-template-columns: 92px 1fr;
+  gap: 8px;
+}
+
 .tight-grid {
   gap: 8px;
 }
@@ -368,6 +447,31 @@ button.secondary {
 .materials-list {
   display: grid;
   gap: 8px;
+}
+
+.material-item-row {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 8px;
+  align-items: stretch;
+}
+
+.material-check {
+  display: grid;
+  place-items: center;
+  min-width: 76px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.material-check input {
+  min-width: auto;
+  width: 16px;
+  height: 16px;
 }
 
 .material-item {

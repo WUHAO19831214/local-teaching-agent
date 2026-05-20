@@ -46,6 +46,31 @@
                 <input id="lesson" value="006" autocomplete="off" />
               </label>
             </div>
+            <section class="exercise-panel" aria-labelledby="exercise-title">
+              <div class="section-head">
+                <h2 id="exercise-title">练习模式</h2>
+                <button id="generateExerciseBtn" type="button" class="secondary small">生成练习</button>
+              </div>
+              <div class="exercise-mode-grid">
+                <label><input type="radio" name="exerciseMode" value="free_input" checked /> 自主输入</label>
+                <label><input type="radio" name="exerciseMode" value="translate_zh_to_ja" /> 中译日</label>
+                <label><input type="radio" name="exerciseMode" value="correction" /> 纠错重写</label>
+                <label><input type="radio" name="exerciseMode" value="fill_blank" /> 填空练习</label>
+              </div>
+              <article id="exerciseCard" class="exercise-card muted" hidden>
+                <div class="exercise-card-head">
+                  <strong id="exerciseType">-</strong>
+                  <button id="showExerciseAnswerBtn" type="button" class="secondary small">查看答案</button>
+                </div>
+                <pre id="exercisePrompt">-</pre>
+                <div class="exercise-meta">
+                  <span>来源课次：<strong id="exerciseLesson">-</strong></span>
+                  <span>目标语法：<strong id="exerciseTarget">-</strong></span>
+                </div>
+                <div id="exerciseHint" class="muted">-</div>
+                <div id="exerciseAnswer" class="exercise-answer" hidden>参考答案：-</div>
+              </article>
+            </section>
             <label class="sentence-field">
               <span class="sentence-title">日语句子</span>
               <textarea id="sentence" rows="5" placeholder="请输入一句日语，例如：&#10;京都へ行きます"></textarea>
@@ -60,6 +85,9 @@
               <div class="section-head">
                 <h2 id="material-title">教材资源</h2>
                 <button id="refreshMaterialsBtn" type="button" class="secondary small">刷新</button>
+              </div>
+              <div class="actions compact-actions">
+                <button id="generateFromSelectedMaterialsBtn" type="button" class="secondary small">使用所选课文生成练习</button>
               </div>
               <div id="materialsList" class="materials-list">正在读取教材资源...</div>
               <div id="materialDetail" class="material-detail muted">选择一个课程资源查看摘要。</div>
@@ -126,6 +154,17 @@
 
           <section class="panel output-panel" aria-labelledby="output-title">
             <h2 id="output-title">输出</h2>
+            <section id="exerciseResult" class="exercise-result" hidden>
+              <h3>练习信息</h3>
+              <div class="exercise-result-grid">
+                <div><strong>模式</strong><span id="exerciseResultMode">-</span></div>
+                <div><strong>题目</strong><span id="exerciseResultPrompt">-</span></div>
+                <div><strong>学生答案</strong><span id="exerciseResultAnswer">-</span></div>
+                <div><strong>参考答案</strong><span id="exerciseResultExpected">-</span></div>
+                <div><strong>目标语法</strong><span id="exerciseResultTarget">-</span></div>
+                <div><strong>是否完全一致</strong><span id="exerciseResultMatch">-</span></div>
+              </div>
+            </section>
             <dl class="result-grid compact-result">
               <div>
                 <dt>本次分析句子</dt>

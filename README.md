@@ -587,6 +587,33 @@ japanese / minna_no_nihongo / lesson_006
 
 点击某个课程资源后，UI 会自动填充学生输入区中的 `subject`、`course`、`lesson`，并显示 `source.md` 前 1000 字摘要，以及 `vocabulary.csv`、`grammar.csv`、`sentences.csv` 的条数。
 
+### 基于教材例句的练习生成
+
+`教学分析` 页签支持四种练习模式：
+
+1. `自主输入`：学生直接输入日语句子，保持原有 ANN-only 和 Gemma 完整解释流程。
+2. `中译日`：从所选教材课次中选择带中文 meaning 的例句，生成中文翻译题。
+3. `纠错重写`：从教材例句生成常见错误句，例如把 `京都へ行きます` 改成 `京都を行きます`，学生需要重写正确表达。
+4. `填空练习`：挖掉关键语法点，例如 `京都（　）行きます`。学生可以只输入 `へ`，也可以输入完整句 `京都へ行きます`。
+
+使用方式：
+
+1. 在左侧 `教材资源` 中勾选一个或多个课次，例如 `lesson_006` 和 `lesson_007`。
+2. 在 `练习模式` 中选择中译日、纠错重写或填空练习。
+3. 点击 `生成练习` 或 `使用所选课文生成练习`。
+4. 学生在原来的 `日语句子` 输入框中作答。
+5. 点击 `ANN-only 诊断` 或 `Gemma 完整解释`。
+
+练习生成依赖以下文件，按优先级读取：
+
+```text
+data/structured/{subject}/{course}/lesson_{lesson}/examples.csv
+data/structured/{subject}/{course}/lesson_{lesson}/training_candidates.csv
+data/materials/{subject}/{course}/lesson_{lesson}/sentences.csv
+```
+
+学生提交练习答案后，仍然走现有 ANN 识别、规则诊断、Gemma 解释、诊断仲裁和学情记录流程。`interaction_log.jsonl` 和 `data/sessions/` 会额外记录 `exercise_mode`、`exercise_prompt`、`expected_answer`、`source_sentence`、`source_lesson`、`target_label`、`target_pattern` 和 `answer_exact_match`，方便后续分析具体练习表现。
+
 ### 在 UI 中导入 OCR 工具输出目录
 
 在“本机 OCR/教材目录路径”中输入本机目录，例如：

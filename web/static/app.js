@@ -10,6 +10,8 @@ const els = {
   gemmaBtn: document.querySelector("#gemmaBtn"),
   clearBtn: document.querySelector("#clearBtn"),
   refreshMaterialsBtn: document.querySelector("#refreshMaterialsBtn"),
+  generateExerciseBtn: document.querySelector("#generateExerciseBtn"),
+  generateFromSelectedMaterialsBtn: document.querySelector("#generateFromSelectedMaterialsBtn"),
   refreshGnnBtn: document.querySelector("#refreshGnnBtn"),
   importMaterialBtn: document.querySelector("#importMaterialBtn"),
   refreshCandidatesBtn: document.querySelector("#refreshCandidatesBtn"),
@@ -36,6 +38,21 @@ const els = {
   diagnosisIcon: document.querySelector("#diagnosisIcon"),
   diagnosis: document.querySelector("#diagnosis"),
   gemma: document.querySelector("#gemma"),
+  exerciseCard: document.querySelector("#exerciseCard"),
+  exerciseType: document.querySelector("#exerciseType"),
+  exercisePrompt: document.querySelector("#exercisePrompt"),
+  exerciseLesson: document.querySelector("#exerciseLesson"),
+  exerciseTarget: document.querySelector("#exerciseTarget"),
+  exerciseHint: document.querySelector("#exerciseHint"),
+  exerciseAnswer: document.querySelector("#exerciseAnswer"),
+  showExerciseAnswerBtn: document.querySelector("#showExerciseAnswerBtn"),
+  exerciseResult: document.querySelector("#exerciseResult"),
+  exerciseResultMode: document.querySelector("#exerciseResultMode"),
+  exerciseResultPrompt: document.querySelector("#exerciseResultPrompt"),
+  exerciseResultAnswer: document.querySelector("#exerciseResultAnswer"),
+  exerciseResultExpected: document.querySelector("#exerciseResultExpected"),
+  exerciseResultTarget: document.querySelector("#exerciseResultTarget"),
+  exerciseResultMatch: document.querySelector("#exerciseResultMatch"),
   summary: document.querySelector("#summary"),
   masterySummary: document.querySelector("#masterySummary"),
   recentErrors: document.querySelector("#recentErrors"),
@@ -79,6 +96,7 @@ let labelRegistry = [];
 let labelDictionary = [];
 let allCandidates = [];
 let allConflicts = [];
+let currentExercise = null;
 let candidatePage = 1;
 let candidatePageSize = 10;
 let conflictPage = 1;
@@ -98,7 +116,7 @@ function activateTab(tabName) {
 }
 
 function formPayload(useOllama) {
-  return {
+  const payload = {
     student_id: els.studentId.value.trim() || "default_student",
     subject: els.subject.value.trim() || "japanese",
     course: els.course.value.trim() || "minna_no_nihongo",
@@ -106,6 +124,18 @@ function formPayload(useOllama) {
     sentence: els.sentence.value.trim(),
     use_ollama: useOllama,
   };
+  if (currentExercise && selectedExerciseMode() !== "free_input") {
+    Object.assign(payload, {
+      exercise_mode: currentExercise.mode || "",
+      exercise_prompt: currentExercise.prompt || "",
+      expected_answer: currentExercise.expected_answer || "",
+      source_sentence: currentExercise.source_sentence || "",
+      source_lesson: currentExercise.lesson || "",
+      target_label: currentExercise.label || "",
+      target_pattern: currentExercise.pattern || "",
+    });
+  }
+  return payload;
 }
 
 function setBusy(isBusy, text = "处理中") {
@@ -147,6 +177,62 @@ function renderDiagnosis(diagnosis) {
   els.diagnosis.innerHTML = highlightGrammarPoints(diagnosis);
 }
 
+function selectedExerciseMode() {
+  return document.querySelector('input[name="exerciseMode"]:checked')?.value || "free_input";
+}
+
+function exerciseModeLabel(mode) {
+  const labels = {
+    free_input: "自主输入",
+    translate_zh_to_ja: "中译日",
+    correction: "纠错重写",
+    fill_blank: "填空练习",
+  };
+  return labels[mode] || mode || "-";
+}
+
+function selectedMaterialLessons() {
+  return Array.from(document.querySelectorAll(".material-select:checked")).map((input) => input.dataset.lesson);
+}
+
+function clearExercise() {
+  currentExercise = null;
+  els.exerciseCard.hidden = true;
+  els.exerciseAnswer.hidden = true;
+  els.exerciseAnswer.textContent = "参考答案：-";
+  els.exerciseResult.hidden = true;
+}
+
+function renderExerciseCard(exercise) {
+  currentExercise = exercise;
+  els.exerciseCard.hidden = false;
+  els.exerciseCard.classList.remove("muted");
+  els.exerciseType.textContent = exerciseModeLabel(exercise.mode);
+  els.exercisePrompt.textContent = exercise.prompt || "-";
+  els.exerciseLesson.textContent = exercise.lesson ? `lesson ${exercise.lesson}` : "-";
+  els.exerciseTarget.textContent = exercise.label || exercise.pattern || "-";
+  els.exerciseHint.textContent = exercise.hint || "先作答，再查看参考答案。";
+  els.exerciseAnswer.hidden = true;
+  els.exerciseAnswer.textContent = `参考答案：${exercise.expected_answer || "-"}`;
+}
+
+function renderExerciseResult(data) {
+  const context = data.exercise_context;
+  if (!context || !context.exercise_mode) {
+    els.exerciseResult.hidden = true;
+    return;
+  }
+  els.exerciseResult.hidden = false;
+  els.exerciseResultMode.textContent = exerciseModeLabel(context.exercise_mode);
+  els.exerciseResultPrompt.textContent = context.exercise_prompt || "-";
+  els.exerciseResultAnswer.textContent = data.sentence || "-";
+  els.exerciseResultExpected.textContent = context.expected_answer || "-";
+  els.exerciseResultTarget.textContent = context.target_label || context.target_pattern || "-";
+  els.exerciseResultMatch.textContent = context.answer_exact_match === null
+    ? "-"
+    : context.answer_exact_match ? "是" : "否";
+}
+
 function scrollGemmaToBottom(force = false) {
   if (!els.gemma) return;
   if (force || gemmaShouldStickToBottom || gemmaGenerationActive) {
@@ -172,6 +258,7 @@ function setResult(data) {
     : "本次结果存在模型分歧，已进入教师审核区，不会自动进入错误复习队列。";
   els.archiveWarning.hidden = archiveStatus === "safe";
   els.explanation.textContent = data.explanation || "-";
+  renderExerciseResult(data);
   renderDiagnosis(data.final_diagnosis || data.diagnosis);
   els.gemma.textContent = data.gemma || "ANN-only 模式未调用 Gemma。";
   scrollGemmaToBottom(true);
@@ -268,13 +355,22 @@ function renderMaterials(materials) {
     .map((item) => {
       const label = `${item.subject} / ${item.course} / lesson_${item.lesson}`;
       return `
-        <button class="material-item" type="button"
-          data-subject="${escapeHtml(item.subject)}"
-          data-course="${escapeHtml(item.course)}"
-          data-lesson="${escapeHtml(item.lesson)}">
-          <strong>${escapeHtml(label)}</strong>
-          <span>${item.vocabulary_count} 词汇 · ${item.grammar_count} 语法 · ${item.sentences_count} 句子</span>
-        </button>
+        <article class="material-item-row">
+          <label class="material-check">
+            <input class="material-select" type="checkbox"
+              data-subject="${escapeHtml(item.subject)}"
+              data-course="${escapeHtml(item.course)}"
+              data-lesson="${escapeHtml(item.lesson)}" />
+            <span>用于练习</span>
+          </label>
+          <button class="material-item" type="button"
+            data-subject="${escapeHtml(item.subject)}"
+            data-course="${escapeHtml(item.course)}"
+            data-lesson="${escapeHtml(item.lesson)}">
+            <strong>${escapeHtml(label)}</strong>
+            <span>${item.vocabulary_count} 词汇 · ${item.grammar_count} 语法 · ${item.sentences_count} 句子</span>
+          </button>
+        </article>
       `;
     })
     .join("");
@@ -282,6 +378,37 @@ function renderMaterials(materials) {
   document.querySelectorAll(".material-item").forEach((button) => {
     button.addEventListener("click", () => selectMaterial(button.dataset));
   });
+}
+
+async function generateExercise() {
+  const mode = selectedExerciseMode();
+  if (mode === "free_input") {
+    clearExercise();
+    els.status.textContent = "自主输入模式无需生成练习";
+    return;
+  }
+  const lessons = selectedMaterialLessons();
+  if (!lessons.length) {
+    els.status.textContent = "请先选择至少一个教材资源";
+    return;
+  }
+  setBusy(true, "生成练习");
+  try {
+    const data = await apiPost("/api/generate_exercise", {
+      mode,
+      subject: els.subject.value.trim() || "japanese",
+      course: els.course.value.trim() || "minna_no_nihongo",
+      lessons,
+      count: 1,
+    });
+    renderExerciseCard(data);
+    els.sentence.value = "";
+    els.status.textContent = "练习已生成";
+  } catch (error) {
+    els.status.textContent = error.message;
+  } finally {
+    setBusy(false);
+  }
 }
 
 async function selectMaterial(dataset) {
@@ -1121,6 +1248,7 @@ els.clearBtn.addEventListener("click", () => {
   els.diagnosisIcon.textContent = "-";
   els.diagnosis.textContent = "-";
   els.gemma.textContent = "-";
+  clearExercise();
   els.status.textContent = "就绪";
 });
 els.studentId.addEventListener("change", loadReport);
@@ -1129,6 +1257,8 @@ els.subject.addEventListener("change", () => syncCandidateContext(true));
 els.course.addEventListener("change", () => syncCandidateContext(true));
 els.lesson.addEventListener("change", () => syncCandidateContext(true));
 els.refreshMaterialsBtn.addEventListener("click", loadMaterials);
+els.generateExerciseBtn.addEventListener("click", generateExercise);
+els.generateFromSelectedMaterialsBtn.addEventListener("click", generateExercise);
 els.refreshGnnBtn.addEventListener("click", () => loadGnnSummary(true));
 els.importMaterialBtn.addEventListener("click", importMaterialPath);
 els.importAction.addEventListener("change", updateImportActionHelp);
@@ -1169,6 +1299,16 @@ els.saveLabelBtn.addEventListener("click", saveLabelRegistry);
 els.goConflictReviewBtn.addEventListener("click", goToConflictReview);
 els.labelSearch.addEventListener("input", renderLabelDictionary);
 els.candidateLabel.addEventListener("change", autofillCandidateFromLabel);
+document.querySelectorAll('input[name="exerciseMode"]').forEach((input) => {
+  input.addEventListener("change", () => {
+    if (selectedExerciseMode() === "free_input") {
+      clearExercise();
+    }
+  });
+});
+els.showExerciseAnswerBtn.addEventListener("click", () => {
+  els.exerciseAnswer.hidden = false;
+});
 els.gemma.addEventListener("scroll", () => {
   const remaining = els.gemma.scrollHeight - els.gemma.scrollTop - els.gemma.clientHeight;
   gemmaShouldStickToBottom = remaining < 24;
