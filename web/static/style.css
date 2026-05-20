@@ -740,10 +740,15 @@ dd {
 
 .training-controls {
   display: grid;
-  grid-template-columns: minmax(180px, 1fr) minmax(140px, 180px) minmax(260px, auto);
+  grid-template-columns: minmax(180px, 1fr) minmax(140px, 180px) minmax(120px, 150px) minmax(260px, auto);
   gap: 10px;
   align-items: end;
   margin-bottom: 10px;
+}
+
+.compact-review-controls {
+  grid-template-columns: minmax(140px, 190px) minmax(110px, 140px);
+  justify-content: start;
 }
 
 .candidate-table {
@@ -784,9 +789,33 @@ dd {
   min-width: 130px;
 }
 
+.select-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 28px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.select-inline input {
+  min-width: auto;
+  width: 16px;
+  height: 16px;
+}
+
 .sample-text,
 .sample-explanation {
   max-width: 320px;
+  white-space: normal;
+}
+
+.time-cell {
+  min-width: 122px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.35;
   white-space: normal;
 }
 
@@ -853,13 +882,18 @@ dd {
 }
 
 .conflict-review-section {
+  margin-top: 0;
+}
+
+.candidate-review-section,
+.training-ops-section {
   margin-top: 22px;
   border-top: 1px solid var(--line);
   padding-top: 18px;
 }
 
 .conflict-table {
-  min-width: 1320px;
+  min-width: 1260px;
 }
 
 .conflict-row small {
@@ -888,6 +922,12 @@ dd {
 .vertical-actions {
   display: grid;
   min-width: 112px;
+}
+
+.vertical-actions textarea {
+  width: 180px;
+  min-height: 58px;
+  margin-bottom: 4px;
 }
 
 .label-list {

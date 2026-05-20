@@ -48,8 +48,12 @@ const els = {
   candidateMessage: document.querySelector("#candidateMessage"),
   conflictRows: document.querySelector("#conflictRows"),
   conflictMessage: document.querySelector("#conflictMessage"),
+  conflictStatusFilter: document.querySelector("#conflictStatusFilter"),
+  conflictPageSize: document.querySelector("#conflictPageSize"),
+  conflictPager: document.querySelector("#conflictPager"),
   candidateSearch: document.querySelector("#candidateSearch"),
   candidateStatusFilter: document.querySelector("#candidateStatusFilter"),
+  candidatePageSize: document.querySelector("#candidatePageSize"),
   candidatePager: document.querySelector("#candidatePager"),
   candidateText: document.querySelector("#candidateText"),
   candidateLabel: document.querySelector("#candidateLabel"),
@@ -73,7 +77,9 @@ let labelDictionary = [];
 let allCandidates = [];
 let allConflicts = [];
 let candidatePage = 1;
-const candidatePageSize = 20;
+let candidatePageSize = 10;
+let conflictPage = 1;
+let conflictPageSize = 5;
 let gemmaShouldStickToBottom = true;
 let gemmaGenerationActive = false;
 
@@ -385,30 +391,50 @@ async function loadDiagnosisConflicts() {
     if (!response.ok) {
       throw new Error(data.error || "诊断冲突读取失败");
     }
-    renderDiagnosisConflicts(data.conflicts || []);
-    setConflictMessage(`已读取 ${(data.conflicts || []).length} 条最近诊断冲突。`);
+    allConflicts = data.conflicts || [];
+    conflictPage = 1;
+    renderDiagnosisConflicts();
+    const pendingCount = allConflicts.filter((row) => (row.status || "pending") === "pending").length;
+    setConflictMessage(pendingCount ? `当前有 ${pendingCount} 条 pending 诊断冲突。` : "当前没有待处理诊断冲突。");
   } catch (error) {
     els.conflictRows.innerHTML = `<tr><td colspan="9">${escapeHtml(error.message)}</td></tr>`;
     setConflictMessage("诊断冲突读取失败", "warn");
   }
 }
 
+function filteredConflicts() {
+  const statusFilter = els.conflictStatusFilter.value || "pending";
+  return allConflicts.filter((row) => statusFilter === "all" || (row.status || "pending") === statusFilter);
+}
+
 function renderDiagnosisConflicts(conflicts) {
-  allConflicts = conflicts || [];
-  if (!allConflicts.length) {
-    els.conflictRows.innerHTML = `<tr><td colspan="9">暂无诊断冲突记录。</td></tr>`;
+  if (Array.isArray(conflicts)) {
+    allConflicts = conflicts;
+  }
+  const filtered = filteredConflicts();
+  const totalPages = Math.max(1, Math.ceil(filtered.length / conflictPageSize));
+  conflictPage = Math.min(Math.max(1, conflictPage), totalPages);
+  const start = (conflictPage - 1) * conflictPageSize;
+  const pageRows = filtered.slice(start, start + conflictPageSize);
+
+  if (!pageRows.length) {
+    const message = (els.conflictStatusFilter.value || "pending") === "pending"
+      ? "当前没有待处理诊断冲突。"
+      : "暂无匹配的诊断冲突记录。";
+    els.conflictRows.innerHTML = `<tr><td colspan="9">${message}</td></tr>`;
+    renderConflictPager(filtered.length, totalPages);
     return;
   }
 
-  els.conflictRows.innerHTML = allConflicts
+  els.conflictRows.innerHTML = pageRows
     .map((row) => {
       const status = row.status || "pending";
       const confidence = row.ann_confidence ? Number(row.ann_confidence).toFixed(3) : "-";
       return `
         <tr class="conflict-row status-row-${escapeHtml(status)}" data-row-id="${escapeHtml(row.row_id || "")}">
+          <td class="time-cell">${escapeHtml(row.timestamp || "—")}</td>
           <td class="sample-text">
             <strong>${escapeHtml(row.sentence || "")}</strong>
-            <small>${escapeHtml(row.timestamp || "")}</small>
           </td>
           <td>${escapeHtml(row.ann_label || "")}</td>
           <td>${escapeHtml(confidence)}</td>
@@ -416,13 +442,11 @@ function renderDiagnosisConflicts(conflicts) {
           <td>
             <input class="conflict-final-label" value="${escapeHtml(row.final_label || "")}" autocomplete="off" />
           </td>
-          <td>
-            <textarea class="conflict-final-diagnosis" rows="3" placeholder="填写教师修正后的最终诊断">${escapeHtml(row.final_diagnosis || row.rule_diagnosis || "")}</textarea>
-          </td>
           <td class="sample-explanation">${escapeHtml(row.reason || "")}</td>
           <td><span class="status-badge status-${escapeHtml(status)}">${escapeHtml(status)}</span></td>
           <td>
             <div class="row-actions vertical-actions">
+              <textarea class="conflict-final-diagnosis" rows="2" placeholder="最终诊断">${escapeHtml(row.final_diagnosis || row.rule_diagnosis || "")}</textarea>
               <button type="button" class="secondary small conflict-approve-btn">批准修正</button>
               <button type="button" class="secondary small conflict-ignore-btn">忽略</button>
               <button type="button" class="secondary small conflict-more-btn">继续观察</button>
@@ -441,6 +465,26 @@ function renderDiagnosisConflicts(conflicts) {
   });
   document.querySelectorAll(".conflict-more-btn").forEach((button) => {
     button.addEventListener("click", () => updateDiagnosisConflict(button.closest("tr"), "needs_more_review"));
+  });
+  renderConflictPager(filtered.length, totalPages);
+}
+
+function renderConflictPager(totalCount, totalPages) {
+  const start = totalCount ? (conflictPage - 1) * conflictPageSize + 1 : 0;
+  const end = Math.min(conflictPage * conflictPageSize, totalCount);
+  els.conflictPager.innerHTML = `
+    <span>${start}-${end} / ${totalCount} 条</span>
+    <button id="prevConflictPage" type="button" class="secondary small" ${conflictPage <= 1 ? "disabled" : ""}>上一页</button>
+    <span>第 ${conflictPage} / ${totalPages} 页</span>
+    <button id="nextConflictPage" type="button" class="secondary small" ${conflictPage >= totalPages ? "disabled" : ""}>下一页</button>
+  `;
+  document.querySelector("#prevConflictPage")?.addEventListener("click", () => {
+    conflictPage -= 1;
+    renderDiagnosisConflicts();
+  });
+  document.querySelector("#nextConflictPage")?.addEventListener("click", () => {
+    conflictPage += 1;
+    renderDiagnosisConflicts();
   });
 }
 
@@ -536,7 +580,7 @@ function renderCandidates(candidates) {
       const status = row.status || "pending";
       return `
         <tr data-index="${index}">
-          <td><input class="candidate-select" type="checkbox" data-index="${index}" /></td>
+          <td class="time-cell">${escapeHtml(row.timestamp || "—")}</td>
           <td class="sample-text">${escapeHtml(row.text || "")}</td>
           <td>${escapeHtml(row.label || "")}</td>
           <td>${escapeHtml(row.pattern || "")}</td>
@@ -544,6 +588,7 @@ function renderCandidates(candidates) {
           <td><span class="status-badge status-${escapeHtml(status)}">${escapeHtml(status)}</span></td>
           <td>
             <div class="row-actions">
+              <label class="select-inline"><input class="candidate-select" type="checkbox" data-index="${index}" /> 选中</label>
               <button type="button" class="secondary small approve-row-btn">批准</button>
               <button type="button" class="secondary small ignore-row-btn">忽略</button>
             </div>
@@ -1051,6 +1096,20 @@ els.candidateSearch.addEventListener("input", () => {
 els.candidateStatusFilter.addEventListener("change", () => {
   candidatePage = 1;
   renderCandidates();
+});
+els.candidatePageSize.addEventListener("change", () => {
+  candidatePageSize = Number(els.candidatePageSize.value || 10);
+  candidatePage = 1;
+  renderCandidates();
+});
+els.conflictStatusFilter.addEventListener("change", () => {
+  conflictPage = 1;
+  renderDiagnosisConflicts();
+});
+els.conflictPageSize.addEventListener("change", () => {
+  conflictPageSize = Number(els.conflictPageSize.value || 5);
+  conflictPage = 1;
+  renderDiagnosisConflicts();
 });
 els.approveSelectedBtn.addEventListener("click", approveSelectedCandidates);
 els.ignoreSelectedBtn.addEventListener("click", ignoreSelectedCandidates);

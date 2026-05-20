@@ -49,6 +49,7 @@ GRAPHS_DIR = PROJECT_ROOT / "data" / "graphs"
 JAPANESE_RE = re.compile(r"[\u3040-\u30ff\u3400-\u9fff]")
 TEMP_SENTENCE_FIELDS = ["sentence", "meaning", "label", "pattern", "lesson", "source"]
 CANDIDATE_FIELDS = [
+    "timestamp",
     "text",
     "label",
     "pattern",
@@ -251,12 +252,13 @@ def row_key(row: dict[str, str]) -> tuple[str, str]:
 
 
 def candidate_response(rows: list[dict[str, str]] | None = None) -> list[dict[str, str]]:
-    result = []
+    indexed_rows = []
     for index, row in enumerate(rows if rows is not None else read_candidates()):
         item = dict(row)
         item["_index"] = str(index)
-        result.append(item)
-    return result
+        indexed_rows.append(item)
+    indexed_rows.sort(key=lambda item: item.get("timestamp", ""), reverse=True)
+    return indexed_rows
 
 
 def normalize_conflict(row: dict[str, str]) -> dict[str, str]:
@@ -275,12 +277,13 @@ def save_diagnosis_conflicts(rows: list[dict[str, str]]) -> None:
 
 def conflict_response(rows: list[dict[str, str]] | None = None) -> list[dict[str, str]]:
     source_rows = rows if rows is not None else read_diagnosis_conflicts()
-    recent: list[dict[str, str]] = []
-    for index, row in list(enumerate(source_rows))[-50:]:
+    indexed_rows: list[dict[str, str]] = []
+    for index, row in enumerate(source_rows):
         item = dict(row)
         item["row_id"] = str(index)
-        recent.append(item)
-    return list(reversed(recent))
+        indexed_rows.append(item)
+    indexed_rows.sort(key=lambda item: item.get("timestamp", ""), reverse=True)
+    return indexed_rows[:50]
 
 
 def conflict_index(payload: dict[str, Any], rows: list[dict[str, str]]) -> int:
@@ -461,6 +464,7 @@ def validate_normalized_sample(sample: dict[str, Any]) -> dict[str, str]:
         raise ValueError("候选样本重复，未写入。")
     return normalize_candidate(
         {
+            "timestamp": now_iso(),
             "text": sample["text"],
             "label": sample["label"],
             "pattern": sample["pattern"],
@@ -996,6 +1000,7 @@ def update_training_candidate():
         return jsonify({"error": str(exc)}), 400
 
     updated["status"] = rows[index].get("status", "pending")
+    updated["timestamp"] = rows[index].get("timestamp", "")
     rows[index].update(updated)
     save_candidates(rows)
     audit_event("candidate_updated", {"index": index, "text": updated["text"], "label": updated["label"]})

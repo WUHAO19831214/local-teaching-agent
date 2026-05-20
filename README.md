@@ -57,6 +57,8 @@ ANN 初判
 
 批准修正不会直接写入 `data/training.csv`。它最多只会写入 `data/review/candidate_training_samples.csv`，仍然需要经过候选样本审核、approved 应用、重新训练 ANN 之后，模型才会吸收该经验。
 
+`诊断冲突审核` 在训练数据审核页签中优先显示，排在普通候选样本审核之前。`conflict` 和 `needs_review` 代表模型或规则判断仍需要教师确认，应先处理这些记录，再批量处理普通候选样本。诊断冲突表和候选样本表都支持状态筛选、分页和每页数量选择，避免一次性展开过长列表。
+
 相关命令：
 
 ```bash
@@ -487,7 +489,7 @@ scripts/make_macos_launcher.md
 1. `教学分析`：面向学生输入与即时反馈，集中显示 ANN 标签、置信度、规则诊断和 Gemma 教学解释，也保留教材资源选择与临时候选样本录入。
 2. `学情与错误复习`：面向学习追踪，展示学习进度、总交互次数、高频错误、mastery、最近错误和 review_queue 中的复习项。
 3. `GNN 学习路径推荐`：面向关系建模与推荐，刷新时会重新构建学习图并生成下一步学习重点，显示节点数、边数、风险知识点、先修链和推荐练习。
-4. `训练数据审核`：面向教师控制层，读取 `data/review/candidate_training_samples.csv` 和 `data/review/diagnosis_conflicts.csv`，支持候选样本审核、诊断冲突审核、状态过滤、分页、approve 和 ignore。approve 只写入审核池或 `approved_training_samples.csv`，不会直接进入 `data/training.csv`。
+4. `训练数据审核`：面向教师控制层，优先显示 `data/review/diagnosis_conflicts.csv` 的诊断冲突审核，再显示 `data/review/candidate_training_samples.csv` 的普通候选样本审核。两个表格都支持状态过滤、分页和每页数量选择；普通候选样本支持批量 approve/ignore。approve 只写入审核池或 `approved_training_samples.csv`，不会直接进入 `data/training.csv`。
 5. `标签字典`：从 `data/training.csv` 和候选样本汇总当前系统支持的 label，显示 pattern、example_count、lessons、例句、相关错误和 prerequisite。
 
 页签切换在前端完成，不刷新页面；浏览器会尽量记住上一次停留的页签。

@@ -197,66 +197,37 @@
           <div class="section-head page-section-head">
             <div>
               <h1 id="training-title">训练数据审核</h1>
-              <p>候选样本只进入审核池；approve 后写入 approved_training_samples.csv，不直接进入 training.csv。</p>
-            </div>
-            <button id="refreshCandidatesBtn" type="button" class="secondary small">刷新候选样本</button>
-          </div>
-          <div class="training-controls">
-            <label>
-              搜索 label/text
-              <input id="candidateSearch" placeholder="输入 label 或 text" autocomplete="off" />
-            </label>
-            <label>
-              状态过滤
-              <select id="candidateStatusFilter">
-                <option value="all">全部</option>
-                <option value="pending">pending</option>
-                <option value="approved">approved</option>
-                <option value="ignored">ignored</option>
-              </select>
-            </label>
-            <div class="toolbar">
-              <button id="approveSelectedBtn" type="button" class="secondary small">批准选中样本</button>
-              <button id="ignoreSelectedBtn" type="button" class="secondary small">忽略选中样本</button>
-              <button id="approveAllBtn" type="button" class="secondary small">批准全部 pending</button>
-              <button id="applyApprovedBtn" type="button" class="small maintenance-action">应用 approved 到 training.csv</button>
-              <button id="retrainBtn" type="button" class="small maintenance-action">重新训练 ANN</button>
+              <p>先处理诊断冲突，再审核候选训练样本；所有样本都不会绕过教师审核直接进入 training.csv。</p>
             </div>
           </div>
-          <div class="status-legend">
-            <span><strong>pending</strong> 待审核</span>
-            <span><strong>approved</strong> 已批准，尚未进入 training.csv</span>
-            <span><strong>applied</strong> 已进入 training.csv</span>
-            <span><strong>ignored</strong> 忽略</span>
-          </div>
-          <div id="candidateMessage" class="message muted">候选样本只进入审核池，不会自动写入训练集。</div>
-          <div class="table-wrap">
-            <table class="candidate-table">
-              <thead>
-                <tr>
-                  <th>选中</th>
-                  <th>text</th>
-                  <th>label</th>
-                  <th>pattern</th>
-                  <th>explanation</th>
-                  <th>status</th>
-                  <th>操作</th>
-                </tr>
-              </thead>
-              <tbody id="candidateRows">
-                <tr><td colspan="7">正在读取候选样本...</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <div id="candidatePager" class="pager"></div>
 
           <section class="conflict-review-section" id="diagnosisConflictReview" aria-labelledby="diagnosis-conflict-title">
             <div class="section-head">
               <div>
-                <h2 id="diagnosis-conflict-title">诊断冲突审核</h2>
-                <p>审核 ANN 初判、规则/Gemma 复核不一致的记录；批准后只生成候选样本，不直接进入 training.csv。</p>
+                <h2 id="diagnosis-conflict-title">诊断冲突审核（优先处理）</h2>
+                <p>这里显示 ANN 初判与规则/Gemma/仲裁不一致，或需要教师确认的记录。</p>
               </div>
               <button id="refreshConflictsBtn" type="button" class="secondary small">刷新冲突记录</button>
+            </div>
+            <div class="training-controls compact-review-controls">
+              <label>
+                状态筛选
+                <select id="conflictStatusFilter">
+                  <option value="pending">pending</option>
+                  <option value="all">全部</option>
+                  <option value="approved">approved</option>
+                  <option value="ignored">ignored</option>
+                  <option value="needs_more_review">needs_more_review</option>
+                </select>
+              </label>
+              <label>
+                每页显示
+                <select id="conflictPageSize">
+                  <option value="5">5</option>
+                  <option value="10">10</option>
+                  <option value="20">20</option>
+                </select>
+              </label>
             </div>
             <div class="status-legend">
               <span><strong>pending</strong> 待审核</span>
@@ -269,12 +240,12 @@
               <table class="candidate-table conflict-table">
                 <thead>
                   <tr>
+                    <th>时间</th>
                     <th>句子</th>
                     <th>ANN 初判</th>
                     <th>置信度</th>
                     <th>Gemma 建议</th>
                     <th>最终标签</th>
-                    <th>最终诊断</th>
                     <th>仲裁原因</th>
                     <th>状态</th>
                     <th>操作</th>
@@ -284,6 +255,84 @@
                   <tr><td colspan="9">正在读取诊断冲突...</td></tr>
                 </tbody>
               </table>
+            </div>
+            <div id="conflictPager" class="pager"></div>
+          </section>
+
+          <section class="candidate-review-section" aria-labelledby="candidate-review-title">
+            <div class="section-head">
+              <div>
+                <h2 id="candidate-review-title">候选训练样本审核</h2>
+                <p>普通候选样本可以批量审核；approve 后写入 approved_training_samples.csv，不直接进入 training.csv。</p>
+              </div>
+              <button id="refreshCandidatesBtn" type="button" class="secondary small">刷新候选样本</button>
+            </div>
+            <div class="training-controls">
+              <label>
+                搜索 label/text
+                <input id="candidateSearch" placeholder="输入 label 或 text" autocomplete="off" />
+              </label>
+              <label>
+                状态过滤
+                <select id="candidateStatusFilter">
+                  <option value="all">全部</option>
+                  <option value="pending">pending</option>
+                  <option value="approved">approved</option>
+                  <option value="ignored">ignored</option>
+                </select>
+              </label>
+              <label>
+                每页显示
+                <select id="candidatePageSize">
+                  <option value="5">5</option>
+                  <option value="10" selected>10</option>
+                  <option value="20">20</option>
+                </select>
+              </label>
+              <div class="toolbar">
+                <button id="approveSelectedBtn" type="button" class="secondary small">批准选中样本</button>
+                <button id="ignoreSelectedBtn" type="button" class="secondary small">忽略选中样本</button>
+                <button id="approveAllBtn" type="button" class="secondary small">批准全部 pending</button>
+              </div>
+            </div>
+            <div class="status-legend">
+              <span><strong>pending</strong> 待审核</span>
+              <span><strong>approved</strong> 已批准，尚未进入 training.csv</span>
+              <span><strong>applied</strong> 已进入 training.csv</span>
+              <span><strong>ignored</strong> 忽略</span>
+            </div>
+            <div id="candidateMessage" class="message muted">候选样本只进入审核池，不会自动写入训练集。</div>
+            <div class="table-wrap">
+              <table class="candidate-table">
+                <thead>
+                  <tr>
+                    <th>时间</th>
+                    <th>text</th>
+                    <th>label</th>
+                    <th>pattern</th>
+                    <th>explanation</th>
+                    <th>status</th>
+                    <th>操作</th>
+                  </tr>
+                </thead>
+                <tbody id="candidateRows">
+                  <tr><td colspan="7">正在读取候选样本...</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div id="candidatePager" class="pager"></div>
+          </section>
+
+          <section class="training-ops-section" aria-labelledby="training-ops-title">
+            <div class="section-head">
+              <div>
+                <h2 id="training-ops-title">操作区</h2>
+                <p>将已批准样本应用到 training.csv 后，手动重新训练 ANN。</p>
+              </div>
+              <div class="toolbar">
+                <button id="applyApprovedBtn" type="button" class="small maintenance-action">应用 approved 到 training.csv</button>
+                <button id="retrainBtn" type="button" class="small maintenance-action">重新训练 ANN</button>
+              </div>
             </div>
           </section>
         </section>
