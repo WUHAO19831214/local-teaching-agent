@@ -132,7 +132,8 @@
               <span>归档状态：-</span>
             </div>
             <div id="archiveWarning" class="archive-warning" hidden>
-              ANN 与 Gemma/规则复核不一致，本次不自动进入错误复习队列，等待教师审核。
+              <span id="archiveWarningText">ANN 与 Gemma/规则复核不一致，本次不自动进入错误复习队列，等待教师审核。</span>
+              <button id="goConflictReviewBtn" type="button" class="secondary small">去诊断冲突审核</button>
             </div>
             <dl class="result-grid compact-result">
               <div>
@@ -248,6 +249,43 @@
             </table>
           </div>
           <div id="candidatePager" class="pager"></div>
+
+          <section class="conflict-review-section" id="diagnosisConflictReview" aria-labelledby="diagnosis-conflict-title">
+            <div class="section-head">
+              <div>
+                <h2 id="diagnosis-conflict-title">诊断冲突审核</h2>
+                <p>审核 ANN 初判、规则/Gemma 复核不一致的记录；批准后只生成候选样本，不直接进入 training.csv。</p>
+              </div>
+              <button id="refreshConflictsBtn" type="button" class="secondary small">刷新冲突记录</button>
+            </div>
+            <div class="status-legend">
+              <span><strong>pending</strong> 待审核</span>
+              <span><strong>approved</strong> 已批准修正</span>
+              <span><strong>ignored</strong> 忽略</span>
+              <span><strong>needs_more_review</strong> 继续观察</span>
+            </div>
+            <div id="conflictMessage" class="message muted">诊断冲突会停在这里，由教师决定最终归档标签。</div>
+            <div class="table-wrap">
+              <table class="candidate-table conflict-table">
+                <thead>
+                  <tr>
+                    <th>句子</th>
+                    <th>ANN 初判</th>
+                    <th>置信度</th>
+                    <th>Gemma 建议</th>
+                    <th>最终标签</th>
+                    <th>最终诊断</th>
+                    <th>仲裁原因</th>
+                    <th>状态</th>
+                    <th>操作</th>
+                  </tr>
+                </thead>
+                <tbody id="conflictRows">
+                  <tr><td colspan="9">正在读取诊断冲突...</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
         </section>
       </section>
 

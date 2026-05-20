@@ -502,6 +502,10 @@ button.secondary {
 }
 
 .archive-warning {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
   margin-bottom: 10px;
   border: 1px solid #f0c36a;
   border-radius: 6px;
@@ -510,6 +514,10 @@ button.secondary {
   color: #7a5c00;
   font-size: 13px;
   font-weight: 700;
+}
+
+.archive-warning[hidden] {
+  display: none;
 }
 
 .confidence-help {
@@ -810,8 +818,8 @@ dd {
 }
 
 .status-approved {
-  background: #e8f2ff;
-  color: #245a93;
+  background: #e8f6ef;
+  color: var(--good);
 }
 
 .status-applied {
@@ -837,6 +845,49 @@ dd {
 .status-ignored {
   background: #f1f2f4;
   color: #6b7280;
+}
+
+.status-needs_more_review {
+  background: #fff5e8;
+  color: var(--warn);
+}
+
+.conflict-review-section {
+  margin-top: 22px;
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+}
+
+.conflict-table {
+  min-width: 1320px;
+}
+
+.conflict-row small {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.status-row-pending {
+  background: #fffaf2;
+}
+
+.status-row-approved {
+  background: #f4fbf7;
+}
+
+.status-row-ignored {
+  background: #f7f7f8;
+}
+
+.status-row-needs_more_review {
+  background: #fff7ed;
+}
+
+.vertical-actions {
+  display: grid;
+  min-width: 112px;
 }
 
 .label-list {

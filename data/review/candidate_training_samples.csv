@@ -17,3 +17,32 @@ text,label,pattern,explanation,lesson,subject,course,source,status,source_file
 日曜日京都へ行きました,过去式,Vました,「ました」表示过去发生的动作。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv
 サントスさんは学生じゃありません,名词否定,NはNじゃありません,表示“不是……”,006,japanese,minna_no_nihongo,,applied,
 サントスさんは先生じゃありません,名词否定,NはNじゃありません,表示“不是……”。,006,japanese,minna_no_nihongo,web_structured_sample,pending,
+"一、 宾格助词「を」
+「を」在日语句子中仅用作助词，通常用来提示他动词的宾语（即动作的直接对象）。
+
+例句： ジュースを飲みます。（喝果汁。）
+
+二、 「名詞 ＋ を ＋ します」的用法
+「します」可以接在很多名词后面，使其作为动词使用，意思是“执行/进行该名词所表示的内容”。主要分为以下几类：
+
+1. 运动、游戏等
+
+サッカーをします。（踢足球）
+
+トランプをします。（打扑克）
+
+2. 集会、活动等
+
+パーティーをします。（举办晚会）
+
+会議をします。（开会）
+
+3. 其他日常行为
+
+宿題をします。（做作业）（注：原文中的“岩難をします徴作止”为“宿題をします 做作业”的识别错误）
+
+電話をします。（打电话）
+
+仕事をします。（工作）",名词を动词,NをVます,「を」表示动作对象。,006,japanese,minna_no_nihongo,web_structured_sample,pending,
+それは何（なん）ですか。,名词を动词,NをVます,「を」表示动作对象。,006,japanese,minna_no_nihongo,web_structured_sample,pending,
+デパートに紅茶を買いました,地点で动词过去式,場所でVました,教师修正：买东西这个动作发生在百货商店时，地点助词应使用「で」，正确表达是「デパートで紅茶を買いました」。,006,japanese,minna_no_nihongo,diagnosis_conflict_review,pending,

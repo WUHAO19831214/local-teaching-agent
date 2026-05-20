@@ -24,6 +24,7 @@ if str(PROJECT_ROOT) not in sys.path:
 os.environ.setdefault("TF_CPP_MIN_LOG_LEVEL", "2")
 
 from app.local_agent import LocalTeachingAgent
+from app.diagnosis_arbitrator import CONFLICT_FIELDS, CONFLICT_PATH
 from app.review_manager import record_error_if_needed
 from app.student_profile import ensure_student_profile, log_interaction, read_json, student_dir
 from gnn.build_learning_graph import build_learning_graph
@@ -59,6 +60,7 @@ CANDIDATE_FIELDS = [
     "status",
 ]
 APPROVED_FIELDS = CANDIDATE_FIELDS + ["approved_at"]
+CONFLICT_STATUS_VALUES = {"approved", "ignored", "needs_more_review"}
 
 NORMALIZATION_RULES = [
     {
@@ -257,6 +259,51 @@ def candidate_response(rows: list[dict[str, str]] | None = None) -> list[dict[st
     return result
 
 
+def normalize_conflict(row: dict[str, str]) -> dict[str, str]:
+    normalized = {field: str(row.get(field, "") or "").strip() for field in CONFLICT_FIELDS}
+    normalized["status"] = normalized["status"] or "pending"
+    return normalized
+
+
+def read_diagnosis_conflicts() -> list[dict[str, str]]:
+    return [normalize_conflict(row) for row in read_csv_rows(CONFLICT_PATH)]
+
+
+def save_diagnosis_conflicts(rows: list[dict[str, str]]) -> None:
+    write_csv_rows(CONFLICT_PATH, rows, CONFLICT_FIELDS)
+
+
+def conflict_response(rows: list[dict[str, str]] | None = None) -> list[dict[str, str]]:
+    source_rows = rows if rows is not None else read_diagnosis_conflicts()
+    recent: list[dict[str, str]] = []
+    for index, row in list(enumerate(source_rows))[-50:]:
+        item = dict(row)
+        item["row_id"] = str(index)
+        recent.append(item)
+    return list(reversed(recent))
+
+
+def conflict_index(payload: dict[str, Any], rows: list[dict[str, str]]) -> int:
+    row_id = payload.get("row_id", payload.get("index"))
+    if row_id not in (None, ""):
+        try:
+            index = int(row_id)
+        except (TypeError, ValueError):
+            raise ValueError("诊断冲突行号无效。")
+        if 0 <= index < len(rows):
+            return index
+        raise ValueError("诊断冲突行号超出范围。")
+
+    timestamp = str(payload.get("timestamp") or "").strip()
+    sentence = str(payload.get("sentence") or "").strip()
+    if not timestamp or not sentence:
+        raise ValueError("请提供 row_id，或 timestamp + sentence。")
+    for index, row in enumerate(rows):
+        if row.get("timestamp") == timestamp and row.get("sentence") == sentence:
+            return index
+    raise ValueError("未找到对应诊断冲突记录。")
+
+
 def registry_labels() -> set[str]:
     return {item.get("label", "") for item in read_label_registry() if item.get("label", "")}
 
@@ -425,6 +472,35 @@ def validate_normalized_sample(sample: dict[str, Any]) -> dict[str, str]:
             "status": "pending",
         }
     )
+
+
+def add_candidate_from_conflict(conflict: dict[str, str], final_diagnosis: str) -> dict[str, Any]:
+    payload = {
+        "text": conflict.get("sentence", ""),
+        "label": conflict.get("final_label", ""),
+        "pattern": "",
+        "explanation": final_diagnosis or conflict.get("rule_diagnosis", ""),
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "lesson": "006",
+    }
+    sample = normalize_training_sample_payload(payload)
+    try:
+        row = validate_normalized_sample(sample)
+    except ValueError as exc:
+        return {"created": False, "reason": str(exc), "normalized_sample": sample}
+
+    rows = read_candidates()
+    key = row_key(row)
+    if key in {row_key(existing) for existing in rows}:
+        return {"created": False, "reason": "候选样本已存在。", "normalized_sample": sample}
+
+    row["source"] = "diagnosis_conflict_review"
+    row["status"] = "pending"
+    rows.append(row)
+    save_candidates(rows)
+    audit_event("conflict_candidate_created", {"text": row["text"], "label": row["label"]})
+    return {"created": True, "candidate": row, "normalized_sample": sample}
 
 
 def append_temp_sentences(csv_path: Path, rows: list[dict[str, str]]) -> None:
@@ -817,6 +893,58 @@ def training_candidates():
         {
             "candidates": candidate_response(),
             "label_registry": read_label_registry(),
+        }
+    )
+
+
+@app.get("/api/diagnosis_conflicts")
+def diagnosis_conflicts():
+    return jsonify({"conflicts": conflict_response()})
+
+
+@app.post("/api/update_diagnosis_conflict")
+def update_diagnosis_conflict():
+    payload = request.get_json(force=True) or {}
+    status = str(payload.get("status") or "").strip()
+    if status not in CONFLICT_STATUS_VALUES:
+        return jsonify({"error": "status 只能是 approved、ignored 或 needs_more_review。"}), 400
+
+    rows = read_diagnosis_conflicts()
+    try:
+        index = conflict_index(payload, rows)
+    except ValueError as exc:
+        return jsonify({"error": str(exc)}), 400
+
+    final_label = str(payload.get("final_label") or rows[index].get("final_label") or "").strip()
+    final_diagnosis = str(payload.get("final_diagnosis") or rows[index].get("final_diagnosis") or "").strip()
+    if status == "approved" and not final_label:
+        return jsonify({"error": "批准修正前需要填写 final_label。"}), 400
+
+    rows[index]["final_label"] = final_label
+    rows[index]["final_diagnosis"] = final_diagnosis
+    rows[index]["status"] = status
+    save_diagnosis_conflicts(rows)
+
+    candidate_result: dict[str, Any] = {"created": False}
+    if status == "approved":
+        candidate_result = add_candidate_from_conflict(rows[index], final_diagnosis)
+
+    audit_event(
+        "diagnosis_conflict_updated",
+        {
+            "index": index,
+            "sentence": rows[index].get("sentence", ""),
+            "final_label": final_label,
+            "status": status,
+            "candidate_created": candidate_result.get("created", False),
+        },
+    )
+    return jsonify(
+        {
+            "updated": True,
+            "candidate_result": candidate_result,
+            "conflicts": conflict_response(rows),
+            "candidates": candidate_response(),
         }
     )
 

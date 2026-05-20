@@ -18,6 +18,7 @@ const els = {
   approveAllBtn: document.querySelector("#approveAllBtn"),
   applyApprovedBtn: document.querySelector("#applyApprovedBtn"),
   retrainBtn: document.querySelector("#retrainBtn"),
+  refreshConflictsBtn: document.querySelector("#refreshConflictsBtn"),
   normalizeSampleBtn: document.querySelector("#normalizeSampleBtn"),
   addCandidateBtn: document.querySelector("#addCandidateBtn"),
   clearSampleBtn: document.querySelector("#clearSampleBtn"),
@@ -27,6 +28,8 @@ const els = {
   annMeta: document.querySelector("#annMeta"),
   archiveMeta: document.querySelector("#archiveMeta"),
   archiveWarning: document.querySelector("#archiveWarning"),
+  archiveWarningText: document.querySelector("#archiveWarningText"),
+  goConflictReviewBtn: document.querySelector("#goConflictReviewBtn"),
   analyzedSentence: document.querySelector("#analyzedSentence"),
   explanation: document.querySelector("#explanation"),
   diagnosisBox: document.querySelector("#diagnosisBox"),
@@ -43,6 +46,8 @@ const els = {
   importPath: document.querySelector("#importPath"),
   candidateRows: document.querySelector("#candidateRows"),
   candidateMessage: document.querySelector("#candidateMessage"),
+  conflictRows: document.querySelector("#conflictRows"),
+  conflictMessage: document.querySelector("#conflictMessage"),
   candidateSearch: document.querySelector("#candidateSearch"),
   candidateStatusFilter: document.querySelector("#candidateStatusFilter"),
   candidatePager: document.querySelector("#candidatePager"),
@@ -66,6 +71,7 @@ const els = {
 let labelRegistry = [];
 let labelDictionary = [];
 let allCandidates = [];
+let allConflicts = [];
 let candidatePage = 1;
 const candidatePageSize = 20;
 let gemmaShouldStickToBottom = true;
@@ -102,6 +108,11 @@ function setBusy(isBusy, text = "处理中") {
 function setCandidateMessage(message, kind = "muted") {
   els.candidateMessage.className = `message ${kind}`;
   els.candidateMessage.textContent = message;
+}
+
+function setConflictMessage(message, kind = "muted") {
+  els.conflictMessage.className = `message ${kind}`;
+  els.conflictMessage.textContent = message;
 }
 
 function isCleanDiagnosis(value) {
@@ -147,9 +158,9 @@ function setResult(data) {
     <span>归档状态：${escapeHtml(archiveStatus)}</span>
     ${data.arbitration_reason ? `<span>原因：${escapeHtml(data.arbitration_reason)}</span>` : ""}
   `;
-  els.archiveWarning.textContent = archiveStatus === "needs_review"
-    ? "ANN 置信度较低，本次不自动进入错误复习队列，等待教师审核。"
-    : "ANN 与 Gemma/规则复核不一致，本次不自动进入错误复习队列，等待教师审核。";
+  els.archiveWarningText.textContent = archiveStatus === "needs_review"
+    ? "ANN 置信度较低，本次结果已进入教师审核区，不会自动进入错误复习队列。"
+    : "本次结果存在模型分歧，已进入教师审核区，不会自动进入错误复习队列。";
   els.archiveWarning.hidden = archiveStatus === "safe";
   els.explanation.textContent = data.explanation || "-";
   renderDiagnosis(data.final_diagnosis || data.diagnosis);
@@ -366,6 +377,98 @@ async function loadCandidates() {
   }
 }
 
+async function loadDiagnosisConflicts() {
+  setConflictMessage("正在读取诊断冲突...");
+  try {
+    const response = await fetch("/api/diagnosis_conflicts");
+    const data = await response.json();
+    if (!response.ok) {
+      throw new Error(data.error || "诊断冲突读取失败");
+    }
+    renderDiagnosisConflicts(data.conflicts || []);
+    setConflictMessage(`已读取 ${(data.conflicts || []).length} 条最近诊断冲突。`);
+  } catch (error) {
+    els.conflictRows.innerHTML = `<tr><td colspan="9">${escapeHtml(error.message)}</td></tr>`;
+    setConflictMessage("诊断冲突读取失败", "warn");
+  }
+}
+
+function renderDiagnosisConflicts(conflicts) {
+  allConflicts = conflicts || [];
+  if (!allConflicts.length) {
+    els.conflictRows.innerHTML = `<tr><td colspan="9">暂无诊断冲突记录。</td></tr>`;
+    return;
+  }
+
+  els.conflictRows.innerHTML = allConflicts
+    .map((row) => {
+      const status = row.status || "pending";
+      const confidence = row.ann_confidence ? Number(row.ann_confidence).toFixed(3) : "-";
+      return `
+        <tr class="conflict-row status-row-${escapeHtml(status)}" data-row-id="${escapeHtml(row.row_id || "")}">
+          <td class="sample-text">
+            <strong>${escapeHtml(row.sentence || "")}</strong>
+            <small>${escapeHtml(row.timestamp || "")}</small>
+          </td>
+          <td>${escapeHtml(row.ann_label || "")}</td>
+          <td>${escapeHtml(confidence)}</td>
+          <td>${escapeHtml(row.gemma_suggested_label || "暂无")}</td>
+          <td>
+            <input class="conflict-final-label" value="${escapeHtml(row.final_label || "")}" autocomplete="off" />
+          </td>
+          <td>
+            <textarea class="conflict-final-diagnosis" rows="3" placeholder="填写教师修正后的最终诊断">${escapeHtml(row.final_diagnosis || row.rule_diagnosis || "")}</textarea>
+          </td>
+          <td class="sample-explanation">${escapeHtml(row.reason || "")}</td>
+          <td><span class="status-badge status-${escapeHtml(status)}">${escapeHtml(status)}</span></td>
+          <td>
+            <div class="row-actions vertical-actions">
+              <button type="button" class="secondary small conflict-approve-btn">批准修正</button>
+              <button type="button" class="secondary small conflict-ignore-btn">忽略</button>
+              <button type="button" class="secondary small conflict-more-btn">继续观察</button>
+            </div>
+          </td>
+        </tr>
+      `;
+    })
+    .join("");
+
+  document.querySelectorAll(".conflict-approve-btn").forEach((button) => {
+    button.addEventListener("click", () => updateDiagnosisConflict(button.closest("tr"), "approved"));
+  });
+  document.querySelectorAll(".conflict-ignore-btn").forEach((button) => {
+    button.addEventListener("click", () => updateDiagnosisConflict(button.closest("tr"), "ignored"));
+  });
+  document.querySelectorAll(".conflict-more-btn").forEach((button) => {
+    button.addEventListener("click", () => updateDiagnosisConflict(button.closest("tr"), "needs_more_review"));
+  });
+}
+
+async function updateDiagnosisConflict(row, status) {
+  const payload = {
+    row_id: Number(row.dataset.rowId),
+    final_label: row.querySelector(".conflict-final-label").value.trim(),
+    final_diagnosis: row.querySelector(".conflict-final-diagnosis").value.trim(),
+    status,
+  };
+  try {
+    const data = await apiPost("/api/update_diagnosis_conflict", payload);
+    renderDiagnosisConflicts(data.conflicts || []);
+    if (Array.isArray(data.candidates)) {
+      renderCandidates(data.candidates);
+    }
+    const candidateResult = data.candidate_result || {};
+    const suffix = status === "approved"
+      ? candidateResult.created
+        ? "已生成 pending 候选训练样本。"
+        : `未生成候选样本：${candidateResult.reason || "字段不完整或已存在。"}`
+      : "";
+    setConflictMessage(`诊断冲突已更新为 ${status}。${suffix}`, status === "ignored" ? "muted" : "good");
+  } catch (error) {
+    setConflictMessage(error.message, "warn");
+  }
+}
+
 async function loadLabelRegistry() {
   try {
     const response = await fetch("/api/label_registry");
@@ -493,6 +596,14 @@ function rowPayload(row) {
 
 function selectedCandidateIndexes() {
   return Array.from(document.querySelectorAll(".candidate-select:checked")).map((input) => input.dataset.index);
+}
+
+function goToConflictReview() {
+  activateTab("training");
+  loadDiagnosisConflicts();
+  window.setTimeout(() => {
+    document.querySelector("#diagnosisConflictReview")?.scrollIntoView({ behavior: "smooth", block: "start" });
+  }, 80);
 }
 
 function syncCandidateContext(force = false) {
@@ -946,11 +1057,13 @@ els.ignoreSelectedBtn.addEventListener("click", ignoreSelectedCandidates);
 els.approveAllBtn.addEventListener("click", approveAllCandidates);
 els.applyApprovedBtn.addEventListener("click", applyApprovedTraining);
 els.retrainBtn.addEventListener("click", retrainAnn);
+els.refreshConflictsBtn.addEventListener("click", loadDiagnosisConflicts);
 els.normalizeSampleBtn.addEventListener("click", normalizeSample);
 els.addCandidateBtn.addEventListener("click", addCandidate);
 els.clearSampleBtn.addEventListener("click", clearSampleForm);
 els.refreshLabelsBtn.addEventListener("click", loadLabelRegistry);
 els.saveLabelBtn.addEventListener("click", saveLabelRegistry);
+els.goConflictReviewBtn.addEventListener("click", goToConflictReview);
 els.labelSearch.addEventListener("input", renderLabelDictionary);
 els.candidateLabel.addEventListener("change", autofillCandidateFromLabel);
 els.gemma.addEventListener("scroll", () => {
@@ -965,4 +1078,5 @@ activateTab(localStorage.getItem("its-active-tab") || "analysis");
 loadGnnSummary(false);
 loadLabelRegistry();
 loadCandidates();
+loadDiagnosisConflicts();
 syncCandidateContext(true);

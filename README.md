@@ -33,6 +33,30 @@ data/review/diagnosis_conflicts.csv
 
 等待教师审核，不会自动进入正式错误复习队列。这样可以避免 ANN 把“わたしはがっこうにいます”误判为其他标签后污染学情统计和 GNN 推荐。
 
+### 诊断冲突教师审核闭环
+
+Web UI 的 `训练数据审核` 页签中包含 `诊断冲突审核` 区域，用来处理 `data/review/diagnosis_conflicts.csv` 中的记录。完整流程是：
+
+```text
+ANN 初判
+→ Gemma/规则复核
+→ safe 自动入档
+→ conflict/needs_review 进入 diagnosis_conflicts.csv
+→ 教师在 UI 审核
+→ 审核后可生成候选训练样本
+→ 训练数据审核
+→ 应用到 training.csv
+→ 重新训练 ANN
+```
+
+教师可以在网页中编辑 `final_label` 和 `final_diagnosis`，然后选择：
+
+- `批准修正`：把冲突记录标记为 `approved`，并尝试生成一条 `pending` 候选训练样本。
+- `忽略`：标记为 `ignored`，不进入训练候选。
+- `继续观察`：标记为 `needs_more_review`，保留给后续判断。
+
+批准修正不会直接写入 `data/training.csv`。它最多只会写入 `data/review/candidate_training_samples.csv`，仍然需要经过候选样本审核、approved 应用、重新训练 ANN 之后，模型才会吸收该经验。
+
 相关命令：
 
 ```bash
@@ -463,7 +487,7 @@ scripts/make_macos_launcher.md
 1. `教学分析`：面向学生输入与即时反馈，集中显示 ANN 标签、置信度、规则诊断和 Gemma 教学解释，也保留教材资源选择与临时候选样本录入。
 2. `学情与错误复习`：面向学习追踪，展示学习进度、总交互次数、高频错误、mastery、最近错误和 review_queue 中的复习项。
 3. `GNN 学习路径推荐`：面向关系建模与推荐，刷新时会重新构建学习图并生成下一步学习重点，显示节点数、边数、风险知识点、先修链和推荐练习。
-4. `训练数据审核`：面向教师控制层，读取 `data/review/candidate_training_samples.csv`，支持搜索、状态过滤、分页、approve 和 ignore。approve 只写入 `approved_training_samples.csv`，不会直接进入 `data/training.csv`。
+4. `训练数据审核`：面向教师控制层，读取 `data/review/candidate_training_samples.csv` 和 `data/review/diagnosis_conflicts.csv`，支持候选样本审核、诊断冲突审核、状态过滤、分页、approve 和 ignore。approve 只写入审核池或 `approved_training_samples.csv`，不会直接进入 `data/training.csv`。
 5. `标签字典`：从 `data/training.csv` 和候选样本汇总当前系统支持的 label，显示 pattern、example_count、lessons、例句、相关错误和 prerequisite。
 
 页签切换在前端完成，不刷新页面；浏览器会尽量记住上一次停留的页签。

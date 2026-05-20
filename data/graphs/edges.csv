@@ -32,6 +32,7 @@ student:default_student,knowledge:japanese:minna_no_nihongo:006:动词ましょ�
 student:default_student,knowledge:japanese:minna_no_nihongo:006:动词ませんか,student_practiced_knowledge,4.0000,"{'correct_count': 2, 'error_count': 0, 'mastery_level': 1}"
 student:default_student,knowledge:japanese:minna_no_nihongo:006:名词否定,student_practiced_knowledge,4.0000,"{'correct_count': 2, 'error_count': 0, 'mastery_level': 1}"
 student:default_student,knowledge:japanese:minna_no_nihongo:006:地点で动词,student_practiced_knowledge,8.0000,"{'correct_count': 4, 'error_count': 0, 'mastery_level': 5}"
+student:default_student,knowledge:japanese:minna_no_nihongo:006:地点で动词过去式,student_practiced_knowledge,8.0000,"{'correct_count': 4, 'error_count': 0, 'mastery_level': 5}"
 student:default_student,knowledge:japanese:minna_no_nihongo:006:地点へ行きます,student_practiced_knowledge,82.0000,"{'correct_count': 23, 'error_count': 17, 'mastery_level': 5}"
-student:default_student,knowledge:japanese:minna_no_nihongo:006:存在句,student_practiced_knowledge,5.0000,"{'correct_count': 2, 'error_count': 0, 'mastery_level': 1}"
+student:default_student,knowledge:japanese:minna_no_nihongo:006:存在句,student_practiced_knowledge,7.0000,"{'correct_count': 3, 'error_count': 0, 'mastery_level': 4}"
 student:default_student,knowledge:japanese:minna_no_nihongo:006:过去式疑问句,student_practiced_knowledge,10.0000,"{'correct_count': 2, 'error_count': 3, 'mastery_level': 2}"

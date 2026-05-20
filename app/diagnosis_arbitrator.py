@@ -18,6 +18,7 @@ CONFLICT_FIELDS = [
     "rule_diagnosis",
     "gemma_suggested_label",
     "final_label",
+    "final_diagnosis",
     "reason",
     "status",
 ]
@@ -161,6 +162,7 @@ def append_diagnosis_conflict(arbitration: dict[str, Any], status: str = "pendin
                 "rule_diagnosis": arbitration.get("rule_diagnosis", ""),
                 "gemma_suggested_label": arbitration.get("gemma_suggested_label", ""),
                 "final_label": arbitration.get("final_label", ""),
+                "final_diagnosis": arbitration.get("final_diagnosis", ""),
                 "reason": arbitration.get("reason", ""),
                 "status": status,
             }

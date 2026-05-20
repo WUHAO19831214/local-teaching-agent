@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-05-20T15:23:31+08:00",
+  "built_at": "2026-05-20T16:47:32+08:00",
   "student_id": "default_student",
   "nodes": [
     {
@@ -457,6 +457,22 @@
       "name": "",
       "label": "地点で动词",
       "pattern": "場所でVます",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "error_type": "",
+      "diagnosis": "",
+      "source_file": "",
+      "sentence": "",
+      "answer": ""
+    },
+    {
+      "node_id": "knowledge:japanese:minna_no_nihongo:006:地点で动词过去式",
+      "node_type": "knowledge",
+      "student_id": "",
+      "name": "",
+      "label": "地点で动词过去式",
+      "pattern": "",
       "lesson": "006",
       "subject": "japanese",
       "course": "minna_no_nihongo",
@@ -973,6 +989,13 @@
     },
     {
       "source": "student:default_student",
+      "target": "knowledge:japanese:minna_no_nihongo:006:地点で动词过去式",
+      "edge_type": "student_practiced_knowledge",
+      "weight": "8.0000",
+      "metadata": "{'correct_count': 4, 'error_count': 0, 'mastery_level': 5}"
+    },
+    {
+      "source": "student:default_student",
       "target": "knowledge:japanese:minna_no_nihongo:006:地点へ行きます",
       "edge_type": "student_practiced_knowledge",
       "weight": "82.0000",
@@ -982,8 +1005,8 @@
       "source": "student:default_student",
       "target": "knowledge:japanese:minna_no_nihongo:006:存在句",
       "edge_type": "student_practiced_knowledge",
-      "weight": "5.0000",
-      "metadata": "{'correct_count': 2, 'error_count': 0, 'mastery_level': 1}"
+      "weight": "7.0000",
+      "metadata": "{'correct_count': 3, 'error_count': 0, 'mastery_level': 4}"
     },
     {
       "source": "student:default_student",
@@ -993,6 +1016,6 @@
       "metadata": "{'correct_count': 2, 'error_count': 3, 'mastery_level': 2}"
     }
   ],
-  "node_count": 46,
-  "edge_count": 36
+  "node_count": 47,
+  "edge_count": 37
 }
