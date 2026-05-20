@@ -372,6 +372,83 @@ http://127.0.0.1:7860
 
 注意：新增语法点不会直接进入 ANN 训练集。它必须先进入 `candidate_training_samples.csv`，经教师审核进入 `approved_training_samples.csv`，再应用到 `data/training.csv`，最后重新训练 ANN，模型才会真正识别新语法。
 
+## 推荐输入格式
+
+规范 MD 和规范 CSV 可以走增量导入入口：
+
+```bash
+python scripts/incremental_import_knowledge.py \
+  --source /path/to/increment \
+  --subject japanese \
+  --course minna_no_nihongo \
+  --lesson 007 \
+  --import-type auto \
+  --import-action pending_only
+```
+
+`--import-action` 有三种：
+
+- `pending_only`：仅进入候选池，等待审核。最安全，适合 OCR 原始文本。
+- `auto_approve`：自动批准，但不训练。适合已整理好的规范 MD/CSV。
+- `apply_and_train`：自动应用并重新训练。只建议用于教师确认无误的规范 CSV/MD。
+
+不建议对未经检查的 OCR 结果直接使用 `apply_and_train`。
+
+规范 MD 模板：
+
+```markdown
+# 第7课 これ・それ・あれ
+
+subject: japanese
+course: minna_no_nihongo
+lesson: 007
+title: これ・それ・あれ
+
+## 语法点：これ／それ／あれ
+
+label: 指示代词
+pattern: これ／それ／あれ
+explanation:
+「これ」「それ」「あれ」作名词使用，用来指代物体。
+
+examples:
+- それは辞書ですか。|那是词典吗？
+
+training:
+- それは辞書ですか。|指示代词|これ／それ／あれ|「それ」指离听话人近的物体。
+
+## 单词
+- 辞書,じしょ,词典,名词
+```
+
+规范 training_increment CSV 模板：
+
+```csv
+text,label,pattern,explanation,lesson,subject,course,status
+それは辞書ですか。,指示代词,これ／それ／あれ,「それ」指离听话人近的物体。,007,japanese,minna_no_nihongo,pending
+```
+
+必需字段：
+
+```text
+text,label,pattern,explanation,lesson,subject,course
+```
+
+可选字段：
+
+```text
+status,source_file,import_batch_id,timestamp
+```
+
+规范 vocabulary CSV 模板：
+
+```csv
+word,reading,meaning,part_of_speech,lesson,source
+辞書,じしょ,词典,名词,007,lesson007.csv
+```
+
+导入时系统会备份原始文件到 `data/incremental_imports/raw_backup/{import_batch_id}/`，写结构化输出到 `data/structured/{subject}/{course}/lesson_{lesson}/`，写教材档案到 `data/materials/{subject}/{course}/lesson_{lesson}/`，再按导入后处理方式决定是否批准、应用和训练。
+
 ## 学生档案结构
 
 默认学生档案位于：

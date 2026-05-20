@@ -1,0 +1,11 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "007",
+  "title": "",
+  "import_batch_id": "20260520_212443_fc4a9f7b",
+  "source_files": [
+    "/private/tmp/minna_increment_test2/training_increment_lesson007.csv"
+  ],
+  "imported_at": "2026-05-20T21:24:43+08:00"
+}

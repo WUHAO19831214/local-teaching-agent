@@ -44,6 +44,9 @@ const els = {
   materialDetail: document.querySelector("#materialDetail"),
   gnnSummary: document.querySelector("#gnnSummary"),
   importPath: document.querySelector("#importPath"),
+  importAction: document.querySelector("#importAction"),
+  importActionHelp: document.querySelector("#importActionHelp"),
+  importReport: document.querySelector("#importReport"),
   candidateRows: document.querySelector("#candidateRows"),
   candidateMessage: document.querySelector("#candidateMessage"),
   conflictRows: document.querySelector("#conflictRows"),
@@ -315,6 +318,43 @@ function renderMaterialDetail(data) {
   `;
 }
 
+function updateImportActionHelp() {
+  const descriptions = {
+    pending_only: "最安全，适合 OCR 原始文本。",
+    auto_approve: "适合已整理好的规范 MD/CSV，导入后进入 approved_training_samples.csv，但不写入 training.csv。",
+    apply_and_train: "适合教师确认无误的规范 MD/CSV，导入后直接追加到 training.csv 并重新训练 ANN。",
+  };
+  els.importActionHelp.textContent = descriptions[els.importAction.value] || descriptions.pending_only;
+}
+
+function renderImportReport(report) {
+  if (!report) {
+    els.importReport.textContent = "导入完成后会显示批次、候选样本、备份和训练结果。";
+    return;
+  }
+  const fields = [
+    ["import_batch_id", "import_batch_id"],
+    ["import_action", "import_action"],
+    ["vocabulary_count", "vocabulary_count"],
+    ["grammar_count", "grammar_count"],
+    ["examples_count", "examples_count"],
+    ["training_candidates_count", "training_candidates_count"],
+    ["new_candidates_added", "new_candidates_added"],
+    ["approved_added", "approved_added"],
+    ["training_added", "training_added"],
+    ["duplicates_skipped", "duplicates_skipped"],
+    ["retrain_triggered", "retrain_triggered"],
+    ["retrain_success", "retrain_success"],
+    ["new_labels_detected", "new_labels_detected"],
+    ["backup_path", "backup_path"],
+    ["structured_path", "structured_path"],
+    ["materials_path", "materials_path"],
+  ];
+  els.importReport.innerHTML = fields
+    .map(([label, key]) => `<div class="metric"><strong>${label}</strong><span>${escapeHtml(Array.isArray(report[key]) ? report[key].join("，") : report[key] ?? "")}</span></div>`)
+    .join("");
+}
+
 async function importMaterialPath() {
   const sourcePath = els.importPath.value.trim();
   if (!sourcePath) {
@@ -332,6 +372,8 @@ async function importMaterialPath() {
         subject: els.subject.value.trim() || "japanese",
         course: els.course.value.trim() || "minna_no_nihongo",
         lesson: els.lesson.value.trim() || "006",
+        import_action: els.importAction.value || "pending_only",
+        import_type: "auto",
       }),
     });
     const data = await response.json();
@@ -339,6 +381,7 @@ async function importMaterialPath() {
       throw new Error(data.error || "导入失败");
     }
     els.status.textContent = "导入成功";
+    renderImportReport(data.report);
     await loadMaterials();
     await loadMaterialDetail(els.subject.value, els.course.value, els.lesson.value);
     await loadCandidates();
@@ -1088,6 +1131,7 @@ els.lesson.addEventListener("change", () => syncCandidateContext(true));
 els.refreshMaterialsBtn.addEventListener("click", loadMaterials);
 els.refreshGnnBtn.addEventListener("click", () => loadGnnSummary(true));
 els.importMaterialBtn.addEventListener("click", importMaterialPath);
+els.importAction.addEventListener("change", updateImportActionHelp);
 els.refreshCandidatesBtn.addEventListener("click", loadCandidates);
 els.candidateSearch.addEventListener("input", () => {
   candidatePage = 1;
@@ -1139,3 +1183,4 @@ loadLabelRegistry();
 loadCandidates();
 loadDiagnosisConflicts();
 syncCandidateContext(true);
+updateImportActionHelp();

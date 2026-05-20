@@ -107,10 +107,20 @@
               </section>
 
               <label class="material-field">
-                本机 OCR/教材目录路径
-                <input id="importPath" placeholder="/Users/wuhao/LocalProjects/Codex/macmini/local-ocr-dataset-builder/output/lesson6" />
+                本机 OCR/规范 MD/CSV 路径
+                <input id="importPath" placeholder="/tmp/minna_increment_test2 或 /tmp/minna_increment_test2/training_increment_lesson007.csv" />
               </label>
-              <button id="importMaterialBtn" type="button" class="secondary">导入 OCR/MD 资源</button>
+              <label class="material-field">
+                导入后处理方式
+                <select id="importAction">
+                  <option value="pending_only" selected>仅进入候选池，等待审核</option>
+                  <option value="auto_approve">自动批准，但不训练</option>
+                  <option value="apply_and_train">自动应用并重新训练</option>
+                </select>
+              </label>
+              <div id="importActionHelp" class="message muted">最安全，适合 OCR 原始文本。</div>
+              <button id="importMaterialBtn" type="button" class="secondary">导入知识点增量</button>
+              <div id="importReport" class="material-detail muted">导入完成后会显示批次、候选样本、备份和训练结果。</div>
             </section>
           </section>
 

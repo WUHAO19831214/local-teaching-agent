@@ -1,22 +1,22 @@
-timestamp,text,label,pattern,explanation,lesson,subject,course,source,status,source_file
-,ジュースを飲みます,名词を动词,NをVます,「を」标记动作对象，后接礼貌形动词。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv
-,パンを食べます,名词を动词,NをVます,「を」标记动作对象，后接礼貌形动词。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv
-,サッカーをします,名词をします,Nをします,「Nをします」表示做某项活动、运动、任务或事情。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv
-,テニスをします,名词をします,Nをします,「Nをします」表示做某项活动、运动、任务或事情。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv
-,宿題をします,名词をします,Nをします,「Nをします」表示做某项活动、运动、任务或事情。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv
-,電話をします,名词をします,Nをします,「Nをします」表示做某项活动、运动、任务或事情。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv
-,京都へ行きます,地点へ行きます,場所へ行きます,「へ」表示移动方向，后接「行きます」表示去某地。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv
-,駅で新聞を買います,地点で动词,場所でVます,「で」表示动作发生的地点。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv
-,デパートで紅茶を買いました,过去式,Vました,「ました」表示过去发生的动作。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv
-,きのう何をしましたか,过去式疑问句,何をしましたか,「何をしましたか」用于询问过去做了什么。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv
-,何を食べますか,何をしますか,何をVますか,「何を」用于询问动作对象。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv
-,いっしょに京都へ行きませんか,动词ませんか,Vませんか,「ませんか」用于邀请或提议对方一起做某事。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv
-,ちょっと休みましょう,动词ましょう,Vましょう,「ましょう」用于提出一起做某事或回应提议。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv
-,いっしょに昼ごはんを食べませんか,动词ませんか,Vませんか,「ませんか」用于邀请或提议对方一起做某事。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv
-,ええ、食べましょう,动词ましょう,Vましょう,「ましょう」用于提出一起做某事或回应提议。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv
-,日曜日京都へ行きました,过去式,Vました,「ました」表示过去发生的动作。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv
-,サントスさんは学生じゃありません,名词否定,NはNじゃありません,表示“不是……”,006,japanese,minna_no_nihongo,,applied,
-,サントスさんは先生じゃありません,名词否定,NはNじゃありません,表示“不是……”。,006,japanese,minna_no_nihongo,web_structured_sample,pending,
+timestamp,text,label,pattern,explanation,lesson,subject,course,source,status,source_file,import_batch_id
+,ジュースを飲みます,名词を动词,NをVます,「を」标记动作对象，后接礼貌形动词。,006,japanese,minna_no_nihongo,structured_lesson.json,approved,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv,
+,パンを食べます,名词を动词,NをVます,「を」标记动作对象，后接礼貌形动词。,006,japanese,minna_no_nihongo,structured_lesson.json,approved,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv,
+,サッカーをします,名词をします,Nをします,「Nをします」表示做某项活动、运动、任务或事情。,006,japanese,minna_no_nihongo,structured_lesson.json,approved,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv,
+,テニスをします,名词をします,Nをします,「Nをします」表示做某项活动、运动、任务或事情。,006,japanese,minna_no_nihongo,structured_lesson.json,approved,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv,
+,宿題をします,名词をします,Nをします,「Nをします」表示做某项活动、运动、任务或事情。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv,
+,電話をします,名词をします,Nをします,「Nをします」表示做某项活动、运动、任务或事情。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv,
+,京都へ行きます,地点へ行きます,場所へ行きます,「へ」表示移动方向，后接「行きます」表示去某地。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv,
+,駅で新聞を買います,地点で动词,場所でVます,「で」表示动作发生的地点。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv,
+,デパートで紅茶を買いました,过去式,Vました,「ました」表示过去发生的动作。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv,
+,きのう何をしましたか,过去式疑问句,何をしましたか,「何をしましたか」用于询问过去做了什么。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv,
+,何を食べますか,何をしますか,何をVますか,「何を」用于询问动作对象。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv,
+,いっしょに京都へ行きませんか,动词ませんか,Vませんか,「ませんか」用于邀请或提议对方一起做某事。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv,
+,ちょっと休みましょう,动词ましょう,Vましょう,「ましょう」用于提出一起做某事或回应提议。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv,
+,いっしょに昼ごはんを食べませんか,动词ませんか,Vませんか,「ませんか」用于邀请或提议对方一起做某事。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv,
+,ええ、食べましょう,动词ましょう,Vましょう,「ましょう」用于提出一起做某事或回应提议。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv,
+,日曜日京都へ行きました,过去式,Vました,「ました」表示过去发生的动作。,006,japanese,minna_no_nihongo,structured_lesson.json,pending,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv,
+,サントスさんは学生じゃありません,名词否定,NはNじゃありません,表示“不是……”,006,japanese,minna_no_nihongo,,applied,,
+,サントスさんは先生じゃありません,名词否定,NはNじゃありません,表示“不是……”。,006,japanese,minna_no_nihongo,web_structured_sample,pending,,
 ,"一、 宾格助词「を」
 「を」在日语句子中仅用作助词，通常用来提示他动词的宾语（即动作的直接对象）。
 
@@ -43,6 +43,9 @@ timestamp,text,label,pattern,explanation,lesson,subject,course,source,status,sou
 
 電話をします。（打电话）
 
-仕事をします。（工作）",名词を动词,NをVます,「を」表示动作对象。,006,japanese,minna_no_nihongo,web_structured_sample,pending,
-,それは何（なん）ですか。,名词を动词,NをVます,「を」表示动作对象。,006,japanese,minna_no_nihongo,web_structured_sample,pending,
-2026-05-20T16:46:28+08:00,デパートに紅茶を買いました,地点で动词过去式,場所でVました,教师修正：买东西这个动作发生在百货商店时，地点助词应使用「で」，正确表达是「デパートで紅茶を買いました」。,006,japanese,minna_no_nihongo,diagnosis_conflict_review,pending,
+仕事をします。（工作）",名词を动词,NをVます,「を」表示动作对象。,006,japanese,minna_no_nihongo,web_structured_sample,pending,,
+,それは何（なん）ですか。,名词を动词,NをVます,「を」表示动作对象。,006,japanese,minna_no_nihongo,web_structured_sample,pending,,
+2026-05-20T16:46:28+08:00,デパートに紅茶を買いました,地点で动词过去式,場所でVました,教师修正：买东西这个动作发生在百货商店时，地点助词应使用「で」，正确表达是「デパートで紅茶を買いました」。,006,japanese,minna_no_nihongo,diagnosis_conflict_review,approved,,
+2026-05-20T21:23:53+08:00,それは辞書ですか。,指示代词,これ／それ／あれ,「それ」指离听话人近的物体。,007,japanese,minna_no_nihongo,lesson007.md,applied,/private/tmp/minna_increment_test2/training_increment_lesson007.csv,20260520_212443_fc4a9f7b
+2026-05-20T21:23:53+08:00,これはだれの傘ですか。,指示代词,これ／それ／あれ,「これ」指离说话人近的物体。,007,japanese,minna_no_nihongo,lesson007.md,pending,/private/tmp/minna_increment_test2,20260520_212353_2fd310fd
+2026-05-20T21:24:05+08:00,この本はわたしのです。,指示连体词,このN／そのN／あのN,「この」修饰后面的名词「本」。,007,japanese,minna_no_nihongo,training_increment_lesson007.csv,applied,/private/tmp/minna_increment_test2/training_increment_lesson007.csv,20260520_212443_fc4a9f7b

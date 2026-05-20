@@ -31,6 +31,7 @@ from gnn.build_learning_graph import build_learning_graph
 from gnn.graph_recommender import recommend_next
 from gnn.graph_schema import PREREQUISITES
 from scripts.approve_training_samples import approve_samples
+from scripts.incremental_import_knowledge import incremental_import_knowledge
 from scripts.import_ocr_package import import_ocr_package
 from scripts.import_training_candidates import import_training_candidates
 from scripts.train_ann import train_ann
@@ -858,35 +859,45 @@ def save_temp_resource():
 
 @app.post("/api/import_material_path")
 def import_material_path():
+    global agent
     payload = request.get_json(force=True) or {}
     source_path = str(payload.get("source_path") or "").strip()
     subject = str(payload.get("subject") or "japanese")
     course = str(payload.get("course") or "minna_no_nihongo")
     lesson = str(payload.get("lesson") or "006").removeprefix("lesson_")
+    import_action = str(payload.get("import_action") or "pending_only")
+    import_type = str(payload.get("import_type") or "auto")
 
     if not source_path:
         return jsonify({"error": "请输入本机 OCR/教材目录路径。"}), 400
     source = Path(source_path).expanduser()
-    if not source.exists() or not source.is_dir():
-        return jsonify({"error": f"本机路径不存在或不是目录：{source_path}"}), 400
-    if not list(source.glob("*.md")):
-        return jsonify({"error": "目录中未找到 .md 文件，无法导入。"}), 400
+    if not source.exists():
+        return jsonify({"error": f"本机路径不存在：{source_path}"}), 400
+    if source.is_dir() and not (list(source.glob("*.md")) or list(source.glob("*.csv"))):
+        return jsonify({"error": "目录中未找到 .md 或 .csv 文件，无法导入。"}), 400
+    if source.is_file() and source.suffix.lower() not in {".md", ".csv"}:
+        return jsonify({"error": "当前仅支持 .md 或 .csv 文件。"}), 400
 
     try:
-        result = import_ocr_package(source, subject, course, lesson)
-        structured_result = structure_textbook(source, subject, course, lesson)
-        candidate_import = import_training_candidates(subject, course, lesson)
+        report = incremental_import_knowledge(
+            source=source,
+            subject=subject,
+            course=course,
+            lesson=lesson,
+            import_type=import_type,
+            import_action=import_action,
+        )
+        if report.get("retrain_success"):
+            agent = LocalTeachingAgent()
     except Exception as exc:
         return jsonify({"error": str(exc)}), 400
 
     return jsonify(
         {
             "imported": True,
-            "result": result,
-            "structured_target": structured_result["target"],
-            "candidate_import": candidate_import,
+            "report": report,
             "materials": list_materials(),
-            "message": "OCR/MD 资源导入成功。",
+            "message": "知识点增量导入完成。",
         }
     )
 

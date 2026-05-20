@@ -1,0 +1,79 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "007",
+  "title": "",
+  "source_files": [
+    "/private/tmp/minna_increment_test2/training_increment_lesson007.csv"
+  ],
+  "vocabulary": [],
+  "grammar_points": [
+    {
+      "label": "指示代词",
+      "pattern": "これ／それ／あれ",
+      "explanation": "「それ」指离听话人近的物体。",
+      "examples": [
+        "それは辞書ですか。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "007"
+    },
+    {
+      "label": "指示连体词",
+      "pattern": "このN／そのN／あのN",
+      "explanation": "「この」修饰后面的名词「本」。",
+      "examples": [
+        "この本はわたしのです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "007"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "それは辞書ですか。",
+      "meaning": "",
+      "label": "指示代词",
+      "pattern": "これ／それ／あれ",
+      "lesson": "007",
+      "source_section": "training_increment_lesson007.csv"
+    },
+    {
+      "sentence": "この本はわたしのです。",
+      "meaning": "",
+      "label": "指示连体词",
+      "pattern": "このN／そのN／あのN",
+      "lesson": "007",
+      "source_section": "training_increment_lesson007.csv"
+    }
+  ],
+  "dialogues": [],
+  "exercises": [],
+  "training_candidates": [
+    {
+      "text": "それは辞書ですか。",
+      "label": "指示代词",
+      "pattern": "これ／それ／あれ",
+      "explanation": "「それ」指离听话人近的物体。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "training_increment_lesson007.csv"
+    },
+    {
+      "text": "この本はわたしのです。",
+      "label": "指示连体词",
+      "pattern": "このN／そのN／あのN",
+      "explanation": "「この」修饰后面的名词「本」。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "training_increment_lesson007.csv"
+    }
+  ],
+  "notes": [
+    "Incremental import batch: 20260520_212443_fc4a9f7b"
+  ]
+}

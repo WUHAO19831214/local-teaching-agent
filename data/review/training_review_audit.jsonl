@@ -9,3 +9,10 @@
 {"time": "2026-05-20T16:46:28+08:00", "action": "diagnosis_conflict_updated", "detail": {"index": 0, "sentence": "テスト文です", "final_label": "地点で动词", "status": "approved", "candidate_created": true}}
 {"time": "2026-05-20T16:46:37+08:00", "action": "diagnosis_conflict_updated", "detail": {"index": 0, "sentence": "テスト文です", "final_label": "地点で动词", "status": "ignored", "candidate_created": false}}
 {"time": "2026-05-20T16:46:37+08:00", "action": "diagnosis_conflict_updated", "detail": {"index": 0, "sentence": "テスト文です", "final_label": "地点で动词", "status": "approved", "candidate_created": false}}
+{"time": "2026-05-20T18:21:41+08:00", "action": "diagnosis_conflict_updated", "detail": {"index": 0, "sentence": "デパートに紅茶を買いました", "final_label": "地点で动词过去式", "status": "ignored", "candidate_created": false}}
+{"time": "2026-05-20T18:21:42+08:00", "action": "diagnosis_conflict_updated", "detail": {"index": 0, "sentence": "デパートに紅茶を買いました", "final_label": "地点で动词过去式", "status": "ignored", "candidate_created": false}}
+{"time": "2026-05-20T18:22:08+08:00", "action": "candidate_approved", "detail": {"index": 20, "text": "デパートに紅茶を買いました", "label": "地点で动词过去式"}}
+{"time": "2026-05-20T18:22:13+08:00", "action": "candidate_approved", "detail": {"index": 0, "text": "ジュースを飲みます", "label": "名词を动词"}}
+{"time": "2026-05-20T18:22:16+08:00", "action": "candidate_approved", "detail": {"index": 1, "text": "パンを食べます", "label": "名词を动词"}}
+{"time": "2026-05-20T18:22:18+08:00", "action": "candidate_approved", "detail": {"index": 2, "text": "サッカーをします", "label": "名词をします"}}
+{"time": "2026-05-20T18:22:19+08:00", "action": "candidate_approved", "detail": {"index": 3, "text": "テニスをします", "label": "名词をします"}}

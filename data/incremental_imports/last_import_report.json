@@ -1,0 +1,25 @@
+{
+  "import_batch_id": "20260520_212443_fc4a9f7b",
+  "import_action": "apply_and_train",
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "007",
+  "vocabulary_count": 0,
+  "grammar_count": 2,
+  "examples_count": 2,
+  "training_candidates_count": 2,
+  "new_candidates_added": 0,
+  "approved_added": 1,
+  "training_added": 1,
+  "duplicates_skipped": 2,
+  "retrain_triggered": true,
+  "retrain_success": true,
+  "retrain_log_summary": "ANN training complete.",
+  "new_labels_detected": [
+    "指示代词",
+    "指示连体词"
+  ],
+  "backup_path": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/incremental_imports/raw_backup/20260520_212443_fc4a9f7b",
+  "structured_path": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_007",
+  "materials_path": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/materials/japanese/minna_no_nihongo/lesson_007"
+}

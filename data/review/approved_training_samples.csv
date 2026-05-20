@@ -1,2 +1,9 @@
-text,label,pattern,explanation,lesson,subject,course,source,status,approved_at,source_file
-サントスさんは学生じゃありません,名词否定,NはNじゃありません,表示“不是……”,006,japanese,minna_no_nihongo,,applied,2026-05-20T09:13:19+08:00,
+timestamp,text,label,pattern,explanation,lesson,subject,course,source,status,source_file,import_batch_id,approved_at
+,サントスさんは学生じゃありません,名词否定,NはNじゃありません,表示“不是……”,006,japanese,minna_no_nihongo,,applied,,,2026-05-20T09:13:19+08:00
+2026-05-20T16:46:28+08:00,デパートに紅茶を買いました,地点で动词过去式,場所でVました,教师修正：买东西这个动作发生在百货商店时，地点助词应使用「で」，正确表达是「デパートで紅茶を買いました」。,006,japanese,minna_no_nihongo,diagnosis_conflict_review,approved,,,2026-05-20T18:22:08+08:00
+,ジュースを飲みます,名词を动词,NをVます,「を」标记动作对象，后接礼貌形动词。,006,japanese,minna_no_nihongo,structured_lesson.json,approved,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv,,2026-05-20T18:22:13+08:00
+,パンを食べます,名词を动词,NをVます,「を」标记动作对象，后接礼貌形动词。,006,japanese,minna_no_nihongo,structured_lesson.json,approved,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv,,2026-05-20T18:22:16+08:00
+,サッカーをします,名词をします,Nをします,「Nをします」表示做某项活动、运动、任务或事情。,006,japanese,minna_no_nihongo,structured_lesson.json,approved,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv,,2026-05-20T18:22:18+08:00
+,テニスをします,名词をします,Nをします,「Nをします」表示做某项活动、运动、任务或事情。,006,japanese,minna_no_nihongo,structured_lesson.json,approved,data/structured/japanese/minna_no_nihongo/lesson_006/training_candidates.csv,,2026-05-20T18:22:19+08:00
+2026-05-20T21:24:05+08:00,この本はわたしのです。,指示连体词,このN／そのN／あのN,「この」修饰后面的名词「本」。,007,japanese,minna_no_nihongo,training_increment_lesson007.csv,applied,/private/tmp/minna_increment_test2/training_increment_lesson007.csv,20260520_212405_860979af,2026-05-20T21:24:05+08:00
+2026-05-20T21:23:53+08:00,それは辞書ですか。,指示代词,これ／それ／あれ,「それ」指离听话人近的物体。,007,japanese,minna_no_nihongo,lesson007.md,applied,/private/tmp/minna_increment_test2/training_increment_lesson007.csv,20260520_212443_fc4a9f7b,2026-05-20T21:24:43+08:00

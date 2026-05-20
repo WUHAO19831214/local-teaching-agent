@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-05-20T16:47:32+08:00",
+  "built_at": "2026-05-20T21:26:21+08:00",
   "student_id": "default_student",
   "nodes": [
     {
@@ -81,6 +81,54 @@
       "source_file": "",
       "sentence": "サントスさんは学生じゃありません",
       "answer": "サントスさんは学生じゃありません"
+    },
+    {
+      "node_id": "exercise:006:地点で动词过去式:デパートに紅茶を買いました",
+      "node_type": "exercise",
+      "student_id": "",
+      "name": "",
+      "label": "地点で动词过去式",
+      "pattern": "",
+      "lesson": "006",
+      "subject": "",
+      "course": "",
+      "error_type": "",
+      "diagnosis": "",
+      "source_file": "",
+      "sentence": "デパートに紅茶を買いました",
+      "answer": "デパートに紅茶を買いました"
+    },
+    {
+      "node_id": "exercise:007:指示代词:それは辞書ですか。",
+      "node_type": "exercise",
+      "student_id": "",
+      "name": "",
+      "label": "指示代词",
+      "pattern": "",
+      "lesson": "007",
+      "subject": "",
+      "course": "",
+      "error_type": "",
+      "diagnosis": "",
+      "source_file": "",
+      "sentence": "それは辞書ですか。",
+      "answer": "それは辞書ですか。"
+    },
+    {
+      "node_id": "exercise:007:指示连体词:この本はわたしのです。",
+      "node_type": "exercise",
+      "student_id": "",
+      "name": "",
+      "label": "指示连体词",
+      "pattern": "",
+      "lesson": "007",
+      "subject": "",
+      "course": "",
+      "error_type": "",
+      "diagnosis": "",
+      "source_file": "",
+      "sentence": "この本はわたしのです。",
+      "answer": "この本はわたしのです。"
     },
     {
       "node_id": "exercise:6:何をしますか:何を食べますか",
@@ -472,7 +520,7 @@
       "student_id": "",
       "name": "",
       "label": "地点で动词过去式",
-      "pattern": "",
+      "pattern": "場所でVました",
       "lesson": "006",
       "subject": "japanese",
       "course": "minna_no_nihongo",
@@ -538,6 +586,38 @@
       "label": "过去式疑问句",
       "pattern": "何をしましたか",
       "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "error_type": "",
+      "diagnosis": "",
+      "source_file": "",
+      "sentence": "",
+      "answer": ""
+    },
+    {
+      "node_id": "knowledge:japanese:minna_no_nihongo:007:指示代词",
+      "node_type": "knowledge",
+      "student_id": "",
+      "name": "",
+      "label": "指示代词",
+      "pattern": "これ／それ／あれ",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "error_type": "",
+      "diagnosis": "",
+      "source_file": "",
+      "sentence": "",
+      "answer": ""
+    },
+    {
+      "node_id": "knowledge:japanese:minna_no_nihongo:007:指示连体词",
+      "node_type": "knowledge",
+      "student_id": "",
+      "name": "",
+      "label": "指示连体词",
+      "pattern": "このN／そのN／あのN",
+      "lesson": "007",
       "subject": "japanese",
       "course": "minna_no_nihongo",
       "error_type": "",
@@ -739,6 +819,22 @@
       "answer": ""
     },
     {
+      "node_id": "resource:japanese:minna_no_nihongo:007:source.md",
+      "node_type": "resource",
+      "student_id": "",
+      "name": "",
+      "label": "",
+      "pattern": "",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "error_type": "",
+      "diagnosis": "",
+      "source_file": "data/materials/japanese/minna_no_nihongo/lesson_007/source.md",
+      "sentence": "",
+      "answer": ""
+    },
+    {
       "node_id": "student:default_student",
       "node_type": "student",
       "student_id": "default_student",
@@ -787,6 +883,27 @@
     {
       "source": "exercise:006:名词否定:サントスさんは学生じゃありません",
       "target": "knowledge:japanese:minna_no_nihongo:006:名词否定",
+      "edge_type": "exercise_targets_knowledge",
+      "weight": "1.0000",
+      "metadata": "{}"
+    },
+    {
+      "source": "exercise:006:地点で动词过去式:デパートに紅茶を買いました",
+      "target": "knowledge:japanese:minna_no_nihongo:006:地点で动词过去式",
+      "edge_type": "exercise_targets_knowledge",
+      "weight": "1.0000",
+      "metadata": "{}"
+    },
+    {
+      "source": "exercise:007:指示代词:それは辞書ですか。",
+      "target": "knowledge:japanese:minna_no_nihongo:007:指示代词",
+      "edge_type": "exercise_targets_knowledge",
+      "weight": "1.0000",
+      "metadata": "{}"
+    },
+    {
+      "source": "exercise:007:指示连体词:この本はわたしのです。",
+      "target": "knowledge:japanese:minna_no_nihongo:007:指示连体词",
       "edge_type": "exercise_targets_knowledge",
       "weight": "1.0000",
       "metadata": "{}"
@@ -932,6 +1049,20 @@
       "metadata": "{}"
     },
     {
+      "source": "knowledge:japanese:minna_no_nihongo:007:指示代词",
+      "target": "resource:japanese:minna_no_nihongo:007:source.md",
+      "edge_type": "knowledge_from_resource",
+      "weight": "2.0000",
+      "metadata": "{}"
+    },
+    {
+      "source": "knowledge:japanese:minna_no_nihongo:007:指示连体词",
+      "target": "resource:japanese:minna_no_nihongo:007:source.md",
+      "edge_type": "knowledge_from_resource",
+      "weight": "2.0000",
+      "metadata": "{}"
+    },
+    {
       "source": "student:default_student",
       "target": "error:particle:地点へ行きます:这里可能把助词「を」用错了。表示去某地时，一般用「へ」或「に」，如「京都へ行きます」。",
       "edge_type": "student_made_error",
@@ -998,8 +1129,8 @@
       "source": "student:default_student",
       "target": "knowledge:japanese:minna_no_nihongo:006:地点へ行きます",
       "edge_type": "student_practiced_knowledge",
-      "weight": "82.0000",
-      "metadata": "{'correct_count': 23, 'error_count': 17, 'mastery_level': 5}"
+      "weight": "86.0000",
+      "metadata": "{'correct_count': 25, 'error_count': 17, 'mastery_level': 5}"
     },
     {
       "source": "student:default_student",
@@ -1016,6 +1147,6 @@
       "metadata": "{'correct_count': 2, 'error_count': 3, 'mastery_level': 2}"
     }
   ],
-  "node_count": 47,
-  "edge_count": 37
+  "node_count": 53,
+  "edge_count": 42
 }

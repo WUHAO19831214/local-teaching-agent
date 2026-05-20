@@ -1,0 +1,3 @@
+sentence,meaning,label,pattern,lesson,source_section
+それは辞書ですか。,,指示代词,これ／それ／あれ,007,training_increment_lesson007.csv
+この本はわたしのです。,,指示连体词,このN／そのN／あのN,007,training_increment_lesson007.csv

@@ -5,7 +5,7 @@
     {
       "target_label": "地点へ行きます",
       "reason": "该学生在「地点へ行きます」相关练习中累计出现 17 次错误。",
-      "priority_score": 0.7791,
+      "priority_score": 0.7767,
       "recommended_action": "先复习「地点へ行きます」的核心用法，再做 3 道替换练习。",
       "example_exercise": "私は学校___行きます。"
     },
@@ -31,11 +31,11 @@
       "example_exercise": "サッカーをします"
     },
     {
-      "target_label": "动词ましょう",
-      "reason": "该学生对「动词ましょう」接触较少，mastery_level=1。",
+      "target_label": "指示代词",
+      "reason": "该学生对「指示代词」接触较少，mastery_level=0。",
       "priority_score": 0.25,
-      "recommended_action": "先复习「动词ましょう」的核心用法，再做 3 道替换练习。",
-      "example_exercise": "ちょっと休みましょう"
+      "recommended_action": "先复习「指示代词」的核心用法，再做 3 道替换练习。",
+      "example_exercise": "それは辞書ですか。"
     }
   ],
   "top_risk_knowledge": [
@@ -45,9 +45,9 @@
       "lesson": "006",
       "subject": "japanese",
       "course": "minna_no_nihongo",
-      "risk_score": 0.7791,
+      "risk_score": 0.7767,
       "raw_error_signal": 17.0,
-      "mastery_signal": 4.4188
+      "mastery_signal": 4.4659
     },
     {
       "node_id": "knowledge:japanese:minna_no_nihongo:006:过去式",
