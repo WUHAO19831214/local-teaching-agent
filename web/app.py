@@ -23,6 +23,8 @@ os.environ.setdefault("TF_CPP_MIN_LOG_LEVEL", "2")
 from app.local_agent import LocalTeachingAgent
 from app.review_manager import record_error_if_needed
 from app.student_profile import ensure_student_profile, log_interaction, read_json, student_dir
+from gnn.build_learning_graph import build_learning_graph
+from gnn.graph_recommender import recommend_next
 from scripts.import_ocr_package import import_ocr_package
 
 
@@ -144,6 +146,20 @@ def build_student_report(student_id: str) -> dict[str, Any]:
     }
 
 
+def build_graph_summary(student_id: str) -> dict[str, Any]:
+    graph = build_learning_graph(student_id)
+    recommendations = recommend_next(student_id)
+    nodes = graph.get("nodes", [])
+    return {
+        "node_count": graph.get("node_count", 0),
+        "edge_count": graph.get("edge_count", 0),
+        "knowledge_count": len([node for node in nodes if node.get("node_type") == "knowledge"]),
+        "error_count": len([node for node in nodes if node.get("node_type") == "error"]),
+        "top_risk_knowledge": recommendations.get("top_risk_knowledge", [])[:5],
+        "recommendations": recommendations.get("recommendations", []),
+    }
+
+
 @app.get("/")
 def index():
     return render_template("index.html")
@@ -208,6 +224,12 @@ def analyze():
 def student_report():
     student_id = request.args.get("student_id", "default_student")
     return jsonify(build_student_report(student_id))
+
+
+@app.get("/api/graph_summary")
+def graph_summary():
+    student_id = request.args.get("student_id", "default_student")
+    return jsonify(build_graph_summary(student_id))
 
 
 @app.get("/api/materials")

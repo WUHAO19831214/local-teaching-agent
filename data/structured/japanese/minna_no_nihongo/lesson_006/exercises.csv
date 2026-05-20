@@ -1,0 +1,7 @@
+prompt,answer,label,pattern,lesson,type
+きのう何をしましたか,,过去式疑问句,何をしましたか,006,recognition
+何を食べますか,,何をしますか,何をVますか,006,recognition
+いっしょに京都へ行きませんか,,动词ませんか,Vませんか,006,recognition
+ちょっと休みましょう,,动词ましょう,Vましょう,006,recognition
+いっしょに昼ごはんを食べませんか,,动词ませんか,Vませんか,006,recognition
+ええ、食べましょう,,动词ましょう,Vましょう,006,recognition

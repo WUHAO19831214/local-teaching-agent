@@ -1,0 +1,29 @@
+source,target,edge_type,weight,metadata
+error:particle:地点へ行きます:这里可能把助词「を」用错了。表示去某地时，一般用「へ」或「に」，如「京都へ行きます」。,knowledge:japanese:minna_no_nihongo:006:地点へ行きます,error_related_to_knowledge,1.0000,{}
+error:particle:过去式疑问句:更自然的表达是「何をしましたか」，这里「何」后面通常加「を」。,knowledge:japanese:minna_no_nihongo:006:过去式疑问句,error_related_to_knowledge,1.0000,{}
+exercise:6:何をしますか:何を食べますか,knowledge:japanese:minna_no_nihongo:6:何をしますか,exercise_targets_knowledge,1.0000,{}
+exercise:6:动词ましょう:ええ、食べましょう,knowledge:japanese:minna_no_nihongo:6:动词ましょう,exercise_targets_knowledge,1.0000,{}
+exercise:6:动词ましょう:ちょっと休みましょう,knowledge:japanese:minna_no_nihongo:6:动词ましょう,exercise_targets_knowledge,1.0000,{}
+exercise:6:动词ませんか:いっしょに京都へ行きませんか,knowledge:japanese:minna_no_nihongo:6:动词ませんか,exercise_targets_knowledge,1.0000,{}
+exercise:6:动词ませんか:いっしょに昼ごはんを食べませんか,knowledge:japanese:minna_no_nihongo:6:动词ませんか,exercise_targets_knowledge,1.0000,{}
+exercise:6:名词をします:サッカーをします,knowledge:japanese:minna_no_nihongo:6:名词をします,exercise_targets_knowledge,1.0000,{}
+exercise:6:名词をします:テニスをします,knowledge:japanese:minna_no_nihongo:6:名词をします,exercise_targets_knowledge,1.0000,{}
+exercise:6:名词をします:宿題をします,knowledge:japanese:minna_no_nihongo:6:名词をします,exercise_targets_knowledge,1.0000,{}
+exercise:6:名词をします:電話をします,knowledge:japanese:minna_no_nihongo:6:名词をします,exercise_targets_knowledge,1.0000,{}
+exercise:6:名词を动词:ジュースを飲みます,knowledge:japanese:minna_no_nihongo:6:名词を动词,exercise_targets_knowledge,1.0000,{}
+exercise:6:名词を动词:パンを食べます,knowledge:japanese:minna_no_nihongo:6:名词を动词,exercise_targets_knowledge,1.0000,{}
+exercise:6:回应表达:京都ですか。いいですね,knowledge:japanese:minna_no_nihongo:6:回应表达,exercise_targets_knowledge,1.0000,{}
+exercise:6:地点で动词:駅で新聞を買います,knowledge:japanese:minna_no_nihongo:6:地点で动词,exercise_targets_knowledge,1.0000,{}
+exercise:6:地点で动词过去式:デパートで紅茶を買いました,knowledge:japanese:minna_no_nihongo:6:地点で动词过去式,exercise_targets_knowledge,1.0000,{}
+exercise:6:地点へ行きます:京都へ行きます,knowledge:japanese:minna_no_nihongo:6:地点へ行きます,exercise_targets_knowledge,1.0000,{}
+exercise:6:过去式:日曜日京都へ行きました,knowledge:japanese:minna_no_nihongo:6:过去式,exercise_targets_knowledge,1.0000,{}
+exercise:6:过去式疑问句:きのう何をしましたか,knowledge:japanese:minna_no_nihongo:6:过去式疑问句,exercise_targets_knowledge,1.0000,{}
+knowledge:japanese:minna_no_nihongo:006:名词を动词,knowledge:japanese:minna_no_nihongo:006:何をしますか,knowledge_prerequisite,1.0000,{}
+knowledge:japanese:minna_no_nihongo:006:地点へ行きます,knowledge:japanese:minna_no_nihongo:006:动词ませんか,knowledge_prerequisite,1.0000,{}
+knowledge:japanese:minna_no_nihongo:006:过去式,knowledge:japanese:minna_no_nihongo:006:过去式疑问句,knowledge_prerequisite,1.0000,{}
+student:default_student,error:particle:地点へ行きます:这里可能把助词「を」用错了。表示去某地时，一般用「へ」或「に」，如「京都へ行きます」。,student_made_error,7.0000,{}
+student:default_student,error:particle:过去式疑问句:更自然的表达是「何をしましたか」，这里「何」后面通常加「を」。,student_made_error,1.0000,{}
+student:default_student,knowledge:japanese:minna_no_nihongo:006:动词ましょう,student_practiced_knowledge,4.0000,"{'correct_count': 2, 'error_count': 0, 'mastery_level': 1}"
+student:default_student,knowledge:japanese:minna_no_nihongo:006:动词ませんか,student_practiced_knowledge,4.0000,"{'correct_count': 2, 'error_count': 0, 'mastery_level': 1}"
+student:default_student,knowledge:japanese:minna_no_nihongo:006:地点へ行きます,student_practiced_knowledge,41.0000,"{'correct_count': 13, 'error_count': 7, 'mastery_level': 5}"
+student:default_student,knowledge:japanese:minna_no_nihongo:006:过去式疑问句,student_practiced_knowledge,2.0000,"{'correct_count': 0, 'error_count': 1, 'mastery_level': 2}"

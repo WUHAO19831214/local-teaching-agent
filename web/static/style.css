@@ -85,6 +85,10 @@ h3 {
   margin-top: 16px;
 }
 
+.gnn-panel {
+  margin-top: 16px;
+}
+
 .panel {
   background: var(--panel);
   border: 1px solid var(--line);
@@ -317,13 +321,16 @@ dd {
 }
 
 .summary-list,
-.review-list {
+.review-list,
+.gnn-summary,
+.recommendation-list {
   display: grid;
   gap: 10px;
 }
 
 .metric,
-.review-item {
+.review-item,
+.recommendation-item {
   border: 1px solid var(--line);
   border-radius: 6px;
   padding: 10px;
@@ -331,9 +338,16 @@ dd {
 }
 
 .metric strong,
-.review-item strong {
+.review-item strong,
+.recommendation-item strong {
   display: block;
   margin-bottom: 4px;
+}
+
+.gnn-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
 }
 
 .muted {
@@ -359,5 +373,9 @@ dd {
 
   .field-grid {
     grid-template-columns: 1fr;
+  }
+
+  .gnn-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }

@@ -8,6 +8,7 @@ const els = {
   gemmaBtn: document.querySelector("#gemmaBtn"),
   clearBtn: document.querySelector("#clearBtn"),
   refreshMaterialsBtn: document.querySelector("#refreshMaterialsBtn"),
+  refreshGnnBtn: document.querySelector("#refreshGnnBtn"),
   saveTempBtn: document.querySelector("#saveTempBtn"),
   importMaterialBtn: document.querySelector("#importMaterialBtn"),
   status: document.querySelector("#status"),
@@ -19,6 +20,7 @@ const els = {
   reviewQueue: document.querySelector("#reviewQueue"),
   materialsList: document.querySelector("#materialsList"),
   materialDetail: document.querySelector("#materialDetail"),
+  gnnSummary: document.querySelector("#gnnSummary"),
   tempResource: document.querySelector("#tempResource"),
   importPath: document.querySelector("#importPath"),
 };
@@ -88,6 +90,21 @@ async function loadReport() {
   } catch (error) {
     els.summary.textContent = "学情读取失败";
     els.reviewQueue.textContent = error.message;
+  }
+}
+
+async function loadGnnSummary() {
+  const studentId = els.studentId.value.trim() || "default_student";
+  els.gnnSummary.textContent = "正在构建学习图并生成推荐...";
+  try {
+    const response = await fetch(`/api/graph_summary?student_id=${encodeURIComponent(studentId)}`);
+    const data = await response.json();
+    if (!response.ok) {
+      throw new Error(data.error || "GNN 推荐生成失败");
+    }
+    renderGnnSummary(data);
+  } catch (error) {
+    els.gnnSummary.textContent = error.message;
   }
 }
 
@@ -271,6 +288,43 @@ function renderReport(report) {
     .join("");
 }
 
+function renderGnnSummary(data) {
+  const topRisk = data.top_risk_knowledge || [];
+  const recommendations = data.recommendations || [];
+  const riskText = topRisk.length
+    ? topRisk
+        .slice(0, 3)
+        .map((item) => `${item.label}: ${Number(item.risk_score || 0).toFixed(3)}`)
+        .join("；")
+    : "暂无";
+  const recommendationHtml = recommendations.length
+    ? recommendations
+        .map(
+          (item) => `
+            <article class="recommendation-item">
+              <strong>${escapeHtml(item.target_label || "")}</strong>
+              <div>优先级：${Number(item.priority_score || 0).toFixed(3)}</div>
+              <div>推荐理由：${escapeHtml(item.reason || "")}</div>
+              <div>下一步：${escapeHtml(item.recommended_action || "")}</div>
+              <div>练习：${escapeHtml(item.example_exercise || "")}</div>
+            </article>
+          `
+        )
+        .join("")
+    : `<div class="metric muted">暂无推荐。</div>`;
+
+  els.gnnSummary.innerHTML = `
+    <div class="gnn-metrics">
+      <div class="metric"><strong>图节点数</strong><span>${data.node_count || 0}</span></div>
+      <div class="metric"><strong>图边数</strong><span>${data.edge_count || 0}</span></div>
+      <div class="metric"><strong>知识点节点</strong><span>${data.knowledge_count || 0}</span></div>
+      <div class="metric"><strong>错误节点</strong><span>${data.error_count || 0}</span></div>
+    </div>
+    <div class="metric"><strong>当前风险最高知识点</strong><span>${escapeHtml(riskText)}</span></div>
+    <div class="recommendation-list">${recommendationHtml}</div>
+  `;
+}
+
 function escapeHtml(value) {
   return String(value)
     .replaceAll("&", "&amp;")
@@ -291,9 +345,12 @@ els.clearBtn.addEventListener("click", () => {
   els.status.textContent = "就绪";
 });
 els.studentId.addEventListener("change", loadReport);
+els.studentId.addEventListener("change", loadGnnSummary);
 els.refreshMaterialsBtn.addEventListener("click", loadMaterials);
+els.refreshGnnBtn.addEventListener("click", loadGnnSummary);
 els.saveTempBtn.addEventListener("click", saveTempResource);
 els.importMaterialBtn.addEventListener("click", importMaterialPath);
 
 loadReport();
 loadMaterials();
+loadGnnSummary();

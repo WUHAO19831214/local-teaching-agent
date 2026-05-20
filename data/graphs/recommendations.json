@@ -1,0 +1,93 @@
+{
+  "student_id": "default_student",
+  "graph_path": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/graphs/learning_graph.json",
+  "recommendations": [
+    {
+      "target_label": "地点へ行きます",
+      "reason": "该学生在「地点へ行きます」相关练习中累计出现 7 次错误。",
+      "priority_score": 0.8131,
+      "recommended_action": "先复习「地点へ行きます」的核心用法，再做 3 道替换练习。",
+      "example_exercise": "私は学校___行きます。"
+    },
+    {
+      "target_label": "过去式",
+      "reason": "该学生在「过去式疑问句」相关练习中累计出现 1 次错误；其先修知识「过去式」尚未稳定掌握。",
+      "priority_score": 0.4222,
+      "recommended_action": "先复习「过去式」的核心用法，再做 3 道替换练习。",
+      "example_exercise": "日曜日京都へ行きました"
+    },
+    {
+      "target_label": "名词を动词",
+      "reason": "该学生对「何をしますか」接触较少，mastery_level=0；其先修知识「名词を动词」尚未稳定掌握。",
+      "priority_score": 0.37,
+      "recommended_action": "先复习「名词を动词」的核心用法，再做 3 道替换练习。",
+      "example_exercise": "ジュース___飲みます。"
+    },
+    {
+      "target_label": "名词をします",
+      "reason": "该学生对「名词をします」接触较少，mastery_level=0。",
+      "priority_score": 0.25,
+      "recommended_action": "先复习「名词をします」的核心用法，再做 3 道替换练习。",
+      "example_exercise": "サッカーをします"
+    },
+    {
+      "target_label": "地点で动词",
+      "reason": "该学生对「地点で动词」接触较少，mastery_level=0。",
+      "priority_score": 0.25,
+      "recommended_action": "先复习「地点で动词」的核心用法，再做 3 道替换练习。",
+      "example_exercise": "駅で新聞を買います"
+    }
+  ],
+  "top_risk_knowledge": [
+    {
+      "node_id": "knowledge:japanese:minna_no_nihongo:006:地点へ行きます",
+      "label": "地点へ行きます",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "risk_score": 0.8131,
+      "raw_error_signal": 7.0,
+      "mastery_signal": 3.7377
+    },
+    {
+      "node_id": "knowledge:japanese:minna_no_nihongo:006:过去式疑问句",
+      "label": "过去式疑问句",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "risk_score": 0.3022,
+      "raw_error_signal": 1.0,
+      "mastery_signal": 1.0986
+    },
+    {
+      "node_id": "knowledge:japanese:minna_no_nihongo:006:过去式",
+      "label": "过去式",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "risk_score": 0.2875,
+      "raw_error_signal": 0.35,
+      "mastery_signal": 0.0
+    },
+    {
+      "node_id": "knowledge:japanese:minna_no_nihongo:006:何をしますか",
+      "label": "何をしますか",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "risk_score": 0.25,
+      "raw_error_signal": 0.0,
+      "mastery_signal": 0.0
+    },
+    {
+      "node_id": "knowledge:japanese:minna_no_nihongo:006:名词をします",
+      "label": "名词をします",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "risk_score": 0.25,
+      "raw_error_signal": 0.0,
+      "mastery_signal": 0.0
+    }
+  ]
+}

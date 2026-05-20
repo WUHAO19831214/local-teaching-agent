@@ -11,3 +11,6 @@ data/sessions/
 data/materials/**/temp_resources/
 data/materials/**/temp_sentences.csv
 data/training.generated.csv
+
+data/materials/**/images/
+data/materials/**/source.json

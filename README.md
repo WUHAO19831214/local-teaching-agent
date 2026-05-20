@@ -4,6 +4,32 @@
 
 第一版只做 CLI，不做网页、不做数据库、不做多用户，目标是在 Mac mini M4 上完全离线运行。
 
+## ANN 与 GNN 的分工
+
+当前系统采用并行协作结构，而不是用 GNN 替换 ANN：
+
+- ANN：负责句子级分类，把学生输入的日语句子识别为语法标签，例如 `地点へ行きます`。
+- GNN learning graph：负责学生、知识点、错误、教材资源和练习之间的关系建模，用于学情诊断、知识追踪和练习推荐。
+- Gemma：负责把 ANN 识别结果、规则诊断和 GNN 推荐转化为面向初学者的自然语言教学解释。
+
+当前 GNN 是规则图传播 baseline：使用 `networkx + numpy` 构建本地学习图，依据错误次数、掌握度和先修关系计算 `risk_score`，生成可解释推荐。后续可以升级为 PyTorch Geometric 或 DGL 的真实 GNN，但第一版先保持离线、轻量、可解释。
+
+相关命令：
+
+```bash
+python scripts/build_learning_graph.py --student default_student
+python scripts/recommend_next.py --student default_student
+```
+
+输出：
+
+```text
+data/graphs/nodes.csv
+data/graphs/edges.csv
+data/graphs/learning_graph.json
+data/graphs/recommendations.json
+```
+
 ## 本机目录约定
 
 项目放在：
@@ -169,6 +195,73 @@ data/materials/japanese/minna_no_nihongo/lesson_006/
 
 第一版抽取规则很简单：含「を」「へ」「に」「で」「ます」「ました」「ませんか」「ましょう」的行进入 `sentences.csv`；含“语法”“文法”“句型”“例文”的段落进入 `grammar.csv`；无法判断的内容先进入 `sentences.csv`，后续人工修正。
 
+## 教材结构化解析
+
+OCR 只能把教材变成文本，不能直接得到教学结构。结构化解析层会继续识别课次、单词、语法点、例句、会话、练习和 ANN 训练候选样本。当前以《大家的日语 初级1》第6课为起始案例：
+
+```bash
+python scripts/structure_textbook.py \
+  --source data/raw_md \
+  --subject japanese \
+  --course minna_no_nihongo \
+  --lesson 006
+```
+
+输出目录：
+
+```text
+data/structured/japanese/minna_no_nihongo/lesson_006/
+├── structured_lesson.json
+├── vocabulary.csv
+├── grammar.csv
+├── examples.csv
+├── exercises.csv
+├── training_candidates.csv
+└── validation_report.md
+```
+
+验证结构化结果：
+
+```bash
+python scripts/validate_structured_lesson.py \
+  --subject japanese \
+  --course minna_no_nihongo \
+  --lesson 006
+```
+
+把结构化候选样本追加到教师审核池：
+
+```bash
+python scripts/import_training_candidates.py \
+  --subject japanese \
+  --course minna_no_nihongo \
+  --lesson 006
+```
+
+完整流程：
+
+```text
+OCR工具输出：XX.md / XX.json / images/
+↓
+structure_textbook.py
+↓
+structured_lesson.json
+↓
+validate_structured_lesson.py
+↓
+training_candidates.csv
+↓
+import_training_candidates.py
+↓
+teacher review
+↓
+approve_training_samples.py
+↓
+train_ann.py
+```
+
+注意：`training_candidates.csv` 的 `status` 默认为 `pending`，只进入 `data/review/candidate_training_samples.csv` 等待教师审核，不会直接写入 `data/training.csv`，也不会自动重新训练 ANN。
+
 ## 教材样本审核
 
 从教材档案生成候选训练样本：
@@ -293,6 +386,7 @@ UI 包含：
 - 学情摘要区：当前进度、总交互次数、高频错误、未掌握错误数、下一步建议。
 - 错误复习区：读取 `review_queue.json` 中的错误和 mastered 状态。
 - 教材资源区：查看已导入课程，选择课程后自动填充学科、课程和课次。
+- GNN 学习路径推荐区：显示学习图节点数、边数、风险知识点和下一步练习建议。
 
 也可以使用启动脚本：
 

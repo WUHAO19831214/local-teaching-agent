@@ -2,11 +2,12 @@
   "subject": "japanese",
   "course": "minna_no_nihongo",
   "lesson": "006",
-  "source_path": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/raw_md",
-  "imported_at": "2026-05-19T22:11:56+08:00",
+  "source_path": "/Users/wuhao/my-pdf-tool/datasets/dajiaderiyuchuji1xuesyongshufull",
+  "imported_at": "2026-05-19T22:21:22+08:00",
   "files": [
     "data/materials/japanese/minna_no_nihongo/lesson_006/source.md",
-    "data/materials/japanese/minna_no_nihongo/lesson_006/source.json"
+    "data/materials/japanese/minna_no_nihongo/lesson_006/source.json",
+    "data/materials/japanese/minna_no_nihongo/lesson_006/images"
   ],
   "notes": "First-pass OCR import. Please review vocabulary.csv, grammar.csv, and sentences.csv manually."
 }

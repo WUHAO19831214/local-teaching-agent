@@ -1,0 +1,17 @@
+text,label,explanation,pattern,lesson,subject,course,source,status
+ジュースを飲みます,名词を动词,「を」标记动作对象，后接礼貌形动词。,NをVます,006,japanese,minna_no_nihongo,structured_lesson.json,pending
+パンを食べます,名词を动词,「を」标记动作对象，后接礼貌形动词。,NをVます,006,japanese,minna_no_nihongo,structured_lesson.json,pending
+サッカーをします,名词をします,「Nをします」表示做某项活动、运动、任务或事情。,Nをします,006,japanese,minna_no_nihongo,structured_lesson.json,pending
+テニスをします,名词をします,「Nをします」表示做某项活动、运动、任务或事情。,Nをします,006,japanese,minna_no_nihongo,structured_lesson.json,pending
+宿題をします,名词をします,「Nをします」表示做某项活动、运动、任务或事情。,Nをします,006,japanese,minna_no_nihongo,structured_lesson.json,pending
+電話をします,名词をします,「Nをします」表示做某项活动、运动、任务或事情。,Nをします,006,japanese,minna_no_nihongo,structured_lesson.json,pending
+京都へ行きます,地点へ行きます,「へ」表示移动方向，后接「行きます」表示去某地。,場所へ行きます,006,japanese,minna_no_nihongo,structured_lesson.json,pending
+駅で新聞を買います,地点で动词,「で」表示动作发生的地点。,場所でVます,006,japanese,minna_no_nihongo,structured_lesson.json,pending
+デパートで紅茶を買いました,过去式,「ました」表示过去发生的动作。,Vました,006,japanese,minna_no_nihongo,structured_lesson.json,pending
+きのう何をしましたか,过去式疑问句,「何をしましたか」用于询问过去做了什么。,何をしましたか,006,japanese,minna_no_nihongo,structured_lesson.json,pending
+何を食べますか,何をしますか,「何を」用于询问动作对象。,何をVますか,006,japanese,minna_no_nihongo,structured_lesson.json,pending
+いっしょに京都へ行きませんか,动词ませんか,「ませんか」用于邀请或提议对方一起做某事。,Vませんか,006,japanese,minna_no_nihongo,structured_lesson.json,pending
+ちょっと休みましょう,动词ましょう,「ましょう」用于提出一起做某事或回应提议。,Vましょう,006,japanese,minna_no_nihongo,structured_lesson.json,pending
+いっしょに昼ごはんを食べませんか,动词ませんか,「ませんか」用于邀请或提议对方一起做某事。,Vませんか,006,japanese,minna_no_nihongo,structured_lesson.json,pending
+ええ、食べましょう,动词ましょう,「ましょう」用于提出一起做某事或回应提议。,Vましょう,006,japanese,minna_no_nihongo,structured_lesson.json,pending
+日曜日京都へ行きました,过去式,「ました」表示过去发生的动作。,Vました,006,japanese,minna_no_nihongo,structured_lesson.json,pending
