@@ -37,6 +37,7 @@ from gnn.build_learning_graph import build_learning_graph
 from gnn.graph_recommender import recommend_next
 from gnn.graph_schema import PREREQUISITES
 from scripts.approve_training_samples import approve_samples
+from scripts.audit_exercise_coverage import audit_all_lessons, audit_lesson_coverage
 from scripts.incremental_import_knowledge import incremental_import_knowledge
 from scripts.import_ocr_package import import_ocr_package
 from scripts.import_training_candidates import import_training_candidates
@@ -893,6 +894,48 @@ def build_student_report(student_id: str) -> dict[str, Any]:
     }
 
 
+def file_mtime_iso(path: Path) -> str:
+    if not path.exists():
+        return ""
+    return datetime.fromtimestamp(path.stat().st_mtime, timezone.utc).astimezone().isoformat(timespec="seconds")
+
+
+def training_pipeline_status() -> dict[str, Any]:
+    candidate_rows = read_candidates()
+    approved_rows = read_csv_rows(APPROVED_PATH)
+    training_rows = read_csv_rows(TRAINING_PATH)
+    training_key_set = {
+        (row.get("text", "").strip(), row.get("label", "").strip())
+        for row in training_rows
+        if row.get("text", "").strip() and row.get("label", "").strip()
+    }
+    approved_keys = [
+        (row.get("text", "").strip(), row.get("label", "").strip())
+        for row in approved_rows
+        if row.get("text", "").strip() and row.get("label", "").strip()
+    ]
+    approved_not_applied = [key for key in approved_keys if key not in training_key_set]
+    model_path = PROJECT_ROOT / "models" / "ann_model.keras"
+    model_mtime = model_path.stat().st_mtime if model_path.exists() else 0
+    training_mtime = TRAINING_PATH.stat().st_mtime if TRAINING_PATH.exists() else 0
+    warnings: list[str] = []
+    if approved_not_applied:
+        warnings.append("有已批准样本尚未应用到 training.csv。")
+    if training_mtime and (not model_mtime or training_mtime > model_mtime):
+        warnings.append("训练数据已更新，但模型可能尚未重新训练。")
+    return {
+        "candidate_count": len(candidate_rows),
+        "approved_count": len(approved_rows),
+        "training_count": len(training_rows),
+        "approved_not_applied_count": len(approved_not_applied),
+        "applied_count": len(approved_keys) - len(approved_not_applied),
+        "model_last_modified": file_mtime_iso(model_path),
+        "training_csv_last_modified": file_mtime_iso(TRAINING_PATH),
+        "possibly_untrained_samples": len(training_rows) if training_mtime and (not model_mtime or training_mtime > model_mtime) else 0,
+        "warnings": warnings,
+    }
+
+
 def build_graph_summary(student_id: str) -> dict[str, Any]:
     graph = build_learning_graph(student_id)
     recommendations = recommend_next(student_id)
@@ -1376,6 +1419,27 @@ def training_candidates():
             "label_registry": read_label_registry(),
         }
     )
+
+
+@app.get("/api/exercise_coverage")
+def exercise_coverage_api():
+    subject = request.args.get("subject", "japanese")
+    course = request.args.get("course", "minna_no_nihongo")
+    lesson = request.args.get("lesson", "004")
+    return jsonify(audit_lesson_coverage(subject, course, lesson))
+
+
+@app.post("/api/exercise_coverage_all")
+def exercise_coverage_all_api():
+    payload = request.get_json(silent=True) or {}
+    subject = str(payload.get("subject") or "japanese")
+    course = str(payload.get("course") or "minna_no_nihongo")
+    return jsonify(audit_all_lessons(subject, course))
+
+
+@app.get("/api/training_pipeline_status")
+def training_pipeline_status_api():
+    return jsonify(training_pipeline_status())
 
 
 @app.get("/api/diagnosis_conflicts")

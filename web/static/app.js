@@ -106,6 +106,14 @@ const els = {
   candidateSubject: document.querySelector("#candidateSubject"),
   candidateCourse: document.querySelector("#candidateCourse"),
   candidateLesson: document.querySelector("#candidateLesson"),
+  coverageSubject: document.querySelector("#coverageSubject"),
+  coverageCourse: document.querySelector("#coverageCourse"),
+  coverageLesson: document.querySelector("#coverageLesson"),
+  checkCoverageBtn: document.querySelector("#checkCoverageBtn"),
+  checkAllCoverageBtn: document.querySelector("#checkAllCoverageBtn"),
+  coverageResult: document.querySelector("#coverageResult"),
+  checkPipelineStatusBtn: document.querySelector("#checkPipelineStatusBtn"),
+  pipelineStatus: document.querySelector("#pipelineStatus"),
   labelOptions: document.querySelector("#labelOptions"),
   labelSearch: document.querySelector("#labelSearch"),
   labelDictionaryList: document.querySelector("#labelDictionaryList"),
@@ -1366,6 +1374,117 @@ async function retrainAnn() {
   }
 }
 
+function metricCards(items, className) {
+  return `<div class="${className}">${items.map(([label, value]) => `
+    <div class="metric"><strong>${escapeHtml(label)}</strong><span>${escapeHtml(String(value ?? "-"))}</span></div>
+  `).join("")}</div>`;
+}
+
+function renderMissingRules(items) {
+  if (!items || !items.length) {
+    return "<div class=\"metric good\">暂无缺失规则。</div>";
+  }
+  return `<ul class="coverage-missing">${items.slice(0, 12).map((item) => `
+    <li><strong>${escapeHtml(item.label || "unknown")}</strong> / ${escapeHtml(item.pattern || "-")}<br />
+      <span class="muted">${escapeHtml((item.examples || []).join("；"))}</span>
+    </li>
+  `).join("")}</ul>`;
+}
+
+function renderCoverageReport(report) {
+  if (!report) {
+    els.coverageResult.textContent = "暂无报告。";
+    return;
+  }
+  els.coverageResult.className = "coverage-result message";
+  els.coverageResult.innerHTML = `
+    <strong>${escapeHtml(report.subject || "")} / ${escapeHtml(report.course || "")} / lesson ${escapeHtml(report.lesson || "")}</strong>
+    ${metricCards([
+      ["语法点数量", report.grammar_count || 0],
+      ["例句数量", report.example_count || 0],
+      ["训练候选数量", report.training_candidate_count || 0],
+      ["可生成中译日", report.translate_zh_to_ja_count || 0],
+      ["可生成填空", report.fill_blank_count || 0],
+      ["可生成纠错", report.correction_count || 0],
+    ], "coverage-metrics")}
+    <div><strong>缺少填空规则</strong>${renderMissingRules(report.missing_fill_blank_rules || [])}</div>
+    <div><strong>缺少纠错规则</strong>${renderMissingRules(report.missing_correction_rules || [])}</div>
+    <div><strong>建议</strong>${(report.recommendations || []).length ? `<ul class="coverage-missing">${report.recommendations.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>` : "<div class=\"metric good\">暂无建议。</div>"}</div>
+  `;
+}
+
+async function checkExerciseCoverage() {
+  const params = new URLSearchParams({
+    subject: els.coverageSubject.value.trim() || "japanese",
+    course: els.coverageCourse.value.trim() || "minna_no_nihongo",
+    lesson: els.coverageLesson.value.trim() || "004",
+  });
+  els.coverageResult.className = "coverage-result message muted";
+  els.coverageResult.textContent = "正在检查当前课练习覆盖率...";
+  try {
+    const response = await fetch(`/api/exercise_coverage?${params.toString()}`);
+    const data = await response.json();
+    if (!response.ok) throw new Error(data.error || "覆盖率检查失败");
+    renderCoverageReport(data);
+  } catch (error) {
+    els.coverageResult.className = "coverage-result message warn";
+    els.coverageResult.textContent = error.message;
+  }
+}
+
+async function checkAllExerciseCoverage() {
+  els.coverageResult.className = "coverage-result message muted";
+  els.coverageResult.textContent = "正在检查全部课练习覆盖率...";
+  try {
+    const data = await apiPost("/api/exercise_coverage_all", {
+      subject: els.coverageSubject.value.trim() || "japanese",
+      course: els.coverageCourse.value.trim() || "minna_no_nihongo",
+    });
+    const lessons = data.lessons || [];
+    els.coverageResult.className = "coverage-result message";
+    els.coverageResult.innerHTML = lessons.length
+      ? lessons.map((report) => `
+          <details class="review-item">
+            <summary><strong>lesson ${escapeHtml(report.lesson || "")}</strong><span>填空 ${report.fill_blank_count || 0} / 中译日 ${report.translate_zh_to_ja_count || 0} / 纠错 ${report.correction_count || 0}</span></summary>
+            <div>语法点：${report.grammar_count || 0} ｜ 例句：${report.example_count || 0} ｜ 训练候选：${report.training_candidate_count || 0}</div>
+          </details>
+        `).join("")
+      : "未找到可检查的课次。";
+  } catch (error) {
+    els.coverageResult.className = "coverage-result message warn";
+    els.coverageResult.textContent = error.message;
+  }
+}
+
+async function checkTrainingPipelineStatus() {
+  els.pipelineStatus.className = "pipeline-status message muted";
+  els.pipelineStatus.textContent = "正在检查训练样本状态链...";
+  try {
+    const response = await fetch("/api/training_pipeline_status");
+    const data = await response.json();
+    if (!response.ok) throw new Error(data.error || "训练状态检查失败");
+    const shouldRetrain = (data.warnings || []).some((item) => item.includes("重新训练"));
+    els.pipelineStatus.className = `pipeline-status message ${data.warnings?.length ? "warn" : "good"}`;
+    els.pipelineStatus.innerHTML = `
+      ${metricCards([
+        ["候选样本数", data.candidate_count || 0],
+        ["已批准样本数", data.approved_count || 0],
+        ["正式训练样本数", data.training_count || 0],
+        ["approved 未 applied", data.approved_not_applied_count || 0],
+        ["applied 数量", data.applied_count || 0],
+        ["可能未训练样本", data.possibly_untrained_samples || 0],
+      ], "pipeline-metrics")}
+      <div class="metric"><strong>training.csv 最近修改时间</strong><span>${escapeHtml(data.training_csv_last_modified || "-")}</span></div>
+      <div class="metric"><strong>ANN 模型最近训练时间</strong><span>${escapeHtml(data.model_last_modified || "-")}</span></div>
+      <div class="metric"><strong>是否建议重新训练 ANN</strong><span>${shouldRetrain ? "是" : "否"}</span></div>
+      ${(data.warnings || []).length ? `<ul class="coverage-missing">${data.warnings.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>` : "<div class=\"metric good\">状态链未发现明显问题。</div>"}
+    `;
+  } catch (error) {
+    els.pipelineStatus.className = "pipeline-status message warn";
+    els.pipelineStatus.textContent = error.message;
+  }
+}
+
 function renderLabelRegistry() {
   if (!labelRegistry.length) {
     els.labelRegistryList.innerHTML = `<div class="metric muted">暂无标签。</div>`;
@@ -1671,6 +1790,9 @@ els.ignoreSelectedBtn.addEventListener("click", ignoreSelectedCandidates);
 els.approveAllBtn.addEventListener("click", approveAllCandidates);
 els.applyApprovedBtn.addEventListener("click", applyApprovedTraining);
 els.retrainBtn.addEventListener("click", retrainAnn);
+els.checkCoverageBtn.addEventListener("click", checkExerciseCoverage);
+els.checkAllCoverageBtn.addEventListener("click", checkAllExerciseCoverage);
+els.checkPipelineStatusBtn.addEventListener("click", checkTrainingPipelineStatus);
 els.refreshConflictsBtn.addEventListener("click", loadDiagnosisConflicts);
 els.normalizeSampleBtn.addEventListener("click", normalizeSample);
 els.addCandidateBtn.addEventListener("click", addCandidate);

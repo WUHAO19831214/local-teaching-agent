@@ -1238,11 +1238,41 @@ dd {
   margin-top: 0;
 }
 
+.coverage-review-section,
+.pipeline-status-section,
 .candidate-review-section,
 .training-ops-section {
   margin-top: 22px;
   border-top: 1px solid var(--line);
   padding-top: 18px;
+}
+
+.coverage-controls {
+  grid-template-columns: minmax(120px, 160px) minmax(170px, 220px) minmax(90px, 120px) minmax(220px, auto);
+}
+
+.coverage-result,
+.pipeline-status {
+  display: grid;
+  gap: 10px;
+}
+
+.coverage-metrics,
+.pipeline-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 8px;
+}
+
+.coverage-missing {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding-left: 18px;
+}
+
+.coverage-missing li {
+  line-height: 1.5;
 }
 
 .conflict-table {

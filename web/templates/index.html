@@ -326,6 +326,45 @@
             </div>
           </div>
 
+          <section class="coverage-review-section" aria-labelledby="coverage-title">
+            <div class="section-head">
+              <div>
+                <h2 id="coverage-title">练习生成覆盖率检查</h2>
+                <p>只做诊断报告，不修改训练数据，也不会重新训练。</p>
+              </div>
+            </div>
+            <div class="training-controls compact-review-controls coverage-controls">
+              <label>
+                subject
+                <input id="coverageSubject" value="japanese" autocomplete="off" />
+              </label>
+              <label>
+                course
+                <input id="coverageCourse" value="minna_no_nihongo" autocomplete="off" />
+              </label>
+              <label>
+                lesson
+                <input id="coverageLesson" value="004" autocomplete="off" />
+              </label>
+              <div class="toolbar">
+                <button id="checkCoverageBtn" type="button" class="secondary small">检查当前课</button>
+                <button id="checkAllCoverageBtn" type="button" class="secondary small">检查全部课</button>
+              </div>
+            </div>
+            <div id="coverageResult" class="coverage-result message muted">等待检查。</div>
+          </section>
+
+          <section class="pipeline-status-section" aria-labelledby="pipeline-status-title">
+            <div class="section-head">
+              <div>
+                <h2 id="pipeline-status-title">训练样本状态链</h2>
+                <p>pending：候选样本，未审核；approved：已批准但尚未进入 training.csv；applied：已写入 training.csv；trained：已用于最近一次 ANN 训练。</p>
+              </div>
+              <button id="checkPipelineStatusBtn" type="button" class="secondary small">检查训练状态</button>
+            </div>
+            <div id="pipelineStatus" class="pipeline-status message muted">等待检查。</div>
+          </section>
+
           <section class="conflict-review-section" id="diagnosisConflictReview" aria-labelledby="diagnosis-conflict-title">
             <div class="section-head">
               <div>
