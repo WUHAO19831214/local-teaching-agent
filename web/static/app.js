@@ -761,6 +761,9 @@ async function generateExercise(options = {}) {
       count: 1,
       exclude_keys: keepRecent ? recentExerciseKeys : [],
     });
+    if (data.debug) {
+      console.debug("exercise generation debug", data.debug);
+    }
     renderExerciseCard(data);
     rememberExerciseKey(data);
     els.sentence.value = "";

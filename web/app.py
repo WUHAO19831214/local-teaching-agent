@@ -279,6 +279,32 @@ def read_material_sentences(subject: str, course: str, lessons: list[str]) -> li
                         "source_file": source.name,
                     }
                 )
+        grammar_source = STRUCTURED_DIR / subject / course / lesson_folder(lesson_value) / "grammar.csv"
+        for row in read_csv_rows(grammar_source):
+            examples_text = row.get("examples", "")
+            try:
+                examples = json.loads(examples_text) if examples_text else []
+            except json.JSONDecodeError:
+                examples = re.findall(r"[^,，]+。", examples_text)
+            if isinstance(examples, str):
+                examples = [examples]
+            for example in examples if isinstance(examples, list) else []:
+                sentence = str(example or "").strip()
+                if not sentence or sentence in seen or not JAPANESE_RE.search(sentence):
+                    continue
+                seen.add(sentence)
+                rows.append(
+                    {
+                        "subject": subject,
+                        "course": course,
+                        "lesson": lesson_value,
+                        "sentence": sentence,
+                        "meaning": infer_meaning(sentence),
+                        "label": row.get("label", ""),
+                        "pattern": row.get("pattern", ""),
+                        "source_file": grammar_source.name,
+                    }
+                )
     return rows
 
 
@@ -298,8 +324,65 @@ def correction_variant(item: dict[str, str]) -> str:
     return ""
 
 
-def fill_blank_variant(item: dict[str, str]) -> tuple[str, str]:
+def fill_blank_variant(item: dict[str, str]) -> dict[str, str] | None:
     sentence = item.get("sentence", "")
+    label = item.get("label", "")
+    pattern = item.get("pattern", "")
+    context = f"{label} {pattern}"
+    if not sentence:
+        return None
+
+    if "から" in sentence and "まで" in sentence:
+        return {
+            "prompt_sentence": sentence.replace("から", "（　）", 1).replace("まで", "（　）", 1),
+            "answer": "から／まで",
+            "hint": "请填写表示起点和终点的助词。",
+        }
+    if "と" in sentence and ("名詞1と名詞2" in context or "並列" in context or "并列" in context):
+        return {
+            "prompt_sentence": sentence.replace("と", "（　）", 1),
+            "answer": "と",
+            "hint": "请填写连接两个名词的助词。",
+        }
+
+    if "時間" in context or "时间" in context or "动作时间" in context:
+        match = re.search(r"([0-9０-９一二三四五六七八九十百半]+時(?:半|[0-9０-９一二三四五六七八九十]+分)?|[0-9０-９一二三四五六七八九十]+月[0-9０-９一二三四五六七八九十]+日)に", sentence)
+        if match:
+            return {
+                "prompt_sentence": sentence[: match.end() - 1] + "（　）" + sentence[match.end():],
+                "answer": "に",
+                "hint": "具体时间后常用「に」表示动作发生时间。",
+            }
+
+    verb_endings = [
+        ("ませんでした", "ませんでした", "请填写动词的礼貌过去否定形式。"),
+        ("ません", "ません", "请填写动词的礼貌否定形式。"),
+        ("ました", "ました", "请填写动词的礼貌过去形式。"),
+        ("ます", "ます", "请填写动词的礼貌现在/习惯形式。"),
+    ]
+    if any(key in context for key in ("動詞", "动词", "时态", "状態", "状态")):
+        for token, answer, hint in verb_endings:
+            if sentence.endswith(f"{token}。") or sentence.endswith(token):
+                return {
+                    "prompt_sentence": re.sub(f"{re.escape(token)}。?$", "（　）。" if sentence.endswith("。") else "（　）", sentence, count=1),
+                    "answer": answer,
+                    "hint": hint,
+                }
+
+    sentence_endings = [
+        ("ですよ。", "よ", "请填写表示提醒、告知或强调的句末助词。"),
+        ("ますよ。", "よ", "请填写表示提醒、告知或强调的句末助词。"),
+        ("ですね。", "ね", "请填写表示确认、共感或寻求认同的句末助词。"),
+        ("ますね。", "ね", "请填写表示确认、共感或寻求认同的句末助词。"),
+    ]
+    for ending, answer, hint in sentence_endings:
+        if sentence.endswith(ending):
+            return {
+                "prompt_sentence": sentence[: -2] + "（　）。",
+                "answer": answer,
+                "hint": hint,
+            }
+
     replacements = [
         ("ませんか", "ませんか"),
         ("ましょう", "ましょう"),
@@ -312,12 +395,16 @@ def fill_blank_variant(item: dict[str, str]) -> tuple[str, str]:
     ]
     for token, answer in replacements:
         if token in sentence:
-            return sentence.replace(token, "（　）", 1), answer
-    return "", ""
+            return {
+                "prompt_sentence": sentence.replace(token, "（　）", 1),
+                "answer": answer,
+                "hint": "可以只填写括号中的关键语法，也可以写完整句。",
+            }
+    return None
 
 
 def normalize_answer(value: str) -> str:
-    return re.sub(r"[\s　。．、，！？!?\u300c\u300d『』\"'（）()]", "", value or "")
+    return re.sub(r"[\s　。．、，！？!?／/\u300c\u300d『』\"'（）()]", "", value or "")
 
 
 def answer_exact_match(sentence: str, expected_answer: str, source_sentence: str = "") -> bool | None:
@@ -339,21 +426,36 @@ def exercise_key(exercise: dict[str, str]) -> str:
     return "|".join(str(part) for part in parts)
 
 
-def finalize_exercise(exercise: dict[str, str], repeated: bool = False, message: str = "") -> dict[str, str | bool]:
-    result: dict[str, str | bool] = dict(exercise)
+def finalize_exercise(exercise: dict[str, Any], repeated: bool = False, message: str = "") -> dict[str, Any]:
+    result: dict[str, Any] = dict(exercise)
     result["exercise_key"] = exercise_key(exercise)
     result["repeated"] = repeated
     result["message"] = message
     return result
 
 
-def build_exercise_candidates(mode: str, subject: str, course: str, lessons: list[str]) -> list[dict[str, str]]:
+def build_exercise_candidates(mode: str, subject: str, course: str, lessons: list[str]) -> list[dict[str, Any]]:
     rows = read_material_sentences(subject, course, lessons)
-    candidates: list[dict[str, str]] = []
+    candidates: list[dict[str, Any]] = []
+    skipped_reasons = {
+        "no_fill_blank_rule": 0,
+        "empty_sentence": 0,
+        "duplicate": 0,
+    }
+    seen_exercise_keys: set[str] = set()
+
+    def append_candidate(candidate: dict[str, Any]) -> None:
+        key = exercise_key(candidate)
+        if key in seen_exercise_keys:
+            skipped_reasons["duplicate"] += 1
+            return
+        seen_exercise_keys.add(key)
+        candidates.append(candidate)
+
     if mode == "translate_zh_to_ja":
         for item in rows:
             if item.get("meaning"):
-                candidates.append({
+                append_candidate({
                     **item,
                     "mode": mode,
                     "prompt": f"请把下面中文翻译成日语：\n“{item['meaning']}”",
@@ -365,7 +467,7 @@ def build_exercise_candidates(mode: str, subject: str, course: str, lessons: lis
         for item in rows:
             wrong = correction_variant(item)
             if wrong and wrong != item.get("sentence"):
-                candidates.append({
+                append_candidate({
                     **item,
                     "mode": mode,
                     "prompt": f"请改正下面句子：\n{wrong}",
@@ -375,20 +477,33 @@ def build_exercise_candidates(mode: str, subject: str, course: str, lessons: lis
                 })
     if mode == "fill_blank":
         for item in rows:
-            prompt_sentence, answer = fill_blank_variant(item)
-            if prompt_sentence and answer:
-                candidates.append({
+            if not item.get("sentence"):
+                skipped_reasons["empty_sentence"] += 1
+                continue
+            blank = fill_blank_variant(item)
+            if blank:
+                append_candidate({
                     **item,
                     "mode": mode,
-                    "prompt": f"请填写括号中的关键语法：\n{prompt_sentence}",
-                    "expected_answer": answer,
+                    "prompt": f"请填写括号中的关键语法：\n{blank['prompt_sentence']}",
+                    "expected_answer": blank["answer"],
                     "source_sentence": item["sentence"],
-                    "hint": "可以只填写括号中的关键语法，也可以写完整句。",
+                    "hint": blank.get("hint") or "可以只填写括号中的关键语法，也可以写完整句。",
                 })
+            else:
+                skipped_reasons["no_fill_blank_rule"] += 1
+    debug = {
+        "material_sentence_count": len(rows),
+        "candidate_exercise_count": len(candidates),
+        "skipped_count": sum(skipped_reasons.values()),
+        "skipped_reasons": skipped_reasons,
+    }
+    for candidate in candidates:
+        candidate["debug"] = debug
     return candidates
 
 
-def build_exercise(mode: str, subject: str, course: str, lessons: list[str], exclude_keys: list[str] | None = None) -> dict[str, str | bool] | None:
+def build_exercise(mode: str, subject: str, course: str, lessons: list[str], exclude_keys: list[str] | None = None) -> dict[str, Any] | None:
     candidates = build_exercise_candidates(mode, subject, course, lessons)
     if not candidates:
         return None
