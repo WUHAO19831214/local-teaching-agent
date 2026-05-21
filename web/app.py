@@ -323,44 +323,78 @@ def answer_exact_match(sentence: str, expected_answer: str, source_sentence: str
     return bool(answer and (answer == expected or (source and answer == source)))
 
 
-def build_exercise(mode: str, subject: str, course: str, lessons: list[str]) -> dict[str, str] | None:
+def exercise_key(exercise: dict[str, str]) -> str:
+    parts = [
+        exercise.get("mode", ""),
+        exercise.get("lesson", ""),
+        exercise.get("source_sentence", ""),
+        exercise.get("prompt", ""),
+    ]
+    return "|".join(str(part) for part in parts)
+
+
+def finalize_exercise(exercise: dict[str, str], repeated: bool = False, message: str = "") -> dict[str, str | bool]:
+    result: dict[str, str | bool] = dict(exercise)
+    result["exercise_key"] = exercise_key(exercise)
+    result["repeated"] = repeated
+    result["message"] = message
+    return result
+
+
+def build_exercise_candidates(mode: str, subject: str, course: str, lessons: list[str]) -> list[dict[str, str]]:
     rows = read_material_sentences(subject, course, lessons)
+    candidates: list[dict[str, str]] = []
     if mode == "translate_zh_to_ja":
         for item in rows:
             if item.get("meaning"):
-                return {
+                candidates.append({
                     **item,
                     "mode": mode,
                     "prompt": f"请把下面中文翻译成日语：\n“{item['meaning']}”",
                     "expected_answer": item["sentence"],
                     "source_sentence": item["sentence"],
                     "hint": item.get("pattern") or item.get("label") or "",
-                }
+                })
     if mode == "correction":
         for item in rows:
             wrong = correction_variant(item)
             if wrong and wrong != item.get("sentence"):
-                return {
+                candidates.append({
                     **item,
                     "mode": mode,
                     "prompt": f"请改正下面句子：\n{wrong}",
                     "expected_answer": item["sentence"],
                     "source_sentence": item["sentence"],
                     "hint": item.get("pattern") or item.get("label") or "",
-                }
+                })
     if mode == "fill_blank":
         for item in rows:
             prompt_sentence, answer = fill_blank_variant(item)
             if prompt_sentence and answer:
-                return {
+                candidates.append({
                     **item,
                     "mode": mode,
                     "prompt": f"请填写括号中的关键语法：\n{prompt_sentence}",
                     "expected_answer": answer,
                     "source_sentence": item["sentence"],
                     "hint": f"可以只写「{answer}」，也可以写完整句。",
-                }
-    return None
+                })
+    return candidates
+
+
+def build_exercise(mode: str, subject: str, course: str, lessons: list[str], exclude_keys: list[str] | None = None) -> dict[str, str | bool] | None:
+    candidates = build_exercise_candidates(mode, subject, course, lessons)
+    if not candidates:
+        return None
+    excluded = set(exclude_keys or [])
+    for candidate in candidates:
+        if exercise_key(candidate) not in excluded:
+            return finalize_exercise(candidate)
+    return finalize_exercise(
+        candidates[0],
+        repeated=True,
+        message="当前所选教材可用题目已轮换完，开始重复。",
+    )
 
 
 def now_stamp() -> str:
@@ -1008,11 +1042,16 @@ def generate_exercise_api():
         lessons = [item.strip().removeprefix("lesson_") for item in lessons_value.split(",") if item.strip()]
     else:
         lessons = [str(item).strip().removeprefix("lesson_") for item in lessons_value if str(item).strip()]
+    exclude_value = payload.get("exclude_keys") or []
+    if isinstance(exclude_value, str):
+        exclude_keys = [exclude_value]
+    else:
+        exclude_keys = [str(item) for item in exclude_value if str(item)]
     if mode not in {"translate_zh_to_ja", "correction", "fill_blank"}:
         return jsonify({"error": "练习模式无效。"}), 400
     if not lessons:
         return jsonify({"error": "请先选择至少一个教材资源。"}), 400
-    exercise = build_exercise(mode, subject, course, lessons)
+    exercise = build_exercise(mode, subject, course, lessons, exclude_keys)
     if not exercise:
         message = "暂无可生成的练习，请检查所选课文是否有例句。"
         if mode == "correction":

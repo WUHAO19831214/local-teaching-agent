@@ -11,6 +11,7 @@ const els = {
   clearBtn: document.querySelector("#clearBtn"),
   refreshMaterialsBtn: document.querySelector("#refreshMaterialsBtn"),
   generateExerciseBtn: document.querySelector("#generateExerciseBtn"),
+  nextExerciseBtn: document.querySelector("#nextExerciseBtn"),
   generateFromSelectedMaterialsBtn: document.querySelector("#generateFromSelectedMaterialsBtn"),
   refreshGnnBtn: document.querySelector("#refreshGnnBtn"),
   importMaterialBtn: document.querySelector("#importMaterialBtn"),
@@ -44,8 +45,10 @@ const els = {
   exerciseLesson: document.querySelector("#exerciseLesson"),
   exerciseTarget: document.querySelector("#exerciseTarget"),
   exerciseHint: document.querySelector("#exerciseHint"),
+  exerciseMessage: document.querySelector("#exerciseMessage"),
   exerciseAnswer: document.querySelector("#exerciseAnswer"),
   showExerciseAnswerBtn: document.querySelector("#showExerciseAnswerBtn"),
+  nextExerciseCardBtn: document.querySelector("#nextExerciseCardBtn"),
   exerciseResult: document.querySelector("#exerciseResult"),
   exerciseResultMode: document.querySelector("#exerciseResultMode"),
   exerciseResultPrompt: document.querySelector("#exerciseResultPrompt"),
@@ -97,6 +100,7 @@ let labelDictionary = [];
 let allCandidates = [];
 let allConflicts = [];
 let currentExercise = null;
+let recentExerciseKeys = [];
 let candidatePage = 1;
 let candidatePageSize = 10;
 let conflictPage = 1;
@@ -142,6 +146,20 @@ function setBusy(isBusy, text = "处理中") {
   els.status.textContent = isBusy ? text : "就绪";
   els.annBtn.disabled = isBusy;
   els.gemmaBtn.disabled = isBusy;
+  if (els.generateExerciseBtn) {
+    els.generateExerciseBtn.disabled = isBusy;
+  }
+  if (els.generateFromSelectedMaterialsBtn) {
+    els.generateFromSelectedMaterialsBtn.disabled = isBusy;
+  }
+  updateExerciseModeUi();
+  if (isBusy) {
+    [els.nextExerciseBtn, els.nextExerciseCardBtn].forEach((button) => {
+      if (button) {
+        button.disabled = true;
+      }
+    });
+  }
 }
 
 function setCandidateMessage(message, kind = "muted") {
@@ -195,11 +213,29 @@ function selectedMaterialLessons() {
   return Array.from(document.querySelectorAll(".material-select:checked")).map((input) => input.dataset.lesson);
 }
 
+function updateExerciseModeUi() {
+  const mode = selectedExerciseMode();
+  document.querySelectorAll(".exercise-mode-option").forEach((option) => {
+    const input = option.querySelector('input[name="exerciseMode"]');
+    option.classList.toggle("active", input?.checked);
+  });
+  const isFreeInput = mode === "free_input";
+  [els.nextExerciseBtn, els.nextExerciseCardBtn].forEach((button) => {
+    if (button) {
+      button.disabled = isFreeInput;
+    }
+  });
+}
+
 function clearExercise() {
   currentExercise = null;
   els.exerciseCard.hidden = true;
   els.exerciseAnswer.hidden = true;
   els.exerciseAnswer.textContent = "参考答案：-";
+  if (els.exerciseMessage) {
+    els.exerciseMessage.hidden = true;
+    els.exerciseMessage.textContent = "";
+  }
   els.exerciseResult.hidden = true;
 }
 
@@ -214,6 +250,11 @@ function renderExerciseCard(exercise) {
   els.exerciseHint.textContent = exercise.hint || "先作答，再查看参考答案。";
   els.exerciseAnswer.hidden = true;
   els.exerciseAnswer.textContent = `参考答案：${exercise.expected_answer || "-"}`;
+  if (els.exerciseMessage) {
+    const message = exercise.repeated ? (exercise.message || "当前所选教材题目已轮换完，开始重复。") : "";
+    els.exerciseMessage.hidden = !message;
+    els.exerciseMessage.textContent = message;
+  }
 }
 
 function renderExerciseResult(data) {
@@ -380,10 +421,22 @@ function renderMaterials(materials) {
   });
 }
 
-async function generateExercise() {
+function rememberExerciseKey(exercise) {
+  const key = exercise?.exercise_key;
+  if (key && !recentExerciseKeys.includes(key)) {
+    recentExerciseKeys.push(key);
+    if (recentExerciseKeys.length > 80) {
+      recentExerciseKeys = recentExerciseKeys.slice(-80);
+    }
+  }
+}
+
+async function generateExercise(options = {}) {
+  const keepRecent = Boolean(options.keepRecent);
   const mode = selectedExerciseMode();
   if (mode === "free_input") {
     clearExercise();
+    recentExerciseKeys = [];
     els.status.textContent = "自主输入模式无需生成练习";
     return;
   }
@@ -392,7 +445,10 @@ async function generateExercise() {
     els.status.textContent = "请先选择至少一个教材资源";
     return;
   }
-  setBusy(true, "生成练习");
+  if (!keepRecent) {
+    recentExerciseKeys = [];
+  }
+  setBusy(true, keepRecent ? "换一道题" : "生成练习");
   try {
     const data = await apiPost("/api/generate_exercise", {
       mode,
@@ -400,15 +456,21 @@ async function generateExercise() {
       course: els.course.value.trim() || "minna_no_nihongo",
       lessons,
       count: 1,
+      exclude_keys: keepRecent ? recentExerciseKeys : [],
     });
     renderExerciseCard(data);
+    rememberExerciseKey(data);
     els.sentence.value = "";
-    els.status.textContent = "练习已生成";
+    els.status.textContent = data.repeated ? (data.message || "当前所选教材题目已轮换完，开始重复。") : (keepRecent ? "已换一道题" : "练习已生成");
   } catch (error) {
     els.status.textContent = error.message;
   } finally {
     setBusy(false);
   }
+}
+
+async function nextExercise() {
+  await generateExercise({ keepRecent: true });
 }
 
 async function selectMaterial(dataset) {
@@ -1259,6 +1321,8 @@ els.lesson.addEventListener("change", () => syncCandidateContext(true));
 els.refreshMaterialsBtn.addEventListener("click", loadMaterials);
 els.generateExerciseBtn.addEventListener("click", generateExercise);
 els.generateFromSelectedMaterialsBtn.addEventListener("click", generateExercise);
+els.nextExerciseBtn.addEventListener("click", nextExercise);
+els.nextExerciseCardBtn.addEventListener("click", nextExercise);
 els.refreshGnnBtn.addEventListener("click", () => loadGnnSummary(true));
 els.importMaterialBtn.addEventListener("click", importMaterialPath);
 els.importAction.addEventListener("change", updateImportActionHelp);
@@ -1301,8 +1365,10 @@ els.labelSearch.addEventListener("input", renderLabelDictionary);
 els.candidateLabel.addEventListener("change", autofillCandidateFromLabel);
 document.querySelectorAll('input[name="exerciseMode"]').forEach((input) => {
   input.addEventListener("change", () => {
+    updateExerciseModeUi();
     if (selectedExerciseMode() === "free_input") {
       clearExercise();
+      recentExerciseKeys = [];
     }
   });
 });
@@ -1316,6 +1382,7 @@ els.gemma.addEventListener("scroll", () => {
 
 loadReport();
 loadMaterials();
+updateExerciseModeUi();
 els.tabButtons.forEach((button) => button.addEventListener("click", () => activateTab(button.dataset.tab)));
 activateTab(localStorage.getItem("its-active-tab") || "analysis");
 loadGnnSummary(false);

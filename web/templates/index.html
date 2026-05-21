@@ -49,18 +49,36 @@
             <section class="exercise-panel" aria-labelledby="exercise-title">
               <div class="section-head">
                 <h2 id="exercise-title">练习模式</h2>
-                <button id="generateExerciseBtn" type="button" class="secondary small">生成练习</button>
+                <div class="exercise-actions">
+                  <button id="generateExerciseBtn" type="button" class="secondary small">生成练习</button>
+                  <button id="nextExerciseBtn" type="button" class="secondary small" disabled>换一道题</button>
+                </div>
               </div>
-              <div class="exercise-mode-grid">
-                <label><input type="radio" name="exerciseMode" value="free_input" checked /> 自主输入</label>
-                <label><input type="radio" name="exerciseMode" value="translate_zh_to_ja" /> 中译日</label>
-                <label><input type="radio" name="exerciseMode" value="correction" /> 纠错重写</label>
-                <label><input type="radio" name="exerciseMode" value="fill_blank" /> 填空练习</label>
+              <div class="exercise-mode-tabs" role="radiogroup" aria-label="练习模式">
+                <label class="exercise-mode-option active">
+                  <input type="radio" name="exerciseMode" value="free_input" checked />
+                  <span>自主输入</span>
+                </label>
+                <label class="exercise-mode-option">
+                  <input type="radio" name="exerciseMode" value="translate_zh_to_ja" />
+                  <span>中译日</span>
+                </label>
+                <label class="exercise-mode-option">
+                  <input type="radio" name="exerciseMode" value="correction" />
+                  <span>纠错重写</span>
+                </label>
+                <label class="exercise-mode-option">
+                  <input type="radio" name="exerciseMode" value="fill_blank" />
+                  <span>填空练习</span>
+                </label>
               </div>
               <article id="exerciseCard" class="exercise-card muted" hidden>
                 <div class="exercise-card-head">
                   <strong id="exerciseType">-</strong>
-                  <button id="showExerciseAnswerBtn" type="button" class="secondary small">查看答案</button>
+                  <div class="exercise-card-actions">
+                    <button id="showExerciseAnswerBtn" type="button" class="secondary small">查看答案</button>
+                    <button id="nextExerciseCardBtn" type="button" class="secondary small">换一道题</button>
+                  </div>
                 </div>
                 <pre id="exercisePrompt">-</pre>
                 <div class="exercise-meta">
@@ -68,6 +86,7 @@
                   <span>目标语法：<strong id="exerciseTarget">-</strong></span>
                 </div>
                 <div id="exerciseHint" class="muted">-</div>
+                <div id="exerciseMessage" class="exercise-message" hidden></div>
                 <div id="exerciseAnswer" class="exercise-answer" hidden>参考答案：-</div>
               </article>
             </section>

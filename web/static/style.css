@@ -174,41 +174,74 @@ h3 {
 }
 
 .exercise-panel {
-  margin: 12px 0;
+  margin: 10px 0;
   border: 1px solid var(--line);
   border-radius: 6px;
-  padding: 10px;
+  padding: 9px 10px;
   background: #fbfcfd;
 }
 
-.exercise-mode-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+.exercise-actions,
+.exercise-card-actions {
+  display: flex;
   gap: 8px;
-  margin-bottom: 10px;
-  font-size: 13px;
+  flex-wrap: wrap;
+  align-items: center;
 }
 
-.exercise-mode-grid label {
+.exercise-mode-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.exercise-mode-option {
+  position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  min-height: 30px;
+  justify-content: center;
+  min-height: 36px;
   border: 1px solid var(--line);
-  border-radius: 6px;
-  padding: 5px 8px;
+  border-radius: 10px;
+  padding: 7px 12px;
   background: #fff;
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1;
+  cursor: pointer;
+  user-select: none;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
 }
 
-.exercise-mode-grid input {
-  min-width: auto;
+.exercise-mode-option:hover {
+  border-color: var(--accent);
+  box-shadow: 0 2px 8px rgba(25, 90, 95, 0.08);
+}
+
+.exercise-mode-option.active {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #fff;
+}
+
+.exercise-mode-option input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.exercise-mode-option input:focus-visible + span {
+  outline: 2px solid rgba(25, 90, 95, 0.25);
+  outline-offset: 3px;
+  border-radius: 8px;
 }
 
 .exercise-card,
 .exercise-result {
   border: 1px solid #c7d8d8;
   border-radius: 6px;
-  padding: 10px;
+  padding: 9px 10px;
   background: #f4fbfa;
 }
 
@@ -220,9 +253,10 @@ h3 {
 }
 
 .exercise-card pre {
-  margin: 8px 0;
+  margin: 8px 0 7px;
   white-space: pre-wrap;
-  font-size: 15px;
+  font-size: 17px;
+  line-height: 1.45;
 }
 
 .exercise-meta,
@@ -234,12 +268,22 @@ h3 {
 
 .exercise-meta {
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  color: var(--muted);
 }
 
 .exercise-answer {
   margin-top: 8px;
   color: var(--accent-strong);
   font-weight: 700;
+}
+
+.exercise-message {
+  margin-top: 7px;
+  border-left: 3px solid #d99022;
+  padding: 6px 8px;
+  background: #fff7e8;
+  color: #7a4a12;
+  font-size: 13px;
 }
 
 .exercise-result {
