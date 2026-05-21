@@ -173,41 +173,74 @@
 
           <section class="panel output-panel" aria-labelledby="output-title">
             <h2 id="output-title">输出</h2>
-            <section id="exerciseResult" class="exercise-result" hidden>
-              <h3>练习信息</h3>
+            <section id="exerciseResult" class="exercise-result feedback-card" hidden>
+              <h3>练习反馈</h3>
               <div class="exercise-result-grid">
                 <div><strong>模式</strong><span id="exerciseResultMode">-</span></div>
                 <div><strong>题目</strong><span id="exerciseResultPrompt">-</span></div>
                 <div><strong>学生答案</strong><span id="exerciseResultAnswer">-</span></div>
                 <div><strong>参考答案</strong><span id="exerciseResultExpected">-</span></div>
                 <div><strong>目标语法</strong><span id="exerciseResultTarget">-</span></div>
-                <div><strong>是否完全一致</strong><span id="exerciseResultMatch">-</span></div>
+                <div><strong>答案一致性</strong><span id="exerciseResultMatch" class="match-badge">-</span></div>
               </div>
+              <div id="exerciseDiff" class="answer-diff" hidden>
+                <div>
+                  <strong>学生答案差异</strong>
+                  <p id="exerciseDiffStudent">-</p>
+                </div>
+                <div>
+                  <strong>参考答案重点</strong>
+                  <p id="exerciseDiffExpected">-</p>
+                </div>
+                <p id="exerciseDiffHint" class="diff-hint">学生答案和参考答案不完全一致，请重点比较高亮词语。</p>
+              </div>
+              <div id="exerciseDiagnosisSupplement" class="diagnosis-supplement" hidden></div>
             </section>
-            <dl class="result-grid compact-result">
-              <div>
-                <dt>本次分析句子</dt>
-                <dd id="analyzedSentence">-</dd>
-              </div>
-            </dl>
-            <div class="ann-line">
-              <span id="annMeta">ANN：-　｜　置信度：-</span>
-              <span class="confidence-help" title="置信度表示模型对当前语法标签判断的把握程度，不等于绝对正确率。">?</span>
-              <span class="confidence-note">置信度表示模型对当前语法标签判断的把握程度，不等于绝对正确率。</span>
-            </div>
-            <div id="archiveMeta" class="archive-line">
-              <span>最终标签：-</span>
-              <span>归档状态：-</span>
-            </div>
             <div id="archiveWarning" class="archive-warning" hidden>
               <span id="archiveWarningText">ANN 与 Gemma/规则复核不一致，本次不自动进入错误复习队列，等待教师审核。</span>
               <button id="goConflictReviewBtn" type="button" class="secondary small">去诊断冲突审核</button>
             </div>
-            <dl class="result-grid compact-result">
-              <div>
-                <dt>基础解释</dt>
-                <dd id="explanation">-</dd>
+            <section id="grammarExplanationCard" class="grammar-explanation-card">
+              <h3>语法基础解释</h3>
+              <dl class="result-grid compact-result">
+                <div>
+                  <dt>语法标签</dt>
+                  <dd id="grammarLabel">-</dd>
+                </div>
+                <div>
+                  <dt>句型</dt>
+                  <dd id="grammarPattern">-</dd>
+                </div>
+                <div>
+                  <dt>通用解释</dt>
+                  <dd id="explanation">-</dd>
+                </div>
+              </dl>
+              <div class="grammar-examples">
+                <strong>例句</strong>
+                <ul id="grammarExamples"></ul>
+                <button id="moreGrammarExamplesBtn" type="button" class="secondary small" hidden>再看一个例句</button>
               </div>
+            </section>
+            <details class="tech-details">
+              <summary>技术诊断详情</summary>
+              <dl class="result-grid compact-result">
+                <div>
+                  <dt>本次分析句子</dt>
+                  <dd id="analyzedSentence">-</dd>
+                </div>
+              </dl>
+              <div class="ann-line">
+                <span id="annMeta">ANN：-　｜　置信度：-</span>
+                <span class="confidence-help" title="置信度表示模型对当前语法标签判断的把握程度，不等于绝对正确率。">?</span>
+                <span class="confidence-note">置信度表示模型对当前语法标签判断的把握程度，不等于绝对正确率。</span>
+              </div>
+              <div id="archiveMeta" class="archive-line">
+                <span>最终标签：-</span>
+                <span>归档状态：-</span>
+              </div>
+            </details>
+            <dl id="diagnosisPanel" class="result-grid compact-result">
               <div>
                 <dt>错误诊断</dt>
                 <dd id="diagnosisBox" class="diagnosis-box neutral">
@@ -217,6 +250,7 @@
               </div>
             </dl>
             <h3>Gemma 教学解释</h3>
+            <p class="gemma-note">Gemma 是进一步解释。建议先看上方练习反馈和语法基础解释，再看这里的补充说明。</p>
             <pre id="gemma" class="gemma-output">-</pre>
           </section>
         </section>

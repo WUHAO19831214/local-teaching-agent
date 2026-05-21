@@ -85,7 +85,99 @@
     "description": "表示“不是……”。",
     "subject": "japanese",
     "course": "minna_no_nihongo",
-    "examples": ["サントスさんは学生じゃありません"]
+    "examples": [
+      "サントスさんは学生じゃありません。|桑托斯先生不是学生。",
+      "これはわたしのじゃありません。|这不是我的。"
+    ]
+  },
+  {
+    "label": "句末助词",
+    "pattern": "〜ね／〜よ／〜か",
+    "description": "句末助词用于表达说话人的语气。「ね」常用于确认、共感或寻求认同；「よ」常用于告知、提醒或强调；「か」常用于构成疑问句。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "マリアさん、このアイスクリーム、おいしいですよ。|玛丽亚，这个冰淇淋很好吃哦。",
+      "あしたは日曜日ですね。|明天是星期天吧。",
+      "この電車は甲子園へ行きますか。|这辆电车去甲子园吗？"
+    ]
+  },
+  {
+    "label": "移动方向",
+    "pattern": "名词（場所）へ行きます／来ます／帰ります",
+    "description": "表示去、来、回等移动动作的方向或目的地时，常用助词「へ」或「に」。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "わたしは京都へ行きます。|我去京都。",
+      "学校に行きます。|去学校。"
+    ]
+  },
+  {
+    "label": "交通手段",
+    "pattern": "名词（交通工具）で行きます／来ます／帰ります",
+    "description": "助词「で」接在交通工具后，表示移动所使用的手段或方法。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "新幹線で行きます。|坐新干线去。",
+      "タクシーで来ました。|坐出租车来的。"
+    ]
+  },
+  {
+    "label": "共同动作",
+    "pattern": "名词（人）と行きます／来ます／帰ります",
+    "description": "助词「と」表示和某人一起做某动作。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "友達と行きます。|和朋友一起去。",
+      "家族と日本へ来ました。|和家人一起来日本。"
+    ]
+  },
+  {
+    "label": "时间疑问词",
+    "pattern": "いつ",
+    "description": "「いつ」用于询问时间。询问“什么时候”时使用。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "いつ日本へ来ましたか。|什么时候来日本的？",
+      "誕生日はいつですか。|生日是什么时候？"
+    ]
+  },
+  {
+    "label": "应答表达",
+    "pattern": "そうですね／そうですか",
+    "description": "「そうですね」常用于表示同意、确认或思考；「そうですか」常用于听到新信息后表示理解或知道了。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "あしたは日曜日ですね。|明天是星期天吧。",
+      "あ、そうですか。|啊，是这样啊。"
+    ]
+  },
+  {
+    "label": "指示代词",
+    "pattern": "これ／それ／あれ",
+    "description": "「これ」「それ」「あれ」作名词使用，用来指代物体。「これ」指离说话人近的物体；「それ」指离听话人近的物体；「あれ」指离双方都较远的物体。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "それは辞書ですか。|那是词典吗？",
+      "これはだれの傘ですか。|这是谁的伞？"
+    ]
+  },
+  {
+    "label": "指示连体词",
+    "pattern": "このN／そのN／あのN",
+    "description": "「この」「その」「あの」用于修饰名词，不能单独作名词使用，后面必须接名词。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "この本はわたしのです。|这本书是我的。",
+      "あの方はどなたですか。|那一位是谁？"
+    ]
   },
   {
     "label": "存在句",

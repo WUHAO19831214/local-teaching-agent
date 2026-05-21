@@ -290,10 +290,88 @@ h3 {
   margin-bottom: 12px;
 }
 
+.feedback-card {
+  border-color: #d5dce5;
+  background: #ffffff;
+}
+
 .exercise-result-grid div {
   display: grid;
   grid-template-columns: 92px 1fr;
   gap: 8px;
+}
+
+.match-badge {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  border-radius: 999px;
+  padding: 4px 9px;
+  font-weight: 800;
+}
+
+.match-badge.match-good {
+  border: 1px solid #9bd0b1;
+  background: #eef9f2;
+  color: var(--good);
+}
+
+.match-badge.match-warn {
+  border: 1px solid #f0c36a;
+  background: #fff3d1;
+  color: #7a4a12;
+}
+
+.match-badge.match-neutral {
+  border: 1px solid var(--line);
+  background: #f5f7f9;
+  color: var(--muted);
+}
+
+.answer-diff {
+  display: grid;
+  gap: 8px;
+  margin-top: 10px;
+  border: 1px solid #f0c36a;
+  border-radius: 6px;
+  padding: 9px 10px;
+  background: #fffaf0;
+}
+
+.answer-diff p {
+  margin-top: 3px;
+  line-height: 1.7;
+}
+
+.diff-token {
+  border-radius: 4px;
+  padding: 0 3px;
+  font-weight: 850;
+}
+
+.diff-token.student {
+  background: #ffe6dc;
+  color: #a83b16;
+}
+
+.diff-token.expected {
+  background: #e3f2ff;
+  color: #075985;
+}
+
+.diff-hint {
+  color: #7a4a12;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.diagnosis-supplement {
+  margin-top: 10px;
+  border-left: 3px solid #c35f36;
+  padding: 7px 9px;
+  background: #fff2f0;
+  color: #7a271a;
+  font-weight: 700;
 }
 
 .tight-grid {
@@ -668,6 +746,52 @@ button.secondary {
   display: none;
 }
 
+.grammar-explanation-card,
+.tech-details {
+  margin-bottom: 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 10px;
+  background: #fbfcfd;
+}
+
+.grammar-explanation-card h3,
+.tech-details summary {
+  margin: 0 0 8px;
+}
+
+.grammar-examples {
+  margin-top: 10px;
+}
+
+.grammar-examples ul {
+  display: grid;
+  gap: 7px;
+  margin: 7px 0 8px;
+  padding-left: 18px;
+}
+
+.grammar-examples li {
+  line-height: 1.5;
+}
+
+.grammar-example-ja {
+  display: block;
+  font-weight: 800;
+}
+
+.grammar-example-zh {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.tech-details summary {
+  cursor: pointer;
+  color: var(--muted);
+  font-weight: 800;
+}
+
 .confidence-help {
   display: inline-grid;
   place-items: center;
@@ -746,6 +870,12 @@ dd {
   font: 14px/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   scrollbar-color: #8ca0a0 #e7ecec;
   scrollbar-width: thin;
+}
+
+.gemma-note {
+  margin: -4px 0 8px;
+  color: var(--muted);
+  font-size: 13px;
 }
 
 .gemma-output::-webkit-scrollbar {

@@ -592,6 +592,42 @@ def label_registry_item(label: str) -> dict[str, Any] | None:
     return None
 
 
+def parse_registry_example(example: Any) -> dict[str, str]:
+    if isinstance(example, dict):
+        return {
+            "ja": str(example.get("ja") or example.get("sentence") or example.get("text") or "").strip(),
+            "zh": str(example.get("zh") or example.get("meaning") or "").strip(),
+        }
+    text = str(example or "").strip()
+    if "|" in text:
+        ja, zh = text.split("|", 1)
+        return {"ja": ja.strip(), "zh": zh.strip()}
+    return {"ja": text, "zh": ""}
+
+
+def grammar_info_for(label: str, fallback_explanation: str = "", fallback_pattern: str = "") -> dict[str, Any]:
+    item = label_registry_item(label) if label else None
+    if item:
+        examples = [
+            parsed for parsed in (parse_registry_example(example) for example in item.get("examples", []))
+            if parsed.get("ja") or parsed.get("zh")
+        ]
+        return {
+            "label": str(item.get("label") or label),
+            "pattern": str(item.get("pattern") or fallback_pattern or ""),
+            "description": str(item.get("description") or fallback_explanation or ""),
+            "examples": examples,
+            "source": "label_registry",
+        }
+    return {
+        "label": label or "",
+        "pattern": fallback_pattern or "",
+        "description": fallback_explanation or "",
+        "examples": [],
+        "source": "fallback",
+    }
+
+
 def normalize_training_sample_payload(payload: dict[str, Any]) -> dict[str, Any]:
     text = str(payload.get("text") or "").strip()
     label = str(payload.get("label") or "").strip()
@@ -918,6 +954,13 @@ def analyze():
     result = agent.explain(analysis_sentence, use_ollama=use_ollama)
     session_id = str(uuid.uuid4())
     gemma = result.get("gemma") or ""
+    final_label = str(result.get("final_label") or result["label"])
+    display_label = target_label if exercise_mode and target_label else final_label or str(result.get("label") or "")
+    grammar_info = grammar_info_for(
+        display_label,
+        fallback_explanation=str(result.get("explanation") or ""),
+        fallback_pattern=target_pattern,
+    )
 
     log_interaction(
         student_id=student_id,
@@ -969,7 +1012,8 @@ def analyze():
             "analyzed_sentence": result["sentence"],
             "label": result["label"],
             "confidence": result["confidence"],
-            "explanation": result["explanation"],
+            "explanation": grammar_info.get("description") or result["explanation"],
+            "grammar_info": grammar_info,
             "diagnosis": result["diagnosis"],
             "ann_label": result.get("ann_label", result["label"]),
             "ann_confidence": result.get("ann_confidence", result["confidence"]),

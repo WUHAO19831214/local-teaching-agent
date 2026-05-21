@@ -38,6 +38,7 @@ const els = {
   diagnosisBox: document.querySelector("#diagnosisBox"),
   diagnosisIcon: document.querySelector("#diagnosisIcon"),
   diagnosis: document.querySelector("#diagnosis"),
+  diagnosisPanel: document.querySelector("#diagnosisPanel"),
   gemma: document.querySelector("#gemma"),
   exerciseCard: document.querySelector("#exerciseCard"),
   exerciseType: document.querySelector("#exerciseType"),
@@ -56,6 +57,16 @@ const els = {
   exerciseResultExpected: document.querySelector("#exerciseResultExpected"),
   exerciseResultTarget: document.querySelector("#exerciseResultTarget"),
   exerciseResultMatch: document.querySelector("#exerciseResultMatch"),
+  exerciseDiff: document.querySelector("#exerciseDiff"),
+  exerciseDiffStudent: document.querySelector("#exerciseDiffStudent"),
+  exerciseDiffExpected: document.querySelector("#exerciseDiffExpected"),
+  exerciseDiffHint: document.querySelector("#exerciseDiffHint"),
+  exerciseDiagnosisSupplement: document.querySelector("#exerciseDiagnosisSupplement"),
+  grammarExplanationCard: document.querySelector("#grammarExplanationCard"),
+  grammarLabel: document.querySelector("#grammarLabel"),
+  grammarPattern: document.querySelector("#grammarPattern"),
+  grammarExamples: document.querySelector("#grammarExamples"),
+  moreGrammarExamplesBtn: document.querySelector("#moreGrammarExamplesBtn"),
   summary: document.querySelector("#summary"),
   masterySummary: document.querySelector("#masterySummary"),
   recentErrors: document.querySelector("#recentErrors"),
@@ -101,6 +112,8 @@ let allCandidates = [];
 let allConflicts = [];
 let currentExercise = null;
 let recentExerciseKeys = [];
+let currentGrammarExamples = [];
+let grammarExampleVisibleCount = 2;
 let candidatePage = 1;
 let candidatePageSize = 10;
 let conflictPage = 1;
@@ -183,6 +196,84 @@ function highlightGrammarPoints(value) {
   return escapeHtml(value).replace(pattern, '<span class="grammar-highlight">$1</span>');
 }
 
+const DIFF_TOKENS = [
+  "じゃありません",
+  "ありません",
+  "ませんか",
+  "ましょう",
+  "ました",
+  "この",
+  "その",
+  "あの",
+  "これ",
+  "それ",
+  "あれ",
+  "よ",
+  "ね",
+  "か",
+  "は",
+  "が",
+  "を",
+  "へ",
+  "に",
+  "で",
+  "と",
+];
+
+function tokenCount(value, token) {
+  return (String(value || "").match(new RegExp(escapeRegExp(token), "g")) || []).length;
+}
+
+function diffTokens(studentAnswer, expectedAnswer) {
+  const studentTokens = [];
+  const expectedTokens = [];
+  DIFF_TOKENS.forEach((token) => {
+    const studentCount = tokenCount(studentAnswer, token);
+    const expectedCount = tokenCount(expectedAnswer, token);
+    if (studentCount !== expectedCount) {
+      if (studentCount > expectedCount) {
+        studentTokens.push(token);
+      }
+      if (expectedCount > studentCount) {
+        expectedTokens.push(token);
+      }
+    }
+  });
+  return { studentTokens, expectedTokens };
+}
+
+function highlightDiffTokens(value, tokens, kind) {
+  let html = escapeHtml(value || "-");
+  tokens
+    .slice()
+    .sort((a, b) => b.length - a.length)
+    .forEach((token) => {
+      const pattern = new RegExp(escapeRegExp(token), "g");
+      html = html.replace(pattern, `<span class="diff-token ${kind}">$&</span>`);
+    });
+  return html;
+}
+
+function diffHint(studentTokens, expectedTokens) {
+  const studentHas = (token) => studentTokens.includes(token);
+  const expectedHas = (token) => expectedTokens.includes(token);
+  if (studentHas("ね") && expectedHas("よ")) {
+    return "句末表达不同：「よ」偏提醒、告知或强调；「ね」偏确认、共感或寻求认同。";
+  }
+  if (studentHas("よ") && expectedHas("ね")) {
+    return "句末表达不同：「ね」偏确认、共感或寻求认同；「よ」偏提醒、告知或强调。";
+  }
+  const demonstratives = ["この", "その", "あの", "これ", "それ", "あれ"];
+  if (studentTokens.concat(expectedTokens).some((token) => demonstratives.includes(token))) {
+    return "指示词不同，请确认是指说话人附近、听话人附近，还是双方都较远的事物。";
+  }
+  const particles = ["は", "が", "を", "へ", "に", "で", "と"];
+  if (studentTokens.concat(expectedTokens).some((token) => particles.includes(token))) {
+    return "助词不同，请重点比较高亮的助词和它前后的词语关系。";
+  }
+  return "学生答案和参考答案不完全一致，请重点比较高亮词语。";
+}
+
 function renderDiagnosis(diagnosis) {
   if (isCleanDiagnosis(diagnosis)) {
     els.diagnosisBox.className = "diagnosis-box good-state";
@@ -261,6 +352,8 @@ function renderExerciseResult(data) {
   const context = data.exercise_context;
   if (!context || !context.exercise_mode) {
     els.exerciseResult.hidden = true;
+    els.exerciseDiff.hidden = true;
+    els.exerciseDiagnosisSupplement.hidden = true;
     return;
   }
   els.exerciseResult.hidden = false;
@@ -269,9 +362,59 @@ function renderExerciseResult(data) {
   els.exerciseResultAnswer.textContent = data.sentence || "-";
   els.exerciseResultExpected.textContent = context.expected_answer || "-";
   els.exerciseResultTarget.textContent = context.target_label || context.target_pattern || "-";
-  els.exerciseResultMatch.textContent = context.answer_exact_match === null
-    ? "-"
-    : context.answer_exact_match ? "是" : "否";
+  els.exerciseResultMatch.className = "match-badge";
+  if (context.answer_exact_match === true) {
+    els.exerciseResultMatch.textContent = "✅ 与参考答案一致";
+    els.exerciseResultMatch.classList.add("match-good");
+    els.exerciseDiff.hidden = true;
+  } else if (context.answer_exact_match === false) {
+    els.exerciseResultMatch.textContent = "⚠️ 与参考答案不完全一致";
+    els.exerciseResultMatch.classList.add("match-warn");
+    const differences = diffTokens(data.sentence || "", context.expected_answer || "");
+    els.exerciseDiff.hidden = false;
+    els.exerciseDiffStudent.innerHTML = highlightDiffTokens(data.sentence || "-", differences.studentTokens, "student");
+    els.exerciseDiffExpected.innerHTML = highlightDiffTokens(context.expected_answer || "-", differences.expectedTokens, "expected");
+    els.exerciseDiffHint.textContent = diffHint(differences.studentTokens, differences.expectedTokens);
+  } else {
+    els.exerciseResultMatch.textContent = "未进行参考答案比对";
+    els.exerciseResultMatch.classList.add("match-neutral");
+    els.exerciseDiff.hidden = true;
+  }
+  const diagnosis = data.final_diagnosis || data.diagnosis || "";
+  if (!isCleanDiagnosis(diagnosis)) {
+    els.exerciseDiagnosisSupplement.hidden = false;
+    els.exerciseDiagnosisSupplement.innerHTML = `补充诊断：${highlightGrammarPoints(diagnosis)}`;
+  } else {
+    els.exerciseDiagnosisSupplement.hidden = true;
+    els.exerciseDiagnosisSupplement.textContent = "";
+  }
+}
+
+function renderGrammarExamples() {
+  const items = currentGrammarExamples.slice(0, grammarExampleVisibleCount);
+  els.grammarExamples.innerHTML = items.length
+    ? items.map((item) => {
+      const ja = escapeHtml(item.ja || item.sentence || item.text || "");
+      const zh = escapeHtml(item.zh || item.meaning || "");
+      return `
+        <li>
+          <span class="grammar-example-ja">${ja}</span>
+          ${zh ? `<span class="grammar-example-zh">${zh}</span>` : ""}
+        </li>
+      `;
+    }).join("")
+    : "<li class=\"muted\">暂无例句</li>";
+  els.moreGrammarExamplesBtn.hidden = currentGrammarExamples.length <= grammarExampleVisibleCount;
+}
+
+function renderGrammarInfo(data) {
+  const info = data.grammar_info || {};
+  currentGrammarExamples = Array.isArray(info.examples) ? info.examples : [];
+  grammarExampleVisibleCount = Math.min(2, Math.max(currentGrammarExamples.length, 0)) || 2;
+  els.grammarLabel.textContent = info.label || data.final_label || data.label || "-";
+  els.grammarPattern.textContent = info.pattern || "-";
+  els.explanation.textContent = info.description || data.explanation || "-";
+  renderGrammarExamples();
 }
 
 function scrollGemmaToBottom(force = false) {
@@ -298,9 +441,13 @@ function setResult(data) {
     ? "ANN 置信度较低，本次结果已进入教师审核区，不会自动进入错误复习队列。"
     : "本次结果存在模型分歧，已进入教师审核区，不会自动进入错误复习队列。";
   els.archiveWarning.hidden = archiveStatus === "safe";
-  els.explanation.textContent = data.explanation || "-";
+  renderGrammarInfo(data);
   renderExerciseResult(data);
-  renderDiagnosis(data.final_diagnosis || data.diagnosis);
+  const isExercise = Boolean(data.exercise_context?.exercise_mode);
+  els.diagnosisPanel.hidden = isExercise;
+  if (!els.diagnosisPanel.hidden) {
+    renderDiagnosis(data.final_diagnosis || data.diagnosis);
+  }
   els.gemma.textContent = data.gemma || "ANN-only 模式未调用 Gemma。";
   scrollGemmaToBottom(true);
 }
@@ -1305,7 +1452,12 @@ els.clearBtn.addEventListener("click", () => {
   els.archiveMeta.className = "archive-line";
   els.archiveMeta.innerHTML = "<span>最终标签：-</span><span>归档状态：-</span>";
   els.archiveWarning.hidden = true;
+  els.grammarLabel.textContent = "-";
+  els.grammarPattern.textContent = "-";
   els.explanation.textContent = "-";
+  currentGrammarExamples = [];
+  renderGrammarExamples();
+  els.diagnosisPanel.hidden = false;
   els.diagnosisBox.className = "diagnosis-box neutral";
   els.diagnosisIcon.textContent = "-";
   els.diagnosis.textContent = "-";
@@ -1374,6 +1526,10 @@ document.querySelectorAll('input[name="exerciseMode"]').forEach((input) => {
 });
 els.showExerciseAnswerBtn.addEventListener("click", () => {
   els.exerciseAnswer.hidden = false;
+});
+els.moreGrammarExamplesBtn.addEventListener("click", () => {
+  grammarExampleVisibleCount += 1;
+  renderGrammarExamples();
 });
 els.gemma.addEventListener("scroll", () => {
   const remaining = els.gemma.scrollHeight - els.gemma.scrollTop - els.gemma.clientHeight;
