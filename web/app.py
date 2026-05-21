@@ -377,7 +377,7 @@ def build_exercise_candidates(mode: str, subject: str, course: str, lessons: lis
                     "prompt": f"请填写括号中的关键语法：\n{prompt_sentence}",
                     "expected_answer": answer,
                     "source_sentence": item["sentence"],
-                    "hint": f"可以只写「{answer}」，也可以写完整句。",
+                    "hint": "可以只填写括号中的关键语法，也可以写完整句。",
                 })
     return candidates
 
@@ -942,6 +942,7 @@ def analyze():
     source_lesson = str(payload.get("source_lesson") or "").strip()
     target_label = str(payload.get("target_label") or "").strip()
     target_pattern = str(payload.get("target_pattern") or "").strip()
+    exercise_key_value = str(payload.get("exercise_key") or "").strip()
     exact_match = answer_exact_match(sentence, expected_answer, source_sentence)
 
     if not sentence:
@@ -1025,6 +1026,7 @@ def analyze():
             "gemma_suggested_label": result.get("gemma_suggested_label", ""),
             "exercise_context": {
                 "exercise_mode": exercise_mode,
+                "exercise_key": exercise_key_value,
                 "exercise_prompt": exercise_prompt,
                 "expected_answer": expected_answer,
                 "source_sentence": source_sentence,

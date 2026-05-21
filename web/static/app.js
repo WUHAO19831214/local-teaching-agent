@@ -51,6 +51,7 @@ const els = {
   showExerciseAnswerBtn: document.querySelector("#showExerciseAnswerBtn"),
   nextExerciseCardBtn: document.querySelector("#nextExerciseCardBtn"),
   exerciseResult: document.querySelector("#exerciseResult"),
+  exerciseContextWarning: document.querySelector("#exerciseContextWarning"),
   exerciseResultMode: document.querySelector("#exerciseResultMode"),
   exerciseResultPrompt: document.querySelector("#exerciseResultPrompt"),
   exerciseResultAnswer: document.querySelector("#exerciseResultAnswer"),
@@ -143,6 +144,7 @@ function formPayload(useOllama) {
   };
   if (currentExercise && selectedExerciseMode() !== "free_input") {
     Object.assign(payload, {
+      exercise_key: currentExercise.exercise_key || "",
       exercise_mode: currentExercise.mode || "",
       exercise_prompt: currentExercise.prompt || "",
       expected_answer: currentExercise.expected_answer || "",
@@ -327,20 +329,56 @@ function clearExercise() {
     els.exerciseMessage.hidden = true;
     els.exerciseMessage.textContent = "";
   }
+  clearExerciseFeedback();
+}
+
+function safeExerciseHint(exercise) {
+  if (exercise.mode === "fill_blank") {
+    return "可以只填写括号中的关键语法，也可以写完整句。";
+  }
+  const hint = String(exercise.hint || "先作答，再查看参考答案。");
+  const answer = String(exercise.expected_answer || "");
+  if (answer && hint.includes(answer)) {
+    return "先作答，再查看参考答案。";
+  }
+  return hint;
+}
+
+function answerRevealText(exercise) {
+  const answer = exercise.expected_answer || "-";
+  if (exercise.mode === "fill_blank") {
+    const fullSentence = exercise.source_sentence ? `\n完整句也可以：${exercise.source_sentence}` : "";
+    return `参考答案：${answer}\n可接受答案形式：可以只写：${answer}${fullSentence}`;
+  }
+  return `参考答案：${answer}`;
+}
+
+function clearExerciseFeedback(message = "") {
   els.exerciseResult.hidden = true;
+  els.exerciseContextWarning.hidden = true;
+  els.exerciseContextWarning.textContent = message || "练习上下文已过期，请重新分析当前题。";
+  els.exerciseDiff.hidden = true;
+  els.exerciseDiagnosisSupplement.hidden = true;
+  els.exerciseResultMode.textContent = "-";
+  els.exerciseResultPrompt.textContent = "-";
+  els.exerciseResultAnswer.textContent = "-";
+  els.exerciseResultExpected.textContent = "-";
+  els.exerciseResultTarget.textContent = "-";
+  els.exerciseResultMatch.className = "match-badge";
+  els.exerciseResultMatch.textContent = "-";
 }
 
 function renderExerciseCard(exercise) {
-  currentExercise = exercise;
+  currentExercise = { ...exercise };
   els.exerciseCard.hidden = false;
   els.exerciseCard.classList.remove("muted");
   els.exerciseType.textContent = exerciseModeLabel(exercise.mode);
   els.exercisePrompt.textContent = exercise.prompt || "-";
   els.exerciseLesson.textContent = exercise.lesson ? `lesson ${exercise.lesson}` : "-";
   els.exerciseTarget.textContent = exercise.label || exercise.pattern || "-";
-  els.exerciseHint.textContent = exercise.hint || "先作答，再查看参考答案。";
+  els.exerciseHint.textContent = safeExerciseHint(exercise);
   els.exerciseAnswer.hidden = true;
-  els.exerciseAnswer.textContent = `参考答案：${exercise.expected_answer || "-"}`;
+  els.exerciseAnswer.textContent = answerRevealText(exercise);
   if (els.exerciseMessage) {
     const message = exercise.repeated ? (exercise.message || "当前所选教材题目已轮换完，开始重复。") : "";
     els.exerciseMessage.hidden = !message;
@@ -351,12 +389,19 @@ function renderExerciseCard(exercise) {
 function renderExerciseResult(data) {
   const context = data.exercise_context;
   if (!context || !context.exercise_mode) {
-    els.exerciseResult.hidden = true;
-    els.exerciseDiff.hidden = true;
-    els.exerciseDiagnosisSupplement.hidden = true;
+    clearExerciseFeedback();
     return;
   }
   els.exerciseResult.hidden = false;
+  const currentKey = currentExercise?.exercise_key || "";
+  const resultKey = context.exercise_key || "";
+  if (!currentExercise || !resultKey || currentKey !== resultKey) {
+    clearExerciseFeedback("练习上下文已过期，请重新分析当前题。");
+    els.exerciseResult.hidden = false;
+    els.exerciseContextWarning.hidden = false;
+    return;
+  }
+  els.exerciseContextWarning.hidden = true;
   els.exerciseResultMode.textContent = exerciseModeLabel(context.exercise_mode);
   els.exerciseResultPrompt.textContent = context.exercise_prompt || "-";
   els.exerciseResultAnswer.textContent = data.sentence || "-";
@@ -608,6 +653,7 @@ async function generateExercise(options = {}) {
     renderExerciseCard(data);
     rememberExerciseKey(data);
     els.sentence.value = "";
+    clearExerciseFeedback();
     els.status.textContent = data.repeated ? (data.message || "当前所选教材题目已轮换完，开始重复。") : (keepRecent ? "已换一道题" : "练习已生成");
   } catch (error) {
     els.status.textContent = error.message;
@@ -1518,10 +1564,8 @@ els.candidateLabel.addEventListener("change", autofillCandidateFromLabel);
 document.querySelectorAll('input[name="exerciseMode"]').forEach((input) => {
   input.addEventListener("change", () => {
     updateExerciseModeUi();
-    if (selectedExerciseMode() === "free_input") {
-      clearExercise();
-      recentExerciseKeys = [];
-    }
+    clearExercise();
+    recentExerciseKeys = [];
   });
 });
 els.showExerciseAnswerBtn.addEventListener("click", () => {

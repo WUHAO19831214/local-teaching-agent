@@ -275,6 +275,7 @@ h3 {
   margin-top: 8px;
   color: var(--accent-strong);
   font-weight: 700;
+  white-space: pre-wrap;
 }
 
 .exercise-message {
@@ -293,6 +294,16 @@ h3 {
 .feedback-card {
   border-color: #d5dce5;
   background: #ffffff;
+}
+
+.context-warning {
+  margin-bottom: 8px;
+  border: 1px solid #f0c36a;
+  border-radius: 6px;
+  padding: 8px 10px;
+  background: #fff8db;
+  color: #7a5c00;
+  font-weight: 800;
 }
 
 .exercise-result-grid div {
