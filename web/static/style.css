@@ -547,6 +547,15 @@ button.secondary {
   color: var(--accent);
 }
 
+.danger-button {
+  border-color: #b42318;
+  background: #b42318;
+}
+
+.danger-button:hover {
+  background: #8f1d14;
+}
+
 .small {
   padding: 6px 9px;
   font-size: 13px;
@@ -575,6 +584,61 @@ button.secondary {
   margin-top: 18px;
   padding-top: 16px;
   border-top: 1px solid var(--line);
+}
+
+.student-archive-panel {
+  margin-bottom: 14px;
+}
+
+.archive-meta-line,
+.archive-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 10px;
+}
+
+.archive-meta-line {
+  align-items: center;
+  margin-bottom: 6px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.archive-help {
+  margin-bottom: 10px;
+}
+
+.archive-actions label {
+  min-width: min(260px, 100%);
+}
+
+.archive-list {
+  display: grid;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.archive-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 8px 10px;
+  background: #fbfcfd;
+}
+
+.archive-item strong,
+.archive-item span {
+  display: block;
+}
+
+.archive-item span {
+  color: var(--muted);
+  font-size: 13px;
 }
 
 .materials-list {

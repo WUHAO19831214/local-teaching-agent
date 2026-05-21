@@ -72,6 +72,15 @@ const els = {
   masterySummary: document.querySelector("#masterySummary"),
   recentErrors: document.querySelector("#recentErrors"),
   reviewQueue: document.querySelector("#reviewQueue"),
+  archiveCurrentStudent: document.querySelector("#archiveCurrentStudent"),
+  archiveRoot: document.querySelector("#archiveRoot"),
+  archiveName: document.querySelector("#archiveName"),
+  saveArchiveBtn: document.querySelector("#saveArchiveBtn"),
+  loadArchiveBtn: document.querySelector("#loadArchiveBtn"),
+  resetStudentBtn: document.querySelector("#resetStudentBtn"),
+  refreshArchivesBtn: document.querySelector("#refreshArchivesBtn"),
+  archiveMessage: document.querySelector("#archiveMessage"),
+  archiveList: document.querySelector("#archiveList"),
   materialsList: document.querySelector("#materialsList"),
   materialDetail: document.querySelector("#materialDetail"),
   gnnSummary: document.querySelector("#gnnSummary"),
@@ -534,6 +543,7 @@ async function analyze(useOllama) {
 
 async function loadReport() {
   const studentId = els.studentId.value.trim() || "default_student";
+  els.archiveCurrentStudent.textContent = studentId;
   try {
     const response = await fetch(`/api/student_report?student_id=${encodeURIComponent(studentId)}`);
     const data = await response.json();
@@ -541,6 +551,107 @@ async function loadReport() {
   } catch (error) {
     els.summary.textContent = "学情读取失败";
     els.reviewQueue.textContent = error.message;
+  }
+}
+
+function setArchiveMessage(message, kind = "muted") {
+  els.archiveMessage.className = `message ${kind}`;
+  els.archiveMessage.textContent = message;
+}
+
+async function refreshStudentStateViews() {
+  await loadReport();
+  await loadGnnSummary(false);
+  await loadStudentArchives();
+}
+
+async function loadStudentArchives() {
+  try {
+    const response = await fetch("/api/student_archives");
+    const data = await response.json();
+    if (!response.ok) {
+      throw new Error(data.error || "档案列表读取失败");
+    }
+    els.archiveRoot.textContent = data.archive_root || "data/student_archives";
+    const archives = data.archives || [];
+    els.archiveList.innerHTML = archives.length
+      ? archives.map((archive) => `
+          <article class="archive-item">
+            <div>
+              <strong>${escapeHtml(archive.archive_name || "")}</strong>
+              <span>保存时间：${escapeHtml(archive.saved_at || "—")} ｜ 学生：${escapeHtml(archive.student_id || "—")}</span>
+            </div>
+            <button type="button" class="secondary small archive-load-item" data-archive="${escapeHtml(archive.archive_name || "")}">载入</button>
+          </article>
+        `).join("")
+      : `<div class="metric muted">暂无学生档案。</div>`;
+    document.querySelectorAll(".archive-load-item").forEach((button) => {
+      button.addEventListener("click", () => {
+        els.archiveName.value = button.dataset.archive || "";
+        loadStudentArchive();
+      });
+    });
+  } catch (error) {
+    els.archiveList.innerHTML = `<div class="message warn">${escapeHtml(error.message)}</div>`;
+  }
+}
+
+function archivePayload() {
+  return {
+    student_id: els.studentId.value.trim() || "default_student",
+    archive_name: els.archiveName.value.trim(),
+  };
+}
+
+async function saveStudentArchive() {
+  const payload = archivePayload();
+  if (!payload.archive_name) {
+    setArchiveMessage("请输入档案名称。", "warn");
+    els.archiveName.focus();
+    return;
+  }
+  setArchiveMessage("正在保存当前学生数据...");
+  try {
+    const data = await apiPost("/api/save_student_archive", payload);
+    setArchiveMessage(`${data.message || "已保存当前学生数据"}：${data.archive_path || ""}`, "good");
+    await refreshStudentStateViews();
+  } catch (error) {
+    setArchiveMessage(error.message, "warn");
+  }
+}
+
+async function loadStudentArchive() {
+  const payload = archivePayload();
+  if (!payload.archive_name) {
+    setArchiveMessage("请输入或选择档案名称。", "warn");
+    els.archiveName.focus();
+    return;
+  }
+  const confirmed = window.confirm("载入档案会先备份当前学生学情，然后用所选档案覆盖当前学生记录。不会影响教材、训练数据和模型。是否继续？");
+  if (!confirmed) return;
+  setArchiveMessage("正在载入学生档案...");
+  try {
+    const data = await apiPost("/api/load_student_archive", payload);
+    const warnings = (data.warnings || []).length ? `；提示：${data.warnings.join("；")}` : "";
+    setArchiveMessage(`已载入 ${data.loaded_archive}，自动备份：${data.backup_path}${warnings}`, "good");
+    await refreshStudentStateViews();
+  } catch (error) {
+    setArchiveMessage(error.message, "warn");
+  }
+}
+
+async function resetStudentStateAction() {
+  const confirmed = window.confirm("此操作会备份并清空当前学生的交互记录、错误记录、复习队列、掌握度和 GNN 图数据，但不会删除教材、训练数据和模型。是否继续？");
+  if (!confirmed) return;
+  setArchiveMessage("正在初始化当前学生学情...");
+  try {
+    const data = await apiPost("/api/reset_student_state", {
+      student_id: els.studentId.value.trim() || "default_student",
+    });
+    setArchiveMessage(`${data.message || "已初始化当前学生学情"}，自动备份：${data.backup_path}`, "good");
+    await refreshStudentStateViews();
+  } catch (error) {
+    setArchiveMessage(error.message, "warn");
   }
 }
 
@@ -1513,6 +1624,7 @@ els.clearBtn.addEventListener("click", () => {
 });
 els.studentId.addEventListener("change", loadReport);
 els.studentId.addEventListener("change", () => loadGnnSummary(false));
+els.studentId.addEventListener("change", loadStudentArchives);
 els.subject.addEventListener("change", () => syncCandidateContext(true));
 els.course.addEventListener("change", () => syncCandidateContext(true));
 els.lesson.addEventListener("change", () => syncCandidateContext(true));
@@ -1522,6 +1634,10 @@ els.generateFromSelectedMaterialsBtn.addEventListener("click", generateExercise)
 els.nextExerciseBtn.addEventListener("click", nextExercise);
 els.nextExerciseCardBtn.addEventListener("click", nextExercise);
 els.refreshGnnBtn.addEventListener("click", () => loadGnnSummary(true));
+els.refreshArchivesBtn.addEventListener("click", loadStudentArchives);
+els.saveArchiveBtn.addEventListener("click", saveStudentArchive);
+els.loadArchiveBtn.addEventListener("click", loadStudentArchive);
+els.resetStudentBtn.addEventListener("click", resetStudentStateAction);
 els.importMaterialBtn.addEventListener("click", importMaterialPath);
 els.importAction.addEventListener("change", updateImportActionHelp);
 els.refreshCandidatesBtn.addEventListener("click", loadCandidates);
@@ -1581,6 +1697,7 @@ els.gemma.addEventListener("scroll", () => {
 });
 
 loadReport();
+loadStudentArchives();
 loadMaterials();
 updateExerciseModeUi();
 els.tabButtons.forEach((button) => button.addEventListener("click", () => activateTab(button.dataset.tab)));

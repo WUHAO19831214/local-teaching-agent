@@ -8,6 +8,8 @@ models/*.tmp
 data/imports/
 data/students/
 data/sessions/
+data/student_archives/
+data/backups/
 data/materials/**/temp_resources/
 data/materials/**/temp_sentences.csv
 data/training.generated.csv

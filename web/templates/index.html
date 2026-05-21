@@ -262,6 +262,28 @@
           <h1>学情与错误复习</h1>
           <p>集中查看学习进度、掌握度、最近错误和待复习队列。</p>
         </div>
+        <section class="panel student-archive-panel" aria-labelledby="student-archive-title">
+          <div class="section-head">
+            <h2 id="student-archive-title">学生学情管理</h2>
+            <button id="refreshArchivesBtn" type="button" class="secondary small">刷新档案列表</button>
+          </div>
+          <div class="archive-meta-line">
+            <span>当前学生：<strong id="archiveCurrentStudent">default_student</strong></span>
+            <span>默认档案目录：<strong id="archiveRoot">data/student_archives/</strong></span>
+          </div>
+          <p class="muted archive-help">这里可以保存、载入或初始化当前学生的学习记录。不会删除教材、训练数据和模型。</p>
+          <div class="archive-actions">
+            <label>
+              学生档案名称
+              <input id="archiveName" placeholder="student_001" autocomplete="off" />
+            </label>
+            <button id="saveArchiveBtn" type="button">保存当前学生数据</button>
+            <button id="loadArchiveBtn" type="button" class="secondary">载入已有学生数据</button>
+            <button id="resetStudentBtn" type="button" class="danger-button">初始化当前学生学情</button>
+          </div>
+          <div id="archiveMessage" class="message muted">请选择或输入学生档案名称。</div>
+          <div id="archiveList" class="archive-list">正在读取档案列表...</div>
+        </section>
         <section class="dashboard-grid">
           <section class="panel summary-panel" aria-labelledby="summary-title">
             <h2 id="summary-title">学情摘要</h2>

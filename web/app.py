@@ -26,6 +26,12 @@ os.environ.setdefault("TF_CPP_MIN_LOG_LEVEL", "2")
 from app.local_agent import LocalTeachingAgent
 from app.diagnosis_arbitrator import CONFLICT_FIELDS, CONFLICT_PATH
 from app.review_manager import record_error_if_needed
+from app.student_archive import (
+    list_student_archives,
+    load_student_archive,
+    reset_student_state,
+    save_student_archive,
+)
 from app.student_profile import ensure_student_profile, log_interaction, read_json, student_dir
 from gnn.build_learning_graph import build_learning_graph
 from gnn.graph_recommender import recommend_next
@@ -1045,6 +1051,49 @@ def analyze():
 def student_report():
     student_id = request.args.get("student_id", "default_student")
     return jsonify(build_student_report(student_id))
+
+
+@app.get("/api/student_archives")
+def student_archives():
+    return jsonify(list_student_archives())
+
+
+@app.post("/api/save_student_archive")
+def save_student_archive_api():
+    payload = request.get_json(silent=True) or {}
+    try:
+        return jsonify(
+            save_student_archive(
+                str(payload.get("student_id") or "default_student"),
+                str(payload.get("archive_name") or ""),
+                str(payload.get("note") or ""),
+            )
+        )
+    except ValueError as exc:
+        return jsonify({"ok": False, "error": str(exc)}), 400
+
+
+@app.post("/api/load_student_archive")
+def load_student_archive_api():
+    payload = request.get_json(silent=True) or {}
+    try:
+        return jsonify(
+            load_student_archive(
+                str(payload.get("student_id") or "default_student"),
+                str(payload.get("archive_name") or ""),
+            )
+        )
+    except ValueError as exc:
+        return jsonify({"ok": False, "error": str(exc)}), 400
+
+
+@app.post("/api/reset_student_state")
+def reset_student_state_api():
+    payload = request.get_json(silent=True) or {}
+    try:
+        return jsonify(reset_student_state(str(payload.get("student_id") or "default_student")))
+    except ValueError as exc:
+        return jsonify({"ok": False, "error": str(exc)}), 400
 
 
 @app.get("/api/graph_summary")
