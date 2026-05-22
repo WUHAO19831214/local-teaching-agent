@@ -417,6 +417,80 @@ def answer_exact_match(sentence: str, expected_answer: str, source_sentence: str
     return bool(answer and (answer == expected or (source and answer == source)))
 
 
+def fill_blank_prompt_sentence(exercise_prompt: str) -> str:
+    for line in reversed([line.strip() for line in (exercise_prompt or "").splitlines()]):
+        if "（　）" in line or "(　)" in line or "()" in line:
+            return line
+    return ""
+
+
+def is_short_fill_blank_answer(answer: str, expected_answer: str, blank_prompt: str) -> bool:
+    if not blank_prompt:
+        return False
+    normalized = normalize_answer(answer)
+    expected = normalize_answer(expected_answer)
+    if not normalized:
+        return False
+    if "。" in answer or "、" in answer:
+        return False
+    return len(normalized) <= max(len(expected) + 4, 8)
+
+
+def split_blank_answer(answer: str, expected_answer: str, blank_count: int) -> list[str]:
+    if blank_count <= 1:
+        return [answer]
+    explicit_parts = [part for part in re.split(r"[／/\s　]+", answer.strip()) if part]
+    if len(explicit_parts) == blank_count:
+        return explicit_parts
+    expected_parts = [part for part in re.split(r"[／/\s　]+", expected_answer.strip()) if part]
+    compact = normalize_answer(answer)
+    if len(expected_parts) == blank_count:
+        if normalize_answer(expected_answer) == compact:
+            return expected_parts
+        parts: list[str] = []
+        cursor = 0
+        for expected_part in expected_parts[:-1]:
+            width = len(normalize_answer(expected_part))
+            parts.append(compact[cursor: cursor + width])
+            cursor += width
+        parts.append(compact[cursor:])
+        if all(parts):
+            return parts
+    return [answer] + [""] * (blank_count - 1)
+
+
+def reconstruct_fill_blank_sentence(blank_prompt: str, answer: str, expected_answer: str = "") -> str:
+    prompt = blank_prompt or ""
+    blank_count = prompt.count("（　）")
+    if blank_count <= 0:
+        return answer
+    parts = split_blank_answer(answer, expected_answer, blank_count)
+    reconstructed = prompt
+    for part in parts[:blank_count]:
+        reconstructed = reconstructed.replace("（　）", part, 1)
+    return reconstructed
+
+
+def fill_blank_analysis_context(
+    student_answer: str,
+    expected_answer: str,
+    source_sentence: str,
+    exercise_prompt: str,
+) -> dict[str, str]:
+    blank_prompt = fill_blank_prompt_sentence(exercise_prompt)
+    raw_answer = student_answer.strip()
+    if is_short_fill_blank_answer(raw_answer, expected_answer, blank_prompt):
+        reconstructed_student = reconstruct_fill_blank_sentence(blank_prompt, raw_answer, expected_answer)
+    else:
+        reconstructed_student = raw_answer
+    reconstructed_expected = source_sentence.strip() or reconstruct_fill_blank_sentence(blank_prompt, expected_answer, expected_answer)
+    return {
+        "raw_student_answer": raw_answer,
+        "reconstructed_student_sentence": reconstructed_student,
+        "reconstructed_expected_sentence": reconstructed_expected,
+    }
+
+
 def exercise_key(exercise: dict[str, str]) -> str:
     parts = [
         exercise.get("mode", ""),
@@ -1107,15 +1181,24 @@ def analyze():
     target_label = str(payload.get("target_label") or "").strip()
     target_pattern = str(payload.get("target_pattern") or "").strip()
     exercise_key_value = str(payload.get("exercise_key") or "").strip()
-    exact_match = answer_exact_match(sentence, expected_answer, source_sentence)
+    fill_blank_context = (
+        fill_blank_analysis_context(sentence, expected_answer, source_sentence, exercise_prompt)
+        if exercise_mode == "fill_blank"
+        else {
+            "raw_student_answer": sentence,
+            "reconstructed_student_sentence": sentence,
+            "reconstructed_expected_sentence": source_sentence,
+        }
+    )
+    reconstructed_student_sentence = fill_blank_context["reconstructed_student_sentence"]
+    reconstructed_expected_sentence = fill_blank_context["reconstructed_expected_sentence"]
+    exact_match = answer_exact_match(sentence, expected_answer, reconstructed_expected_sentence)
 
     if not sentence:
         return jsonify({"error": "请输入日语句子。"}), 400
 
     ensure_student_profile(student_id, subject, course, lesson)
-    analysis_sentence = sentence
-    if exercise_mode == "fill_blank" and exact_match is True and source_sentence:
-        analysis_sentence = source_sentence
+    analysis_sentence = reconstructed_student_sentence if exercise_mode == "fill_blank" else sentence
     result = agent.explain(analysis_sentence, use_ollama=use_ollama)
     session_id = str(uuid.uuid4())
     gemma = result.get("gemma") or ""
@@ -1194,6 +1277,9 @@ def analyze():
                 "exercise_prompt": exercise_prompt,
                 "expected_answer": expected_answer,
                 "source_sentence": source_sentence,
+                "raw_student_answer": fill_blank_context["raw_student_answer"],
+                "reconstructed_student_sentence": reconstructed_student_sentence,
+                "reconstructed_expected_sentence": reconstructed_expected_sentence,
                 "source_lesson": source_lesson,
                 "target_label": target_label,
                 "target_pattern": target_pattern,

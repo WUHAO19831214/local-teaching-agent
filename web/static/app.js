@@ -55,7 +55,9 @@ const els = {
   exerciseResultMode: document.querySelector("#exerciseResultMode"),
   exerciseResultPrompt: document.querySelector("#exerciseResultPrompt"),
   exerciseResultAnswer: document.querySelector("#exerciseResultAnswer"),
+  exerciseResultReconstructed: document.querySelector("#exerciseResultReconstructed"),
   exerciseResultExpected: document.querySelector("#exerciseResultExpected"),
+  exerciseResultExpectedSentence: document.querySelector("#exerciseResultExpectedSentence"),
   exerciseResultTarget: document.querySelector("#exerciseResultTarget"),
   exerciseResultMatch: document.querySelector("#exerciseResultMatch"),
   exerciseDiff: document.querySelector("#exerciseDiff"),
@@ -218,15 +220,20 @@ function highlightGrammarPoints(value) {
 const DIFF_TOKENS = [
   "じゃありません",
   "ありません",
+  "ませんでした",
   "ませんか",
   "ましょう",
   "ました",
+  "ません",
+  "ます",
   "この",
   "その",
   "あの",
   "これ",
   "それ",
   "あれ",
+  "から",
+  "まで",
   "よ",
   "ね",
   "か",
@@ -281,6 +288,12 @@ function diffHint(studentTokens, expectedTokens) {
   }
   if (studentHas("よ") && expectedHas("ね")) {
     return "句末表达不同：「ね」偏确认、共感或寻求认同；「よ」偏提醒、告知或强调。";
+  }
+  if (studentHas("ます") && expectedHas("ました")) {
+    return "学生使用了「ます」，但根据「きのう」等过去时间，应使用过去式「ました」。";
+  }
+  if (studentHas("ました") && expectedHas("ます")) {
+    return "学生使用了过去式「ました」，但参考答案使用「ます」表示现在、习惯或将来。";
   }
   const demonstratives = ["この", "その", "あの", "これ", "それ", "あれ"];
   if (studentTokens.concat(expectedTokens).some((token) => demonstratives.includes(token))) {
@@ -379,7 +392,9 @@ function clearExerciseFeedback(message = "") {
   els.exerciseResultMode.textContent = "-";
   els.exerciseResultPrompt.textContent = "-";
   els.exerciseResultAnswer.textContent = "-";
+  els.exerciseResultReconstructed.textContent = "-";
   els.exerciseResultExpected.textContent = "-";
+  els.exerciseResultExpectedSentence.textContent = "-";
   els.exerciseResultTarget.textContent = "-";
   els.exerciseResultMatch.className = "match-badge";
   els.exerciseResultMatch.textContent = "-";
@@ -421,8 +436,10 @@ function renderExerciseResult(data) {
   els.exerciseContextWarning.hidden = true;
   els.exerciseResultMode.textContent = exerciseModeLabel(context.exercise_mode);
   els.exerciseResultPrompt.textContent = context.exercise_prompt || "-";
-  els.exerciseResultAnswer.textContent = data.sentence || "-";
+  els.exerciseResultAnswer.textContent = context.raw_student_answer || data.sentence || "-";
+  els.exerciseResultReconstructed.textContent = context.reconstructed_student_sentence || data.sentence || "-";
   els.exerciseResultExpected.textContent = context.expected_answer || "-";
+  els.exerciseResultExpectedSentence.textContent = context.reconstructed_expected_sentence || context.source_sentence || "-";
   els.exerciseResultTarget.textContent = context.target_label || context.target_pattern || "-";
   els.exerciseResultMatch.className = "match-badge";
   if (context.answer_exact_match === true) {
@@ -432,10 +449,12 @@ function renderExerciseResult(data) {
   } else if (context.answer_exact_match === false) {
     els.exerciseResultMatch.textContent = "⚠️ 与参考答案不完全一致";
     els.exerciseResultMatch.classList.add("match-warn");
-    const differences = diffTokens(data.sentence || "", context.expected_answer || "");
+    const studentForDiff = context.reconstructed_student_sentence || data.sentence || "";
+    const expectedForDiff = context.reconstructed_expected_sentence || context.expected_answer || "";
+    const differences = diffTokens(studentForDiff, expectedForDiff);
     els.exerciseDiff.hidden = false;
-    els.exerciseDiffStudent.innerHTML = highlightDiffTokens(data.sentence || "-", differences.studentTokens, "student");
-    els.exerciseDiffExpected.innerHTML = highlightDiffTokens(context.expected_answer || "-", differences.expectedTokens, "expected");
+    els.exerciseDiffStudent.innerHTML = highlightDiffTokens(studentForDiff || "-", differences.studentTokens, "student");
+    els.exerciseDiffExpected.innerHTML = highlightDiffTokens(expectedForDiff || "-", differences.expectedTokens, "expected");
     els.exerciseDiffHint.textContent = diffHint(differences.studentTokens, differences.expectedTokens);
   } else {
     els.exerciseResultMatch.textContent = "未进行参考答案比对";

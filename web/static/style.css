@@ -308,7 +308,7 @@ h3 {
 
 .exercise-result-grid div {
   display: grid;
-  grid-template-columns: 92px 1fr;
+  grid-template-columns: 112px 1fr;
   gap: 8px;
 }
 
