@@ -5,7 +5,9 @@
     "description": "「を」表示动作对象。",
     "subject": "japanese",
     "course": "minna_no_nihongo",
-    "examples": ["ジュースを飲みます"]
+    "examples": [
+      "ジュースを飲みます"
+    ]
   },
   {
     "label": "名词をします",
@@ -13,7 +15,9 @@
     "description": "表示做某项活动、运动或事情。",
     "subject": "japanese",
     "course": "minna_no_nihongo",
-    "examples": ["サッカーをします"]
+    "examples": [
+      "サッカーをします"
+    ]
   },
   {
     "label": "地点へ行きます",
@@ -21,7 +25,9 @@
     "description": "用「へ」表示移动方向。",
     "subject": "japanese",
     "course": "minna_no_nihongo",
-    "examples": ["京都へ行きます"]
+    "examples": [
+      "京都へ行きます"
+    ]
   },
   {
     "label": "地点で动词",
@@ -29,7 +35,9 @@
     "description": "用「で」表示动作发生地点。",
     "subject": "japanese",
     "course": "minna_no_nihongo",
-    "examples": ["駅で新聞を買います"]
+    "examples": [
+      "駅で新聞を買います"
+    ]
   },
   {
     "label": "过去式疑问句",
@@ -37,7 +45,9 @@
     "description": "询问过去做了什么。",
     "subject": "japanese",
     "course": "minna_no_nihongo",
-    "examples": ["きのう何をしましたか"]
+    "examples": [
+      "きのう何をしましたか"
+    ]
   },
   {
     "label": "何をしますか",
@@ -45,7 +55,9 @@
     "description": "询问动作对象。",
     "subject": "japanese",
     "course": "minna_no_nihongo",
-    "examples": ["何を食べますか"]
+    "examples": [
+      "何を食べますか"
+    ]
   },
   {
     "label": "动词ませんか",
@@ -53,7 +65,9 @@
     "description": "邀请对方一起做某事。",
     "subject": "japanese",
     "course": "minna_no_nihongo",
-    "examples": ["いっしょに京都へ行きませんか"]
+    "examples": [
+      "いっしょに京都へ行きませんか"
+    ]
   },
   {
     "label": "动词ましょう",
@@ -61,7 +75,9 @@
     "description": "提议或回应一起做某事。",
     "subject": "japanese",
     "course": "minna_no_nihongo",
-    "examples": ["ちょっと休みましょう"]
+    "examples": [
+      "ちょっと休みましょう"
+    ]
   },
   {
     "label": "过去式",
@@ -69,7 +85,9 @@
     "description": "表示过去发生的动作。",
     "subject": "japanese",
     "course": "minna_no_nihongo",
-    "examples": ["京都へ行きました"]
+    "examples": [
+      "京都へ行きました"
+    ]
   },
   {
     "label": "回应表达",
@@ -77,7 +95,9 @@
     "description": "表示赞同、附和或觉得不错。",
     "subject": "japanese",
     "course": "minna_no_nihongo",
-    "examples": ["京都ですか。いいですね"]
+    "examples": [
+      "京都ですか。いいですね"
+    ]
   },
   {
     "label": "名词否定",
@@ -189,6 +209,386 @@
       "わたしはがっこうにいます",
       "机の上に本があります",
       "教室に先生がいます"
+    ]
+  },
+  {
+    "label": "判断句",
+    "pattern": "N1はN2です",
+    "description": "「は」提示主题，「です」接在名词后构成礼貌的判断句，表示“……是……”。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "わたしはマイク・ミラーです。|我是迈克・米勒。",
+      "わたしは会社員です。|我是公司职员。"
+    ]
+  },
+  {
+    "label": "名词修饰",
+    "pattern": "N1のN2",
+    "description": "助词「の」连接两个名词，表示所属、属性、产地、内容等修饰关系。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "ミラーさんはIMCの社員です。|米勒先生是 IMC 的职员。",
+      "これは日本語の本です。|这是日语书。"
+    ]
+  },
+  {
+    "label": "名词省略",
+    "pattern": "Nのです／このNはわたしのです",
+    "description": "在上下文明确时，可以用「の」代替前面已经出现过的名词，避免重复。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "この本はわたしのです。|这本书是我的。",
+      "これはだれのですか。|这是谁的？"
+    ]
+  },
+  {
+    "label": "名词连接",
+    "pattern": "N1とN2／N1やN2",
+    "description": "助词「と」用于完整列举两个名词；「や」用于举例列举，表示“……等”。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "机の上に本とノートがあります。|桌上有书和笔记本。",
+      "箱の中に手紙や写真があります。|盒子里有信和照片等。"
+    ]
+  },
+  {
+    "label": "疑问词",
+    "pattern": "だれ／何／どこ／どちら／どう",
+    "description": "疑问词用于询问人、事物、地点、方向、状态等信息，句末通常用「か」。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "これは何ですか。|这是什么？",
+      "あの方はどなたですか。|那位是谁？"
+    ]
+  },
+  {
+    "label": "选择疑问句",
+    "pattern": "N1ですか、N2ですか／どちらが〜ですか",
+    "description": "选择疑问句用于在两个或多个选项中询问选择，常见形式有「Aですか、Bですか」和「どちら」。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "これは本ですか、ノートですか。|这是书还是笔记本？",
+      "サッカーと野球とどちらがおもしろいですか。|足球和棒球哪个有趣？"
+    ]
+  },
+  {
+    "label": "动词时态",
+    "pattern": "Vます／Vません／Vました／Vませんでした",
+    "description": "动词礼貌形用「ます」表示现在、习惯或将来；「ません」表示否定；「ました」表示过去；「ませんでした」表示过去否定。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "わたしは毎朝6時に起きます。|我每天早上6点起床。",
+      "きのう勉強しました。|昨天学习了。"
+    ]
+  },
+  {
+    "label": "动词分类",
+    "pattern": "Iグループ／IIグループ／IIIグループ",
+    "description": "日语动词可按变化规律分为一类、二类和三类动词，用于判断ます形、て形等变化。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "書きます。|写。",
+      "食べます。|吃。",
+      "来ます。|来。"
+    ]
+  },
+  {
+    "label": "て形变化",
+    "pattern": "Vて形",
+    "description": "动词て形是连接请求、许可、禁止、进行、先后顺序等表达的重要变化形式，不同动词类别有不同变化规则。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "買って。|买。",
+      "待ってください。|请等一下。"
+    ]
+  },
+  {
+    "label": "动作对象",
+    "pattern": "NをVます",
+    "description": "助词「を」标记动作直接作用的对象，后面接表示动作的动词。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "わたしは本を読みます。|我读书。",
+      "ジュースを飲みます。|喝果汁。"
+    ]
+  },
+  {
+    "label": "动作名词",
+    "pattern": "Nをします",
+    "description": "「Nをします」表示进行某项活动、运动、任务或事情。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "サッカーをします。|踢足球。",
+      "宿題をします。|做作业。"
+    ]
+  },
+  {
+    "label": "动作时间",
+    "pattern": "N（时间）にVます",
+    "description": "具体时间后常用助词「に」表示动作发生的时间；相对时间如「きのう」「あした」通常不加「に」。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "毎晩11時に寝ます。|每天晚上11点睡。",
+      "7月2日に日本へ来ました。|7月2日来了日本。"
+    ]
+  },
+  {
+    "label": "起点终点",
+    "pattern": "NからNまで",
+    "description": "「から」表示起点，「まで」表示终点，可以表示时间或场所的起点和终点。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "9時から3時までです。|从9点到3点。",
+      "朝9時から午後3時まで勉強します。|从早上9点到下午3点学习。"
+    ]
+  },
+  {
+    "label": "并列",
+    "pattern": "N1とN2",
+    "description": "助词「と」连接两个名词，表示并列，意思是“和”。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "銀行の休みは土曜日と日曜日です。|银行休息日是星期六和星期日。"
+    ]
+  },
+  {
+    "label": "位置表达",
+    "pattern": "N1の上／下／前／後ろ／隣／中",
+    "description": "位置名词用于说明某人或某物相对于另一个名词的位置，常和「にあります／にいます」一起使用。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "机の上に写真があります。|桌子上有照片。",
+      "郵便局は銀行の隣にあります。|邮局在银行旁边。"
+    ]
+  },
+  {
+    "label": "数量表达",
+    "pattern": "数字＋助数词",
+    "description": "数量表达由数字加助数词构成，用来说明人数、个数、次数、时间长度等数量。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "りんごを二つ買いました。|买了两个苹果。",
+      "外国人の学生が2人います。|有两名外国学生。"
+    ]
+  },
+  {
+    "label": "频度表达",
+    "pattern": "いつも／よく／ときどき／あまり／全然",
+    "description": "频度副词表示动作或状态发生的频率；「あまり」「全然」常和否定形式搭配。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "よく映画を見ます。|经常看电影。",
+      "あまりテレビを見ません。|不怎么看电视。"
+    ]
+  },
+  {
+    "label": "い形容词过去",
+    "pattern": "い形容詞かったです",
+    "description": "い形容词过去肯定把词尾「い」变为「かったです」，表示过去的性质或状态。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "きのうは寒かったです。|昨天很冷。",
+      "きのうは暑かったです。|昨天很热。"
+    ]
+  },
+  {
+    "label": "い形容词连接",
+    "pattern": "い形容詞くて、〜",
+    "description": "い形容词连接时把词尾「い」变为「くて」，用于并列说明多个性质。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "この部屋は広くて、明るいです。|这个房间宽敞又明亮。"
+    ]
+  },
+  {
+    "label": "な形容词连接",
+    "pattern": "な形容詞で、〜",
+    "description": "な形容词连接时用「で」，用于并列说明多个性质或状态。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "ミラーさんはハンサムで、親切です。|米勒先生英俊又亲切。"
+    ]
+  },
+  {
+    "label": "形容词谓语",
+    "pattern": "Nは形容詞です",
+    "description": "形容词可以作谓语，用来描述名词的性质、状态或感受。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "桜はきれいです。|樱花很漂亮。",
+      "この部屋は広いです。|这个房间很宽敞。"
+    ]
+  },
+  {
+    "label": "形容词否定",
+    "pattern": "い形容詞くないです／な形容詞じゃありません",
+    "description": "形容词否定用于表示性质或状态“不……”。い形容词常用「くないです」，な形容词常用「じゃありません」。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "この部屋は広くないです。|这个房间不宽敞。",
+      "ここは静かじゃありません。|这里不安静。"
+    ]
+  },
+  {
+    "label": "比较表达",
+    "pattern": "N1はN2より形容詞です",
+    "description": "「より」用于比较，表示 N1 比 N2 更具有某种性质。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "新幹線は車より速いです。|新干线比汽车快。"
+    ]
+  },
+  {
+    "label": "最高级表达",
+    "pattern": "Nの中でNがいちばん形容詞です",
+    "description": "「いちばん」表示最高级，用于说明某范围内最具有某种性质的人、事物或项目。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "わたしは1年で夏がいちばん好きです。|一年中我最喜欢夏天。",
+      "てんぷらがいちばんおいしいです。|天妇罗最好吃。"
+    ]
+  },
+  {
+    "label": "授受表达",
+    "pattern": "あげます／もらいます／貸します／借ります",
+    "description": "授受表达用于说明物品、行为或帮助在说话人、对方、第三者之间的给予、接受、借出和借入关系。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "わたしは木村さんに花をあげます。|我送花给木村先生。",
+      "わたしはイーさんに本を貸しました。|我借书给李先生。"
+    ]
+  },
+  {
+    "label": "请求表达",
+    "pattern": "Vてください",
+    "description": "「Vてください」用于礼貌地请求对方做某事。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "ここに名前を書いてください。|请在这里写名字。",
+      "ちょっと待ってください。|请稍等。"
+    ]
+  },
+  {
+    "label": "许可表达",
+    "pattern": "Vてもいいです",
+    "description": "「Vてもいいです」表示允许或许可做某事，疑问形式可用于征求许可。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "ここで写真を撮ってもいいです。|可以在这里拍照。",
+      "入ってもいいですか。|可以进去吗？"
+    ]
+  },
+  {
+    "label": "禁止表达",
+    "pattern": "Vてはいけません",
+    "description": "「Vてはいけません」表示禁止做某事，意思是“不可以……”。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "ここでたばこを吸ってはいけません。|不可以在这里抽烟。"
+    ]
+  },
+  {
+    "label": "愿望表达",
+    "pattern": "Nがほしいです／Vます形たいです",
+    "description": "愿望表达用于说明想要某物或想做某事。想要物品用「ほしいです」，想做动作多用「たいです」。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "わたしはパソコンがほしいです。|我想要电脑。",
+      "京都へ行きたいです。|想去京都。"
+    ]
+  },
+  {
+    "label": "目的表达",
+    "pattern": "Vます形に行きます／来ます",
+    "description": "动词ます形去掉「ます」后接「に行きます／来ます」，表示移动的目的。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "昼ごはんを食べに行きます。|去吃午饭。",
+      "日本へ勉強しに来ました。|来日本学习。"
+    ]
+  },
+  {
+    "label": "原因表达",
+    "pattern": "文から／どうして〜か",
+    "description": "「から」接在句子后表示原因或理由；疑问句中常用「どうして」询问原因。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "時間がありませんから、行きません。|因为没有时间，所以不去。",
+      "どうして会社を休みましたか。|为什么没去公司？"
+    ]
+  },
+  {
+    "label": "转折表达",
+    "pattern": "文が、文",
+    "description": "助词「が」连接两个句子时，可表示转折或铺垫，意思接近“但是……”。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "日本語は難しいですが、おもしろいです。|日语很难，但是很有趣。"
+    ]
+  },
+  {
+    "label": "状态习惯身份",
+    "pattern": "Vています",
+    "description": "「Vています」可以表示正在进行、结果状态、习惯性动作或身份职业等持续状态，需结合动词和语境判断。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "サントスさんは電子辞書を持っています。|桑托斯先生有电子词典。",
+      "わたしは結婚しています。|我结婚了。"
+    ]
+  },
+  {
+    "label": "提议表达",
+    "pattern": "Vましょう／Vましょうか",
+    "description": "「Vましょう」表示提议一起做某事；「Vましょうか」常用于主动提出为对方做某事。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "ちょっと休みましょう。|稍微休息一下吧。",
+      "荷物を持ちましょうか。|我来帮你拿行李吧。"
+    ]
+  },
+  {
+    "label": "邀请表达",
+    "pattern": "Vませんか",
+    "description": "「Vませんか」用于邀请对方一起做某事，语气较礼貌。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "examples": [
+      "いっしょに京都へ行きませんか。|一起去京都吗？",
+      "昼ごはんを食べに行きませんか。|一起去吃午饭吗？"
     ]
   }
 ]

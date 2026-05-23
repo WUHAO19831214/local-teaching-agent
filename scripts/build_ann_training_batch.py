@@ -22,10 +22,13 @@ REVIEW_DIR = PROJECT_ROOT / "data" / "review"
 REPORT_DIR = PROJECT_ROOT / "data" / "reports" / "training_batch"
 TRAINING_PATH = PROJECT_ROOT / "data" / "training.csv"
 LABEL_REGISTRY_PATH = PROJECT_ROOT / "data" / "label_registry.json"
+LABEL_ALIAS_MAP_PATH = PROJECT_ROOT / "data" / "label_alias_map.json"
 
 OUTPUT_COLUMNS = [
     "text",
+    "original_label",
     "label",
+    "label_normalized",
     "pattern",
     "explanation",
     "meaning",
@@ -36,6 +39,25 @@ OUTPUT_COLUMNS = [
     "status",
     "quality_flags",
 ]
+
+TOPIC_LABELS_NOT_FOR_ANN = {
+    "邮寄表达",
+    "旅行感想",
+    "点餐结账",
+    "购物表达",
+    "做客寒暄",
+    "出租车表达",
+    "操作说明",
+    "询问商品位置",
+    "询问家人",
+    "询问营业时间",
+    "初次拜访",
+    "告辞寒暄",
+    "开场表达",
+    "自我介绍",
+    "理解确认",
+    "印象询问",
+}
 
 
 @dataclass
@@ -98,6 +120,36 @@ def load_label_registry() -> tuple[set[str], dict[str, dict[str, Any]]]:
         if label:
             registry[label] = item
     return set(registry), registry
+
+
+def load_label_alias_map() -> dict[str, str]:
+    if not LABEL_ALIAS_MAP_PATH.exists():
+        return {}
+    data = json.loads(LABEL_ALIAS_MAP_PATH.read_text(encoding="utf-8"))
+    return {clean(key): clean(value) for key, value in data.items() if clean(key) and clean(value)}
+
+
+def normalize_sample_labels(
+    samples: list[dict[str, str]],
+    alias_map: dict[str, str],
+    registry: dict[str, dict[str, Any]],
+) -> list[dict[str, str]]:
+    normalized_samples: list[dict[str, str]] = []
+    for sample in samples:
+        sample = dict(sample)
+        original_label = clean(sample.get("label"))
+        normalized_label = alias_map.get(original_label, original_label)
+        registry_item = registry.get(normalized_label, {})
+        sample["original_label"] = original_label
+        sample["label"] = normalized_label
+        sample["label_normalized"] = "true" if normalized_label != original_label else "false"
+        if normalized_label != original_label:
+            if not clean(sample.get("pattern")) and clean(registry_item.get("pattern")):
+                sample["pattern"] = clean(registry_item.get("pattern"))
+            if not clean(sample.get("explanation")) and clean(registry_item.get("description")):
+                sample["explanation"] = clean(registry_item.get("description"))
+        normalized_samples.append(sample)
+    return normalized_samples
 
 
 def grammar_map(grammar_df: pd.DataFrame) -> dict[str, dict[str, str]]:
@@ -313,6 +365,7 @@ def add_quality_flags(samples: list[dict[str, str]], registry_labels: set[str]) 
     for sample in samples:
         sample = {column: clean(sample.get(column)) for column in OUTPUT_COLUMNS}
         flags: list[str] = []
+        original_label = sample["original_label"] or sample["label"]
         key = (sample["text"], sample["label"])
         if not sample["text"]:
             flags.append("empty_text")
@@ -322,6 +375,8 @@ def add_quality_flags(samples: list[dict[str, str]], registry_labels: set[str]) 
             flags.append("unknown_label")
         if sample["label"] and sample["label"] not in registry_labels:
             flags.append("label_not_in_registry")
+        if original_label in TOPIC_LABELS_NOT_FOR_ANN:
+            flags.append("topic_label_not_for_ann")
         if not sample["pattern"]:
             flags.append("empty_pattern")
         if not sample["explanation"]:
@@ -490,9 +545,11 @@ def build_batch(subject: str, course: str, lessons: list[str], mode: str) -> Bat
     REVIEW_DIR.mkdir(parents=True, exist_ok=True)
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
     registry_labels, registry = load_label_registry()
+    alias_map = load_label_alias_map()
     samples: list[dict[str, str]] = []
     for lesson in lessons:
         samples.extend(collect_lesson_samples(subject, course, lesson, registry))
+    samples = normalize_sample_labels(samples, alias_map, registry)
     samples = add_quality_flags(samples, registry_labels)
 
     span = lesson_span(lessons)
