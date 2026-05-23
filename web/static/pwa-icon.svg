@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="日语导学">
+  <rect width="512" height="512" rx="112" fill="#0f766e"/>
+  <path d="M132 132h248v248H132z" fill="#f7fafc" opacity=".96"/>
+  <path d="M170 190h172M170 252h172M170 314h112" stroke="#0f766e" stroke-width="28" stroke-linecap="round"/>
+  <circle cx="352" cy="334" r="48" fill="#14b8a6"/>
+  <path d="M333 334l14 14 28-32" fill="none" stroke="#f7fafc" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

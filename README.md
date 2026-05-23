@@ -553,6 +553,36 @@ UI 包含：
 scripts/run_ui.sh
 ```
 
+## iPad 局域网访问方式
+
+Mac mini 作为本地服务器，iPad 作为同一局域网中的客户端访问。启动方式：
+
+```bash
+cd /Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent
+scripts/run_lan.sh
+```
+
+脚本会显示 Mac mini 当前局域网 IP。请让 iPad 与 Mac mini 连接同一个 Wi-Fi，然后在 iPad Safari 打开：
+
+```text
+http://<Mac-mini-IP>:7860
+```
+
+也可以手动启动局域网模式：
+
+```bash
+source .venv/bin/activate
+python3 web/app.py --host 0.0.0.0 --port 7860
+```
+
+添加到 iPad 主屏幕：
+
+```text
+Safari 分享按钮 → 添加到主屏幕
+```
+
+注意：不要把服务暴露到公网，只建议在家庭或办公室可信局域网使用。Gemma/Ollama 仍然运行在 Mac mini，iPad 只是客户端。
+
 后续封装 macOS App 可参考：
 
 ```text

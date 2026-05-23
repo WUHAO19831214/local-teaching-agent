@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import argparse
 import csv
 import contextlib
 import io
@@ -1817,5 +1818,22 @@ def review_placeholder():
     )
 
 
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="启动本地日语导学 Agent Web UI。")
+    parser.add_argument("--host", default="127.0.0.1", help="默认 127.0.0.1；局域网访问可用 0.0.0.0")
+    parser.add_argument("--port", type=int, default=7860, help="默认 7860")
+    return parser.parse_args()
+
+
+def print_startup_urls(host: str, port: int) -> None:
+    print(f"本机访问地址：http://127.0.0.1:{port}")
+    if host in {"0.0.0.0", "::"}:
+        print(f"局域网访问提示：请使用 Mac mini 的局域网 IP，例如 http://<Mac-mini-IP>:{port}")
+    else:
+        print(f"局域网访问提示：如需 iPad 访问，请使用 --host 0.0.0.0，例如 http://<Mac-mini-IP>:{port}")
+
+
 if __name__ == "__main__":
-    app.run(host="127.0.0.1", port=7860, debug=False)
+    args = parse_args()
+    print_startup_urls(args.host, args.port)
+    app.run(host=args.host, port=args.port, debug=False)
