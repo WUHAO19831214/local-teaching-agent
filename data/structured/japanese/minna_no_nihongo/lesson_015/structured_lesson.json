@@ -1,0 +1,1746 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "015",
+  "title": "写真を撮ってもいいですか",
+  "source_files": [
+    "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent-inputs/minna_lesson007/lesson007.md"
+  ],
+  "vocabulary": [
+    {
+      "word": "電子辞書",
+      "reading": "でんしじしょ",
+      "meaning": "电子词典",
+      "part_of_speech": "名词",
+      "lesson": "015",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "カタログ",
+      "reading": "カタログ",
+      "meaning": "目录",
+      "part_of_speech": "名词",
+      "lesson": "015",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "すみません",
+      "reading": "すみません",
+      "meaning": "对不起",
+      "part_of_speech": "寒暄语",
+      "lesson": "015",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "知ります",
+      "reading": "しります",
+      "meaning": "知道",
+      "part_of_speech": "动词",
+      "lesson": "015",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "住みます",
+      "reading": "すみます",
+      "meaning": "住；居住",
+      "part_of_speech": "动词",
+      "lesson": "015",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "北京に住んでいます",
+      "reading": "ぺきんにすんでいます",
+      "meaning": "住在北京",
+      "part_of_speech": "句子",
+      "lesson": "015",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "独身",
+      "reading": "どくしん",
+      "meaning": "单身",
+      "part_of_speech": "名词",
+      "lesson": "015",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "専門",
+      "reading": "せんもん",
+      "meaning": "专业",
+      "part_of_speech": "名词",
+      "lesson": "015",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "高校",
+      "reading": "こうこう",
+      "meaning": "高中",
+      "part_of_speech": "名词",
+      "lesson": "015",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "思い出します",
+      "reading": "おもいだします",
+      "meaning": "想起",
+      "part_of_speech": "动词",
+      "lesson": "015",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "いらっしゃいます",
+      "reading": "いらっしゃいます",
+      "meaning": "有；在",
+      "part_of_speech": "动词",
+      "lesson": "015",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "置きます",
+      "reading": "おきます",
+      "meaning": "放",
+      "part_of_speech": "动词",
+      "lesson": "015",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "資料",
+      "reading": "しりょう",
+      "meaning": "资料",
+      "part_of_speech": "名词",
+      "lesson": "015",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "製品",
+      "reading": "せいひん",
+      "meaning": "产品",
+      "part_of_speech": "名词",
+      "lesson": "015",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "電気製品",
+      "reading": "でんきせいひん",
+      "meaning": "电器产品",
+      "part_of_speech": "名词",
+      "lesson": "015",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "売ります",
+      "reading": "うります",
+      "meaning": "卖",
+      "part_of_speech": "动词",
+      "lesson": "015",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "日本橋",
+      "reading": "にほんばし",
+      "meaning": "日本桥",
+      "part_of_speech": "名词",
+      "lesson": "015",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "作ります",
+      "reading": "つくります",
+      "meaning": "做；制造",
+      "part_of_speech": "动词",
+      "lesson": "015",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "造ります",
+      "reading": "つくります",
+      "meaning": "做；制造",
+      "part_of_speech": "动词",
+      "lesson": "015",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ソフト",
+      "reading": "ソフト",
+      "meaning": "软件",
+      "part_of_speech": "名词",
+      "lesson": "015",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "コンピューター・ソフト",
+      "reading": "コンピューター・ソフト",
+      "meaning": "计算机软件",
+      "part_of_speech": "名词",
+      "lesson": "015",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "研究します",
+      "reading": "けんきゅうします",
+      "meaning": "研究",
+      "part_of_speech": "动词",
+      "lesson": "015",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "経済",
+      "reading": "けいざい",
+      "meaning": "经济",
+      "part_of_speech": "名词",
+      "lesson": "015",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "時刻表",
+      "reading": "じこくひょう",
+      "meaning": "时刻表",
+      "part_of_speech": "名词",
+      "lesson": "015",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "歯医者",
+      "reading": "はいしゃ",
+      "meaning": "牙医",
+      "part_of_speech": "名词",
+      "lesson": "015",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "市役所",
+      "reading": "しやくしょ",
+      "meaning": "市政府",
+      "part_of_speech": "名词",
+      "lesson": "015",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "皆さん",
+      "reading": "みなさん",
+      "meaning": "大家",
+      "part_of_speech": "名词",
+      "lesson": "015",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "みんなのインタビュー",
+      "reading": "みんなのインタビュー",
+      "meaning": "大家的采访",
+      "part_of_speech": "名词",
+      "lesson": "015",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "服",
+      "reading": "ふく",
+      "meaning": "衣服",
+      "part_of_speech": "名词",
+      "lesson": "015",
+      "source": "lesson007.md"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "explanation": "这是希望得到许可时的表达方式。予以许可时，可以回答「ええ、いいですよ」。不能许可时，可以用比较委婉的回答，也可以用表示禁止的回答。两种回答都可以添加理由。",
+      "examples": [
+        "写真を撮ってもいいですか。",
+        "このカタログをもらってもいいですか。",
+        "ええ、いいですよ。どうぞ。",
+        "この辞書を借りてもいいですか。",
+        "すみません、ちょっと……。今使っています。",
+        "ここでたばこを吸ってもいいですか。",
+        "ええ、吸ってもいいですよ。",
+        "いいえ、吸ってはいけません。禁煙ですから。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "015"
+    },
+    {
+      "label": "禁止表达",
+      "pattern": "動詞て形はいけません",
+      "explanation": "这一用法表示禁止。下级或晚辈对上级或长辈说话时，不能使用这一用法。",
+      "examples": [
+        "ここで遊んではいけません。",
+        "ここでたばこを吸ってはいけません。禁煙ですから。",
+        "ここに入ってはいけません。",
+        "ここに座ってはいけません。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "015"
+    },
+    {
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "explanation": "这一句型除了有第14课学习的表示动作正在持续的用法外，还可以表示状态、习惯性的行为、职业以及身份。「知っています」的否定形是「知りません」，注意不要说成「知っていません」。「持っています」有两种意思，一种是现在手里正拿着，另一种是表示有。",
+      "examples": [
+        "サントスさんは電子辞書を持っています。",
+        "わたしは結婚しています。",
+        "わたしは田中さんを知っています。",
+        "わたしはカメラを持っています。",
+        "わたしは大阪に住んでいます。",
+        "市役所の電話番号を知っていますか。",
+        "はい、知っています。",
+        "いいえ、知りません。",
+        "マリアさんはどこに住んでいますか。",
+        "大阪に住んでいます。",
+        "ワンさんは結婚していますか。",
+        "いいえ、独身です。",
+        "お仕事は何ですか。",
+        "教師です。高校で教えています。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "015"
+    },
+    {
+      "label": "结果存在",
+      "pattern": "名詞に動詞",
+      "explanation": "助词「に」可以和「入ります」「座ります」「乗ります」「登ります」「着きます」等一起使用，表示主语因某一动作的结果而存在于某一场所。",
+      "examples": [
+        "ここに入ってはいけません。",
+        "ここに座ってもいいですか。",
+        "京都駅から16番のバスに乗ってください。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "015"
+    },
+    {
+      "label": "放置场所",
+      "pattern": "名詞1に名詞2を動詞",
+      "explanation": "助词「に」表示动作的结果使名词2存在的场所，也就是动作结果的落点或放置位置。",
+      "examples": [
+        "ここに車を止めてください。",
+        "ここに住所を書いてください。",
+        "ここに資料を置いてください。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "015"
+    },
+    {
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "explanation": "询问对方家人时，可以用「ご家族は？」。谈到对方家人所在时，可以使用「いらっしゃいます」这一「います」的敬语。说明居住地、工作状态和职业时，可以使用「住んでいます」「働いています」「教えています」等表达。",
+      "examples": [
+        "いい映画でしたね。",
+        "ええ。わたしは家族を思い出しました。",
+        "そうですか。ミラーさんのご家族は？",
+        "両親と姉が1人います。",
+        "どちらにいらっしゃいますか。",
+        "両親はニューヨークの近くに住んでいます。",
+        "姉はロンドンで働いています。",
+        "木村さんのご家族は？",
+        "3人です。父は銀行員です。",
+        "母は高校で英語を教えています。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "015"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "写真を撮ってもいいですか。",
+      "meaning": "可以拍照吗？",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "lesson": "015",
+      "source_section": "许可表达"
+    },
+    {
+      "sentence": "このカタログをもらってもいいですか。",
+      "meaning": "可以拿这个目录吗？",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "lesson": "015",
+      "source_section": "许可表达"
+    },
+    {
+      "sentence": "ええ、いいですよ。どうぞ。",
+      "meaning": "可以。请。",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "lesson": "015",
+      "source_section": "许可表达"
+    },
+    {
+      "sentence": "この辞書を借りてもいいですか。",
+      "meaning": "可以借这本字典吗？",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "lesson": "015",
+      "source_section": "许可表达"
+    },
+    {
+      "sentence": "すみません、ちょっと……。今使っています。",
+      "meaning": "不好意思，有点儿……现在正在用。",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "lesson": "015",
+      "source_section": "许可表达"
+    },
+    {
+      "sentence": "ここでたばこを吸ってもいいですか。",
+      "meaning": "可以在这里吸烟吗？",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "lesson": "015",
+      "source_section": "许可表达"
+    },
+    {
+      "sentence": "ええ、吸ってもいいですよ。",
+      "meaning": "可以，可以吸。",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "lesson": "015",
+      "source_section": "许可表达"
+    },
+    {
+      "sentence": "いいえ、吸ってはいけません。禁煙ですから。",
+      "meaning": "不行，不能吸。因为禁烟。",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "lesson": "015",
+      "source_section": "许可表达"
+    },
+    {
+      "sentence": "ここで遊んではいけません。",
+      "meaning": "不可以在这里玩。",
+      "label": "禁止表达",
+      "pattern": "動詞て形はいけません",
+      "lesson": "015",
+      "source_section": "禁止表达"
+    },
+    {
+      "sentence": "ここでたばこを吸ってはいけません。禁煙ですから。",
+      "meaning": "这里不准吸烟。因为这里禁烟。",
+      "label": "禁止表达",
+      "pattern": "動詞て形はいけません",
+      "lesson": "015",
+      "source_section": "禁止表达"
+    },
+    {
+      "sentence": "ここに入ってはいけません。",
+      "meaning": "不可以进入这里。",
+      "label": "禁止表达",
+      "pattern": "動詞て形はいけません",
+      "lesson": "015",
+      "source_section": "禁止表达"
+    },
+    {
+      "sentence": "ここに座ってはいけません。",
+      "meaning": "不可以坐在这里。",
+      "label": "禁止表达",
+      "pattern": "動詞て形はいけません",
+      "lesson": "015",
+      "source_section": "禁止表达"
+    },
+    {
+      "sentence": "サントスさんは電子辞書を持っています。",
+      "meaning": "桑托斯先生有电子词典。",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "source_section": "状态习惯身份"
+    },
+    {
+      "sentence": "わたしは結婚しています。",
+      "meaning": "我结婚了。",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "source_section": "状态习惯身份"
+    },
+    {
+      "sentence": "わたしは田中さんを知っています。",
+      "meaning": "我认识田中先生。",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "source_section": "状态习惯身份"
+    },
+    {
+      "sentence": "わたしはカメラを持っています。",
+      "meaning": "我有照相机。",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "source_section": "状态习惯身份"
+    },
+    {
+      "sentence": "わたしは大阪に住んでいます。",
+      "meaning": "我住在大阪。",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "source_section": "状态习惯身份"
+    },
+    {
+      "sentence": "市役所の電話番号を知っていますか。",
+      "meaning": "知道市政府的电话号码吗？",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "source_section": "状态习惯身份"
+    },
+    {
+      "sentence": "はい、知っています。",
+      "meaning": "是的，知道。",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "source_section": "状态习惯身份"
+    },
+    {
+      "sentence": "いいえ、知りません。",
+      "meaning": "不，不知道。",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "source_section": "状态习惯身份"
+    },
+    {
+      "sentence": "マリアさんはどこに住んでいますか。",
+      "meaning": "玛丽亚住在哪里？",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "source_section": "状态习惯身份"
+    },
+    {
+      "sentence": "大阪に住んでいます。",
+      "meaning": "住在大阪。",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "source_section": "状态习惯身份"
+    },
+    {
+      "sentence": "ワンさんは結婚していますか。",
+      "meaning": "王先生结婚了吗？",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "source_section": "状态习惯身份"
+    },
+    {
+      "sentence": "いいえ、独身です。",
+      "meaning": "不，是单身。",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "source_section": "状态习惯身份"
+    },
+    {
+      "sentence": "お仕事は何ですか。",
+      "meaning": "您的工作是什么？",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "source_section": "状态习惯身份"
+    },
+    {
+      "sentence": "教師です。高校で教えています。",
+      "meaning": "是教师。在高中教书。",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "source_section": "状态习惯身份"
+    },
+    {
+      "sentence": "ここに入ってはいけません。",
+      "meaning": "不可以进入这里。",
+      "label": "结果存在",
+      "pattern": "名詞に動詞",
+      "lesson": "015",
+      "source_section": "结果存在"
+    },
+    {
+      "sentence": "ここに座ってもいいですか。",
+      "meaning": "可以坐在这里吗？",
+      "label": "结果存在",
+      "pattern": "名詞に動詞",
+      "lesson": "015",
+      "source_section": "结果存在"
+    },
+    {
+      "sentence": "京都駅から16番のバスに乗ってください。",
+      "meaning": "请从京都站坐16路公共汽车。",
+      "label": "结果存在",
+      "pattern": "名詞に動詞",
+      "lesson": "015",
+      "source_section": "结果存在"
+    },
+    {
+      "sentence": "ここに車を止めてください。",
+      "meaning": "请把车停在这里。",
+      "label": "放置场所",
+      "pattern": "名詞1に名詞2を動詞",
+      "lesson": "015",
+      "source_section": "放置场所"
+    },
+    {
+      "sentence": "ここに住所を書いてください。",
+      "meaning": "请在这里写上地址。",
+      "label": "放置场所",
+      "pattern": "名詞1に名詞2を動詞",
+      "lesson": "015",
+      "source_section": "放置场所"
+    },
+    {
+      "sentence": "ここに資料を置いてください。",
+      "meaning": "请把资料放在这里。",
+      "label": "放置场所",
+      "pattern": "名詞1に名詞2を動詞",
+      "lesson": "015",
+      "source_section": "放置场所"
+    },
+    {
+      "sentence": "いい映画でしたね。",
+      "meaning": "是部好电影啊。",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "lesson": "015",
+      "source_section": "询问家人"
+    },
+    {
+      "sentence": "ええ。わたしは家族を思い出しました。",
+      "meaning": "是啊。我想起了家人。",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "lesson": "015",
+      "source_section": "询问家人"
+    },
+    {
+      "sentence": "そうですか。ミラーさんのご家族は？",
+      "meaning": "是吗。米勒先生的家人呢？",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "lesson": "015",
+      "source_section": "询问家人"
+    },
+    {
+      "sentence": "両親と姉が1人います。",
+      "meaning": "有父母和一个姐姐。",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "lesson": "015",
+      "source_section": "询问家人"
+    },
+    {
+      "sentence": "どちらにいらっしゃいますか。",
+      "meaning": "他们在哪里？",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "lesson": "015",
+      "source_section": "询问家人"
+    },
+    {
+      "sentence": "両親はニューヨークの近くに住んでいます。",
+      "meaning": "父母住在纽约附近。",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "lesson": "015",
+      "source_section": "询问家人"
+    },
+    {
+      "sentence": "姉はロンドンで働いています。",
+      "meaning": "姐姐在伦敦工作。",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "lesson": "015",
+      "source_section": "询问家人"
+    },
+    {
+      "sentence": "木村さんのご家族は？",
+      "meaning": "木村先生的家人呢？",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "lesson": "015",
+      "source_section": "询问家人"
+    },
+    {
+      "sentence": "3人です。父は銀行員です。",
+      "meaning": "3个人。父亲是银行职员。",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "lesson": "015",
+      "source_section": "询问家人"
+    },
+    {
+      "sentence": "母は高校で英語を教えています。",
+      "meaning": "母亲在高中教英语。",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "lesson": "015",
+      "source_section": "询问家人"
+    }
+  ],
+  "dialogues": [],
+  "exercises": [
+    {
+      "prompt": "请把下面中文翻译成日语：\n“可以拍照吗？”",
+      "answer": "写真を撮ってもいいですか。",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n写真を撮ってはいけないですか。",
+      "answer": "写真を撮ってもいいですか。",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "lesson": "015",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n写真（　）撮ってもいいですか。",
+      "answer": "を",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“可以拿这个目录吗？”",
+      "answer": "このカタログをもらってもいいですか。",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nこのカタログをもらってはいけないですか。",
+      "answer": "このカタログをもらってもいいですか。",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "lesson": "015",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n（　）カタログをもらってもいいですか。",
+      "answer": "この",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“可以。请。”",
+      "answer": "ええ、いいですよ。どうぞ。",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“可以借这本字典吗？”",
+      "answer": "この辞書を借りてもいいですか。",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nこの辞書を借りてはいけないですか。",
+      "answer": "この辞書を借りてもいいですか。",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "lesson": "015",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n（　）辞書を借りてもいいですか。",
+      "answer": "この",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不好意思，有点儿……现在正在用。”",
+      "answer": "すみません、ちょっと……。今使っています。",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nすみません、ちょっと……。今使ってい（　）。",
+      "answer": "ます",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“可以在这里吸烟吗？”",
+      "answer": "ここでたばこを吸ってもいいですか。",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nここでたばこを吸ってはいけないですか。",
+      "answer": "ここでたばこを吸ってもいいですか。",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "lesson": "015",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nここでたばこ（　）吸ってもいいですか。",
+      "answer": "を",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“可以，可以吸。”",
+      "answer": "ええ、吸ってもいいですよ。",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nええ、吸ってはいけないですよ。",
+      "answer": "ええ、吸ってもいいですよ。",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "lesson": "015",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nええ、吸ってもいいです（　）。",
+      "answer": "よ",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不行，不能吸。因为禁烟。”",
+      "answer": "いいえ、吸ってはいけません。禁煙ですから。",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不可以在这里玩。”",
+      "answer": "ここで遊んではいけません。",
+      "label": "禁止表达",
+      "pattern": "動詞て形はいけません",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nここで遊んではいけ（　）。",
+      "answer": "ません",
+      "label": "禁止表达",
+      "pattern": "動詞て形はいけません",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这里不准吸烟。因为这里禁烟。”",
+      "answer": "ここでたばこを吸ってはいけません。禁煙ですから。",
+      "label": "禁止表达",
+      "pattern": "動詞て形はいけません",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nここでたばこを吸ってもいいです。禁煙ですから。",
+      "answer": "ここでたばこを吸ってはいけません。禁煙ですから。",
+      "label": "禁止表达",
+      "pattern": "動詞て形はいけません",
+      "lesson": "015",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nここでたばこ（　）吸ってはいけません。禁煙ですから。",
+      "answer": "を",
+      "label": "禁止表达",
+      "pattern": "動詞て形はいけません",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不可以进入这里。”",
+      "answer": "ここに入ってはいけません。",
+      "label": "禁止表达",
+      "pattern": "動詞て形はいけません",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nここに入ってもいいです。",
+      "answer": "ここに入ってはいけません。",
+      "label": "禁止表达",
+      "pattern": "動詞て形はいけません",
+      "lesson": "015",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nここに入ってはいけ（　）。",
+      "answer": "ません",
+      "label": "禁止表达",
+      "pattern": "動詞て形はいけません",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不可以坐在这里。”",
+      "answer": "ここに座ってはいけません。",
+      "label": "禁止表达",
+      "pattern": "動詞て形はいけません",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nここに座ってもいいです。",
+      "answer": "ここに座ってはいけません。",
+      "label": "禁止表达",
+      "pattern": "動詞て形はいけません",
+      "lesson": "015",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nここに座ってはいけ（　）。",
+      "answer": "ません",
+      "label": "禁止表达",
+      "pattern": "動詞て形はいけません",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“桑托斯先生有电子词典。”",
+      "answer": "サントスさんは電子辞書を持っています。",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nサントスさんは電子辞書を持ってい（　）。",
+      "answer": "ます",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我结婚了。”",
+      "answer": "わたしは結婚しています。",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしは結婚してい（　）。",
+      "answer": "ます",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我认识田中先生。”",
+      "answer": "わたしは田中さんを知っています。",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしは田中さんを知ってい（　）。",
+      "answer": "ます",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我有照相机。”",
+      "answer": "わたしはカメラを持っています。",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしはカメラを持ってい（　）。",
+      "answer": "ます",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我住在大阪。”",
+      "answer": "わたしは大阪に住んでいます。",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしは大阪に住んでい（　）。",
+      "answer": "ます",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“知道市政府的电话号码吗？”",
+      "answer": "市役所の電話番号を知っていますか。",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n市役所の電話番号（　）知っていますか。",
+      "answer": "を",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是的，知道。”",
+      "answer": "はい、知っています。",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nはい、知ってい（　）。",
+      "answer": "ます",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，不知道。”",
+      "answer": "いいえ、知りません。",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいいえ、知り（　）。",
+      "answer": "ません",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“玛丽亚住在哪里？”",
+      "answer": "マリアさんはどこに住んでいますか。",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nマリアさんはどこ（　）住んでいますか。",
+      "answer": "に",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“住在大阪。”",
+      "answer": "大阪に住んでいます。",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n大阪に住んでい（　）。",
+      "answer": "ます",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“王先生结婚了吗？”",
+      "answer": "ワンさんは結婚していますか。",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，是单身。”",
+      "answer": "いいえ、独身です。",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“您的工作是什么？”",
+      "answer": "お仕事は何ですか。",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是教师。在高中教书。”",
+      "answer": "教師です。高校で教えています。",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n教師です。高校で教えてい（　）。",
+      "answer": "ます",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“可以坐在这里吗？”",
+      "answer": "ここに座ってもいいですか。",
+      "label": "结果存在",
+      "pattern": "名詞に動詞",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nここ（　）座ってもいいですか。",
+      "answer": "に",
+      "label": "结果存在",
+      "pattern": "名詞に動詞",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请从京都站坐16路公共汽车。”",
+      "answer": "京都駅から16番のバスに乗ってください。",
+      "label": "结果存在",
+      "pattern": "名詞に動詞",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n京都駅から16番のバス（　）乗ってください。",
+      "answer": "に",
+      "label": "结果存在",
+      "pattern": "名詞に動詞",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请把车停在这里。”",
+      "answer": "ここに車を止めてください。",
+      "label": "放置场所",
+      "pattern": "名詞1に名詞2を動詞",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nここ（　）車を止めてください。",
+      "answer": "に",
+      "label": "放置场所",
+      "pattern": "名詞1に名詞2を動詞",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请在这里写上地址。”",
+      "answer": "ここに住所を書いてください。",
+      "label": "放置场所",
+      "pattern": "名詞1に名詞2を動詞",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nここ（　）住所を書いてください。",
+      "answer": "に",
+      "label": "放置场所",
+      "pattern": "名詞1に名詞2を動詞",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请把资料放在这里。”",
+      "answer": "ここに資料を置いてください。",
+      "label": "放置场所",
+      "pattern": "名詞1に名詞2を動詞",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nここ（　）資料を置いてください。",
+      "answer": "に",
+      "label": "放置场所",
+      "pattern": "名詞1に名詞2を動詞",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是部好电影啊。”",
+      "answer": "いい映画でしたね。",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是啊。我想起了家人。”",
+      "answer": "ええ。わたしは家族を思い出しました。",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nええ。わたしは家族（　）思い出しました。",
+      "answer": "を",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是吗。米勒先生的家人呢？”",
+      "answer": "そうですか。ミラーさんのご家族は？",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“有父母和一个姐姐。”",
+      "answer": "両親と姉が1人います。",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“他们在哪里？”",
+      "answer": "どちらにいらっしゃいますか。",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nどちら（　）いらっしゃいますか。",
+      "answer": "に",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“父母住在纽约附近。”",
+      "answer": "両親はニューヨークの近くに住んでいます。",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n両親はニューヨークの近く（　）住んでいます。",
+      "answer": "に",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“姐姐在伦敦工作。”",
+      "answer": "姉はロンドンで働いています。",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“木村先生的家人呢？”",
+      "answer": "木村さんのご家族は？",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“3个人。父亲是银行职员。”",
+      "answer": "3人です。父は銀行員です。",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“母亲在高中教英语。”",
+      "answer": "母は高校で英語を教えています。",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "lesson": "015",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n母は高校で英語（　）教えています。",
+      "answer": "を",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "lesson": "015",
+      "type": "fill_blank"
+    }
+  ],
+  "training_candidates": [
+    {
+      "text": "写真を撮ってもいいですか。",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "explanation": "请求许可拍照。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "このカタログをもらってもいいですか。",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "explanation": "请求许可拿目录。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ええ、いいですよ。どうぞ。",
+      "label": "许可表达",
+      "pattern": "ええ、いいですよ",
+      "explanation": "予以许可时使用。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "この辞書を借りてもいいですか。",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "explanation": "请求许可借字典。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "すみません、ちょっと……。今使っています。",
+      "label": "许可表达",
+      "pattern": "すみません、ちょっと……",
+      "explanation": "委婉表示不能许可，并说明理由。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ここでたばこを吸ってもいいですか。",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "explanation": "请求许可吸烟。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ええ、吸ってもいいですよ。",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいです",
+      "explanation": "表示可以做某事。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、吸ってはいけません。禁煙ですから。",
+      "label": "许可表达",
+      "pattern": "動詞て形はいけません",
+      "explanation": "表示禁止，并说明理由。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ここで遊んではいけません。",
+      "label": "禁止表达",
+      "pattern": "動詞て形はいけません",
+      "explanation": "表示禁止在这里玩。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ここでたばこを吸ってはいけません。禁煙ですから。",
+      "label": "禁止表达",
+      "pattern": "動詞て形はいけません",
+      "explanation": "表示禁止吸烟，并说明理由。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ここに入ってはいけません。",
+      "label": "禁止表达",
+      "pattern": "場所に入ってはいけません",
+      "explanation": "表示不可以进入某处。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ここに座ってはいけません。",
+      "label": "禁止表达",
+      "pattern": "場所に座ってはいけません",
+      "explanation": "表示不可以坐在某处。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "サントスさんは電子辞書を持っています。",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "explanation": "「持っています」表示拥有。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしは結婚しています。",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "explanation": "表示结婚这一状态。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしは田中さんを知っています。",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "explanation": "表示认识某人的状态。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしはカメラを持っています。",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "explanation": "「持っています」表示有照相机。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしは大阪に住んでいます。",
+      "label": "状态习惯身份",
+      "pattern": "場所に住んでいます",
+      "explanation": "表示居住地点。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "市役所の電話番号を知っていますか。",
+      "label": "状态习惯身份",
+      "pattern": "知っていますか",
+      "explanation": "询问是否知道。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい、知っています。",
+      "label": "状态习惯身份",
+      "pattern": "はい、知っています",
+      "explanation": "肯定回答表示知道。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、知りません。",
+      "label": "状态习惯身份",
+      "pattern": "いいえ、知りません",
+      "explanation": "「知っています」的否定形是「知りません」。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "マリアさんはどこに住んでいますか。",
+      "label": "状态习惯身份",
+      "pattern": "どこに住んでいますか",
+      "explanation": "询问居住地点。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "大阪に住んでいます。",
+      "label": "状态习惯身份",
+      "pattern": "場所に住んでいます",
+      "explanation": "回答居住地点。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ワンさんは結婚していますか。",
+      "label": "状态习惯身份",
+      "pattern": "結婚していますか",
+      "explanation": "询问婚姻状态。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、独身です。",
+      "label": "状态习惯身份",
+      "pattern": "独身です",
+      "explanation": "用名词说明状态。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "お仕事は何ですか。",
+      "label": "状态习惯身份",
+      "pattern": "お仕事は何ですか",
+      "explanation": "询问职业。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "教師です。高校で教えています。",
+      "label": "状态习惯身份",
+      "pattern": "場所で動詞ています",
+      "explanation": "说明职业和工作内容。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ここに入ってはいけません。",
+      "label": "结果存在",
+      "pattern": "場所に入ります",
+      "explanation": "「に」表示进入后存在的场所。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ここに座ってもいいですか。",
+      "label": "结果存在",
+      "pattern": "場所に座ります",
+      "explanation": "「に」表示坐下后所在的位置。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "京都駅から16番のバスに乗ってください。",
+      "label": "结果存在",
+      "pattern": "乗り物に乗ります",
+      "explanation": "「に」表示乘上去的交通工具。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ここに車を止めてください。",
+      "label": "放置场所",
+      "pattern": "場所に名詞を動詞",
+      "explanation": "「ここに」表示停车后的所在位置。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ここに住所を書いてください。",
+      "label": "放置场所",
+      "pattern": "場所に名詞を動詞",
+      "explanation": "「ここに」表示写地址的位置。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ここに資料を置いてください。",
+      "label": "放置场所",
+      "pattern": "場所に名詞を動詞",
+      "explanation": "「ここに」表示放资料的位置。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いい映画でしたね。",
+      "label": "询问家人",
+      "pattern": "い形容詞名詞でしたね",
+      "explanation": "对刚看过的电影表示感想。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ええ。わたしは家族を思い出しました。",
+      "label": "询问家人",
+      "pattern": "名詞を動詞ました",
+      "explanation": "说明想起了家人。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そうですか。ミラーさんのご家族は？",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "explanation": "礼貌地询问对方家人情况。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "両親と姉が1人います。",
+      "label": "询问家人",
+      "pattern": "名詞がいます",
+      "explanation": "说明家人构成。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どちらにいらっしゃいますか。",
+      "label": "询问家人",
+      "pattern": "どちらにいらっしゃいますか",
+      "explanation": "用敬语询问对方家人所在地。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "両親はニューヨークの近くに住んでいます。",
+      "label": "询问家人",
+      "pattern": "場所に住んでいます",
+      "explanation": "说明父母居住地。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "姉はロンドンで働いています。",
+      "label": "询问家人",
+      "pattern": "場所で働いています",
+      "explanation": "说明姐姐工作地点。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "木村さんのご家族は？",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "explanation": "询问木村先生的家人情况。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "3人です。父は銀行員です。",
+      "label": "询问家人",
+      "pattern": "人数です",
+      "explanation": "回答家人人数和父亲职业。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "母は高校で英語を教えています。",
+      "label": "询问家人",
+      "pattern": "場所で教えています",
+      "explanation": "说明母亲在高中教英语。",
+      "lesson": "015",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    }
+  ],
+  "notes": [
+    "Incremental import batch: 20260523_212845_08a7f1dd",
+    "Exercises regenerated from structured examples."
+  ]
+}

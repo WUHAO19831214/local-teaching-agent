@@ -1,0 +1,1998 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "009",
+  "title": "イタリア料理が好きです",
+  "source_files": [
+    "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent-inputs/minna_lesson007/lesson007.md"
+  ],
+  "vocabulary": [
+    {
+      "word": "料理",
+      "reading": "りょうり",
+      "meaning": "菜肴",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "好き",
+      "reading": "すき",
+      "meaning": "喜欢",
+      "part_of_speech": "な形容词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "日本語が好きです",
+      "reading": "にほんごがすきです",
+      "meaning": "喜欢日语",
+      "part_of_speech": "句子",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "少し",
+      "reading": "すこし",
+      "meaning": "一点儿",
+      "part_of_speech": "副词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "分かります",
+      "reading": "わかります",
+      "meaning": "懂；明白",
+      "part_of_speech": "动词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "子ども",
+      "reading": "こども",
+      "meaning": "孩子",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "〜から",
+      "reading": "〜から",
+      "meaning": "因为〜",
+      "part_of_speech": "接续助词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "早く",
+      "reading": "はやく",
+      "meaning": "早；快",
+      "part_of_speech": "副词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "スポーツ",
+      "reading": "スポーツ",
+      "meaning": "体育；运动",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "絵",
+      "reading": "え",
+      "meaning": "画",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "上手",
+      "reading": "じょうず",
+      "meaning": "好；擅长",
+      "part_of_speech": "な形容词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "全然",
+      "reading": "ぜんぜん",
+      "meaning": "完全〜",
+      "part_of_speech": "副词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "細かい",
+      "reading": "こまかい",
+      "meaning": "细小；零碎",
+      "part_of_speech": "い形容词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "細かいお金",
+      "reading": "こまかいおかね",
+      "meaning": "零钱",
+      "part_of_speech": "词组",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "あります",
+      "reading": "あります",
+      "meaning": "有",
+      "part_of_speech": "动词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "時間",
+      "reading": "じかん",
+      "meaning": "时间",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "どうして",
+      "reading": "どうして",
+      "meaning": "为什么",
+      "part_of_speech": "副词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "用事",
+      "reading": "ようじ",
+      "meaning": "事情",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ああ",
+      "reading": "ああ",
+      "meaning": "啊",
+      "part_of_speech": "感叹词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "クラシック",
+      "reading": "クラシック",
+      "meaning": "古典音乐",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "コンサート",
+      "reading": "コンサート",
+      "meaning": "音乐会；演唱会",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "一緒にいかがですか",
+      "reading": "いっしょにいかがですか",
+      "meaning": "一起来怎么样",
+      "part_of_speech": "寒暄语",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ちょっと",
+      "reading": "ちょっと",
+      "meaning": "有点儿",
+      "part_of_speech": "副词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "駄目",
+      "reading": "だめ",
+      "meaning": "不行；不好",
+      "part_of_speech": "な形容词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "だめですか",
+      "reading": "だめですか",
+      "meaning": "不行吗",
+      "part_of_speech": "句子",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "残念です",
+      "reading": "ざんねんです",
+      "meaning": "非常遗憾",
+      "part_of_speech": "な形容词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "約束",
+      "reading": "やくそく",
+      "meaning": "约定",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "今度",
+      "reading": "こんど",
+      "meaning": "下次；这次；上次",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "また今度お願いします",
+      "reading": "またこんどおねがいします",
+      "meaning": "那下次再请多多关照吧",
+      "part_of_speech": "寒暄语",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "平仮名",
+      "reading": "ひらがな",
+      "meaning": "平假名",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "字",
+      "reading": "じ",
+      "meaning": "字",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "漢字",
+      "reading": "かんじ",
+      "meaning": "汉字",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ダンス",
+      "reading": "ダンス",
+      "meaning": "舞蹈",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "カラオケ",
+      "reading": "カラオケ",
+      "meaning": "卡拉OK",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "旅行",
+      "reading": "りょこう",
+      "meaning": "旅行",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "野球",
+      "reading": "やきゅう",
+      "meaning": "棒球",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "飲み物",
+      "reading": "のみもの",
+      "meaning": "饮料",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ジャズ",
+      "reading": "ジャズ",
+      "meaning": "爵士乐",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "音楽",
+      "reading": "おんがく",
+      "meaning": "音乐",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "歌",
+      "reading": "うた",
+      "meaning": "歌",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "片仮名",
+      "reading": "かたかな",
+      "meaning": "片假名",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ローマ字",
+      "reading": "ローマじ",
+      "meaning": "罗马字",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "よく",
+      "reading": "よく",
+      "meaning": "很；充分地",
+      "part_of_speech": "副词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "だいたい",
+      "reading": "だいたい",
+      "meaning": "大致；大略",
+      "part_of_speech": "副词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "奥さん",
+      "reading": "おくさん",
+      "meaning": "妻子",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "アルバイト",
+      "reading": "アルバイト",
+      "meaning": "计时工；打工",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "妻",
+      "reading": "つま",
+      "meaning": "妻子",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "下手",
+      "reading": "へた",
+      "meaning": "不好；不擅长",
+      "part_of_speech": "な形容词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ご主人",
+      "reading": "ごしゅじん",
+      "meaning": "丈夫",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "夫",
+      "reading": "おっと",
+      "meaning": "丈夫",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "嫌い",
+      "reading": "きらい",
+      "meaning": "不喜欢",
+      "part_of_speech": "な形容词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "たくさん",
+      "reading": "たくさん",
+      "meaning": "很多",
+      "part_of_speech": "副词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "貸してください",
+      "reading": "かしてください",
+      "meaning": "请借给我吧",
+      "part_of_speech": "寒暄语",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "いいですよ",
+      "reading": "いいですよ",
+      "meaning": "可以",
+      "part_of_speech": "寒暄语",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "チケット",
+      "reading": "チケット",
+      "meaning": "票",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "歌舞伎",
+      "reading": "かぶき",
+      "meaning": "歌舞伎",
+      "part_of_speech": "名词",
+      "lesson": "009",
+      "source": "lesson007.md"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "对象助词",
+      "pattern": "名詞があります／わかります",
+      "explanation": "形容词和一部分动词的对象用助词「が」来表示。「あります」表示有，「わかります」表示懂、明白。",
+      "examples": [
+        "わたしは日本語が少しわかります。",
+        "わたしは車があります。",
+        "細かいお金がありますか。",
+        "いいえ、ありません。",
+        "ワンさんはインドネシア語がわかりますか。",
+        "いいえ、全然わかりません。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "009"
+    },
+    {
+      "label": "喜好能力",
+      "pattern": "名詞が好きです／嫌いです／上手です／下手です",
+      "explanation": "表示喜欢、不喜欢、擅长、不擅长等意义的形容词，其对象用助词「が」表示。",
+      "examples": [
+        "わたしはイタリア料理が好きです。",
+        "お酒が好きですか。",
+        "いいえ、好きじゃありません。",
+        "どんなスポーツが好きですか。",
+        "サッカーが好きです。",
+        "カリナさんは絵が上手ですか。",
+        "はい、とても上手です。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "009"
+    },
+    {
+      "label": "种类询问",
+      "pattern": "どんな名詞",
+      "explanation": "回答带有「どんな」的疑问句时，除了可以使用第8课学习的回答方式外，还可以举出具体名称来回答。",
+      "examples": [
+        "どんなスポーツが好きですか。",
+        "サッカーが好きです。",
+        "どんな音楽が好きですか。",
+        "ジャズが好きです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "009"
+    },
+    {
+      "label": "程度数量副词",
+      "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
+      "explanation": "这些副词放在要修饰的动词或形容词前面。「よく」「だいたい」「たくさん」「少し」可以和肯定形一起使用。「あまり」「全然」和否定形一起使用。「少し」「全然」「あまり」也可以修饰形容词。",
+      "examples": [
+        "英語がよくわかります。",
+        "英語が少しわかります。",
+        "英語があまりわかりません。",
+        "お金がたくさんあります。",
+        "お金が全然ありません。",
+        "ここは少し寒いです。",
+        "あの映画は全然おもしろくないです。",
+        "わたしは日本語が少しわかります。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "009"
+    },
+    {
+      "label": "原因表达",
+      "pattern": "〜から、〜",
+      "explanation": "「から」之前的前半句是后半句的原因。也可以用「〜から。」的形式来补充理由。",
+      "examples": [
+        "きょうは子どもの誕生日ですから、早く帰ります。",
+        "時間がありませんから、新聞を読みません。",
+        "毎朝新聞を読みますか。",
+        "いいえ、読みません。時間がありませんから。",
+        "友達と約束がありますから、行きません。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "009"
+    },
+    {
+      "label": "原因询问",
+      "pattern": "どうして",
+      "explanation": "「どうして」是询问原因的疑问词。在回答的句尾接「から」表示理由。询问对方所说事情的原因时，可以用「どうしてですか」来代替对方所说的内容。",
+      "examples": [
+        "どうして朝新聞を読みませんか。",
+        "時間がありませんから。",
+        "きょうは早く帰ります。",
+        "どうしてですか。",
+        "子どもの誕生日ですから。",
+        "どうしてきのう早く帰りましたか。",
+        "用事がありましたから。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "009"
+    },
+    {
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "explanation": "邀请别人一起参加活动时，可以用「いっしょにいかがですか」。委婉拒绝别人时，可以用「［〜は］ちょっと……」「残念ですが、〜」。再次约定时，可以说「また今度お願いします」。",
+      "examples": [
+        "木村さんですか。ミラーです。",
+        "ああ、ミラーさん、こんばんは。お元気ですか。",
+        "ええ、元気です。",
+        "あのう、木村さん、クラシックのコンサート、いっしょにいかがですか。",
+        "いいですね。いつですか。",
+        "来週の金曜日の晩です。",
+        "金曜日ですか。金曜日の晩はちょっと……。",
+        "だめですか。",
+        "ええ、残念ですが、友達と約束がありますから、……。",
+        "そうですか。",
+        "また今度お願いします。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "009"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "わたしは日本語が少しわかります。",
+      "meaning": "我懂一点儿日语。",
+      "label": "对象助词",
+      "pattern": "名詞があります／わかります",
+      "lesson": "009",
+      "source_section": "对象助词"
+    },
+    {
+      "sentence": "わたしは車があります。",
+      "meaning": "我有车。",
+      "label": "对象助词",
+      "pattern": "名詞があります／わかります",
+      "lesson": "009",
+      "source_section": "对象助词"
+    },
+    {
+      "sentence": "細かいお金がありますか。",
+      "meaning": "有零钱吗？",
+      "label": "对象助词",
+      "pattern": "名詞があります／わかります",
+      "lesson": "009",
+      "source_section": "对象助词"
+    },
+    {
+      "sentence": "いいえ、ありません。",
+      "meaning": "不，没有。",
+      "label": "对象助词",
+      "pattern": "名詞があります／わかります",
+      "lesson": "009",
+      "source_section": "对象助词"
+    },
+    {
+      "sentence": "ワンさんはインドネシア語がわかりますか。",
+      "meaning": "王先生懂印度尼西亚语吗？",
+      "label": "对象助词",
+      "pattern": "名詞があります／わかります",
+      "lesson": "009",
+      "source_section": "对象助词"
+    },
+    {
+      "sentence": "いいえ、全然わかりません。",
+      "meaning": "不，完全不懂。",
+      "label": "对象助词",
+      "pattern": "名詞があります／わかります",
+      "lesson": "009",
+      "source_section": "对象助词"
+    },
+    {
+      "sentence": "わたしはイタリア料理が好きです。",
+      "meaning": "我喜欢意大利菜。",
+      "label": "喜好能力",
+      "pattern": "名詞が好きです／嫌いです／上手です／下手です",
+      "lesson": "009",
+      "source_section": "喜好能力"
+    },
+    {
+      "sentence": "お酒が好きですか。",
+      "meaning": "喜欢酒吗？",
+      "label": "喜好能力",
+      "pattern": "名詞が好きです／嫌いです／上手です／下手です",
+      "lesson": "009",
+      "source_section": "喜好能力"
+    },
+    {
+      "sentence": "いいえ、好きじゃありません。",
+      "meaning": "不，不喜欢。",
+      "label": "喜好能力",
+      "pattern": "名詞が好きです／嫌いです／上手です／下手です",
+      "lesson": "009",
+      "source_section": "喜好能力"
+    },
+    {
+      "sentence": "どんなスポーツが好きですか。",
+      "meaning": "喜欢什么样的运动？",
+      "label": "喜好能力",
+      "pattern": "名詞が好きです／嫌いです／上手です／下手です",
+      "lesson": "009",
+      "source_section": "喜好能力"
+    },
+    {
+      "sentence": "サッカーが好きです。",
+      "meaning": "喜欢足球。",
+      "label": "喜好能力",
+      "pattern": "名詞が好きです／嫌いです／上手です／下手です",
+      "lesson": "009",
+      "source_section": "喜好能力"
+    },
+    {
+      "sentence": "カリナさんは絵が上手ですか。",
+      "meaning": "卡莉娜画画好吗？",
+      "label": "喜好能力",
+      "pattern": "名詞が好きです／嫌いです／上手です／下手です",
+      "lesson": "009",
+      "source_section": "喜好能力"
+    },
+    {
+      "sentence": "はい、とても上手です。",
+      "meaning": "是的，非常好。",
+      "label": "喜好能力",
+      "pattern": "名詞が好きです／嫌いです／上手です／下手です",
+      "lesson": "009",
+      "source_section": "喜好能力"
+    },
+    {
+      "sentence": "どんなスポーツが好きですか。",
+      "meaning": "喜欢什么样的运动？",
+      "label": "种类询问",
+      "pattern": "どんな名詞",
+      "lesson": "009",
+      "source_section": "种类询问"
+    },
+    {
+      "sentence": "サッカーが好きです。",
+      "meaning": "喜欢足球。",
+      "label": "种类询问",
+      "pattern": "どんな名詞",
+      "lesson": "009",
+      "source_section": "种类询问"
+    },
+    {
+      "sentence": "どんな音楽が好きですか。",
+      "meaning": "喜欢什么样的音乐？",
+      "label": "种类询问",
+      "pattern": "どんな名詞",
+      "lesson": "009",
+      "source_section": "种类询问"
+    },
+    {
+      "sentence": "ジャズが好きです。",
+      "meaning": "喜欢爵士乐。",
+      "label": "种类询问",
+      "pattern": "どんな名詞",
+      "lesson": "009",
+      "source_section": "种类询问"
+    },
+    {
+      "sentence": "英語がよくわかります。",
+      "meaning": "精通英语。",
+      "label": "程度数量副词",
+      "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
+      "lesson": "009",
+      "source_section": "程度数量副词"
+    },
+    {
+      "sentence": "英語が少しわかります。",
+      "meaning": "懂一点儿英语。",
+      "label": "程度数量副词",
+      "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
+      "lesson": "009",
+      "source_section": "程度数量副词"
+    },
+    {
+      "sentence": "英語があまりわかりません。",
+      "meaning": "不太懂英语。",
+      "label": "程度数量副词",
+      "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
+      "lesson": "009",
+      "source_section": "程度数量副词"
+    },
+    {
+      "sentence": "お金がたくさんあります。",
+      "meaning": "有很多钱。",
+      "label": "程度数量副词",
+      "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
+      "lesson": "009",
+      "source_section": "程度数量副词"
+    },
+    {
+      "sentence": "お金が全然ありません。",
+      "meaning": "一点儿钱也没有。",
+      "label": "程度数量副词",
+      "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
+      "lesson": "009",
+      "source_section": "程度数量副词"
+    },
+    {
+      "sentence": "ここは少し寒いです。",
+      "meaning": "这里有点儿冷。",
+      "label": "程度数量副词",
+      "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
+      "lesson": "009",
+      "source_section": "程度数量副词"
+    },
+    {
+      "sentence": "あの映画は全然おもしろくないです。",
+      "meaning": "那部电影一点儿意思也没有。",
+      "label": "程度数量副词",
+      "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
+      "lesson": "009",
+      "source_section": "程度数量副词"
+    },
+    {
+      "sentence": "わたしは日本語が少しわかります。",
+      "meaning": "我懂一点儿日语。",
+      "label": "程度数量副词",
+      "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
+      "lesson": "009",
+      "source_section": "程度数量副词"
+    },
+    {
+      "sentence": "きょうは子どもの誕生日ですから、早く帰ります。",
+      "meaning": "今天是孩子的生日，所以早点回去。",
+      "label": "原因表达",
+      "pattern": "〜から、〜",
+      "lesson": "009",
+      "source_section": "原因表达"
+    },
+    {
+      "sentence": "時間がありませんから、新聞を読みません。",
+      "meaning": "因为没有时间，所以不看报纸。",
+      "label": "原因表达",
+      "pattern": "〜から、〜",
+      "lesson": "009",
+      "source_section": "原因表达"
+    },
+    {
+      "sentence": "毎朝新聞を読みますか。",
+      "meaning": "每天早上看报纸吗？",
+      "label": "原因表达",
+      "pattern": "〜から、〜",
+      "lesson": "009",
+      "source_section": "原因表达"
+    },
+    {
+      "sentence": "いいえ、読みません。時間がありませんから。",
+      "meaning": "不，不看。因为没有时间。",
+      "label": "原因表达",
+      "pattern": "〜から、〜",
+      "lesson": "009",
+      "source_section": "原因表达"
+    },
+    {
+      "sentence": "友達と約束がありますから、行きません。",
+      "meaning": "因为和朋友有约，所以不去。",
+      "label": "原因表达",
+      "pattern": "〜から、〜",
+      "lesson": "009",
+      "source_section": "原因表达"
+    },
+    {
+      "sentence": "どうして朝新聞を読みませんか。",
+      "meaning": "早上为什么不看报纸？",
+      "label": "原因询问",
+      "pattern": "どうして",
+      "lesson": "009",
+      "source_section": "原因询问"
+    },
+    {
+      "sentence": "時間がありませんから。",
+      "meaning": "因为没有时间。",
+      "label": "原因询问",
+      "pattern": "どうして",
+      "lesson": "009",
+      "source_section": "原因询问"
+    },
+    {
+      "sentence": "きょうは早く帰ります。",
+      "meaning": "今天要早些回去。",
+      "label": "原因询问",
+      "pattern": "どうして",
+      "lesson": "009",
+      "source_section": "原因询问"
+    },
+    {
+      "sentence": "どうしてですか。",
+      "meaning": "为什么？",
+      "label": "原因询问",
+      "pattern": "どうして",
+      "lesson": "009",
+      "source_section": "原因询问"
+    },
+    {
+      "sentence": "子どもの誕生日ですから。",
+      "meaning": "因为是孩子的生日。",
+      "label": "原因询问",
+      "pattern": "どうして",
+      "lesson": "009",
+      "source_section": "原因询问"
+    },
+    {
+      "sentence": "どうしてきのう早く帰りましたか。",
+      "meaning": "昨天为什么早回去了？",
+      "label": "原因询问",
+      "pattern": "どうして",
+      "lesson": "009",
+      "source_section": "原因询问"
+    },
+    {
+      "sentence": "用事がありましたから。",
+      "meaning": "因为有事。",
+      "label": "原因询问",
+      "pattern": "どうして",
+      "lesson": "009",
+      "source_section": "原因询问"
+    },
+    {
+      "sentence": "木村さんですか。ミラーです。",
+      "meaning": "是木村先生吗？我是米勒。",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "source_section": "委婉拒绝"
+    },
+    {
+      "sentence": "ああ、ミラーさん、こんばんは。お元気ですか。",
+      "meaning": "啊，米勒先生，晚上好。你好吗？",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "source_section": "委婉拒绝"
+    },
+    {
+      "sentence": "ええ、元気です。",
+      "meaning": "嗯，我很好。",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "source_section": "委婉拒绝"
+    },
+    {
+      "sentence": "あのう、木村さん、クラシックのコンサート、いっしょにいかがですか。",
+      "meaning": "那个，木村先生，一起去听古典音乐会怎么样？",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "source_section": "委婉拒绝"
+    },
+    {
+      "sentence": "いいですね。いつですか。",
+      "meaning": "好啊。什么时候？",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "source_section": "委婉拒绝"
+    },
+    {
+      "sentence": "来週の金曜日の晩です。",
+      "meaning": "下星期五晚上。",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "source_section": "委婉拒绝"
+    },
+    {
+      "sentence": "金曜日ですか。金曜日の晩はちょっと……。",
+      "meaning": "星期五吗？星期五晚上有点儿……",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "source_section": "委婉拒绝"
+    },
+    {
+      "sentence": "だめですか。",
+      "meaning": "不行吗？",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "source_section": "委婉拒绝"
+    },
+    {
+      "sentence": "ええ、残念ですが、友達と約束がありますから、……。",
+      "meaning": "嗯，很遗憾，因为和朋友有约，所以……",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "source_section": "委婉拒绝"
+    },
+    {
+      "sentence": "そうですか。",
+      "meaning": "是吗。",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "source_section": "委婉拒绝"
+    },
+    {
+      "sentence": "また今度お願いします。",
+      "meaning": "那下次再请多关照吧。",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "source_section": "委婉拒绝"
+    }
+  ],
+  "dialogues": [],
+  "exercises": [
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我懂一点儿日语。”",
+      "answer": "わたしは日本語が少しわかります。",
+      "label": "对象助词",
+      "pattern": "名詞があります／わかります",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nわたしは日本語を少しわかります。",
+      "answer": "わたしは日本語が少しわかります。",
+      "label": "对象助词",
+      "pattern": "名詞があります／わかります",
+      "lesson": "009",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我有车。”",
+      "answer": "わたしは車があります。",
+      "label": "对象助词",
+      "pattern": "名詞があります／わかります",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nわたしは車をあります。",
+      "answer": "わたしは車があります。",
+      "label": "对象助词",
+      "pattern": "名詞があります／わかります",
+      "lesson": "009",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“有零钱吗？”",
+      "answer": "細かいお金がありますか。",
+      "label": "对象助词",
+      "pattern": "名詞があります／わかります",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n細かいお金をありますか。",
+      "answer": "細かいお金がありますか。",
+      "label": "对象助词",
+      "pattern": "名詞があります／わかります",
+      "lesson": "009",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，没有。”",
+      "answer": "いいえ、ありません。",
+      "label": "对象助词",
+      "pattern": "名詞があります／わかります",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“王先生懂印度尼西亚语吗？”",
+      "answer": "ワンさんはインドネシア語がわかりますか。",
+      "label": "对象助词",
+      "pattern": "名詞があります／わかります",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nワンさんはインドネシア語をわかりますか。",
+      "answer": "ワンさんはインドネシア語がわかりますか。",
+      "label": "对象助词",
+      "pattern": "名詞があります／わかります",
+      "lesson": "009",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，完全不懂。”",
+      "answer": "いいえ、全然わかりません。",
+      "label": "对象助词",
+      "pattern": "名詞があります／わかります",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我喜欢意大利菜。”",
+      "answer": "わたしはイタリア料理が好きです。",
+      "label": "喜好能力",
+      "pattern": "名詞が好きです／嫌いです／上手です／下手です",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nわたしはイタリア料理を好きです。",
+      "answer": "わたしはイタリア料理が好きです。",
+      "label": "喜好能力",
+      "pattern": "名詞が好きです／嫌いです／上手です／下手です",
+      "lesson": "009",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“喜欢酒吗？”",
+      "answer": "お酒が好きですか。",
+      "label": "喜好能力",
+      "pattern": "名詞が好きです／嫌いです／上手です／下手です",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nお酒を好きですか。",
+      "answer": "お酒が好きですか。",
+      "label": "喜好能力",
+      "pattern": "名詞が好きです／嫌いです／上手です／下手です",
+      "lesson": "009",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，不喜欢。”",
+      "answer": "いいえ、好きじゃありません。",
+      "label": "喜好能力",
+      "pattern": "名詞が好きです／嫌いです／上手です／下手です",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいいえ、好き（　）。",
+      "answer": "じゃありません",
+      "label": "喜好能力",
+      "pattern": "名詞が好きです／嫌いです／上手です／下手です",
+      "lesson": "009",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“喜欢什么样的运动？”",
+      "answer": "どんなスポーツが好きですか。",
+      "label": "喜好能力",
+      "pattern": "名詞が好きです／嫌いです／上手です／下手です",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nどんなスポーツを好きですか。",
+      "answer": "どんなスポーツが好きですか。",
+      "label": "喜好能力",
+      "pattern": "名詞が好きです／嫌いです／上手です／下手です",
+      "lesson": "009",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“喜欢足球。”",
+      "answer": "サッカーが好きです。",
+      "label": "喜好能力",
+      "pattern": "名詞が好きです／嫌いです／上手です／下手です",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nサッカーを好きです。",
+      "answer": "サッカーが好きです。",
+      "label": "喜好能力",
+      "pattern": "名詞が好きです／嫌いです／上手です／下手です",
+      "lesson": "009",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“卡莉娜画画好吗？”",
+      "answer": "カリナさんは絵が上手ですか。",
+      "label": "喜好能力",
+      "pattern": "名詞が好きです／嫌いです／上手です／下手です",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nカリナさんは絵を上手ですか。",
+      "answer": "カリナさんは絵が上手ですか。",
+      "label": "喜好能力",
+      "pattern": "名詞が好きです／嫌いです／上手です／下手です",
+      "lesson": "009",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是的，非常好。”",
+      "answer": "はい、とても上手です。",
+      "label": "喜好能力",
+      "pattern": "名詞が好きです／嫌いです／上手です／下手です",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“喜欢什么样的音乐？”",
+      "answer": "どんな音楽が好きですか。",
+      "label": "种类询问",
+      "pattern": "どんな名詞",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“喜欢爵士乐。”",
+      "answer": "ジャズが好きです。",
+      "label": "种类询问",
+      "pattern": "どんな名詞",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“精通英语。”",
+      "answer": "英語がよくわかります。",
+      "label": "程度数量副词",
+      "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“懂一点儿英语。”",
+      "answer": "英語が少しわかります。",
+      "label": "程度数量副词",
+      "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不太懂英语。”",
+      "answer": "英語があまりわかりません。",
+      "label": "程度数量副词",
+      "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“有很多钱。”",
+      "answer": "お金がたくさんあります。",
+      "label": "程度数量副词",
+      "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“一点儿钱也没有。”",
+      "answer": "お金が全然ありません。",
+      "label": "程度数量副词",
+      "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这里有点儿冷。”",
+      "answer": "ここは少し寒いです。",
+      "label": "程度数量副词",
+      "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那部电影一点儿意思也没有。”",
+      "answer": "あの映画は全然おもしろくないです。",
+      "label": "程度数量副词",
+      "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“今天是孩子的生日，所以早点回去。”",
+      "answer": "きょうは子どもの誕生日ですから、早く帰ります。",
+      "label": "原因表达",
+      "pattern": "〜から、〜",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nきょうは子どもの誕生日です、早く帰ります。",
+      "answer": "きょうは子どもの誕生日ですから、早く帰ります。",
+      "label": "原因表达",
+      "pattern": "〜から、〜",
+      "lesson": "009",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“因为没有时间，所以不看报纸。”",
+      "answer": "時間がありませんから、新聞を読みません。",
+      "label": "原因表达",
+      "pattern": "〜から、〜",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n時間がありません、新聞を読みません。",
+      "answer": "時間がありませんから、新聞を読みません。",
+      "label": "原因表达",
+      "pattern": "〜から、〜",
+      "lesson": "009",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n時間があり（　）ら、新聞を読みません。",
+      "answer": "ませんか",
+      "label": "原因表达",
+      "pattern": "〜から、〜",
+      "lesson": "009",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“每天早上看报纸吗？”",
+      "answer": "毎朝新聞を読みますか。",
+      "label": "原因表达",
+      "pattern": "〜から、〜",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n毎朝新聞（　）読みますか。",
+      "answer": "を",
+      "label": "原因表达",
+      "pattern": "〜から、〜",
+      "lesson": "009",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，不看。因为没有时间。”",
+      "answer": "いいえ、読みません。時間がありませんから。",
+      "label": "原因表达",
+      "pattern": "〜から、〜",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nいいえ、読みません。時間がありません。",
+      "answer": "いいえ、読みません。時間がありませんから。",
+      "label": "原因表达",
+      "pattern": "〜から、〜",
+      "lesson": "009",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいいえ、読みません。時間があり（　）ら。",
+      "answer": "ませんか",
+      "label": "原因表达",
+      "pattern": "〜から、〜",
+      "lesson": "009",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“因为和朋友有约，所以不去。”",
+      "answer": "友達と約束がありますから、行きません。",
+      "label": "原因表达",
+      "pattern": "〜から、〜",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n友達と約束があります、行きません。",
+      "answer": "友達と約束がありますから、行きません。",
+      "label": "原因表达",
+      "pattern": "〜から、〜",
+      "lesson": "009",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“早上为什么不看报纸？”",
+      "answer": "どうして朝新聞を読みませんか。",
+      "label": "原因询问",
+      "pattern": "どうして",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n何朝新聞を読みませんか。",
+      "answer": "どうして朝新聞を読みませんか。",
+      "label": "原因询问",
+      "pattern": "どうして",
+      "lesson": "009",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nどうして朝新聞を読み（　）。",
+      "answer": "ませんか",
+      "label": "原因询问",
+      "pattern": "どうして",
+      "lesson": "009",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“因为没有时间。”",
+      "answer": "時間がありませんから。",
+      "label": "原因询问",
+      "pattern": "どうして",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n時間があり（　）ら。",
+      "answer": "ませんか",
+      "label": "原因询问",
+      "pattern": "どうして",
+      "lesson": "009",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“今天要早些回去。”",
+      "answer": "きょうは早く帰ります。",
+      "label": "原因询问",
+      "pattern": "どうして",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“为什么？”",
+      "answer": "どうしてですか。",
+      "label": "原因询问",
+      "pattern": "どうして",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n何ですか。",
+      "answer": "どうしてですか。",
+      "label": "原因询问",
+      "pattern": "どうして",
+      "lesson": "009",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“因为是孩子的生日。”",
+      "answer": "子どもの誕生日ですから。",
+      "label": "原因询问",
+      "pattern": "どうして",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“昨天为什么早回去了？”",
+      "answer": "どうしてきのう早く帰りましたか。",
+      "label": "原因询问",
+      "pattern": "どうして",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n何きのう早く帰りましたか。",
+      "answer": "どうしてきのう早く帰りましたか。",
+      "label": "原因询问",
+      "pattern": "どうして",
+      "lesson": "009",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“因为有事。”",
+      "answer": "用事がありましたから。",
+      "label": "原因询问",
+      "pattern": "どうして",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是木村先生吗？我是米勒。”",
+      "answer": "木村さんですか。ミラーです。",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“啊，米勒先生，晚上好。你好吗？”",
+      "answer": "ああ、ミラーさん、こんばんは。お元気ですか。",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“嗯，我很好。”",
+      "answer": "ええ、元気です。",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那个，木村先生，一起去听古典音乐会怎么样？”",
+      "answer": "あのう、木村さん、クラシックのコンサート、いっしょにいかがですか。",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあのう、木村さん、クラシックのコンサート、いっしょ（　）いかがですか。",
+      "answer": "に",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“好啊。什么时候？”",
+      "answer": "いいですね。いつですか。",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“下星期五晚上。”",
+      "answer": "来週の金曜日の晩です。",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“星期五吗？星期五晚上有点儿……”",
+      "answer": "金曜日ですか。金曜日の晩はちょっと……。",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不行吗？”",
+      "answer": "だめですか。",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“嗯，很遗憾，因为和朋友有约，所以……”",
+      "answer": "ええ、残念ですが、友達と約束がありますから、……。",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是吗。”",
+      "answer": "そうですか。",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那下次再请多关照吧。”",
+      "answer": "また今度お願いします。",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "type": "translate_zh_to_ja"
+    }
+  ],
+  "training_candidates": [
+    {
+      "text": "わたしは日本語が少しわかります。",
+      "label": "对象助词",
+      "pattern": "名詞がわかります",
+      "explanation": "「日本語が」表示懂的对象。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしは車があります。",
+      "label": "对象助词",
+      "pattern": "名詞があります",
+      "explanation": "「車が」表示拥有的对象。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "細かいお金がありますか。",
+      "label": "对象助词",
+      "pattern": "名詞がありますか",
+      "explanation": "询问是否有零钱。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、ありません。",
+      "label": "对象助词",
+      "pattern": "ありません",
+      "explanation": "否定回答表示没有。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ワンさんはインドネシア語がわかりますか。",
+      "label": "对象助词",
+      "pattern": "名詞がわかりますか",
+      "explanation": "询问是否懂某种语言。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、全然わかりません。",
+      "label": "对象助词",
+      "pattern": "全然わかりません",
+      "explanation": "「全然」与否定形连用。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしはイタリア料理が好きです。",
+      "label": "喜好能力",
+      "pattern": "名詞が好きです",
+      "explanation": "「イタリア料理が」表示喜欢的对象。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "お酒が好きですか。",
+      "label": "喜好能力",
+      "pattern": "名詞が好きですか",
+      "explanation": "询问是否喜欢酒。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、好きじゃありません。",
+      "label": "喜好能力",
+      "pattern": "好きじゃありません",
+      "explanation": "「好き」是否定形时用「じゃありません」。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どんなスポーツが好きですか。",
+      "label": "喜好能力",
+      "pattern": "どんな名詞が好きですか",
+      "explanation": "询问喜欢哪类运动。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "サッカーが好きです。",
+      "label": "喜好能力",
+      "pattern": "名詞が好きです",
+      "explanation": "用具体名称回答。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "カリナさんは絵が上手ですか。",
+      "label": "喜好能力",
+      "pattern": "名詞が上手ですか",
+      "explanation": "询问是否擅长画画。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい、とても上手です。",
+      "label": "喜好能力",
+      "pattern": "とても上手です",
+      "explanation": "「とても」表示程度高。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どんなスポーツが好きですか。",
+      "label": "种类询问",
+      "pattern": "どんな名詞が好きですか",
+      "explanation": "「どんな」询问种类。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "サッカーが好きです。",
+      "label": "种类询问",
+      "pattern": "名詞が好きです",
+      "explanation": "举出具体名称回答。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どんな音楽が好きですか。",
+      "label": "种类询问",
+      "pattern": "どんな名詞が好きですか",
+      "explanation": "询问喜欢的音乐种类。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ジャズが好きです。",
+      "label": "种类询问",
+      "pattern": "名詞が好きです",
+      "explanation": "用具体音乐种类回答。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "英語がよくわかります。",
+      "label": "程度数量副词",
+      "pattern": "よくわかります",
+      "explanation": "「よく」表示程度高。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "英語が少しわかります。",
+      "label": "程度数量副词",
+      "pattern": "少しわかります",
+      "explanation": "「少し」表示一点儿。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "英語があまりわかりません。",
+      "label": "程度数量副词",
+      "pattern": "あまりわかりません",
+      "explanation": "「あまり」与否定形连用。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "お金がたくさんあります。",
+      "label": "程度数量副词",
+      "pattern": "たくさんあります",
+      "explanation": "「たくさん」表示数量多。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "お金が全然ありません。",
+      "label": "程度数量副词",
+      "pattern": "全然ありません",
+      "explanation": "「全然」与否定形连用。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ここは少し寒いです。",
+      "label": "程度数量副词",
+      "pattern": "少しい形容詞です",
+      "explanation": "「少し」也可以修饰形容词。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あの映画は全然おもしろくないです。",
+      "label": "程度数量副词",
+      "pattern": "全然い形容詞くないです",
+      "explanation": "「全然」修饰形容词否定形。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしは日本語が少しわかります。",
+      "label": "程度数量副词",
+      "pattern": "少しわかります",
+      "explanation": "「少し」放在动词前面。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きょうは子どもの誕生日ですから、早く帰ります。",
+      "label": "原因表达",
+      "pattern": "〜から、〜",
+      "explanation": "前半句说明早回去的原因。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "時間がありませんから、新聞を読みません。",
+      "label": "原因表达",
+      "pattern": "〜から、〜",
+      "explanation": "「時間がありません」是原因。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "毎朝新聞を読みますか。",
+      "label": "原因表达",
+      "pattern": "動詞ますか",
+      "explanation": "询问每天早上是否看报纸。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、読みません。時間がありませんから。",
+      "label": "原因表达",
+      "pattern": "〜から",
+      "explanation": "用「から」补充理由。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "友達と約束がありますから、行きません。",
+      "label": "原因表达",
+      "pattern": "〜から、〜",
+      "explanation": "说明不能去的原因。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どうして朝新聞を読みませんか。",
+      "label": "原因询问",
+      "pattern": "どうして〜か",
+      "explanation": "「どうして」询问原因。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "時間がありませんから。",
+      "label": "原因询问",
+      "pattern": "〜から",
+      "explanation": "回答原因时句尾用「から」。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きょうは早く帰ります。",
+      "label": "原因询问",
+      "pattern": "早く帰ります",
+      "explanation": "先说明事情。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どうしてですか。",
+      "label": "原因询问",
+      "pattern": "どうしてですか",
+      "explanation": "询问对方所说事情的原因。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "子どもの誕生日ですから。",
+      "label": "原因询问",
+      "pattern": "〜から",
+      "explanation": "说明理由。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どうしてきのう早く帰りましたか。",
+      "label": "原因询问",
+      "pattern": "どうして〜ましたか",
+      "explanation": "询问过去行为的原因。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "用事がありましたから。",
+      "label": "原因询问",
+      "pattern": "〜がありましたから",
+      "explanation": "用过去形说明原因。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "木村さんですか。ミラーです。",
+      "label": "委婉拒绝",
+      "pattern": "名詞さんですか",
+      "explanation": "电话中确认对方身份。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ああ、ミラーさん、こんばんは。お元気ですか。",
+      "label": "委婉拒绝",
+      "pattern": "お元気ですか",
+      "explanation": "问候对方身体状况。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ええ、元気です。",
+      "label": "委婉拒绝",
+      "pattern": "元気です",
+      "explanation": "回答自己很好。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あのう、木村さん、クラシックのコンサート、いっしょにいかがですか。",
+      "label": "委婉拒绝",
+      "pattern": "いっしょにいかがですか",
+      "explanation": "邀请对方一起去。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいですね。いつですか。",
+      "label": "委婉拒绝",
+      "pattern": "いいですね",
+      "explanation": "表示对邀请感兴趣。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "来週の金曜日の晩です。",
+      "label": "委婉拒绝",
+      "pattern": "時間です",
+      "explanation": "说明活动时间。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "金曜日ですか。金曜日の晩はちょっと……。",
+      "label": "委婉拒绝",
+      "pattern": "［〜は］ちょっと……",
+      "explanation": "委婉拒绝别人时使用。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "だめですか。",
+      "label": "委婉拒绝",
+      "pattern": "だめですか",
+      "explanation": "询问是否不行。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ええ、残念ですが、友達と約束がありますから、……。",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが、〜",
+      "explanation": "委婉说明不能接受邀请的理由。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そうですか。",
+      "label": "委婉拒绝",
+      "pattern": "そうですか",
+      "explanation": "听到新信息后表示理解。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "また今度お願いします。",
+      "label": "委婉拒绝",
+      "pattern": "また今度お願いします",
+      "explanation": "考虑对方心情，用来间接拒绝对方邀请。",
+      "lesson": "009",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    }
+  ],
+  "notes": [
+    "Incremental import batch: 20260523_211753_42e4b881",
+    "Exercises regenerated from structured examples."
+  ]
+}

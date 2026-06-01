@@ -1,0 +1,2746 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "014",
+  "title": "ちょっと待ってください",
+  "source_files": [
+    "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent-inputs/minna_lesson007/lesson007.md"
+  ],
+  "vocabulary": [
+    {
+      "word": "待ちます",
+      "reading": "まちます",
+      "meaning": "等",
+      "part_of_speech": "动词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "持ちます",
+      "reading": "もちます",
+      "meaning": "拿",
+      "part_of_speech": "动词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "名前",
+      "reading": "なまえ",
+      "meaning": "姓名；名字",
+      "part_of_speech": "名词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "読み方",
+      "reading": "よみかた",
+      "meaning": "读法；念法",
+      "part_of_speech": "名词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "〜方",
+      "reading": "〜かた",
+      "meaning": "〜法",
+      "part_of_speech": "造语",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "教えます",
+      "reading": "おしえます",
+      "meaning": "告诉",
+      "part_of_speech": "动词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "住所",
+      "reading": "じゅうしょ",
+      "meaning": "地址",
+      "part_of_speech": "名词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "住所を教えます",
+      "reading": "じゅうしょをおしえます",
+      "meaning": "告诉地址",
+      "part_of_speech": "词组",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "開けます",
+      "reading": "あけます",
+      "meaning": "开",
+      "part_of_speech": "动词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "窓を開けます",
+      "reading": "まどをあけます",
+      "meaning": "开窗户",
+      "part_of_speech": "词组",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "話します",
+      "reading": "はなします",
+      "meaning": "说话",
+      "part_of_speech": "动词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "また",
+      "reading": "また",
+      "meaning": "再",
+      "part_of_speech": "副词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "あとで",
+      "reading": "あとで",
+      "meaning": "回头；一会儿",
+      "part_of_speech": "副词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "降ります",
+      "reading": "ふります",
+      "meaning": "下",
+      "part_of_speech": "动词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "雨が降ります",
+      "reading": "あめがふります",
+      "meaning": "下雨",
+      "part_of_speech": "词组",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "みどり町",
+      "reading": "みどりちょう",
+      "meaning": "绿町",
+      "part_of_speech": "名词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "信号を右へ曲がってください",
+      "reading": "しんごうをみぎへまがってください",
+      "meaning": "到信号灯处往右拐",
+      "part_of_speech": "句子",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "まっすぐ",
+      "reading": "まっすぐ",
+      "meaning": "一直",
+      "part_of_speech": "副词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "止めます",
+      "reading": "とめます",
+      "meaning": "停；止",
+      "part_of_speech": "动词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "これでお願いします",
+      "reading": "これでおねがいします",
+      "meaning": "给您",
+      "part_of_speech": "寒暄语",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お釣り",
+      "reading": "おつり",
+      "meaning": "找零",
+      "part_of_speech": "名词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "問題",
+      "reading": "もんだい",
+      "meaning": "问题",
+      "part_of_speech": "名词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "答え",
+      "reading": "こたえ",
+      "meaning": "回答",
+      "part_of_speech": "名词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "急ぎます",
+      "reading": "いそぎます",
+      "meaning": "急；急忙",
+      "part_of_speech": "动词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "塩",
+      "reading": "しお",
+      "meaning": "盐",
+      "part_of_speech": "名词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "取ります",
+      "reading": "とります",
+      "meaning": "取",
+      "part_of_speech": "动词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ゆっくり",
+      "reading": "ゆっくり",
+      "meaning": "慢慢地；充分；安稳",
+      "part_of_speech": "副词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "手伝います",
+      "reading": "てつだいます",
+      "meaning": "帮忙",
+      "part_of_speech": "动词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "閉めます",
+      "reading": "しめます",
+      "meaning": "关",
+      "part_of_speech": "动词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ドアを閉めます",
+      "reading": "ドアをしめます",
+      "meaning": "关门",
+      "part_of_speech": "词组",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "パスポート",
+      "reading": "パスポート",
+      "meaning": "护照",
+      "part_of_speech": "名词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "見せます",
+      "reading": "みせます",
+      "meaning": "给〜看",
+      "part_of_speech": "动词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "コピーします",
+      "reading": "コピーします",
+      "meaning": "复印",
+      "part_of_speech": "动词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "エアコン",
+      "reading": "エアコン",
+      "meaning": "空调",
+      "part_of_speech": "名词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "つけます",
+      "reading": "つけます",
+      "meaning": "开",
+      "part_of_speech": "动词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "エアコンをつけます",
+      "reading": "エアコンをつけます",
+      "meaning": "开空调",
+      "part_of_speech": "词组",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "もう少し",
+      "reading": "もうすこし",
+      "meaning": "再〜一点儿；还一点儿",
+      "part_of_speech": "副词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "もう〜",
+      "reading": "もう〜",
+      "meaning": "再〜；还〜",
+      "part_of_speech": "副词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "入ります",
+      "reading": "はいります",
+      "meaning": "进",
+      "part_of_speech": "动词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "喫茶店に入ります",
+      "reading": "きっさてんにはいります",
+      "meaning": "进咖啡馆",
+      "part_of_speech": "词组",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "出ます",
+      "reading": "でます",
+      "meaning": "出",
+      "part_of_speech": "动词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "喫茶店を出ます",
+      "reading": "きっさてんをでます",
+      "meaning": "出咖啡馆",
+      "part_of_speech": "词组",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "座ります",
+      "reading": "すわります",
+      "meaning": "坐",
+      "part_of_speech": "动词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "立ちます",
+      "reading": "たちます",
+      "meaning": "站",
+      "part_of_speech": "动词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "使います",
+      "reading": "つかいます",
+      "meaning": "使用",
+      "part_of_speech": "动词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "消します",
+      "reading": "けします",
+      "meaning": "关；消除",
+      "part_of_speech": "动词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "電気",
+      "reading": "でんき",
+      "meaning": "电灯；电气",
+      "part_of_speech": "名词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "地図",
+      "reading": "ちず",
+      "meaning": "地图",
+      "part_of_speech": "名词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "すぐ",
+      "reading": "すぐ",
+      "meaning": "马上",
+      "part_of_speech": "副词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "呼びます",
+      "reading": "よびます",
+      "meaning": "叫",
+      "part_of_speech": "动词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "砂糖",
+      "reading": "さとう",
+      "meaning": "糖",
+      "part_of_speech": "名词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "さあ",
+      "reading": "さあ",
+      "meaning": "喂",
+      "part_of_speech": "感叹词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "あれ",
+      "reading": "あれ",
+      "meaning": "哎呀；咦",
+      "part_of_speech": "感叹词",
+      "lesson": "014",
+      "source": "lesson007.md"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "动词分类",
+      "pattern": "I類動詞／II類動詞／III類動詞",
+      "explanation": "日语动词的句尾有活用变化，可以在活用形后接续各种句子，表示各种不同的意思。根据活用的方法，可以分为三种类型。I类动词的「ます形」最后音是「い段」。II类动词的「ます形」最后音大多数是「え段」，也有一小部分是「い段」。III类动词包括「します」「動作性名詞＋します」以及「来ます」。",
+      "examples": [
+        "書きます。",
+        "飲みます。",
+        "食べます。",
+        "見せます。",
+        "見ます。",
+        "来ます。",
+        "します。",
+        "散歩します。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "014"
+    },
+    {
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "explanation": "以「て」或「で」结束的动词活用形叫做「て形」。「ます形」变成「て形」的方法，根据动词类型的不同而不同。I类动词有多种变化，II类动词和III类动词一般在ます形后接「て」。",
+      "examples": [
+        "買います。",
+        "買って。",
+        "待ちます。",
+        "待って。",
+        "帰ります。",
+        "帰って。",
+        "飲みます。",
+        "飲んで。",
+        "呼びます。",
+        "呼んで。",
+        "書きます。",
+        "書いて。",
+        "急ぎます。",
+        "急いで。",
+        "行きます。",
+        "行って。",
+        "貸します。",
+        "貸して。",
+        "食べます。",
+        "食べて。",
+        "見せます。",
+        "見せて。",
+        "見ます。",
+        "見て。",
+        "来ます。",
+        "来て。",
+        "します。",
+        "して。",
+        "散歩します。",
+        "散歩して。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "014"
+    },
+    {
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "explanation": "这一句型用于指示、委托或劝诱对方做某件事情。但是，用于委托别人做某事时，语气不是十分客气，所以常与「すみませんが」一起使用。",
+      "examples": [
+        "ちょっと待ってください。",
+        "すみませんが、この漢字の読み方を教えてください。",
+        "ボールペンで名前を書いてください。",
+        "どうぞたくさん食べてください。",
+        "あの信号を右へ曲がってください。",
+        "まっすぐ行ってください。",
+        "あの花屋の前で止めてください。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "014"
+    },
+    {
+      "label": "正在进行",
+      "pattern": "動詞て形います",
+      "explanation": "这一句型表示某一动作正在进行。",
+      "examples": [
+        "ミラーさんは今電話をかけています。",
+        "佐藤さんはどこですか。",
+        "今会議室で松本さんと話しています。",
+        "雨が降っていますか。",
+        "はい、降っています。",
+        "いいえ、降っていません。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "014"
+    },
+    {
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "explanation": "「動詞ます形ましょうか」表示说话人主动提出为对方做某事。",
+      "examples": [
+        "荷物を持ちましょうか。",
+        "窓を開けましょうか。",
+        "すみません。お願いします。",
+        "駅まで迎えに行きましょうか。",
+        "タクシーで行きますから、けっこうです。",
+        "あしたも来ましょうか。",
+        "ええ、10時に来てください。",
+        "傘を貸しましょうか。",
+        "すみません。お願いします。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "014"
+    },
+    {
+      "label": "现象主语",
+      "pattern": "名詞が動詞ています",
+      "explanation": "把自己五官所感受到的某种现象直接说出来，或客观地传达某件事情时，主语用助词「が」表示。",
+      "examples": [
+        "雨が降っています。",
+        "ミラーさんがいませんね。",
+        "雨が降っていますか。",
+        "いいえ、降っていません。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "014"
+    },
+    {
+      "label": "开场表达",
+      "pattern": "すみませんが",
+      "explanation": "与别人搭话所用的「すみませんが」「失礼ですが」等表达方式中的「が」没有转折的意思，而是用来开启话题、连接后续请求的接续词。",
+      "examples": [
+        "すみませんが、塩を取ってください。",
+        "失礼ですが、お名前は？",
+        "すみませんが、この漢字の読み方を教えてください。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "014"
+    },
+    {
+      "label": "出租车表达",
+      "pattern": "みどり町までお願いします",
+      "explanation": "乘坐出租车时，可以用「場所までお願いします」说明目的地。指示司机转弯、直行、停车时，可以使用「曲がってください」「行ってください」「止めてください」。付款时可以说「これでお願いします」。",
+      "examples": [
+        "みどり町までお願いします。",
+        "すみません。あの信号を右へ曲がってください。",
+        "右ですね。",
+        "まっすぐですか。",
+        "ええ、まっすぐ行ってください。",
+        "あの花屋の前で止めてください。",
+        "1,800円です。",
+        "これでお願いします。",
+        "3,200円のお釣りです。ありがとうございました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "014"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "書きます。",
+      "meaning": "写。",
+      "label": "动词分类",
+      "pattern": "I類動詞／II類動詞／III類動詞",
+      "lesson": "014",
+      "source_section": "动词分类"
+    },
+    {
+      "sentence": "飲みます。",
+      "meaning": "喝。",
+      "label": "动词分类",
+      "pattern": "I類動詞／II類動詞／III類動詞",
+      "lesson": "014",
+      "source_section": "动词分类"
+    },
+    {
+      "sentence": "食べます。",
+      "meaning": "吃。",
+      "label": "动词分类",
+      "pattern": "I類動詞／II類動詞／III類動詞",
+      "lesson": "014",
+      "source_section": "动词分类"
+    },
+    {
+      "sentence": "見せます。",
+      "meaning": "给〜看。",
+      "label": "动词分类",
+      "pattern": "I類動詞／II類動詞／III類動詞",
+      "lesson": "014",
+      "source_section": "动词分类"
+    },
+    {
+      "sentence": "見ます。",
+      "meaning": "看。",
+      "label": "动词分类",
+      "pattern": "I類動詞／II類動詞／III類動詞",
+      "lesson": "014",
+      "source_section": "动词分类"
+    },
+    {
+      "sentence": "来ます。",
+      "meaning": "来。",
+      "label": "动词分类",
+      "pattern": "I類動詞／II類動詞／III類動詞",
+      "lesson": "014",
+      "source_section": "动词分类"
+    },
+    {
+      "sentence": "します。",
+      "meaning": "做。",
+      "label": "动词分类",
+      "pattern": "I類動詞／II類動詞／III類動詞",
+      "lesson": "014",
+      "source_section": "动词分类"
+    },
+    {
+      "sentence": "散歩します。",
+      "meaning": "散步。",
+      "label": "动词分类",
+      "pattern": "I類動詞／II類動詞／III類動詞",
+      "lesson": "014",
+      "source_section": "动词分类"
+    },
+    {
+      "sentence": "買います。",
+      "meaning": "买。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "買って。",
+      "meaning": "买。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "待ちます。",
+      "meaning": "等。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "待って。",
+      "meaning": "等。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "帰ります。",
+      "meaning": "回去。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "帰って。",
+      "meaning": "回去。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "飲みます。",
+      "meaning": "喝。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "飲んで。",
+      "meaning": "喝。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "呼びます。",
+      "meaning": "叫。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "呼んで。",
+      "meaning": "叫。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "書きます。",
+      "meaning": "写。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "書いて。",
+      "meaning": "写。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "急ぎます。",
+      "meaning": "急忙。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "急いで。",
+      "meaning": "急忙。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "行きます。",
+      "meaning": "去。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "行って。",
+      "meaning": "去。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "貸します。",
+      "meaning": "借出。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "貸して。",
+      "meaning": "借出。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "食べます。",
+      "meaning": "吃。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "食べて。",
+      "meaning": "吃。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "見せます。",
+      "meaning": "给〜看。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "見せて。",
+      "meaning": "给〜看。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "見ます。",
+      "meaning": "看。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "見て。",
+      "meaning": "看。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "来ます。",
+      "meaning": "来。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "来て。",
+      "meaning": "来。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "します。",
+      "meaning": "做。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "して。",
+      "meaning": "做。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "散歩します。",
+      "meaning": "散步。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "散歩して。",
+      "meaning": "散步。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "source_section": "て形变化"
+    },
+    {
+      "sentence": "ちょっと待ってください。",
+      "meaning": "请稍等。",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "lesson": "014",
+      "source_section": "请求指示"
+    },
+    {
+      "sentence": "すみませんが、この漢字の読み方を教えてください。",
+      "meaning": "不好意思，请告诉我这个汉字的读法。",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "lesson": "014",
+      "source_section": "请求指示"
+    },
+    {
+      "sentence": "ボールペンで名前を書いてください。",
+      "meaning": "请用圆珠笔写名字。",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "lesson": "014",
+      "source_section": "请求指示"
+    },
+    {
+      "sentence": "どうぞたくさん食べてください。",
+      "meaning": "请多吃一点。",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "lesson": "014",
+      "source_section": "请求指示"
+    },
+    {
+      "sentence": "あの信号を右へ曲がってください。",
+      "meaning": "请在那个信号灯处向右转。",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "lesson": "014",
+      "source_section": "请求指示"
+    },
+    {
+      "sentence": "まっすぐ行ってください。",
+      "meaning": "请一直走。",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "lesson": "014",
+      "source_section": "请求指示"
+    },
+    {
+      "sentence": "あの花屋の前で止めてください。",
+      "meaning": "请在那家花店前停车。",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "lesson": "014",
+      "source_section": "请求指示"
+    },
+    {
+      "sentence": "ミラーさんは今電話をかけています。",
+      "meaning": "米勒先生现在正在打电话。",
+      "label": "正在进行",
+      "pattern": "動詞て形います",
+      "lesson": "014",
+      "source_section": "正在进行"
+    },
+    {
+      "sentence": "佐藤さんはどこですか。",
+      "meaning": "佐藤先生在哪里？",
+      "label": "正在进行",
+      "pattern": "動詞て形います",
+      "lesson": "014",
+      "source_section": "正在进行"
+    },
+    {
+      "sentence": "今会議室で松本さんと話しています。",
+      "meaning": "现在正在会议室和松本先生说话。",
+      "label": "正在进行",
+      "pattern": "動詞て形います",
+      "lesson": "014",
+      "source_section": "正在进行"
+    },
+    {
+      "sentence": "雨が降っていますか。",
+      "meaning": "正在下雨吗？",
+      "label": "正在进行",
+      "pattern": "動詞て形います",
+      "lesson": "014",
+      "source_section": "正在进行"
+    },
+    {
+      "sentence": "はい、降っています。",
+      "meaning": "是的，正在下。",
+      "label": "正在进行",
+      "pattern": "動詞て形います",
+      "lesson": "014",
+      "source_section": "正在进行"
+    },
+    {
+      "sentence": "いいえ、降っていません。",
+      "meaning": "不，没有下。",
+      "label": "正在进行",
+      "pattern": "動詞て形います",
+      "lesson": "014",
+      "source_section": "正在进行"
+    },
+    {
+      "sentence": "荷物を持ちましょうか。",
+      "meaning": "我来帮你拿行李吧。",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "source_section": "主动提议"
+    },
+    {
+      "sentence": "窓を開けましょうか。",
+      "meaning": "我来开窗吧。",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "source_section": "主动提议"
+    },
+    {
+      "sentence": "すみません。お願いします。",
+      "meaning": "谢谢，那就拜托了。",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "source_section": "主动提议"
+    },
+    {
+      "sentence": "駅まで迎えに行きましょうか。",
+      "meaning": "我去车站接你吧。",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "source_section": "主动提议"
+    },
+    {
+      "sentence": "タクシーで行きますから、けっこうです。",
+      "meaning": "我坐出租车去，不用了。",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "source_section": "主动提议"
+    },
+    {
+      "sentence": "あしたも来ましょうか。",
+      "meaning": "明天我也来吧。",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "source_section": "主动提议"
+    },
+    {
+      "sentence": "ええ、10時に来てください。",
+      "meaning": "好，请10点来。",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "source_section": "主动提议"
+    },
+    {
+      "sentence": "傘を貸しましょうか。",
+      "meaning": "我把伞借给你吧。",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "source_section": "主动提议"
+    },
+    {
+      "sentence": "すみません。お願いします。",
+      "meaning": "谢谢，那就拜托了。",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "source_section": "主动提议"
+    },
+    {
+      "sentence": "雨が降っています。",
+      "meaning": "正在下雨。",
+      "label": "现象主语",
+      "pattern": "名詞が動詞ています",
+      "lesson": "014",
+      "source_section": "现象主语"
+    },
+    {
+      "sentence": "ミラーさんがいませんね。",
+      "meaning": "米勒先生不在啊。",
+      "label": "现象主语",
+      "pattern": "名詞が動詞ています",
+      "lesson": "014",
+      "source_section": "现象主语"
+    },
+    {
+      "sentence": "雨が降っていますか。",
+      "meaning": "正在下雨吗？",
+      "label": "现象主语",
+      "pattern": "名詞が動詞ています",
+      "lesson": "014",
+      "source_section": "现象主语"
+    },
+    {
+      "sentence": "いいえ、降っていません。",
+      "meaning": "不，没有下。",
+      "label": "现象主语",
+      "pattern": "名詞が動詞ています",
+      "lesson": "014",
+      "source_section": "现象主语"
+    },
+    {
+      "sentence": "すみませんが、塩を取ってください。",
+      "meaning": "不好意思，请拿点盐来。",
+      "label": "开场表达",
+      "pattern": "すみませんが",
+      "lesson": "014",
+      "source_section": "开场表达"
+    },
+    {
+      "sentence": "失礼ですが、お名前は？",
+      "meaning": "对不起，您叫什么名字？",
+      "label": "开场表达",
+      "pattern": "すみませんが",
+      "lesson": "014",
+      "source_section": "开场表达"
+    },
+    {
+      "sentence": "すみませんが、この漢字の読み方を教えてください。",
+      "meaning": "不好意思，请告诉我这个汉字的读法。",
+      "label": "开场表达",
+      "pattern": "すみませんが",
+      "lesson": "014",
+      "source_section": "开场表达"
+    },
+    {
+      "sentence": "みどり町までお願いします。",
+      "meaning": "请到绿町。",
+      "label": "出租车表达",
+      "pattern": "みどり町までお願いします",
+      "lesson": "014",
+      "source_section": "出租车表达"
+    },
+    {
+      "sentence": "すみません。あの信号を右へ曲がってください。",
+      "meaning": "不好意思，请在那个信号灯处向右转。",
+      "label": "出租车表达",
+      "pattern": "みどり町までお願いします",
+      "lesson": "014",
+      "source_section": "出租车表达"
+    },
+    {
+      "sentence": "右ですね。",
+      "meaning": "右边，是吧。",
+      "label": "出租车表达",
+      "pattern": "みどり町までお願いします",
+      "lesson": "014",
+      "source_section": "出租车表达"
+    },
+    {
+      "sentence": "まっすぐですか。",
+      "meaning": "直走吗？",
+      "label": "出租车表达",
+      "pattern": "みどり町までお願いします",
+      "lesson": "014",
+      "source_section": "出租车表达"
+    },
+    {
+      "sentence": "ええ、まっすぐ行ってください。",
+      "meaning": "是的，请直走。",
+      "label": "出租车表达",
+      "pattern": "みどり町までお願いします",
+      "lesson": "014",
+      "source_section": "出租车表达"
+    },
+    {
+      "sentence": "あの花屋の前で止めてください。",
+      "meaning": "请在那家花店前停车。",
+      "label": "出租车表达",
+      "pattern": "みどり町までお願いします",
+      "lesson": "014",
+      "source_section": "出租车表达"
+    },
+    {
+      "sentence": "1,800円です。",
+      "meaning": "1,800日元。",
+      "label": "出租车表达",
+      "pattern": "みどり町までお願いします",
+      "lesson": "014",
+      "source_section": "出租车表达"
+    },
+    {
+      "sentence": "これでお願いします。",
+      "meaning": "给您。",
+      "label": "出租车表达",
+      "pattern": "みどり町までお願いします",
+      "lesson": "014",
+      "source_section": "出租车表达"
+    },
+    {
+      "sentence": "3,200円のお釣りです。ありがとうございました。",
+      "meaning": "找您3,200日元。谢谢。",
+      "label": "出租车表达",
+      "pattern": "みどり町までお願いします",
+      "lesson": "014",
+      "source_section": "出租车表达"
+    }
+  ],
+  "dialogues": [],
+  "exercises": [
+    {
+      "prompt": "请把下面中文翻译成日语：\n“写。”",
+      "answer": "書きます。",
+      "label": "动词分类",
+      "pattern": "I類動詞／II類動詞／III類動詞",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n書き（　）。",
+      "answer": "ます",
+      "label": "动词分类",
+      "pattern": "I類動詞／II類動詞／III類動詞",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“喝。”",
+      "answer": "飲みます。",
+      "label": "动词分类",
+      "pattern": "I類動詞／II類動詞／III類動詞",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n飲み（　）。",
+      "answer": "ます",
+      "label": "动词分类",
+      "pattern": "I類動詞／II類動詞／III類動詞",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“吃。”",
+      "answer": "食べます。",
+      "label": "动词分类",
+      "pattern": "I類動詞／II類動詞／III類動詞",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n食べ（　）。",
+      "answer": "ます",
+      "label": "动词分类",
+      "pattern": "I類動詞／II類動詞／III類動詞",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“给〜看。”",
+      "answer": "見せます。",
+      "label": "动词分类",
+      "pattern": "I類動詞／II類動詞／III類動詞",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n見せ（　）。",
+      "answer": "ます",
+      "label": "动词分类",
+      "pattern": "I類動詞／II類動詞／III類動詞",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“看。”",
+      "answer": "見ます。",
+      "label": "动词分类",
+      "pattern": "I類動詞／II類動詞／III類動詞",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n見（　）。",
+      "answer": "ます",
+      "label": "动词分类",
+      "pattern": "I類動詞／II類動詞／III類動詞",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“来。”",
+      "answer": "来ます。",
+      "label": "动词分类",
+      "pattern": "I類動詞／II類動詞／III類動詞",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n来（　）。",
+      "answer": "ます",
+      "label": "动词分类",
+      "pattern": "I類動詞／II類動詞／III類動詞",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“做。”",
+      "answer": "します。",
+      "label": "动词分类",
+      "pattern": "I類動詞／II類動詞／III類動詞",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nし（　）。",
+      "answer": "ます",
+      "label": "动词分类",
+      "pattern": "I類動詞／II類動詞／III類動詞",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“散步。”",
+      "answer": "散歩します。",
+      "label": "动词分类",
+      "pattern": "I類動詞／II類動詞／III類動詞",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n散歩し（　）。",
+      "answer": "ます",
+      "label": "动词分类",
+      "pattern": "I類動詞／II類動詞／III類動詞",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“买。”",
+      "answer": "買います。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n買い（　）。",
+      "answer": "ます",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“买。”",
+      "answer": "買って。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“等。”",
+      "answer": "待ちます。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n待ち（　）。",
+      "answer": "ます",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“等。”",
+      "answer": "待って。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“回去。”",
+      "answer": "帰ります。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n帰り（　）。",
+      "answer": "ます",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“回去。”",
+      "answer": "帰って。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“喝。”",
+      "answer": "飲んで。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“叫。”",
+      "answer": "呼びます。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n呼び（　）。",
+      "answer": "ます",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“叫。”",
+      "answer": "呼んで。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“写。”",
+      "answer": "書いて。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“急忙。”",
+      "answer": "急ぎます。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n急ぎ（　）。",
+      "answer": "ます",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“急忙。”",
+      "answer": "急いで。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“去。”",
+      "answer": "行きます。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n行き（　）。",
+      "answer": "ます",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“去。”",
+      "answer": "行って。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“借出。”",
+      "answer": "貸します。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n貸し（　）。",
+      "answer": "ます",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“借出。”",
+      "answer": "貸して。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“吃。”",
+      "answer": "食べて。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“给〜看。”",
+      "answer": "見せて。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“看。”",
+      "answer": "見て。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“来。”",
+      "answer": "来て。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“做。”",
+      "answer": "して。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“散步。”",
+      "answer": "散歩して。",
+      "label": "て形变化",
+      "pattern": "動詞て形",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请稍等。”",
+      "answer": "ちょっと待ってください。",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nちょっと待っますください。",
+      "answer": "ちょっと待ってください。",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "lesson": "014",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不好意思，请告诉我这个汉字的读法。”",
+      "answer": "すみませんが、この漢字の読み方を教えてください。",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nすみませんが、この漢字の読み方を教えますください。",
+      "answer": "すみませんが、この漢字の読み方を教えてください。",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "lesson": "014",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nすみませんが、（　）漢字の読み方を教えてください。",
+      "answer": "この",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请用圆珠笔写名字。”",
+      "answer": "ボールペンで名前を書いてください。",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nボールペンで名前を書いますください。",
+      "answer": "ボールペンで名前を書いてください。",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "lesson": "014",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nボールペンで名前（　）書いてください。",
+      "answer": "を",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请多吃一点。”",
+      "answer": "どうぞたくさん食べてください。",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nどうぞたくさん食べますください。",
+      "answer": "どうぞたくさん食べてください。",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "lesson": "014",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请在那个信号灯处向右转。”",
+      "answer": "あの信号を右へ曲がってください。",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nあの信号を右へ曲がっますください。",
+      "answer": "あの信号を右へ曲がってください。",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "lesson": "014",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあの信号を右（　）曲がってください。",
+      "answer": "へ",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请一直走。”",
+      "answer": "まっすぐ行ってください。",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nまっすぐ行っますください。",
+      "answer": "まっすぐ行ってください。",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "lesson": "014",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请在那家花店前停车。”",
+      "answer": "あの花屋の前で止めてください。",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nあの花屋の前で止めますください。",
+      "answer": "あの花屋の前で止めてください。",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "lesson": "014",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生现在正在打电话。”",
+      "answer": "ミラーさんは今電話をかけています。",
+      "label": "正在进行",
+      "pattern": "動詞て形います",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nミラーさんは今電話をかけてい（　）。",
+      "answer": "ます",
+      "label": "正在进行",
+      "pattern": "動詞て形います",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“佐藤先生在哪里？”",
+      "answer": "佐藤さんはどこですか。",
+      "label": "正在进行",
+      "pattern": "動詞て形います",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“现在正在会议室和松本先生说话。”",
+      "answer": "今会議室で松本さんと話しています。",
+      "label": "正在进行",
+      "pattern": "動詞て形います",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n今会議室で松本さんと話してい（　）。",
+      "answer": "ます",
+      "label": "正在进行",
+      "pattern": "動詞て形います",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“正在下雨吗？”",
+      "answer": "雨が降っていますか。",
+      "label": "正在进行",
+      "pattern": "動詞て形います",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是的，正在下。”",
+      "answer": "はい、降っています。",
+      "label": "正在进行",
+      "pattern": "動詞て形います",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nはい、降ってい（　）。",
+      "answer": "ます",
+      "label": "正在进行",
+      "pattern": "動詞て形います",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，没有下。”",
+      "answer": "いいえ、降っていません。",
+      "label": "正在进行",
+      "pattern": "動詞て形います",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいいえ、降ってい（　）。",
+      "answer": "ません",
+      "label": "正在进行",
+      "pattern": "動詞て形います",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我来帮你拿行李吧。”",
+      "answer": "荷物を持ちましょうか。",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n荷物を持ちますか。",
+      "answer": "荷物を持ちましょうか。",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n荷物を持ち（　）か。",
+      "answer": "ましょう",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我来开窗吧。”",
+      "answer": "窓を開けましょうか。",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n窓を開けますか。",
+      "answer": "窓を開けましょうか。",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n窓を開け（　）か。",
+      "answer": "ましょう",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“谢谢，那就拜托了。”",
+      "answer": "すみません。お願いします。",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nすみません。お願いし（　）。",
+      "answer": "ます",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我去车站接你吧。”",
+      "answer": "駅まで迎えに行きましょうか。",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n駅まで迎えに行きますか。",
+      "answer": "駅まで迎えに行きましょうか。",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n駅まで迎えに行き（　）か。",
+      "answer": "ましょう",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我坐出租车去，不用了。”",
+      "answer": "タクシーで行きますから、けっこうです。",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“明天我也来吧。”",
+      "answer": "あしたも来ましょうか。",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nあしたも来ますか。",
+      "answer": "あしたも来ましょうか。",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあしたも来（　）か。",
+      "answer": "ましょう",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“好，请10点来。”",
+      "answer": "ええ、10時に来てください。",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nええ、10時（　）来てください。",
+      "answer": "に",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我把伞借给你吧。”",
+      "answer": "傘を貸しましょうか。",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n傘を貸しますか。",
+      "answer": "傘を貸しましょうか。",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n傘を貸し（　）か。",
+      "answer": "ましょう",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“正在下雨。”",
+      "answer": "雨が降っています。",
+      "label": "现象主语",
+      "pattern": "名詞が動詞ています",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n雨が降ってい（　）。",
+      "answer": "ます",
+      "label": "现象主语",
+      "pattern": "名詞が動詞ています",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生不在啊。”",
+      "answer": "ミラーさんがいませんね。",
+      "label": "现象主语",
+      "pattern": "名詞が動詞ています",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不好意思，请拿点盐来。”",
+      "answer": "すみませんが、塩を取ってください。",
+      "label": "开场表达",
+      "pattern": "すみませんが",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nすみませんが、塩（　）取ってください。",
+      "answer": "を",
+      "label": "开场表达",
+      "pattern": "すみませんが",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“对不起，您叫什么名字？”",
+      "answer": "失礼ですが、お名前は？",
+      "label": "开场表达",
+      "pattern": "すみませんが",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请到绿町。”",
+      "answer": "みどり町までお願いします。",
+      "label": "出租车表达",
+      "pattern": "みどり町までお願いします",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不好意思，请在那个信号灯处向右转。”",
+      "answer": "すみません。あの信号を右へ曲がってください。",
+      "label": "出租车表达",
+      "pattern": "みどり町までお願いします",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nすみません。あの信号を右（　）曲がってください。",
+      "answer": "へ",
+      "label": "出租车表达",
+      "pattern": "みどり町までお願いします",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“右边，是吧。”",
+      "answer": "右ですね。",
+      "label": "出租车表达",
+      "pattern": "みどり町までお願いします",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n右です（　）。",
+      "answer": "ね",
+      "label": "出租车表达",
+      "pattern": "みどり町までお願いします",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“直走吗？”",
+      "answer": "まっすぐですか。",
+      "label": "出租车表达",
+      "pattern": "みどり町までお願いします",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是的，请直走。”",
+      "answer": "ええ、まっすぐ行ってください。",
+      "label": "出租车表达",
+      "pattern": "みどり町までお願いします",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“1,800日元。”",
+      "answer": "1,800円です。",
+      "label": "出租车表达",
+      "pattern": "みどり町までお願いします",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“给您。”",
+      "answer": "これでお願いします。",
+      "label": "出租车表达",
+      "pattern": "みどり町までお願いします",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“找您3,200日元。谢谢。”",
+      "answer": "3,200円のお釣りです。ありがとうございました。",
+      "label": "出租车表达",
+      "pattern": "みどり町までお願いします",
+      "lesson": "014",
+      "type": "translate_zh_to_ja"
+    }
+  ],
+  "training_candidates": [
+    {
+      "text": "書きます。",
+      "label": "动词分类",
+      "pattern": "I類動詞",
+      "explanation": "「書きます」的ます形最后音是い段。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "飲みます。",
+      "label": "动词分类",
+      "pattern": "I類動詞",
+      "explanation": "「飲みます」属于I类动词。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "食べます。",
+      "label": "动词分类",
+      "pattern": "II類動詞",
+      "explanation": "「食べます」属于II类动词。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "見せます。",
+      "label": "动词分类",
+      "pattern": "II類動詞",
+      "explanation": "「見せます」属于II类动词。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "見ます。",
+      "label": "动词分类",
+      "pattern": "II類動詞",
+      "explanation": "「見ます」属于少数ます形为い段的II类动词。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "来ます。",
+      "label": "动词分类",
+      "pattern": "III類動詞",
+      "explanation": "「来ます」属于III类动词。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "します。",
+      "label": "动词分类",
+      "pattern": "III類動詞",
+      "explanation": "「します」属于III类动词。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "散歩します。",
+      "label": "动词分类",
+      "pattern": "III類動詞",
+      "explanation": "动作性名词加「します」属于III类动词。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "買います。",
+      "label": "て形变化",
+      "pattern": "I類動詞",
+      "explanation": "ます形最后音是「い」时，变为「って」。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "買って。",
+      "label": "て形变化",
+      "pattern": "買って",
+      "explanation": "「買います」的て形。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "待ちます。",
+      "label": "て形变化",
+      "pattern": "I類動詞",
+      "explanation": "ます形最后音是「ち」时，变为「って」。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "待って。",
+      "label": "て形变化",
+      "pattern": "待って",
+      "explanation": "「待ちます」的て形。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "帰ります。",
+      "label": "て形变化",
+      "pattern": "I類動詞",
+      "explanation": "ます形最后音是「り」时，变为「って」。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "帰って。",
+      "label": "て形变化",
+      "pattern": "帰って",
+      "explanation": "「帰ります」的て形。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "飲みます。",
+      "label": "て形变化",
+      "pattern": "I類動詞",
+      "explanation": "ます形最后音是「み」时，变为「んで」。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "飲んで。",
+      "label": "て形变化",
+      "pattern": "飲んで",
+      "explanation": "「飲みます」的て形。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "呼びます。",
+      "label": "て形变化",
+      "pattern": "I類動詞",
+      "explanation": "ます形最后音是「び」时，变为「んで」。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "呼んで。",
+      "label": "て形变化",
+      "pattern": "呼んで",
+      "explanation": "「呼びます」的て形。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "書きます。",
+      "label": "て形变化",
+      "pattern": "I類動詞",
+      "explanation": "ます形最后音是「き」时，变为「いて」。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "書いて。",
+      "label": "て形变化",
+      "pattern": "書いて",
+      "explanation": "「書きます」的て形。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "急ぎます。",
+      "label": "て形变化",
+      "pattern": "I類動詞",
+      "explanation": "ます形最后音是「ぎ」时，变为「いで」。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "急いで。",
+      "label": "て形变化",
+      "pattern": "急いで",
+      "explanation": "「急ぎます」的て形。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "行きます。",
+      "label": "て形变化",
+      "pattern": "行って",
+      "explanation": "「行きます」是例外，て形是「行って」。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "貸します。",
+      "label": "て形变化",
+      "pattern": "I類動詞",
+      "explanation": "ます形最后音是「し」时，接「て」。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "貸して。",
+      "label": "て形变化",
+      "pattern": "貸して",
+      "explanation": "「貸します」的て形。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "食べます。",
+      "label": "て形变化",
+      "pattern": "II類動詞",
+      "explanation": "II类动词ます形后接「て」。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "食べて。",
+      "label": "て形变化",
+      "pattern": "食べて",
+      "explanation": "「食べます」的て形。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "来ます。",
+      "label": "て形变化",
+      "pattern": "III類動詞",
+      "explanation": "III类动词「来ます」变为「来て」。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "します。",
+      "label": "て形变化",
+      "pattern": "III類動詞",
+      "explanation": "III类动词「します」变为「して」。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ちょっと待ってください。",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "explanation": "「待ってください」表示请求对方等待。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "すみませんが、この漢字の読み方を教えてください。",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "explanation": "委托别人时常与「すみませんが」一起使用。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ボールペンで名前を書いてください。",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "explanation": "表示指示对方填写姓名。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どうぞたくさん食べてください。",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "explanation": "表示劝诱对方多吃。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あの信号を右へ曲がってください。",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "explanation": "向出租车司机说明转弯方向。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "まっすぐ行ってください。",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "explanation": "请求对方直行。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あの花屋の前で止めてください。",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "explanation": "请求对方在指定地点停车。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんは今電話をかけています。",
+      "label": "正在进行",
+      "pattern": "動詞て形います",
+      "explanation": "「かけています」表示正在打电话。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "佐藤さんはどこですか。",
+      "label": "正在进行",
+      "pattern": "名詞はどこですか",
+      "explanation": "询问人在哪里。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "今会議室で松本さんと話しています。",
+      "label": "正在进行",
+      "pattern": "動詞て形います",
+      "explanation": "「話しています」表示正在说话。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "雨が降っていますか。",
+      "label": "正在进行",
+      "pattern": "動詞て形いますか",
+      "explanation": "询问动作是否正在进行。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい、降っています。",
+      "label": "正在进行",
+      "pattern": "はい、動詞て形います",
+      "explanation": "肯定回答表示正在下。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、降っていません。",
+      "label": "正在进行",
+      "pattern": "いいえ、動詞て形いません",
+      "explanation": "否定回答表示没有正在下。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "荷物を持ちましょうか。",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "explanation": "主动提出帮对方拿行李。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "窓を開けましょうか。",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "explanation": "主动提出开窗。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "すみません。お願いします。",
+      "label": "主动提议",
+      "pattern": "お願いします",
+      "explanation": "接受对方帮助时使用。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "駅まで迎えに行きましょうか。",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "explanation": "主动提出去车站接对方。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "タクシーで行きますから、けっこうです。",
+      "label": "主动提议",
+      "pattern": "けっこうです",
+      "explanation": "婉拒对方帮助时使用。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あしたも来ましょうか。",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "explanation": "主动提出明天也来。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ええ、10時に来てください。",
+      "label": "主动提议",
+      "pattern": "動詞て形ください",
+      "explanation": "接受并提出具体要求。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "傘を貸しましょうか。",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "explanation": "主动提出借伞。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "すみません。お願いします。",
+      "label": "主动提议",
+      "pattern": "お願いします",
+      "explanation": "接受帮助。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "雨が降っています。",
+      "label": "现象主语",
+      "pattern": "名詞が動詞ています",
+      "explanation": "自然现象的主语用「が」表示。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんがいませんね。",
+      "label": "现象主语",
+      "pattern": "名詞がいません",
+      "explanation": "客观传达某人不在时用「が」。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "雨が降っていますか。",
+      "label": "现象主语",
+      "pattern": "名詞が動詞ていますか",
+      "explanation": "询问自然现象是否正在发生。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、降っていません。",
+      "label": "现象主语",
+      "pattern": "動詞て形いません",
+      "explanation": "否定回答表示没有发生。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "すみませんが、塩を取ってください。",
+      "label": "开场表达",
+      "pattern": "すみませんが",
+      "explanation": "「が」用于开启话题，不表示转折。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "失礼ですが、お名前は？",
+      "label": "开场表达",
+      "pattern": "失礼ですが",
+      "explanation": "礼貌地向对方搭话。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "すみませんが、この漢字の読み方を教えてください。",
+      "label": "开场表达",
+      "pattern": "すみませんが",
+      "explanation": "在提出请求前使用。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "みどり町までお願いします。",
+      "label": "出租车表达",
+      "pattern": "場所までお願いします",
+      "explanation": "告诉司机目的地。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "すみません。あの信号を右へ曲がってください。",
+      "label": "出租车表达",
+      "pattern": "動詞て形ください",
+      "explanation": "请求司机右转。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "右ですね。",
+      "label": "出租车表达",
+      "pattern": "名詞ですね",
+      "explanation": "确认方向。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "まっすぐですか。",
+      "label": "出租车表达",
+      "pattern": "まっすぐですか",
+      "explanation": "确认是否直走。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ええ、まっすぐ行ってください。",
+      "label": "出租车表达",
+      "pattern": "動詞て形ください",
+      "explanation": "请求司机直走。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あの花屋の前で止めてください。",
+      "label": "出租车表达",
+      "pattern": "場所で止めてください",
+      "explanation": "请求在指定地点停车。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "1,800円です。",
+      "label": "出租车表达",
+      "pattern": "金額円です",
+      "explanation": "说明车费。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "これでお願いします。",
+      "label": "出租车表达",
+      "pattern": "これでお願いします",
+      "explanation": "付款时使用。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "3,200円のお釣りです。ありがとうございました。",
+      "label": "出租车表达",
+      "pattern": "お釣りです",
+      "explanation": "说明找零金额。",
+      "lesson": "014",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    }
+  ],
+  "notes": [
+    "Incremental import batch: 20260523_212702_1d99d1cb",
+    "Exercises regenerated from structured examples."
+  ]
+}

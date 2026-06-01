@@ -4,6 +4,7 @@ import argparse
 import csv
 import json
 import re
+import sys
 from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
@@ -11,6 +12,12 @@ from typing import Any
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+from textbook_parser.exercise_generation import correction_variant, fill_blank_variant
+
+
 STRUCTURED_DIR = PROJECT_ROOT / "data" / "structured"
 REPORT_DIR = PROJECT_ROOT / "data" / "reports" / "exercise_coverage"
 JAPANESE_RE = re.compile(r"[\u3040-\u30ff\u3400-\u9fff]")
@@ -95,48 +102,6 @@ def material_rows(subject: str, course: str, lesson: str) -> tuple[list[dict[str
         "training_candidate_count": len(candidate_rows),
     }
     return rows, counts
-
-
-def correction_variant(item: dict[str, str]) -> str:
-    sentence = item.get("sentence", "")
-    label = item.get("label", "")
-    if label == "地点へ行きます" or "へ行きます" in sentence or "に行きます" in sentence:
-        return sentence.replace("へ行きます", "を行きます").replace("に行きます", "を行きます")
-    if label == "过去式疑问句" and "何をしましたか" in sentence:
-        return sentence.replace("何をしましたか", "何しましたか")
-    if label == "名词否定" and "じゃありません" in sentence:
-        return sentence.replace("じゃありません", "ありません")
-    if label == "指示连体词" and sentence.startswith("この"):
-        return sentence.replace("この", "これ", 1)
-    if label == "指示代词" and sentence.startswith("それ"):
-        return sentence.replace("それ", "その", 1)
-    return ""
-
-
-def fill_blank_variant(item: dict[str, str]) -> dict[str, str] | None:
-    sentence = item.get("sentence", "")
-    context = f"{item.get('label', '')} {item.get('pattern', '')}"
-    if not sentence:
-        return None
-    if "から" in sentence and "まで" in sentence:
-        return {"prompt_sentence": sentence.replace("から", "（　）", 1).replace("まで", "（　）", 1), "answer": "から／まで"}
-    if "と" in sentence and ("名詞1と名詞2" in context or "並列" in context or "并列" in context):
-        return {"prompt_sentence": sentence.replace("と", "（　）", 1), "answer": "と"}
-    if "時間" in context or "时间" in context or "动作时间" in context:
-        match = re.search(r"([0-9０-９一二三四五六七八九十百半]+時(?:半|[0-9０-９一二三四五六七八九十]+分)?|[0-9０-９一二三四五六七八九十]+月[0-9０-９一二三四五六七八九十]+日)に", sentence)
-        if match:
-            return {"prompt_sentence": sentence[: match.end() - 1] + "（　）" + sentence[match.end():], "answer": "に"}
-    if any(key in context for key in ("動詞", "动词", "时态", "状態", "状态")):
-        for token in ("ませんでした", "ません", "ました", "ます"):
-            if sentence.endswith(f"{token}。") or sentence.endswith(token):
-                return {"prompt_sentence": re.sub(f"{re.escape(token)}。?$", "（　）。" if sentence.endswith("。") else "（　）", sentence, count=1), "answer": token}
-    for ending, answer in (("ですよ。", "よ"), ("ますよ。", "よ"), ("ですね。", "ね"), ("ますね。", "ね")):
-        if sentence.endswith(ending):
-            return {"prompt_sentence": sentence[:-2] + "（　）。", "answer": answer}
-    for token in ("ませんか", "ましょう", "じゃありません", "この", "それ", "へ", "に", "を"):
-        if token in sentence:
-            return {"prompt_sentence": sentence.replace(token, "（　）", 1), "answer": token}
-    return None
 
 
 def compact_missing(items: list[dict[str, str]]) -> list[dict[str, str]]:

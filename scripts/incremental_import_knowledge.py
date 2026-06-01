@@ -19,6 +19,7 @@ if str(PROJECT_ROOT) not in sys.path:
 
 from scripts.approve_training_samples import approve_samples
 from scripts.train_ann import train_ann
+from textbook_parser.exercise_generation import build_structured_exercises
 from textbook_parser.parse_minna import (
     build_training_candidates,
     clean_ocr_text,
@@ -26,7 +27,8 @@ from textbook_parser.parse_minna import (
     extract_grammar_points,
     extract_vocabulary,
 )
-from textbook_parser.schema import normalize_lesson
+from textbook_parser.schema import EXERCISE_FIELDS, normalize_lesson
+from textbook_parser.validate_structured_lesson import validate_structured_lesson
 
 
 INCREMENTAL_DIR = PROJECT_ROOT / "data" / "incremental_imports"
@@ -98,18 +100,11 @@ def row_key(row: dict[str, Any]) -> tuple[str, str]:
     return str(row.get("text", "")).strip(), str(row.get("label", "")).strip()
 
 
-def backup_source(source: Path, import_batch_id: str) -> Path:
+def backup_source(source: Path, import_batch_id: str, import_type: str) -> Path:
     backup_path = RAW_BACKUP_DIR / import_batch_id
     backup_path.mkdir(parents=True, exist_ok=True)
-    if source.is_file():
-        shutil.copy2(source, backup_path / source.name)
-    else:
-        for item in source.iterdir():
-            target = backup_path / item.name
-            if item.is_dir():
-                shutil.copytree(item, target, dirs_exist_ok=True)
-            else:
-                shutil.copy2(item, target)
+    for path in collect_source_files(source, import_type):
+        shutil.copy2(path, backup_path / path.name)
     return backup_path
 
 
@@ -417,17 +412,19 @@ def materials_path(subject: str, course: str, lesson: str) -> Path:
 def write_structured(parsed: dict[str, Any], target: Path, import_batch_id: str) -> None:
     metadata = parsed["metadata"]
     target.mkdir(parents=True, exist_ok=True)
+    lesson = normalize_lesson(metadata["lesson"])
+    exercises = build_structured_exercises(parsed["examples"], lesson)
     structured = {
         "subject": metadata["subject"],
         "course": metadata["course"],
-        "lesson": normalize_lesson(metadata["lesson"]),
+        "lesson": lesson,
         "title": metadata.get("title", ""),
         "source_files": parsed["source_files"],
         "vocabulary": parsed["vocabulary"],
         "grammar_points": parsed["grammar_points"],
         "examples": parsed["examples"],
         "dialogues": [],
-        "exercises": [],
+        "exercises": exercises,
         "training_candidates": parsed["training_candidates"],
         "notes": [f"Incremental import batch: {import_batch_id}"],
     }
@@ -438,7 +435,9 @@ def write_structured(parsed: dict[str, Any], target: Path, import_batch_id: str)
     write_csv_rows(target / "vocabulary.csv", parsed["vocabulary"], ["word", "reading", "meaning", "part_of_speech", "lesson", "source"])
     write_csv_rows(target / "grammar.csv", parsed["grammar_points"], ["label", "pattern", "explanation", "examples", "negative_examples", "common_errors", "lesson"])
     write_csv_rows(target / "examples.csv", parsed["examples"], ["sentence", "meaning", "label", "pattern", "lesson", "source_section"])
+    write_csv_rows(target / "exercises.csv", exercises, EXERCISE_FIELDS)
     write_csv_rows(target / "training_candidates.csv", parsed["training_candidates"], TRAINING_FIELDS + ["source"])
+    validate_structured_lesson(metadata["subject"], metadata["course"], lesson)
 
 
 def write_materials(parsed: dict[str, Any], target: Path, import_batch_id: str) -> None:
@@ -566,7 +565,7 @@ def incremental_import_knowledge(
         raise FileNotFoundError(f"source 不存在：{source_path}")
 
     import_batch_id = new_batch_id()
-    backup_path = backup_source(source_path, import_batch_id)
+    backup_path = backup_source(source_path, import_batch_id, import_type)
     parsed = parse_source(source_path, subject, course, lesson, import_type)
     metadata = parsed["metadata"]
     metadata["subject"] = metadata.get("subject") or subject

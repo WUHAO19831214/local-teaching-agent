@@ -1,0 +1,1560 @@
+{
+  "raw_candidate_count": 787,
+  "clean_training_count": 325,
+  "final_label_count": 45,
+  "excluded_count": 443,
+  "topic_excluded_count": 158,
+  "label_not_in_registry_count": 443,
+  "empty_text_count": 0,
+  "empty_label_count": 0,
+  "unknown_label_count": 0,
+  "duplicate_text_label_count": 4,
+  "multi_label_conflict_count": 14,
+  "explanation_maybe_meaning_warning_count": 113,
+  "mode": "apply-and-train",
+  "output_path": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/review/clean_training_lesson001_016.csv",
+  "backup_path": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/backups/training_before_normalized_rebuild_20260523_221922.csv",
+  "training_result": {
+    "samples": 325,
+    "labels": 45,
+    "accuracy": 1.0,
+    "loss": 0.0010847654193639755,
+    "model_path": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/models/ann_model.keras",
+    "vectorizer_path": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/models/vectorizer.pkl",
+    "label_encoder_path": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/models/label_encoder.pkl"
+  },
+  "label_counts": {
+    "い形容词过去": 7,
+    "い形容词连接": 5,
+    "て形变化": 21,
+    "な形容词连接": 3,
+    "交通手段": 9,
+    "位置表达": 9,
+    "共同动作": 4,
+    "判断句": 4,
+    "动作名词": 9,
+    "动作对象": 7,
+    "动作时间": 5,
+    "动词分类": 3,
+    "动词时态": 6,
+    "原因表达": 5,
+    "句末助词": 8,
+    "名词修饰": 8,
+    "名词否定": 6,
+    "名词省略": 5,
+    "名词连接": 4,
+    "地点で动词": 4,
+    "存在句": 34,
+    "并列": 3,
+    "应答表达": 3,
+    "形容词否定": 6,
+    "形容词谓语": 6,
+    "愿望表达": 6,
+    "指示代词": 6,
+    "指示连体词": 5,
+    "授受表达": 13,
+    "提议表达": 14,
+    "数量表达": 5,
+    "时间疑问词": 6,
+    "最高级表达": 11,
+    "比较表达": 4,
+    "状态习惯身份": 14,
+    "疑问词": 5,
+    "目的表达": 9,
+    "禁止表达": 4,
+    "移动方向": 3,
+    "许可表达": 8,
+    "起点终点": 5,
+    "转折表达": 4,
+    "选择疑问句": 4,
+    "邀请表达": 12,
+    "频度表达": 3
+  },
+  "lesson_counts": {
+    "001": 12,
+    "002": 26,
+    "003": 7,
+    "004": 23,
+    "005": 24,
+    "006": 43,
+    "007": 18,
+    "008": 16,
+    "009": 5,
+    "010": 36,
+    "011": 8,
+    "012": 22,
+    "013": 15,
+    "014": 32,
+    "015": 26,
+    "016": 12
+  },
+  "excluded_reason_counts": {
+    "label_not_in_registry": 443,
+    "topic_label_not_for_ann": 158
+  },
+  "low_sample_labels": [],
+  "suggested_labels_to_expand": [],
+  "excluded_examples": [
+    {
+      "sample": {
+        "text": "ミラーさんは会社員ですか。",
+        "label": "疑问判断",
+        "pattern": "名詞1は名詞2ですか",
+        "explanation": "在句尾加「か」构成疑问句。",
+        "meaning": "",
+        "lesson": "001",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "疑问判断",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_001/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "はい、会社員です。",
+        "label": "疑问判断",
+        "pattern": "はい、名詞です",
+        "explanation": "肯定回答时先说「はい」。",
+        "meaning": "",
+        "lesson": "001",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "疑问判断",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_001/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "ミラーさんはアメリカ人ですか。",
+        "label": "疑问判断",
+        "pattern": "名詞1は名詞2ですか",
+        "explanation": "询问国籍。",
+        "meaning": "",
+        "lesson": "001",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "疑问判断",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_001/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "はい、アメリカ人です。",
+        "label": "疑问判断",
+        "pattern": "はい、名詞です",
+        "explanation": "回答国籍。",
+        "meaning": "",
+        "lesson": "001",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "疑问判断",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_001/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "ミラーさんは先生ですか。",
+        "label": "疑问判断",
+        "pattern": "名詞1は名詞2ですか",
+        "explanation": "询问职业身份。",
+        "meaning": "",
+        "lesson": "001",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "疑问判断",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_001/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "いいえ、先生じゃありません。",
+        "label": "疑问判断",
+        "pattern": "いいえ、名詞じゃありません",
+        "explanation": "否定回答时先说「いいえ」。",
+        "meaning": "",
+        "lesson": "001",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "疑问判断",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_001/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "あの方はどなたですか。",
+        "label": "疑问判断",
+        "pattern": "疑問詞ですか",
+        "explanation": "用疑问词询问人物。",
+        "meaning": "",
+        "lesson": "001",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "疑问判断",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_001/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "ワットさんです。さくら大学の先生です。",
+        "label": "疑问判断",
+        "pattern": "名詞です",
+        "explanation": "回答人物姓名和身份。",
+        "meaning": "",
+        "lesson": "001",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "疑问判断",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_001/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "サントスさんも会社員です。",
+        "label": "同类追加",
+        "pattern": "名詞も",
+        "explanation": "「も」表示“也”。",
+        "meaning": "",
+        "lesson": "001",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "同类追加",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_001/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "ミラーさんは会社員です。グプタさんも会社員です。",
+        "label": "同类追加",
+        "pattern": "名詞も名詞です",
+        "explanation": "在已有信息基础上追加同类信息。",
+        "meaning": "",
+        "lesson": "001",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "同类追加",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_001/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "グプタさんは会社員ですか。",
+        "label": "同类追加",
+        "pattern": "名詞は名詞ですか",
+        "explanation": "询问古普塔先生的身份。",
+        "meaning": "",
+        "lesson": "001",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "同类追加",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_001/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "はい、会社員です。",
+        "label": "同类追加",
+        "pattern": "はい、名詞です",
+        "explanation": "肯定回答。",
+        "meaning": "",
+        "lesson": "001",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "同类追加",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_001/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "カリナさんも会社員ですか。",
+        "label": "同类追加",
+        "pattern": "名詞も名詞ですか",
+        "explanation": "询问卡莉娜女士是否也相同。",
+        "meaning": "",
+        "lesson": "001",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "同类追加",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_001/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "いいえ、学生です。",
+        "label": "同类追加",
+        "pattern": "いいえ、名詞です",
+        "explanation": "否定后说明正确身份。",
+        "meaning": "",
+        "lesson": "001",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "同类追加",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_001/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "あの方はミラーさんです。",
+        "label": "称呼表达",
+        "pattern": "名前さん",
+        "explanation": "「さん」接在第三者姓名后表示敬意。",
+        "meaning": "",
+        "lesson": "001",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "称呼表达",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_001/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "テレーザちゃんは何歳ですか。",
+        "label": "称呼表达",
+        "pattern": "名前ちゃん",
+        "explanation": "「ちゃん」常用于小孩子名字后。",
+        "meaning": "",
+        "lesson": "001",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "称呼表达",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_001/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "9歳です。",
+        "label": "称呼表达",
+        "pattern": "年齢です",
+        "explanation": "回答年龄。",
+        "meaning": "",
+        "lesson": "001",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "称呼表达",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_001/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "ミラーさんは学生ですか。",
+        "label": "称呼表达",
+        "pattern": "名前さん",
+        "explanation": "知道对方姓名时，一般用「さん」称呼。",
+        "meaning": "",
+        "lesson": "001",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "称呼表达",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_001/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "いいえ、会社員です。",
+        "label": "称呼表达",
+        "pattern": "いいえ、名詞です",
+        "explanation": "回答身份。",
+        "meaning": "",
+        "lesson": "001",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "称呼表达",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_001/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "おはようございます。",
+        "label": "自我介绍",
+        "pattern": "おはようございます",
+        "explanation": "早晨见面时的问候。",
+        "meaning": "",
+        "lesson": "001",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "自我介绍",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_001/training_candidates.csv"
+      },
+      "reasons": [
+        "topic_label_not_for_ann",
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "佐藤さん、こちらはマイク・ミラーさんです。",
+        "label": "自我介绍",
+        "pattern": "こちらは〜さんです",
+        "explanation": "介绍别人时使用。",
+        "meaning": "",
+        "lesson": "001",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "自我介绍",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_001/training_candidates.csv"
+      },
+      "reasons": [
+        "topic_label_not_for_ann",
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "初めまして。",
+        "label": "自我介绍",
+        "pattern": "初めまして",
+        "explanation": "初次见面时使用。",
+        "meaning": "",
+        "lesson": "001",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "自我介绍",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_001/training_candidates.csv"
+      },
+      "reasons": [
+        "topic_label_not_for_ann",
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "マイク・ミラーです。",
+        "label": "自我介绍",
+        "pattern": "名前です",
+        "explanation": "说明自己的姓名。",
+        "meaning": "",
+        "lesson": "001",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "自我介绍",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_001/training_candidates.csv"
+      },
+      "reasons": [
+        "topic_label_not_for_ann",
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "アメリカから来ました。",
+        "label": "自我介绍",
+        "pattern": "国名から来ました",
+        "explanation": "说明来自哪里。",
+        "meaning": "",
+        "lesson": "001",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "自我介绍",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_001/training_candidates.csv"
+      },
+      "reasons": [
+        "topic_label_not_for_ann",
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "どうぞよろしく。",
+        "label": "自我介绍",
+        "pattern": "どうぞよろしく",
+        "explanation": "自我介绍结束时使用。",
+        "meaning": "",
+        "lesson": "001",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "自我介绍",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_001/training_candidates.csv"
+      },
+      "reasons": [
+        "topic_label_not_for_ann",
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "佐藤けい子です。",
+        "label": "自我介绍",
+        "pattern": "名前です",
+        "explanation": "说明自己的姓名。",
+        "meaning": "",
+        "lesson": "001",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "自我介绍",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_001/training_candidates.csv"
+      },
+      "reasons": [
+        "topic_label_not_for_ann",
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "どうぞよろしく。",
+        "label": "自我介绍",
+        "pattern": "どうぞよろしく",
+        "explanation": "表示请多关照。",
+        "meaning": "",
+        "lesson": "001",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "自我介绍",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_001/training_candidates.csv"
+      },
+      "reasons": [
+        "topic_label_not_for_ann",
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "これはボールペンですか。",
+        "label": "判断回答",
+        "pattern": "名詞ですか",
+        "explanation": "询问是否为某物。",
+        "meaning": "",
+        "lesson": "002",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "判断回答",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_002/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "はい、そうです。",
+        "label": "判断回答",
+        "pattern": "はい、そうです",
+        "explanation": "肯定回答时使用。",
+        "meaning": "",
+        "lesson": "002",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "判断回答",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_002/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "それはノートですか。",
+        "label": "判断回答",
+        "pattern": "名詞ですか",
+        "explanation": "询问离听话人近的物体。",
+        "meaning": "",
+        "lesson": "002",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "判断回答",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_002/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "いいえ、手帳です。",
+        "label": "判断回答",
+        "pattern": "いいえ、名詞です",
+        "explanation": "否定回答时直接告知正确答案。",
+        "meaning": "",
+        "lesson": "002",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "判断回答",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_002/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "それはミラーさんのですか。",
+        "label": "判断回答",
+        "pattern": "名詞のですか",
+        "explanation": "询问所属。",
+        "meaning": "",
+        "lesson": "002",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "判断回答",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_002/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "いいえ、違います。",
+        "label": "判断回答",
+        "pattern": "いいえ、違います",
+        "explanation": "否定回答时表示不是。",
+        "meaning": "",
+        "lesson": "002",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "判断回答",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_002/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "それはシャープペンシルですか。",
+        "label": "判断回答",
+        "pattern": "名詞ですか",
+        "explanation": "询问物品名称。",
+        "meaning": "",
+        "lesson": "002",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "判断回答",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_002/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "いいえ、ボールペンです。",
+        "label": "判断回答",
+        "pattern": "いいえ、名詞です",
+        "explanation": "否定后说明正确答案。",
+        "meaning": "",
+        "lesson": "002",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "判断回答",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_002/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "お土産です。",
+        "label": "礼貌表达",
+        "pattern": "お〜",
+        "explanation": "「お」使表达更郑重。",
+        "meaning": "",
+        "lesson": "002",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "礼貌表达",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_002/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "お酒です。",
+        "label": "礼貌表达",
+        "pattern": "お〜",
+        "explanation": "「お」接在名词前表示礼貌。",
+        "meaning": "",
+        "lesson": "002",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "礼貌表达",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_002/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "これ、お土産です。",
+        "label": "礼貌表达",
+        "pattern": "お〜",
+        "explanation": "会话中常用于赠送礼物时说明物品。",
+        "meaning": "",
+        "lesson": "002",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "礼貌表达",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_002/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "この鍵はあなたのですか。",
+        "label": "理解确认",
+        "pattern": "名詞のですか",
+        "explanation": "询问物品所属。",
+        "meaning": "",
+        "lesson": "002",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "理解确认",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_002/training_candidates.csv"
+      },
+      "reasons": [
+        "topic_label_not_for_ann",
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "いいえ、違います。シュミットさんのです。",
+        "label": "理解确认",
+        "pattern": "いいえ、違います",
+        "explanation": "提供新的信息。",
+        "meaning": "",
+        "lesson": "002",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "理解确认",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_002/training_candidates.csv"
+      },
+      "reasons": [
+        "topic_label_not_for_ann",
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "そうですか。",
+        "label": "理解确认",
+        "pattern": "そうですか",
+        "explanation": "听到新信息后表示知道了。",
+        "meaning": "",
+        "lesson": "002",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "理解确认",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_002/training_candidates.csv"
+      },
+      "reasons": [
+        "topic_label_not_for_ann",
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "これはミラーさんのですか。",
+        "label": "理解确认",
+        "pattern": "名詞のですか",
+        "explanation": "询问是否属于某人。",
+        "meaning": "",
+        "lesson": "002",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "理解确认",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_002/training_candidates.csv"
+      },
+      "reasons": [
+        "topic_label_not_for_ann",
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "いいえ、わたしのじゃありません。",
+        "label": "理解确认",
+        "pattern": "名詞のじゃありません",
+        "explanation": "说明不是自己的。",
+        "meaning": "",
+        "lesson": "002",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "理解确认",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_002/training_candidates.csv"
+      },
+      "reasons": [
+        "topic_label_not_for_ann",
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "はい。どなたですか。",
+        "label": "初次拜访",
+        "pattern": "どなたですか",
+        "explanation": "询问来访者是谁。",
+        "meaning": "",
+        "lesson": "002",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "初次拜访",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_002/training_candidates.csv"
+      },
+      "reasons": [
+        "topic_label_not_for_ann",
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "408のサントスです。",
+        "label": "初次拜访",
+        "pattern": "名詞の名詞です",
+        "explanation": "说明自己是408号的桑托斯。",
+        "meaning": "",
+        "lesson": "002",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "初次拜访",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_002/training_candidates.csv"
+      },
+      "reasons": [
+        "topic_label_not_for_ann",
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "こんにちは。サントスです。",
+        "label": "初次拜访",
+        "pattern": "こんにちは",
+        "explanation": "见面问候。",
+        "meaning": "",
+        "lesson": "002",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "初次拜访",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_002/training_candidates.csv"
+      },
+      "reasons": [
+        "topic_label_not_for_ann",
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "これからお世話になります。",
+        "label": "初次拜访",
+        "pattern": "これからお世話になります",
+        "explanation": "今后要受到对方照顾时使用。",
+        "meaning": "",
+        "lesson": "002",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "初次拜访",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_002/training_candidates.csv"
+      },
+      "reasons": [
+        "topic_label_not_for_ann",
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "どうぞよろしくお願いします。",
+        "label": "初次拜访",
+        "pattern": "どうぞよろしくお願いします",
+        "explanation": "请求对方关照。",
+        "meaning": "",
+        "lesson": "002",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "初次拜访",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_002/training_candidates.csv"
+      },
+      "reasons": [
+        "topic_label_not_for_ann",
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "こちらこそよろしくお願いします。",
+        "label": "初次拜访",
+        "pattern": "こちらこそよろしくお願いします",
+        "explanation": "回应对方的请多关照。",
+        "meaning": "",
+        "lesson": "002",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "初次拜访",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_002/training_candidates.csv"
+      },
+      "reasons": [
+        "topic_label_not_for_ann",
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "あのう、これ、コーヒーです。どうぞ。",
+        "label": "初次拜访",
+        "pattern": "これ、名詞です",
+        "explanation": "递交礼物时说明物品。",
+        "meaning": "",
+        "lesson": "002",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "初次拜访",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_002/training_candidates.csv"
+      },
+      "reasons": [
+        "topic_label_not_for_ann",
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "どうもありがとうございます。",
+        "label": "初次拜访",
+        "pattern": "どうもありがとうございます",
+        "explanation": "表示感谢。",
+        "meaning": "",
+        "lesson": "002",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "初次拜访",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_002/training_candidates.csv"
+      },
+      "reasons": [
+        "topic_label_not_for_ann",
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "ここは食堂です。",
+        "label": "场所指示",
+        "pattern": "ここは名詞です",
+        "explanation": "「ここ」表示离说话人近的场所。",
+        "meaning": "",
+        "lesson": "003",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "场所指示",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_003/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "エレベーターはあそこです。",
+        "label": "场所指示",
+        "pattern": "名詞はあそこです",
+        "explanation": "「あそこ」表示离说话人和听话人都远的场所。",
+        "meaning": "",
+        "lesson": "003",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "场所指示",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_003/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "ここは新大阪ですか。",
+        "label": "场所指示",
+        "pattern": "ここは名詞ですか",
+        "explanation": "询问这里是不是某个场所。",
+        "meaning": "",
+        "lesson": "003",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "场所指示",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_003/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "はい、そうです。",
+        "label": "场所指示",
+        "pattern": "はい、そうです",
+        "explanation": "肯定回答。",
+        "meaning": "",
+        "lesson": "003",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "场所指示",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_003/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "トイレはどこですか。",
+        "label": "场所指示",
+        "pattern": "名詞はどこですか",
+        "explanation": "询问地点在哪里。",
+        "meaning": "",
+        "lesson": "003",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "场所指示",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_003/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "あそこです。",
+        "label": "场所指示",
+        "pattern": "あそこです",
+        "explanation": "用场所指示词回答。",
+        "meaning": "",
+        "lesson": "003",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "场所指示",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_003/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "お手洗いはどこですか。",
+        "label": "场所疑问词",
+        "pattern": "名詞はどこですか",
+        "explanation": "「どこ」询问场所。",
+        "meaning": "",
+        "lesson": "003",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "场所疑问词",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_003/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "あそこです。",
+        "label": "场所疑问词",
+        "pattern": "あそこです",
+        "explanation": "用场所指示词回答。",
+        "meaning": "",
+        "lesson": "003",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "场所疑问词",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_003/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "エレベーターはどちらですか。",
+        "label": "场所疑问词",
+        "pattern": "名詞はどちらですか",
+        "explanation": "「どちら」比「どこ」更礼貌。",
+        "meaning": "",
+        "lesson": "003",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "场所疑问词",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_003/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "あちらです。",
+        "label": "场所疑问词",
+        "pattern": "あちらです",
+        "explanation": "用礼貌的场所指示词回答。",
+        "meaning": "",
+        "lesson": "003",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "场所疑问词",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_003/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "お国はどちらですか。",
+        "label": "场所疑问词",
+        "pattern": "お国はどちらですか",
+        "explanation": "询问国家时用「どちら」。",
+        "meaning": "",
+        "lesson": "003",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "场所疑问词",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_003/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "アメリカです。",
+        "label": "场所疑问词",
+        "pattern": "国名です",
+        "explanation": "用国家名称回答。",
+        "meaning": "",
+        "lesson": "003",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "场所疑问词",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_003/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "学校はどこですか。",
+        "label": "场所疑问词",
+        "pattern": "学校はどこですか",
+        "explanation": "询问学校所属或所在地。",
+        "meaning": "",
+        "lesson": "003",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "场所疑问词",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_003/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "会社はどちらですか。",
+        "label": "场所疑问词",
+        "pattern": "会社はどちらですか",
+        "explanation": "询问公司名称或所在地。",
+        "meaning": "",
+        "lesson": "003",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "场所疑问词",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_003/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "それはどこの靴ですか。",
+        "label": "所属产地",
+        "pattern": "どこの名詞ですか",
+        "explanation": "询问产品的产地。",
+        "meaning": "",
+        "lesson": "003",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "所属产地",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_003/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "イタリアの靴です。",
+        "label": "所属产地",
+        "pattern": "国名の名詞です",
+        "explanation": "表示意大利制造的鞋。",
+        "meaning": "",
+        "lesson": "003",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "所属产地",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_003/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "これはどこのコンピューターですか。",
+        "label": "所属产地",
+        "pattern": "どこの名詞ですか",
+        "explanation": "询问电脑的制造国家或公司。",
+        "meaning": "",
+        "lesson": "003",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "所属产地",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_003/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "日本のコンピューターです。",
+        "label": "所属产地",
+        "pattern": "国名の名詞です",
+        "explanation": "表示日本制造的电脑。",
+        "meaning": "",
+        "lesson": "003",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "所属产地",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_003/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "パワー電気のコンピューターです。",
+        "label": "所属产地",
+        "pattern": "会社名の名詞です",
+        "explanation": "表示某公司制造的电脑。",
+        "meaning": "",
+        "lesson": "003",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "所属产地",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_003/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "これはどこのワインですか。",
+        "label": "所属产地",
+        "pattern": "どこの名詞ですか",
+        "explanation": "询问葡萄酒的产地。",
+        "meaning": "",
+        "lesson": "003",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "所属产地",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_003/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "日本のです。",
+        "label": "所属产地",
+        "pattern": "国名のです",
+        "explanation": "省略后面的名词。",
+        "meaning": "",
+        "lesson": "003",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "所属产地",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_003/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "ここは食堂です。",
+        "label": "指示词体系",
+        "pattern": "ここは名詞です",
+        "explanation": "「ここ」属于「こ」系列。",
+        "meaning": "",
+        "lesson": "003",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "指示词体系",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_003/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "そこはロビーです。",
+        "label": "指示词体系",
+        "pattern": "そこは名詞です",
+        "explanation": "「そこ」属于「そ」系列。",
+        "meaning": "",
+        "lesson": "003",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "指示词体系",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_003/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "あそこは受付です。",
+        "label": "指示词体系",
+        "pattern": "あそこは名詞です",
+        "explanation": "「あそこ」属于「あ」系列。",
+        "meaning": "",
+        "lesson": "003",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "指示词体系",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_003/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "こちらは教室です。",
+        "label": "指示词体系",
+        "pattern": "こちらは名詞です",
+        "explanation": "「こちら」是礼貌表达。",
+        "meaning": "",
+        "lesson": "003",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "指示词体系",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_003/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "そちらは事務所です。",
+        "label": "指示词体系",
+        "pattern": "そちらは名詞です",
+        "explanation": "「そちら」是礼貌表达。",
+        "meaning": "",
+        "lesson": "003",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "指示词体系",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_003/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "あちらは会議室です。",
+        "label": "指示词体系",
+        "pattern": "あちらは名詞です",
+        "explanation": "「あちら」是礼貌表达。",
+        "meaning": "",
+        "lesson": "003",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "指示词体系",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_003/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "お国はどちらですか。",
+        "label": "礼貌表达",
+        "pattern": "お〜",
+        "explanation": "「お国」表示礼貌。",
+        "meaning": "",
+        "lesson": "003",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "礼貌表达",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_003/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    },
+    {
+      "sample": {
+        "text": "お手洗いはどこですか。",
+        "label": "礼貌表达",
+        "pattern": "お〜",
+        "explanation": "「お手洗い」是礼貌说法。",
+        "meaning": "",
+        "lesson": "003",
+        "subject": "japanese",
+        "course": "minna_no_nihongo",
+        "original_label": "礼貌表达",
+        "label_normalized": "false",
+        "source_file": "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent/minna-no-nihongo-agent/data/structured/japanese/minna_no_nihongo/lesson_003/training_candidates.csv"
+      },
+      "reasons": [
+        "label_not_in_registry"
+      ]
+    }
+  ]
+}

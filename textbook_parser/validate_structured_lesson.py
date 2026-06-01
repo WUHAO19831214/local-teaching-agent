@@ -57,8 +57,18 @@ def validate_structured_lesson(subject: str, course: str, lesson: str) -> dict[s
     )
     duplicate_count = sum(count - 1 for count in key_counts.values() if count > 1)
 
-    covered_labels = set(label for label in labels if label)
-    coverage = {label: label in covered_labels for label in CORE_GRAMMAR_LABELS}
+    exercised_labels = set()
+    for key in ("examples", "exercises", "training_candidates"):
+        for row in data.get(key, []):
+            if isinstance(row, dict) and row.get("label"):
+                exercised_labels.add(str(row["label"]))
+    grammar_labels = [
+        str(row.get("label", ""))
+        for row in grammar_points
+        if isinstance(row, dict) and row.get("label")
+    ]
+    coverage_labels = grammar_labels or CORE_GRAMMAR_LABELS
+    coverage = {label: label in exercised_labels for label in coverage_labels}
 
     report = {
         "path": str(path),
@@ -90,7 +100,7 @@ def write_report(report: dict[str, object], path: Path) -> None:
         f"- empty_text: {report['empty_text_count']}",
         f"- duplicate_text_label: {report['duplicate_text_label_count']}",
         "",
-        "## Core Grammar Coverage",
+        "## Grammar Point Coverage",
         "",
     ]
     for label, covered in coverage.items():
@@ -98,4 +108,3 @@ def write_report(report: dict[str, object], path: Path) -> None:
         lines.append(f"- {label}: {mark}")
     lines.append("")
     path.write_text("\n".join(lines), encoding="utf-8")
-

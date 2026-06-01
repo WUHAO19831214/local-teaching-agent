@@ -1,0 +1,2052 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "003",
+  "title": "ここは食堂です",
+  "source_files": [
+    "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent-inputs/minna_lesson007/lesson007.md"
+  ],
+  "vocabulary": [
+    {
+      "word": "ここ",
+      "reading": "ここ",
+      "meaning": "这里",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "食堂",
+      "reading": "しょくどう",
+      "meaning": "食堂",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "エレベーター",
+      "reading": "エレベーター",
+      "meaning": "电梯",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "あそこ",
+      "reading": "あそこ",
+      "meaning": "那里",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "新大阪",
+      "reading": "しんおおさか",
+      "meaning": "新大阪",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "トイレ",
+      "reading": "トイレ",
+      "meaning": "厕所",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お手洗い",
+      "reading": "おてあらい",
+      "meaning": "洗手间",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "どこ",
+      "reading": "どこ",
+      "meaning": "哪里",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "会議室",
+      "reading": "かいぎしつ",
+      "meaning": "会议室",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "事務所",
+      "reading": "じむしょ",
+      "meaning": "事务所；办公室",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "どちら",
+      "reading": "どちら",
+      "meaning": "哪边",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "あちら",
+      "reading": "あちら",
+      "meaning": "那边",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お国",
+      "reading": "おくに",
+      "meaning": "国家；故乡",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "靴",
+      "reading": "くつ",
+      "meaning": "鞋",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "イタリア",
+      "reading": "イタリア",
+      "meaning": "意大利",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "いくら",
+      "reading": "いくら",
+      "meaning": "多少钱",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "万",
+      "reading": "まん",
+      "meaning": "万",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "千",
+      "reading": "せん",
+      "meaning": "千",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "百",
+      "reading": "ひゃく",
+      "meaning": "百",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "一円",
+      "reading": "いちえん",
+      "meaning": "一日元",
+      "part_of_speech": "助数词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "〜をください",
+      "reading": "〜をください",
+      "meaning": "请给我〜",
+      "part_of_speech": "句型",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "これをください",
+      "reading": "これをください",
+      "meaning": "请给我这个",
+      "part_of_speech": "句子",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "いらっしゃいませ",
+      "reading": "いらっしゃいませ",
+      "meaning": "欢迎光临",
+      "part_of_speech": "寒暄语",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "すみません",
+      "reading": "すみません",
+      "meaning": "对不起；请问",
+      "part_of_speech": "寒暄语",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "どうも",
+      "reading": "どうも",
+      "meaning": "谢谢",
+      "part_of_speech": "寒暄语",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ワイン",
+      "reading": "ワイン",
+      "meaning": "葡萄酒",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "売り場",
+      "reading": "うりば",
+      "meaning": "销售柜台",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "地下",
+      "reading": "ちか",
+      "meaning": "地下",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "一階",
+      "reading": "いっかい",
+      "meaning": "一楼",
+      "part_of_speech": "助数词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "何階",
+      "reading": "なんがい",
+      "meaning": "几楼",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "見せてください",
+      "reading": "みせてください",
+      "meaning": "请让我看一下",
+      "part_of_speech": "句型",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "じゃ",
+      "reading": "じゃ",
+      "meaning": "那么",
+      "part_of_speech": "接续词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "教室",
+      "reading": "きょうしつ",
+      "meaning": "教室",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "広島",
+      "reading": "ひろしま",
+      "meaning": "广岛",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "受付",
+      "reading": "うけつけ",
+      "meaning": "接待处",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "そこ",
+      "reading": "そこ",
+      "meaning": "那里",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "自動販売機",
+      "reading": "じどうはんばいき",
+      "meaning": "自动售货机",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ロビー",
+      "reading": "ロビー",
+      "meaning": "大厅；休息室",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "こちら",
+      "reading": "こちら",
+      "meaning": "这边",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "そちら",
+      "reading": "そちら",
+      "meaning": "那边",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "フランス",
+      "reading": "フランス",
+      "meaning": "法国",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ネクタイ",
+      "reading": "ネクタイ",
+      "meaning": "领带",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "階段",
+      "reading": "かいだん",
+      "meaning": "楼梯",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "エスカレーター",
+      "reading": "エスカレーター",
+      "meaning": "自动扶梯",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "電話",
+      "reading": "でんわ",
+      "meaning": "电话",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "部屋",
+      "reading": "へや",
+      "meaning": "房间",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "家",
+      "reading": "うち",
+      "meaning": "家",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "大阪",
+      "reading": "おおさか",
+      "meaning": "大阪",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "会社",
+      "reading": "かいしゃ",
+      "meaning": "公司",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "バンコク",
+      "reading": "バンコク",
+      "meaning": "曼谷",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ベルリン",
+      "reading": "ベルリン",
+      "meaning": "柏林",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ジャカルタ",
+      "reading": "ジャカルタ",
+      "meaning": "雅加达",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "スイス",
+      "reading": "スイス",
+      "meaning": "瑞士",
+      "part_of_speech": "名词",
+      "lesson": "003",
+      "source": "lesson007.md"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "场所指示",
+      "pattern": "ここ／そこ／あそこ／こちら／そちら／あちら",
+      "explanation": "「ここ」「そこ」「あそこ」表示场所。「ここ」指说话人所在的场所，「そこ」指听话人所在的场所，「あそこ」指离说话人和听话人都比较远的场所。「こちら」「そちら」「あちら」表示方向，也可以代替「ここ」「そこ」「あそこ」表示场所，语气更礼貌。",
+      "examples": [
+        "ここは食堂です。",
+        "エレベーターはあそこです。",
+        "ここは新大阪ですか。",
+        "はい、そうです。",
+        "トイレはどこですか。",
+        "あそこです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "003"
+    },
+    {
+      "label": "所在场所",
+      "pattern": "名詞は場所です",
+      "explanation": "这一句型可以用来表示场所或物体、人等存在的地方。",
+      "examples": [
+        "お手洗いはあそこです。",
+        "電話は2階です。",
+        "山田さんは事務所です。",
+        "山田さんはどこですか。",
+        "会議室です。",
+        "事務所はどちらですか。",
+        "あちらです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "003"
+    },
+    {
+      "label": "场所疑问词",
+      "pattern": "どこ／どちら",
+      "explanation": "「どこ」是询问场所的疑问词，「どちら」是询问方向的疑问词。「どちら」也可以用来询问场所，语气比「どこ」更礼貌。另外，在询问国家、公司、学校等所属场所或名称时，使用疑问词「どこ」或「どちら」，不用「なん」。",
+      "examples": [
+        "お手洗いはどこですか。",
+        "あそこです。",
+        "エレベーターはどちらですか。",
+        "あちらです。",
+        "お国はどちらですか。",
+        "アメリカです。",
+        "学校はどこですか。",
+        "会社はどちらですか。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "003"
+    },
+    {
+      "label": "所属产地",
+      "pattern": "名詞1の名詞2",
+      "explanation": "当名词1是国家名称，名词2是产品名称时，「名詞1の名詞2」表示该产品是这个国家制造的。当名词1是公司名称，名词2是产品名称时，「名詞1の名詞2」表示该产品是这个公司制造的。在疑问句中，两种情况都使用疑问词「どこ」。",
+      "examples": [
+        "それはどこの靴ですか。",
+        "イタリアの靴です。",
+        "これはどこのコンピューターですか。",
+        "日本のコンピューターです。",
+        "パワー電気のコンピューターです。",
+        "これはどこのワインですか。",
+        "日本のです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "003"
+    },
+    {
+      "label": "指示词体系",
+      "pattern": "こ／そ／あ／ど",
+      "explanation": "日语中有「こ」「そ」「あ」「ど」四组指示词。物或人用「これ」「それ」「あれ」「どれ」。修饰名词时用「この名詞」「その名詞」「あの名詞」「どの名詞」。场所用「ここ」「そこ」「あそこ」「どこ」。方向或礼貌场所表达用「こちら」「そちら」「あちら」「どちら」。",
+      "examples": [
+        "ここは食堂です。",
+        "そこはロビーです。",
+        "あそこは受付です。",
+        "こちらは教室です。",
+        "そちらは事務所です。",
+        "あちらは会議室です。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "003"
+    },
+    {
+      "label": "礼貌表达",
+      "pattern": "お〜",
+      "explanation": "接头词「お〜」放在与听话人或第三者有关的事物前，表示说话人的敬意。",
+      "examples": [
+        "お国はどちらですか。",
+        "お手洗いはどこですか。",
+        "お国はアメリカですか。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "003"
+    },
+    {
+      "label": "价格询问",
+      "pattern": "名詞はいくらですか",
+      "explanation": "询问物品价格时，用「いくらですか」。回答时用金额加「円です」。",
+      "examples": [
+        "この時計はいくらですか。",
+        "18,600円です。",
+        "いくらですか。",
+        "2,500円です。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "003"
+    },
+    {
+      "label": "购物表达",
+      "pattern": "これをください",
+      "explanation": "在商店购物时，店员招呼客人可以说「いらっしゃいませ」。询问柜台或卖场位置时，可以说「売り場はどこですか」。请求看某个商品时，可以说「〜を見せてください」。决定购买时，可以说「これをください」。",
+      "examples": [
+        "いらっしゃいませ。",
+        "すみません。ワイン売り場はどこですか。",
+        "地下1階です。",
+        "どうも。",
+        "すみません。そのワインを見せてください。",
+        "はい、どうぞ。",
+        "これはどこのワインですか。",
+        "日本のです。",
+        "いくらですか。",
+        "2,500円です。",
+        "じゃ、これをください。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "003"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "ここは食堂です。",
+      "meaning": "这里是食堂。",
+      "label": "场所指示",
+      "pattern": "ここ／そこ／あそこ／こちら／そちら／あちら",
+      "lesson": "003",
+      "source_section": "场所指示"
+    },
+    {
+      "sentence": "エレベーターはあそこです。",
+      "meaning": "电梯在那里。",
+      "label": "场所指示",
+      "pattern": "ここ／そこ／あそこ／こちら／そちら／あちら",
+      "lesson": "003",
+      "source_section": "场所指示"
+    },
+    {
+      "sentence": "ここは新大阪ですか。",
+      "meaning": "这里是新大阪吗？",
+      "label": "场所指示",
+      "pattern": "ここ／そこ／あそこ／こちら／そちら／あちら",
+      "lesson": "003",
+      "source_section": "场所指示"
+    },
+    {
+      "sentence": "はい、そうです。",
+      "meaning": "是的，是。",
+      "label": "场所指示",
+      "pattern": "ここ／そこ／あそこ／こちら／そちら／あちら",
+      "lesson": "003",
+      "source_section": "场所指示"
+    },
+    {
+      "sentence": "トイレはどこですか。",
+      "meaning": "厕所在哪里？",
+      "label": "场所指示",
+      "pattern": "ここ／そこ／あそこ／こちら／そちら／あちら",
+      "lesson": "003",
+      "source_section": "场所指示"
+    },
+    {
+      "sentence": "あそこです。",
+      "meaning": "在那里。",
+      "label": "场所指示",
+      "pattern": "ここ／そこ／あそこ／こちら／そちら／あちら",
+      "lesson": "003",
+      "source_section": "场所指示"
+    },
+    {
+      "sentence": "お手洗いはあそこです。",
+      "meaning": "洗手间在那里。",
+      "label": "所在场所",
+      "pattern": "名詞は場所です",
+      "lesson": "003",
+      "source_section": "所在场所"
+    },
+    {
+      "sentence": "電話は2階です。",
+      "meaning": "电话在二楼。",
+      "label": "所在场所",
+      "pattern": "名詞は場所です",
+      "lesson": "003",
+      "source_section": "所在场所"
+    },
+    {
+      "sentence": "山田さんは事務所です。",
+      "meaning": "山田先生在事务所。",
+      "label": "所在场所",
+      "pattern": "名詞は場所です",
+      "lesson": "003",
+      "source_section": "所在场所"
+    },
+    {
+      "sentence": "山田さんはどこですか。",
+      "meaning": "山田先生在哪里？",
+      "label": "所在场所",
+      "pattern": "名詞は場所です",
+      "lesson": "003",
+      "source_section": "所在场所"
+    },
+    {
+      "sentence": "会議室です。",
+      "meaning": "在会议室。",
+      "label": "所在场所",
+      "pattern": "名詞は場所です",
+      "lesson": "003",
+      "source_section": "所在场所"
+    },
+    {
+      "sentence": "事務所はどちらですか。",
+      "meaning": "事务所在哪里？",
+      "label": "所在场所",
+      "pattern": "名詞は場所です",
+      "lesson": "003",
+      "source_section": "所在场所"
+    },
+    {
+      "sentence": "あちらです。",
+      "meaning": "在那里。",
+      "label": "所在场所",
+      "pattern": "名詞は場所です",
+      "lesson": "003",
+      "source_section": "所在场所"
+    },
+    {
+      "sentence": "お手洗いはどこですか。",
+      "meaning": "洗手间在哪里？",
+      "label": "场所疑问词",
+      "pattern": "どこ／どちら",
+      "lesson": "003",
+      "source_section": "场所疑问词"
+    },
+    {
+      "sentence": "あそこです。",
+      "meaning": "在那里。",
+      "label": "场所疑问词",
+      "pattern": "どこ／どちら",
+      "lesson": "003",
+      "source_section": "场所疑问词"
+    },
+    {
+      "sentence": "エレベーターはどちらですか。",
+      "meaning": "电梯在哪里？",
+      "label": "场所疑问词",
+      "pattern": "どこ／どちら",
+      "lesson": "003",
+      "source_section": "场所疑问词"
+    },
+    {
+      "sentence": "あちらです。",
+      "meaning": "在那里。",
+      "label": "场所疑问词",
+      "pattern": "どこ／どちら",
+      "lesson": "003",
+      "source_section": "场所疑问词"
+    },
+    {
+      "sentence": "お国はどちらですか。",
+      "meaning": "您是从哪里来的？",
+      "label": "场所疑问词",
+      "pattern": "どこ／どちら",
+      "lesson": "003",
+      "source_section": "场所疑问词"
+    },
+    {
+      "sentence": "アメリカです。",
+      "meaning": "美国。",
+      "label": "场所疑问词",
+      "pattern": "どこ／どちら",
+      "lesson": "003",
+      "source_section": "场所疑问词"
+    },
+    {
+      "sentence": "学校はどこですか。",
+      "meaning": "学校是哪里？",
+      "label": "场所疑问词",
+      "pattern": "どこ／どちら",
+      "lesson": "003",
+      "source_section": "场所疑问词"
+    },
+    {
+      "sentence": "会社はどちらですか。",
+      "meaning": "公司是哪里？",
+      "label": "场所疑问词",
+      "pattern": "どこ／どちら",
+      "lesson": "003",
+      "source_section": "场所疑问词"
+    },
+    {
+      "sentence": "それはどこの靴ですか。",
+      "meaning": "那是哪里的鞋？",
+      "label": "所属产地",
+      "pattern": "名詞1の名詞2",
+      "lesson": "003",
+      "source_section": "所属产地"
+    },
+    {
+      "sentence": "イタリアの靴です。",
+      "meaning": "是意大利的鞋。",
+      "label": "所属产地",
+      "pattern": "名詞1の名詞2",
+      "lesson": "003",
+      "source_section": "所属产地"
+    },
+    {
+      "sentence": "これはどこのコンピューターですか。",
+      "meaning": "这是哪里的电脑？",
+      "label": "所属产地",
+      "pattern": "名詞1の名詞2",
+      "lesson": "003",
+      "source_section": "所属产地"
+    },
+    {
+      "sentence": "日本のコンピューターです。",
+      "meaning": "是日本的电脑。",
+      "label": "所属产地",
+      "pattern": "名詞1の名詞2",
+      "lesson": "003",
+      "source_section": "所属产地"
+    },
+    {
+      "sentence": "パワー電気のコンピューターです。",
+      "meaning": "是Power电气公司的电脑。",
+      "label": "所属产地",
+      "pattern": "名詞1の名詞2",
+      "lesson": "003",
+      "source_section": "所属产地"
+    },
+    {
+      "sentence": "これはどこのワインですか。",
+      "meaning": "这是哪里的葡萄酒？",
+      "label": "所属产地",
+      "pattern": "名詞1の名詞2",
+      "lesson": "003",
+      "source_section": "所属产地"
+    },
+    {
+      "sentence": "日本のです。",
+      "meaning": "是日本的。",
+      "label": "所属产地",
+      "pattern": "名詞1の名詞2",
+      "lesson": "003",
+      "source_section": "所属产地"
+    },
+    {
+      "sentence": "ここは食堂です。",
+      "meaning": "这里是食堂。",
+      "label": "指示词体系",
+      "pattern": "こ／そ／あ／ど",
+      "lesson": "003",
+      "source_section": "指示词体系"
+    },
+    {
+      "sentence": "そこはロビーです。",
+      "meaning": "那里是大厅。",
+      "label": "指示词体系",
+      "pattern": "こ／そ／あ／ど",
+      "lesson": "003",
+      "source_section": "指示词体系"
+    },
+    {
+      "sentence": "あそこは受付です。",
+      "meaning": "那里是接待处。",
+      "label": "指示词体系",
+      "pattern": "こ／そ／あ／ど",
+      "lesson": "003",
+      "source_section": "指示词体系"
+    },
+    {
+      "sentence": "こちらは教室です。",
+      "meaning": "这边是教室。",
+      "label": "指示词体系",
+      "pattern": "こ／そ／あ／ど",
+      "lesson": "003",
+      "source_section": "指示词体系"
+    },
+    {
+      "sentence": "そちらは事務所です。",
+      "meaning": "那边是事务所。",
+      "label": "指示词体系",
+      "pattern": "こ／そ／あ／ど",
+      "lesson": "003",
+      "source_section": "指示词体系"
+    },
+    {
+      "sentence": "あちらは会議室です。",
+      "meaning": "那边是会议室。",
+      "label": "指示词体系",
+      "pattern": "こ／そ／あ／ど",
+      "lesson": "003",
+      "source_section": "指示词体系"
+    },
+    {
+      "sentence": "お国はどちらですか。",
+      "meaning": "您是从哪里来的？",
+      "label": "礼貌表达",
+      "pattern": "お〜",
+      "lesson": "003",
+      "source_section": "礼貌表达"
+    },
+    {
+      "sentence": "お手洗いはどこですか。",
+      "meaning": "洗手间在哪里？",
+      "label": "礼貌表达",
+      "pattern": "お〜",
+      "lesson": "003",
+      "source_section": "礼貌表达"
+    },
+    {
+      "sentence": "お国はアメリカですか。",
+      "meaning": "您的国家是美国吗？",
+      "label": "礼貌表达",
+      "pattern": "お〜",
+      "lesson": "003",
+      "source_section": "礼貌表达"
+    },
+    {
+      "sentence": "この時計はいくらですか。",
+      "meaning": "这块表多少钱？",
+      "label": "价格询问",
+      "pattern": "名詞はいくらですか",
+      "lesson": "003",
+      "source_section": "价格询问"
+    },
+    {
+      "sentence": "18,600円です。",
+      "meaning": "18,600日元。",
+      "label": "价格询问",
+      "pattern": "名詞はいくらですか",
+      "lesson": "003",
+      "source_section": "价格询问"
+    },
+    {
+      "sentence": "いくらですか。",
+      "meaning": "多少钱？",
+      "label": "价格询问",
+      "pattern": "名詞はいくらですか",
+      "lesson": "003",
+      "source_section": "价格询问"
+    },
+    {
+      "sentence": "2,500円です。",
+      "meaning": "2,500日元。",
+      "label": "价格询问",
+      "pattern": "名詞はいくらですか",
+      "lesson": "003",
+      "source_section": "价格询问"
+    },
+    {
+      "sentence": "いらっしゃいませ。",
+      "meaning": "欢迎光临。",
+      "label": "购物表达",
+      "pattern": "これをください",
+      "lesson": "003",
+      "source_section": "购物表达"
+    },
+    {
+      "sentence": "すみません。ワイン売り場はどこですか。",
+      "meaning": "请问，葡萄酒柜台在哪里？",
+      "label": "购物表达",
+      "pattern": "これをください",
+      "lesson": "003",
+      "source_section": "购物表达"
+    },
+    {
+      "sentence": "地下1階です。",
+      "meaning": "在地下一层。",
+      "label": "购物表达",
+      "pattern": "これをください",
+      "lesson": "003",
+      "source_section": "购物表达"
+    },
+    {
+      "sentence": "どうも。",
+      "meaning": "谢谢。",
+      "label": "购物表达",
+      "pattern": "これをください",
+      "lesson": "003",
+      "source_section": "购物表达"
+    },
+    {
+      "sentence": "すみません。そのワインを見せてください。",
+      "meaning": "请让我看一下那瓶葡萄酒。",
+      "label": "购物表达",
+      "pattern": "これをください",
+      "lesson": "003",
+      "source_section": "购物表达"
+    },
+    {
+      "sentence": "はい、どうぞ。",
+      "meaning": "好的，请。",
+      "label": "购物表达",
+      "pattern": "これをください",
+      "lesson": "003",
+      "source_section": "购物表达"
+    },
+    {
+      "sentence": "これはどこのワインですか。",
+      "meaning": "这是哪里的葡萄酒？",
+      "label": "购物表达",
+      "pattern": "これをください",
+      "lesson": "003",
+      "source_section": "购物表达"
+    },
+    {
+      "sentence": "日本のです。",
+      "meaning": "是日本的。",
+      "label": "购物表达",
+      "pattern": "これをください",
+      "lesson": "003",
+      "source_section": "购物表达"
+    },
+    {
+      "sentence": "いくらですか。",
+      "meaning": "多少钱？",
+      "label": "购物表达",
+      "pattern": "これをください",
+      "lesson": "003",
+      "source_section": "购物表达"
+    },
+    {
+      "sentence": "2,500円です。",
+      "meaning": "2,500日元。",
+      "label": "购物表达",
+      "pattern": "これをください",
+      "lesson": "003",
+      "source_section": "购物表达"
+    },
+    {
+      "sentence": "じゃ、これをください。",
+      "meaning": "那么，请给我这个。",
+      "label": "购物表达",
+      "pattern": "これをください",
+      "lesson": "003",
+      "source_section": "购物表达"
+    }
+  ],
+  "dialogues": [],
+  "exercises": [
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这里是食堂。”",
+      "answer": "ここは食堂です。",
+      "label": "场所指示",
+      "pattern": "ここ／そこ／あそこ／こちら／そちら／あちら",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nこれは食堂です。",
+      "answer": "ここは食堂です。",
+      "label": "场所指示",
+      "pattern": "ここ／そこ／あそこ／こちら／そちら／あちら",
+      "lesson": "003",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“电梯在那里。”",
+      "answer": "エレベーターはあそこです。",
+      "label": "场所指示",
+      "pattern": "ここ／そこ／あそこ／こちら／そちら／あちら",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nエレベーターはあそれです。",
+      "answer": "エレベーターはあそこです。",
+      "label": "场所指示",
+      "pattern": "ここ／そこ／あそこ／こちら／そちら／あちら",
+      "lesson": "003",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这里是新大阪吗？”",
+      "answer": "ここは新大阪ですか。",
+      "label": "场所指示",
+      "pattern": "ここ／そこ／あそこ／こちら／そちら／あちら",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nこれは新大阪ですか。",
+      "answer": "ここは新大阪ですか。",
+      "label": "场所指示",
+      "pattern": "ここ／そこ／あそこ／こちら／そちら／あちら",
+      "lesson": "003",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是的，是。”",
+      "answer": "はい、そうです。",
+      "label": "场所指示",
+      "pattern": "ここ／そこ／あそこ／こちら／そちら／あちら",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“厕所在哪里？”",
+      "answer": "トイレはどこですか。",
+      "label": "场所指示",
+      "pattern": "ここ／そこ／あそこ／こちら／そちら／あちら",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在那里。”",
+      "answer": "あそこです。",
+      "label": "场所指示",
+      "pattern": "ここ／そこ／あそこ／こちら／そちら／あちら",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nあそれです。",
+      "answer": "あそこです。",
+      "label": "场所指示",
+      "pattern": "ここ／そこ／あそこ／こちら／そちら／あちら",
+      "lesson": "003",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“洗手间在那里。”",
+      "answer": "お手洗いはあそこです。",
+      "label": "所在场所",
+      "pattern": "名詞は場所です",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“电话在二楼。”",
+      "answer": "電話は2階です。",
+      "label": "所在场所",
+      "pattern": "名詞は場所です",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“山田先生在事务所。”",
+      "answer": "山田さんは事務所です。",
+      "label": "所在场所",
+      "pattern": "名詞は場所です",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“山田先生在哪里？”",
+      "answer": "山田さんはどこですか。",
+      "label": "所在场所",
+      "pattern": "名詞は場所です",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在会议室。”",
+      "answer": "会議室です。",
+      "label": "所在场所",
+      "pattern": "名詞は場所です",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“事务所在哪里？”",
+      "answer": "事務所はどちらですか。",
+      "label": "所在场所",
+      "pattern": "名詞は場所です",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在那里。”",
+      "answer": "あちらです。",
+      "label": "所在场所",
+      "pattern": "名詞は場所です",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“洗手间在哪里？”",
+      "answer": "お手洗いはどこですか。",
+      "label": "场所疑问词",
+      "pattern": "どこ／どちら",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nお手洗いは何ですか。",
+      "answer": "お手洗いはどこですか。",
+      "label": "场所疑问词",
+      "pattern": "どこ／どちら",
+      "lesson": "003",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“电梯在哪里？”",
+      "answer": "エレベーターはどちらですか。",
+      "label": "场所疑问词",
+      "pattern": "どこ／どちら",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nエレベーターは何ですか。",
+      "answer": "エレベーターはどちらですか。",
+      "label": "场所疑问词",
+      "pattern": "どこ／どちら",
+      "lesson": "003",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“您是从哪里来的？”",
+      "answer": "お国はどちらですか。",
+      "label": "场所疑问词",
+      "pattern": "どこ／どちら",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nお国は何ですか。",
+      "answer": "お国はどちらですか。",
+      "label": "场所疑问词",
+      "pattern": "どこ／どちら",
+      "lesson": "003",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“美国。”",
+      "answer": "アメリカです。",
+      "label": "场所疑问词",
+      "pattern": "どこ／どちら",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“学校是哪里？”",
+      "answer": "学校はどこですか。",
+      "label": "场所疑问词",
+      "pattern": "どこ／どちら",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n学校は何ですか。",
+      "answer": "学校はどこですか。",
+      "label": "场所疑问词",
+      "pattern": "どこ／どちら",
+      "lesson": "003",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“公司是哪里？”",
+      "answer": "会社はどちらですか。",
+      "label": "场所疑问词",
+      "pattern": "どこ／どちら",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n会社は何ですか。",
+      "answer": "会社はどちらですか。",
+      "label": "场所疑问词",
+      "pattern": "どこ／どちら",
+      "lesson": "003",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那是哪里的鞋？”",
+      "answer": "それはどこの靴ですか。",
+      "label": "所属产地",
+      "pattern": "名詞1の名詞2",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nそれはどこ靴ですか。",
+      "answer": "それはどこの靴ですか。",
+      "label": "所属产地",
+      "pattern": "名詞1の名詞2",
+      "lesson": "003",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nそれはど（　）靴ですか。",
+      "answer": "この",
+      "label": "所属产地",
+      "pattern": "名詞1の名詞2",
+      "lesson": "003",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是意大利的鞋。”",
+      "answer": "イタリアの靴です。",
+      "label": "所属产地",
+      "pattern": "名詞1の名詞2",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nイタリア靴です。",
+      "answer": "イタリアの靴です。",
+      "label": "所属产地",
+      "pattern": "名詞1の名詞2",
+      "lesson": "003",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这是哪里的电脑？”",
+      "answer": "これはどこのコンピューターですか。",
+      "label": "所属产地",
+      "pattern": "名詞1の名詞2",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nこれはどこコンピューターですか。",
+      "answer": "これはどこのコンピューターですか。",
+      "label": "所属产地",
+      "pattern": "名詞1の名詞2",
+      "lesson": "003",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nこれはど（　）コンピューターですか。",
+      "answer": "この",
+      "label": "所属产地",
+      "pattern": "名詞1の名詞2",
+      "lesson": "003",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是日本的电脑。”",
+      "answer": "日本のコンピューターです。",
+      "label": "所属产地",
+      "pattern": "名詞1の名詞2",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n日本コンピューターです。",
+      "answer": "日本のコンピューターです。",
+      "label": "所属产地",
+      "pattern": "名詞1の名詞2",
+      "lesson": "003",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是Power电气公司的电脑。”",
+      "answer": "パワー電気のコンピューターです。",
+      "label": "所属产地",
+      "pattern": "名詞1の名詞2",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nパワー電気コンピューターです。",
+      "answer": "パワー電気のコンピューターです。",
+      "label": "所属产地",
+      "pattern": "名詞1の名詞2",
+      "lesson": "003",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这是哪里的葡萄酒？”",
+      "answer": "これはどこのワインですか。",
+      "label": "所属产地",
+      "pattern": "名詞1の名詞2",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nこれはどこワインですか。",
+      "answer": "これはどこのワインですか。",
+      "label": "所属产地",
+      "pattern": "名詞1の名詞2",
+      "lesson": "003",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nこれはど（　）ワインですか。",
+      "answer": "この",
+      "label": "所属产地",
+      "pattern": "名詞1の名詞2",
+      "lesson": "003",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是日本的。”",
+      "answer": "日本のです。",
+      "label": "所属产地",
+      "pattern": "名詞1の名詞2",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n日本です。",
+      "answer": "日本のです。",
+      "label": "所属产地",
+      "pattern": "名詞1の名詞2",
+      "lesson": "003",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那里是大厅。”",
+      "answer": "そこはロビーです。",
+      "label": "指示词体系",
+      "pattern": "こ／そ／あ／ど",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nそれはロビーです。",
+      "answer": "そこはロビーです。",
+      "label": "指示词体系",
+      "pattern": "こ／そ／あ／ど",
+      "lesson": "003",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那里是接待处。”",
+      "answer": "あそこは受付です。",
+      "label": "指示词体系",
+      "pattern": "こ／そ／あ／ど",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nあそれは受付です。",
+      "answer": "あそこは受付です。",
+      "label": "指示词体系",
+      "pattern": "こ／そ／あ／ど",
+      "lesson": "003",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这边是教室。”",
+      "answer": "こちらは教室です。",
+      "label": "指示词体系",
+      "pattern": "こ／そ／あ／ど",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那边是事务所。”",
+      "answer": "そちらは事務所です。",
+      "label": "指示词体系",
+      "pattern": "こ／そ／あ／ど",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那边是会议室。”",
+      "answer": "あちらは会議室です。",
+      "label": "指示词体系",
+      "pattern": "こ／そ／あ／ど",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“您的国家是美国吗？”",
+      "answer": "お国はアメリカですか。",
+      "label": "礼貌表达",
+      "pattern": "お〜",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这块表多少钱？”",
+      "answer": "この時計はいくらですか。",
+      "label": "价格询问",
+      "pattern": "名詞はいくらですか",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n（　）時計はいくらですか。",
+      "answer": "この",
+      "label": "价格询问",
+      "pattern": "名詞はいくらですか",
+      "lesson": "003",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“18,600日元。”",
+      "answer": "18,600円です。",
+      "label": "价格询问",
+      "pattern": "名詞はいくらですか",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“多少钱？”",
+      "answer": "いくらですか。",
+      "label": "价格询问",
+      "pattern": "名詞はいくらですか",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“2,500日元。”",
+      "answer": "2,500円です。",
+      "label": "价格询问",
+      "pattern": "名詞はいくらですか",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“欢迎光临。”",
+      "answer": "いらっしゃいませ。",
+      "label": "购物表达",
+      "pattern": "これをください",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请问，葡萄酒柜台在哪里？”",
+      "answer": "すみません。ワイン売り場はどこですか。",
+      "label": "购物表达",
+      "pattern": "これをください",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在地下一层。”",
+      "answer": "地下1階です。",
+      "label": "购物表达",
+      "pattern": "これをください",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“谢谢。”",
+      "answer": "どうも。",
+      "label": "购物表达",
+      "pattern": "これをください",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请让我看一下那瓶葡萄酒。”",
+      "answer": "すみません。そのワインを見せてください。",
+      "label": "购物表达",
+      "pattern": "これをください",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nすみません。そのワイン（　）見せてください。",
+      "answer": "を",
+      "label": "购物表达",
+      "pattern": "これをください",
+      "lesson": "003",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“好的，请。”",
+      "answer": "はい、どうぞ。",
+      "label": "购物表达",
+      "pattern": "これをください",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那么，请给我这个。”",
+      "answer": "じゃ、これをください。",
+      "label": "购物表达",
+      "pattern": "これをください",
+      "lesson": "003",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nじゃ、これ（　）ください。",
+      "answer": "を",
+      "label": "购物表达",
+      "pattern": "これをください",
+      "lesson": "003",
+      "type": "fill_blank"
+    }
+  ],
+  "training_candidates": [
+    {
+      "text": "ここは食堂です。",
+      "label": "场所指示",
+      "pattern": "ここは名詞です",
+      "explanation": "「ここ」表示离说话人近的场所。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "エレベーターはあそこです。",
+      "label": "场所指示",
+      "pattern": "名詞はあそこです",
+      "explanation": "「あそこ」表示离说话人和听话人都远的场所。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ここは新大阪ですか。",
+      "label": "场所指示",
+      "pattern": "ここは名詞ですか",
+      "explanation": "询问这里是不是某个场所。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい、そうです。",
+      "label": "场所指示",
+      "pattern": "はい、そうです",
+      "explanation": "肯定回答。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "トイレはどこですか。",
+      "label": "场所指示",
+      "pattern": "名詞はどこですか",
+      "explanation": "询问地点在哪里。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あそこです。",
+      "label": "场所指示",
+      "pattern": "あそこです",
+      "explanation": "用场所指示词回答。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "お手洗いはあそこです。",
+      "label": "所在场所",
+      "pattern": "名詞は場所です",
+      "explanation": "表示洗手间所在的地方。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "電話は2階です。",
+      "label": "所在场所",
+      "pattern": "名詞は場所です",
+      "explanation": "表示电话所在的楼层。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "山田さんは事務所です。",
+      "label": "所在场所",
+      "pattern": "名詞は場所です",
+      "explanation": "表示人所在的地方。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "山田さんはどこですか。",
+      "label": "所在场所",
+      "pattern": "名詞はどこですか",
+      "explanation": "询问人在哪里。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "会議室です。",
+      "label": "所在场所",
+      "pattern": "場所です",
+      "explanation": "用场所回答。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "事務所はどちらですか。",
+      "label": "所在场所",
+      "pattern": "名詞はどちらですか",
+      "explanation": "用更礼貌的「どちら」询问场所。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あちらです。",
+      "label": "所在场所",
+      "pattern": "あちらです",
+      "explanation": "用更礼貌的场所指示词回答。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "お手洗いはどこですか。",
+      "label": "场所疑问词",
+      "pattern": "名詞はどこですか",
+      "explanation": "「どこ」询问场所。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あそこです。",
+      "label": "场所疑问词",
+      "pattern": "あそこです",
+      "explanation": "用场所指示词回答。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "エレベーターはどちらですか。",
+      "label": "场所疑问词",
+      "pattern": "名詞はどちらですか",
+      "explanation": "「どちら」比「どこ」更礼貌。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あちらです。",
+      "label": "场所疑问词",
+      "pattern": "あちらです",
+      "explanation": "用礼貌的场所指示词回答。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "お国はどちらですか。",
+      "label": "场所疑问词",
+      "pattern": "お国はどちらですか",
+      "explanation": "询问国家时用「どちら」。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "アメリカです。",
+      "label": "场所疑问词",
+      "pattern": "国名です",
+      "explanation": "用国家名称回答。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "学校はどこですか。",
+      "label": "场所疑问词",
+      "pattern": "学校はどこですか",
+      "explanation": "询问学校所属或所在地。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "会社はどちらですか。",
+      "label": "场所疑问词",
+      "pattern": "会社はどちらですか",
+      "explanation": "询问公司名称或所在地。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "それはどこの靴ですか。",
+      "label": "所属产地",
+      "pattern": "どこの名詞ですか",
+      "explanation": "询问产品的产地。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "イタリアの靴です。",
+      "label": "所属产地",
+      "pattern": "国名の名詞です",
+      "explanation": "表示意大利制造的鞋。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "これはどこのコンピューターですか。",
+      "label": "所属产地",
+      "pattern": "どこの名詞ですか",
+      "explanation": "询问电脑的制造国家或公司。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "日本のコンピューターです。",
+      "label": "所属产地",
+      "pattern": "国名の名詞です",
+      "explanation": "表示日本制造的电脑。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "パワー電気のコンピューターです。",
+      "label": "所属产地",
+      "pattern": "会社名の名詞です",
+      "explanation": "表示某公司制造的电脑。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "これはどこのワインですか。",
+      "label": "所属产地",
+      "pattern": "どこの名詞ですか",
+      "explanation": "询问葡萄酒的产地。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "日本のです。",
+      "label": "所属产地",
+      "pattern": "国名のです",
+      "explanation": "省略后面的名词。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ここは食堂です。",
+      "label": "指示词体系",
+      "pattern": "ここは名詞です",
+      "explanation": "「ここ」属于「こ」系列。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そこはロビーです。",
+      "label": "指示词体系",
+      "pattern": "そこは名詞です",
+      "explanation": "「そこ」属于「そ」系列。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あそこは受付です。",
+      "label": "指示词体系",
+      "pattern": "あそこは名詞です",
+      "explanation": "「あそこ」属于「あ」系列。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "こちらは教室です。",
+      "label": "指示词体系",
+      "pattern": "こちらは名詞です",
+      "explanation": "「こちら」是礼貌表达。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そちらは事務所です。",
+      "label": "指示词体系",
+      "pattern": "そちらは名詞です",
+      "explanation": "「そちら」是礼貌表达。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あちらは会議室です。",
+      "label": "指示词体系",
+      "pattern": "あちらは名詞です",
+      "explanation": "「あちら」是礼貌表达。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "お国はどちらですか。",
+      "label": "礼貌表达",
+      "pattern": "お〜",
+      "explanation": "「お国」表示礼貌。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "お手洗いはどこですか。",
+      "label": "礼貌表达",
+      "pattern": "お〜",
+      "explanation": "「お手洗い」是礼貌说法。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "お国はアメリカですか。",
+      "label": "礼貌表达",
+      "pattern": "お〜",
+      "explanation": "接头词「お」表示敬意。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "この時計はいくらですか。",
+      "label": "价格询问",
+      "pattern": "名詞はいくらですか",
+      "explanation": "「いくら」询问价格。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "18,600円です。",
+      "label": "价格询问",
+      "pattern": "金額円です",
+      "explanation": "用金额回答价格。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いくらですか。",
+      "label": "价格询问",
+      "pattern": "いくらですか",
+      "explanation": "省略商品名后也可以询问价格。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "2,500円です。",
+      "label": "价格询问",
+      "pattern": "金額円です",
+      "explanation": "回答具体价格。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いらっしゃいませ。",
+      "label": "购物表达",
+      "pattern": "いらっしゃいませ",
+      "explanation": "店员招呼客人时使用。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "すみません。ワイン売り場はどこですか。",
+      "label": "购物表达",
+      "pattern": "名詞はどこですか",
+      "explanation": "询问卖场在哪里。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "地下1階です。",
+      "label": "购物表达",
+      "pattern": "場所です",
+      "explanation": "回答具体场所。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どうも。",
+      "label": "购物表达",
+      "pattern": "どうも",
+      "explanation": "表示感谢。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "すみません。そのワインを見せてください。",
+      "label": "购物表达",
+      "pattern": "名詞を見せてください",
+      "explanation": "请求看某个商品。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい、どうぞ。",
+      "label": "购物表达",
+      "pattern": "はい、どうぞ",
+      "explanation": "回应对方请求。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "これはどこのワインですか。",
+      "label": "购物表达",
+      "pattern": "どこの名詞ですか",
+      "explanation": "询问商品产地。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "日本のです。",
+      "label": "购物表达",
+      "pattern": "国名のです",
+      "explanation": "说明产地。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いくらですか。",
+      "label": "购物表达",
+      "pattern": "いくらですか",
+      "explanation": "询问价格。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "2,500円です。",
+      "label": "购物表达",
+      "pattern": "金額円です",
+      "explanation": "回答价格。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "じゃ、これをください。",
+      "label": "购物表达",
+      "pattern": "これをください",
+      "explanation": "决定购买时使用。",
+      "lesson": "003",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    }
+  ],
+  "notes": [
+    "Incremental import batch: 20260523_205850_9f19c592",
+    "Exercises regenerated from structured examples."
+  ]
+}

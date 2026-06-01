@@ -1,0 +1,11 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "002",
+  "title": "これは辞書です",
+  "import_batch_id": "20260523_210141_2ed20f97",
+  "source_files": [
+    "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent-inputs/minna_lesson007/lesson007.md"
+  ],
+  "imported_at": "2026-05-23T21:01:41+08:00"
+}

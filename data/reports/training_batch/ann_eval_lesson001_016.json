@@ -1,0 +1,336 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lessons": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016"
+  ],
+  "total_samples": 325,
+  "total_labels": 45,
+  "original_label_count": 51,
+  "normalized_label_count": 45,
+  "topic_labels_excluded_from_evaluation": 0,
+  "overall_accuracy": 1.0,
+  "lesson_counts": {
+    "001": 12,
+    "002": 26,
+    "003": 7,
+    "004": 23,
+    "005": 24,
+    "006": 43,
+    "007": 18,
+    "008": 16,
+    "009": 5,
+    "010": 36,
+    "011": 8,
+    "012": 22,
+    "013": 15,
+    "014": 32,
+    "015": 26,
+    "016": 12
+  },
+  "label_counts": {
+    "い形容词过去": 7,
+    "い形容词连接": 5,
+    "て形变化": 21,
+    "な形容词连接": 3,
+    "交通手段": 9,
+    "位置表达": 9,
+    "共同动作": 4,
+    "判断句": 4,
+    "动作名词": 9,
+    "动作对象": 7,
+    "动作时间": 5,
+    "动词分类": 3,
+    "动词时态": 6,
+    "原因表达": 5,
+    "句末助词": 8,
+    "名词修饰": 8,
+    "名词否定": 6,
+    "名词省略": 5,
+    "名词连接": 4,
+    "地点で动词": 4,
+    "存在句": 34,
+    "并列": 3,
+    "应答表达": 3,
+    "形容词否定": 6,
+    "形容词谓语": 6,
+    "愿望表达": 6,
+    "指示代词": 6,
+    "指示连体词": 5,
+    "授受表达": 13,
+    "提议表达": 14,
+    "数量表达": 5,
+    "时间疑问词": 6,
+    "最高级表达": 11,
+    "比较表达": 4,
+    "状态习惯身份": 14,
+    "疑问词": 5,
+    "目的表达": 9,
+    "禁止表达": 4,
+    "移动方向": 3,
+    "许可表达": 8,
+    "起点终点": 5,
+    "转折表达": 4,
+    "选择疑问句": 4,
+    "邀请表达": 12,
+    "频度表达": 3
+  },
+  "label_accuracy": {
+    "い形容词过去": {
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    "い形容词连接": {
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    "て形变化": {
+      "samples": 21,
+      "correct": 21,
+      "accuracy": 1.0
+    },
+    "な形容词连接": {
+      "samples": 3,
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "交通手段": {
+      "samples": 9,
+      "correct": 9,
+      "accuracy": 1.0
+    },
+    "位置表达": {
+      "samples": 9,
+      "correct": 9,
+      "accuracy": 1.0
+    },
+    "共同动作": {
+      "samples": 4,
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    "判断句": {
+      "samples": 4,
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    "动作名词": {
+      "samples": 9,
+      "correct": 9,
+      "accuracy": 1.0
+    },
+    "动作对象": {
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    "动作时间": {
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    "动词分类": {
+      "samples": 3,
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "动词时态": {
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "原因表达": {
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    "句末助词": {
+      "samples": 8,
+      "correct": 8,
+      "accuracy": 1.0
+    },
+    "名词修饰": {
+      "samples": 8,
+      "correct": 8,
+      "accuracy": 1.0
+    },
+    "名词否定": {
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "名词省略": {
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    "名词连接": {
+      "samples": 4,
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    "地点で动词": {
+      "samples": 4,
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    "存在句": {
+      "samples": 34,
+      "correct": 34,
+      "accuracy": 1.0
+    },
+    "并列": {
+      "samples": 3,
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "应答表达": {
+      "samples": 3,
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "形容词否定": {
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "形容词谓语": {
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "愿望表达": {
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "指示代词": {
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "指示连体词": {
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    "授受表达": {
+      "samples": 13,
+      "correct": 13,
+      "accuracy": 1.0
+    },
+    "提议表达": {
+      "samples": 14,
+      "correct": 14,
+      "accuracy": 1.0
+    },
+    "数量表达": {
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    "时间疑问词": {
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "最高级表达": {
+      "samples": 11,
+      "correct": 11,
+      "accuracy": 1.0
+    },
+    "比较表达": {
+      "samples": 4,
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    "状态习惯身份": {
+      "samples": 14,
+      "correct": 14,
+      "accuracy": 1.0
+    },
+    "疑问词": {
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    "目的表达": {
+      "samples": 9,
+      "correct": 9,
+      "accuracy": 1.0
+    },
+    "禁止表达": {
+      "samples": 4,
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    "移动方向": {
+      "samples": 3,
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "许可表达": {
+      "samples": 8,
+      "correct": 8,
+      "accuracy": 1.0
+    },
+    "起点终点": {
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    "转折表达": {
+      "samples": 4,
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    "选择疑问句": {
+      "samples": 4,
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    "邀请表达": {
+      "samples": 12,
+      "correct": 12,
+      "accuracy": 1.0
+    },
+    "频度表达": {
+      "samples": 3,
+      "correct": 3,
+      "accuracy": 1.0
+    }
+  },
+  "low_sample_labels": [],
+  "low_confidence_predictions": [
+    {
+      "text": "ミラーさんはIMCの社員です。",
+      "lesson": "001",
+      "original_expected_label": "判断句",
+      "expected_label": "判断句",
+      "predicted_label": "判断句",
+      "predicted_label_normalized": "判断句",
+      "confidence": 0.7042757272720337,
+      "correct": true
+    }
+  ],
+  "confusion_samples": [],
+  "confusion_matrix": {},
+  "suggested_labels_to_expand": []
+}

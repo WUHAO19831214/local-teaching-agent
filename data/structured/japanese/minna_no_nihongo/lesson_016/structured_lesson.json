@@ -1,0 +1,2545 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "016",
+  "title": "ジョギングをして、会社へ行きます",
+  "source_files": [
+    "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent-inputs/minna_lesson007/lesson007.md"
+  ],
+  "vocabulary": [
+    {
+      "word": "ジョギング",
+      "reading": "ジョギング",
+      "meaning": "慢跑",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "シャワー",
+      "reading": "シャワー",
+      "meaning": "淋浴",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "浴びます",
+      "reading": "あびます",
+      "meaning": "淋；浇",
+      "part_of_speech": "动词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "シャワーを浴びます",
+      "reading": "シャワーをあびます",
+      "meaning": "淋浴",
+      "part_of_speech": "词组",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "明るい",
+      "reading": "あかるい",
+      "meaning": "明亮",
+      "part_of_speech": "い形容词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "どうやって",
+      "reading": "どうやって",
+      "meaning": "怎么；怎样",
+      "part_of_speech": "连语",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "一番",
+      "reading": "いちばん",
+      "meaning": "一号",
+      "part_of_speech": "造语",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "乗ります",
+      "reading": "のります",
+      "meaning": "坐；乘",
+      "part_of_speech": "动词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "電車に乗ります",
+      "reading": "でんしゃにのります",
+      "meaning": "乘电车",
+      "part_of_speech": "词组",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "大学前",
+      "reading": "だいがくまえ",
+      "meaning": "大学前",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "降ります",
+      "reading": "おります",
+      "meaning": "下",
+      "part_of_speech": "动词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "電車を降ります",
+      "reading": "でんしゃをおります",
+      "meaning": "下电车",
+      "part_of_speech": "词组",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "見学します",
+      "reading": "けんがくします",
+      "meaning": "参观",
+      "part_of_speech": "动词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "どの〜",
+      "reading": "どの〜",
+      "meaning": "哪个〜",
+      "part_of_speech": "连体词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "髪",
+      "reading": "かみ",
+      "meaning": "头发",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "顔",
+      "reading": "かお",
+      "meaning": "脸",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "長い",
+      "reading": "ながい",
+      "meaning": "长",
+      "part_of_speech": "い形容词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "どれ",
+      "reading": "どれ",
+      "meaning": "哪个",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お引き出しですか",
+      "reading": "おひきだしですか",
+      "meaning": "您是取钱吗",
+      "part_of_speech": "寒暄语",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "まず",
+      "reading": "まず",
+      "meaning": "首先",
+      "part_of_speech": "副词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "押します",
+      "reading": "おします",
+      "meaning": "按；推",
+      "part_of_speech": "动词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "次に",
+      "reading": "つぎに",
+      "meaning": "其次",
+      "part_of_speech": "副词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "キャッシュカード",
+      "reading": "キャッシュカード",
+      "meaning": "提款卡；借记卡",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "入れます",
+      "reading": "いれます",
+      "meaning": "放入；插入",
+      "part_of_speech": "动词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "暗証番号",
+      "reading": "あんしょうばんごう",
+      "meaning": "密码",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "金額",
+      "reading": "きんがく",
+      "meaning": "金额",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "確認",
+      "reading": "かくにん",
+      "meaning": "确认",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ボタン",
+      "reading": "ボタン",
+      "meaning": "按钮；开关",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "背",
+      "reading": "せ",
+      "meaning": "个子",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "目",
+      "reading": "め",
+      "meaning": "眼睛",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "耳",
+      "reading": "みみ",
+      "meaning": "耳朵",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "鼻",
+      "reading": "はな",
+      "meaning": "鼻子",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "口",
+      "reading": "くち",
+      "meaning": "嘴巴",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "歯",
+      "reading": "は",
+      "meaning": "牙齿",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "おなか",
+      "reading": "おなか",
+      "meaning": "肚子",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "足",
+      "reading": "あし",
+      "meaning": "脚；腿",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "短い",
+      "reading": "みじかい",
+      "meaning": "短",
+      "part_of_speech": "い形容词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "若い",
+      "reading": "わかい",
+      "meaning": "年轻",
+      "part_of_speech": "い形容词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "頭",
+      "reading": "あたま",
+      "meaning": "头；脑子",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "頭がいい",
+      "reading": "あたまがいい",
+      "meaning": "聪明",
+      "part_of_speech": "句子",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "体",
+      "reading": "からだ",
+      "meaning": "身体",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "梅田",
+      "reading": "うめだ",
+      "meaning": "梅田",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "JR",
+      "reading": "ジェーアール",
+      "meaning": "JR",
+      "part_of_speech": "日本铁路公司,名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "乗り換えます",
+      "reading": "のりかえます",
+      "meaning": "换乘",
+      "part_of_speech": "动词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "下ろします",
+      "reading": "おろします",
+      "meaning": "取",
+      "part_of_speech": "动词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お金を下ろします",
+      "reading": "おかねをおろします",
+      "meaning": "取款",
+      "part_of_speech": "词组",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "始めます",
+      "reading": "はじめます",
+      "meaning": "开始",
+      "part_of_speech": "动词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "出します",
+      "reading": "だします",
+      "meaning": "拿出；取出；提交；寄",
+      "part_of_speech": "动词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "電話します",
+      "reading": "でんわします",
+      "meaning": "打电话",
+      "part_of_speech": "动词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "雪祭り",
+      "reading": "ゆきまつり",
+      "meaning": "冰雪节",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "暗い",
+      "reading": "くらい",
+      "meaning": "昏暗",
+      "part_of_speech": "い形容词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "サービス",
+      "reading": "サービス",
+      "meaning": "服务",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お寺",
+      "reading": "おてら",
+      "meaning": "寺庙",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "すごいですね",
+      "reading": "すごいですね",
+      "meaning": "真了不起；真棒",
+      "part_of_speech": "寒暄语",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "まだまだです",
+      "reading": "まだまだです",
+      "meaning": "还差得远",
+      "part_of_speech": "寒暄语",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "バンドン",
+      "reading": "バンドン",
+      "meaning": "万隆",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "緑",
+      "reading": "みどり",
+      "meaning": "绿色；绿树绿草",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ベラクルス",
+      "reading": "ベラクルス",
+      "meaning": "韦拉克鲁斯",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "フランケン",
+      "reading": "フランケン",
+      "meaning": "弗兰肯",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "入ります",
+      "reading": "はいります",
+      "meaning": "上；进",
+      "part_of_speech": "动词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "大学に入ります",
+      "reading": "だいがくにはいります",
+      "meaning": "上大学",
+      "part_of_speech": "词组",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "出ます",
+      "reading": "でます",
+      "meaning": "出去；离开",
+      "part_of_speech": "动词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "大学を出ます",
+      "reading": "だいがくをでます",
+      "meaning": "大学毕业",
+      "part_of_speech": "词组",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "神社",
+      "reading": "じんじゃ",
+      "meaning": "神社",
+      "part_of_speech": "名词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "飲みます",
+      "reading": "のみます",
+      "meaning": "喝酒",
+      "part_of_speech": "动词",
+      "lesson": "016",
+      "source": "lesson007.md"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "动作连接",
+      "pattern": "動詞て形、動詞て形、動詞",
+      "explanation": "可以使用「て形」把两个以上的句子连接成一个句子。在叙述两个以上连续发生的动作时，按照动作的先后顺序，用动词的「て形」将句子连接在一起。整个句子的时态由最后一个动词决定。",
+      "examples": [
+        "朝ジョギングをして、シャワーを浴びて、会社へ行きます。",
+        "神戸へ行って、映画を見て、お茶を飲みました。",
+        "きのう何をしましたか。",
+        "図書館へ行って、本を借りて、それから友達に会いました。",
+        "大学までどうやって行きますか。",
+        "京都駅から16番のバスに乗って、大学前で降ります。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "016"
+    },
+    {
+      "label": "い形容词连接",
+      "pattern": "い形容詞くて",
+      "explanation": "连接两个以上い形容词句时，把い形容词词尾「い」变成「くて」。同一主语的形容词句中，不能用「くて」连接评价相反的两个内容，这时要用「が」连接。",
+      "examples": [
+        "この部屋は広くて、明るいです。",
+        "ミラーさんは若くて、元気です。",
+        "きのうは天気がよくて、暑かったです。",
+        "あの青くて、新しい自転車です。",
+        "この部屋は狭いですが、きれいです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "016"
+    },
+    {
+      "label": "な形容词连接",
+      "pattern": "な形容詞で",
+      "explanation": "连接两个以上な形容词句时，把な形容词的「な」去掉，后接「で」。同一主语的形容词句中，不能用「で」连接评价相反的两个内容，这时要用「が」连接。",
+      "examples": [
+        "ミラーさんはハンサムで、親切です。",
+        "奈良は静かで、きれいな町です。",
+        "その人は元気で、明るいです。",
+        "この部屋は狭いですが、きれいです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "016"
+    },
+    {
+      "label": "名词连接",
+      "pattern": "名詞で",
+      "explanation": "连接两个以上名词句时，用「名詞で」连接。可以说明同一人物或事物的多个身份、属性，也可以连接不同主语的名词句。",
+      "examples": [
+        "カリナさんはインドネシア人で、富士大学の留学生です。",
+        "カリナさんは学生で、マリアさんは主婦です。",
+        "あの人はだれですか。",
+        "カリナさんです。インドネシア人で、富士大学の留学生です。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "016"
+    },
+    {
+      "label": "先后顺序",
+      "pattern": "動詞て形から、動詞",
+      "explanation": "这一句型表示动词2是在动词1之后进行的动作。因此动词1多为动词2的前提行为或准备动作。整个句子的时态由最后一个动词决定。「動詞て形から」的主语用「が」表示。",
+      "examples": [
+        "コンサートが終わってから、レストランで食事しました。",
+        "お金を入れてから、ボタンを押してください。",
+        "もう昼ごはんを食べましたか。",
+        "この仕事が終わってから、食べます。",
+        "今から大阪城を見学しますか。",
+        "いいえ。昼ごはんを食べてから、見学します。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "016"
+    },
+    {
+      "label": "属性描述",
+      "pattern": "名詞1は名詞2が形容詞",
+      "explanation": "这一句型表示句子的主题具有「名詞2が形容詞」这样的性质或状态。",
+      "examples": [
+        "大阪は食べ物がおいしいです。",
+        "ドイツのフランケンはワインが有名です。",
+        "マリアさんは髪が長いです。",
+        "マリアさんはどの人ですか。",
+        "あの髪が長い人です。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "016"
+    },
+    {
+      "label": "起点出处",
+      "pattern": "場所を出ます／乗り物を降ります",
+      "explanation": "「出ます」「降ります」等动词与助词「を」一起使用。「を」表示起点、出发点或离开的场所。",
+      "examples": [
+        "7時にうちを出ます。",
+        "梅田で電車を降りました。",
+        "大学前で降ります。",
+        "電車を降ります。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "016"
+    },
+    {
+      "label": "方法询问",
+      "pattern": "どうやって",
+      "explanation": "「どうやって」用于询问路线或方法。",
+      "examples": [
+        "大学までどうやって行きますか。",
+        "京都駅から16番のバスに乗って、大学前で降ります。",
+        "どうやって使いますか。",
+        "まずここを押してください。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "016"
+    },
+    {
+      "label": "三者以上选择",
+      "pattern": "どれ／どの名詞",
+      "explanation": "要求对方从三个以上的事物中指定一个时，使用疑问词「どれ」。「どれ」不能直接修饰名词。修饰名词时要使用「どの」。",
+      "examples": [
+        "ミラーさんの傘はどれですか。",
+        "あの青いのです。",
+        "サントスさんはどの人ですか。",
+        "あの背が高くて、髪が黒い人です。",
+        "太郎ちゃんの自転車はどれですか。",
+        "あの青くて、新しい自転車です。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "016"
+    },
+    {
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "explanation": "请求别人说明操作方法时，可以说「使い方を教えてください」。说明步骤时，可以用「まず」「次に」「それから」连接操作顺序。请求别人按按钮、插卡、输入金额时，可以使用「押してください」「入れてください」。",
+      "examples": [
+        "すみませんが、ちょっと使い方を教えてください。",
+        "お引き出しですか。",
+        "そうです。",
+        "じゃ、まずここを押してください。",
+        "次にキャッシュカードをここに入れて、暗証番号を押してください。",
+        "はい。押しました。",
+        "じゃ、金額を押してください。",
+        "5万円ですが、5……。",
+        "この「万」「円」を押します。",
+        "それからこの「確認」ボタンを押してください。",
+        "はい。どうもありがとうございました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "016"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "朝ジョギングをして、シャワーを浴びて、会社へ行きます。",
+      "meaning": "早上慢跑，冲澡，然后去公司。",
+      "label": "动作连接",
+      "pattern": "動詞て形、動詞て形、動詞",
+      "lesson": "016",
+      "source_section": "动作连接"
+    },
+    {
+      "sentence": "神戸へ行って、映画を見て、お茶を飲みました。",
+      "meaning": "去了神户，看了电影，然后喝了茶。",
+      "label": "动作连接",
+      "pattern": "動詞て形、動詞て形、動詞",
+      "lesson": "016",
+      "source_section": "动作连接"
+    },
+    {
+      "sentence": "きのう何をしましたか。",
+      "meaning": "昨天做了什么？",
+      "label": "动作连接",
+      "pattern": "動詞て形、動詞て形、動詞",
+      "lesson": "016",
+      "source_section": "动作连接"
+    },
+    {
+      "sentence": "図書館へ行って、本を借りて、それから友達に会いました。",
+      "meaning": "去了图书馆，借了书，然后见了朋友。",
+      "label": "动作连接",
+      "pattern": "動詞て形、動詞て形、動詞",
+      "lesson": "016",
+      "source_section": "动作连接"
+    },
+    {
+      "sentence": "大学までどうやって行きますか。",
+      "meaning": "到大学怎么去？",
+      "label": "动作连接",
+      "pattern": "動詞て形、動詞て形、動詞",
+      "lesson": "016",
+      "source_section": "动作连接"
+    },
+    {
+      "sentence": "京都駅から16番のバスに乗って、大学前で降ります。",
+      "meaning": "从京都站坐16路公共汽车，在大学前下车。",
+      "label": "动作连接",
+      "pattern": "動詞て形、動詞て形、動詞",
+      "lesson": "016",
+      "source_section": "动作连接"
+    },
+    {
+      "sentence": "この部屋は広くて、明るいです。",
+      "meaning": "这个房间宽敞又明亮。",
+      "label": "い形容词连接",
+      "pattern": "い形容詞くて",
+      "lesson": "016",
+      "source_section": "い形容词连接"
+    },
+    {
+      "sentence": "ミラーさんは若くて、元気です。",
+      "meaning": "米勒先生既年轻又健康。",
+      "label": "い形容词连接",
+      "pattern": "い形容詞くて",
+      "lesson": "016",
+      "source_section": "い形容词连接"
+    },
+    {
+      "sentence": "きのうは天気がよくて、暑かったです。",
+      "meaning": "昨天天气好，也很热。",
+      "label": "い形容词连接",
+      "pattern": "い形容詞くて",
+      "lesson": "016",
+      "source_section": "い形容词连接"
+    },
+    {
+      "sentence": "あの青くて、新しい自転車です。",
+      "meaning": "是那辆蓝色的、新的自行车。",
+      "label": "い形容词连接",
+      "pattern": "い形容詞くて",
+      "lesson": "016",
+      "source_section": "い形容词连接"
+    },
+    {
+      "sentence": "この部屋は狭いですが、きれいです。",
+      "meaning": "这个房间虽小，但是干净。",
+      "label": "い形容词连接",
+      "pattern": "い形容詞くて",
+      "lesson": "016",
+      "source_section": "い形容词连接"
+    },
+    {
+      "sentence": "ミラーさんはハンサムで、親切です。",
+      "meaning": "米勒先生既英俊又亲切。",
+      "label": "な形容词连接",
+      "pattern": "な形容詞で",
+      "lesson": "016",
+      "source_section": "な形容词连接"
+    },
+    {
+      "sentence": "奈良は静かで、きれいな町です。",
+      "meaning": "奈良是一个安静又美丽的城市。",
+      "label": "な形容词连接",
+      "pattern": "な形容詞で",
+      "lesson": "016",
+      "source_section": "な形容词连接"
+    },
+    {
+      "sentence": "その人は元気で、明るいです。",
+      "meaning": "那个人健康又开朗。",
+      "label": "な形容词连接",
+      "pattern": "な形容詞で",
+      "lesson": "016",
+      "source_section": "な形容词连接"
+    },
+    {
+      "sentence": "この部屋は狭いですが、きれいです。",
+      "meaning": "这个房间虽小，但是干净。",
+      "label": "な形容词连接",
+      "pattern": "な形容詞で",
+      "lesson": "016",
+      "source_section": "な形容词连接"
+    },
+    {
+      "sentence": "カリナさんはインドネシア人で、富士大学の留学生です。",
+      "meaning": "卡莉娜是印度尼西亚人，是富士大学的留学生。",
+      "label": "名词连接",
+      "pattern": "名詞で",
+      "lesson": "016",
+      "source_section": "名词连接"
+    },
+    {
+      "sentence": "カリナさんは学生で、マリアさんは主婦です。",
+      "meaning": "卡莉娜是学生，玛丽亚是家庭主妇。",
+      "label": "名词连接",
+      "pattern": "名詞で",
+      "lesson": "016",
+      "source_section": "名词连接"
+    },
+    {
+      "sentence": "あの人はだれですか。",
+      "meaning": "那个人是谁？",
+      "label": "名词连接",
+      "pattern": "名詞で",
+      "lesson": "016",
+      "source_section": "名词连接"
+    },
+    {
+      "sentence": "カリナさんです。インドネシア人で、富士大学の留学生です。",
+      "meaning": "是卡莉娜。是印度尼西亚人，是富士大学的留学生。",
+      "label": "名词连接",
+      "pattern": "名詞で",
+      "lesson": "016",
+      "source_section": "名词连接"
+    },
+    {
+      "sentence": "コンサートが終わってから、レストランで食事しました。",
+      "meaning": "音乐会结束后，在餐厅吃了饭。",
+      "label": "先后顺序",
+      "pattern": "動詞て形から、動詞",
+      "lesson": "016",
+      "source_section": "先后顺序"
+    },
+    {
+      "sentence": "お金を入れてから、ボタンを押してください。",
+      "meaning": "把钱放进去之后，请按按钮。",
+      "label": "先后顺序",
+      "pattern": "動詞て形から、動詞",
+      "lesson": "016",
+      "source_section": "先后顺序"
+    },
+    {
+      "sentence": "もう昼ごはんを食べましたか。",
+      "meaning": "已经吃午饭了吗？",
+      "label": "先后顺序",
+      "pattern": "動詞て形から、動詞",
+      "lesson": "016",
+      "source_section": "先后顺序"
+    },
+    {
+      "sentence": "この仕事が終わってから、食べます。",
+      "meaning": "这项工作结束之后吃。",
+      "label": "先后顺序",
+      "pattern": "動詞て形から、動詞",
+      "lesson": "016",
+      "source_section": "先后顺序"
+    },
+    {
+      "sentence": "今から大阪城を見学しますか。",
+      "meaning": "现在开始参观大阪城吗？",
+      "label": "先后顺序",
+      "pattern": "動詞て形から、動詞",
+      "lesson": "016",
+      "source_section": "先后顺序"
+    },
+    {
+      "sentence": "いいえ。昼ごはんを食べてから、見学します。",
+      "meaning": "不。吃了午饭之后参观。",
+      "label": "先后顺序",
+      "pattern": "動詞て形から、動詞",
+      "lesson": "016",
+      "source_section": "先后顺序"
+    },
+    {
+      "sentence": "大阪は食べ物がおいしいです。",
+      "meaning": "大阪的食物很好吃。",
+      "label": "属性描述",
+      "pattern": "名詞1は名詞2が形容詞",
+      "lesson": "016",
+      "source_section": "属性描述"
+    },
+    {
+      "sentence": "ドイツのフランケンはワインが有名です。",
+      "meaning": "德国的弗兰肯葡萄酒很有名。",
+      "label": "属性描述",
+      "pattern": "名詞1は名詞2が形容詞",
+      "lesson": "016",
+      "source_section": "属性描述"
+    },
+    {
+      "sentence": "マリアさんは髪が長いです。",
+      "meaning": "玛丽亚头发长。",
+      "label": "属性描述",
+      "pattern": "名詞1は名詞2が形容詞",
+      "lesson": "016",
+      "source_section": "属性描述"
+    },
+    {
+      "sentence": "マリアさんはどの人ですか。",
+      "meaning": "玛丽亚是哪一位？",
+      "label": "属性描述",
+      "pattern": "名詞1は名詞2が形容詞",
+      "lesson": "016",
+      "source_section": "属性描述"
+    },
+    {
+      "sentence": "あの髪が長い人です。",
+      "meaning": "是那个头发长的人。",
+      "label": "属性描述",
+      "pattern": "名詞1は名詞2が形容詞",
+      "lesson": "016",
+      "source_section": "属性描述"
+    },
+    {
+      "sentence": "7時にうちを出ます。",
+      "meaning": "7点从家里出去。",
+      "label": "起点出处",
+      "pattern": "場所を出ます／乗り物を降ります",
+      "lesson": "016",
+      "source_section": "起点出处"
+    },
+    {
+      "sentence": "梅田で電車を降りました。",
+      "meaning": "在梅田下了电车。",
+      "label": "起点出处",
+      "pattern": "場所を出ます／乗り物を降ります",
+      "lesson": "016",
+      "source_section": "起点出处"
+    },
+    {
+      "sentence": "大学前で降ります。",
+      "meaning": "在大学前下车。",
+      "label": "起点出处",
+      "pattern": "場所を出ます／乗り物を降ります",
+      "lesson": "016",
+      "source_section": "起点出处"
+    },
+    {
+      "sentence": "電車を降ります。",
+      "meaning": "下电车。",
+      "label": "起点出处",
+      "pattern": "場所を出ます／乗り物を降ります",
+      "lesson": "016",
+      "source_section": "起点出处"
+    },
+    {
+      "sentence": "大学までどうやって行きますか。",
+      "meaning": "到大学怎么去？",
+      "label": "方法询问",
+      "pattern": "どうやって",
+      "lesson": "016",
+      "source_section": "方法询问"
+    },
+    {
+      "sentence": "京都駅から16番のバスに乗って、大学前で降ります。",
+      "meaning": "从京都站坐16路公共汽车，在大学前下车。",
+      "label": "方法询问",
+      "pattern": "どうやって",
+      "lesson": "016",
+      "source_section": "方法询问"
+    },
+    {
+      "sentence": "どうやって使いますか。",
+      "meaning": "怎么使用？",
+      "label": "方法询问",
+      "pattern": "どうやって",
+      "lesson": "016",
+      "source_section": "方法询问"
+    },
+    {
+      "sentence": "まずここを押してください。",
+      "meaning": "首先请按这里。",
+      "label": "方法询问",
+      "pattern": "どうやって",
+      "lesson": "016",
+      "source_section": "方法询问"
+    },
+    {
+      "sentence": "ミラーさんの傘はどれですか。",
+      "meaning": "米勒先生的伞是哪一把？",
+      "label": "三者以上选择",
+      "pattern": "どれ／どの名詞",
+      "lesson": "016",
+      "source_section": "三者以上选择"
+    },
+    {
+      "sentence": "あの青いのです。",
+      "meaning": "是那把蓝色的。",
+      "label": "三者以上选择",
+      "pattern": "どれ／どの名詞",
+      "lesson": "016",
+      "source_section": "三者以上选择"
+    },
+    {
+      "sentence": "サントスさんはどの人ですか。",
+      "meaning": "桑托斯先生是哪一位？",
+      "label": "三者以上选择",
+      "pattern": "どれ／どの名詞",
+      "lesson": "016",
+      "source_section": "三者以上选择"
+    },
+    {
+      "sentence": "あの背が高くて、髪が黒い人です。",
+      "meaning": "是那个个子高、头发黑的人。",
+      "label": "三者以上选择",
+      "pattern": "どれ／どの名詞",
+      "lesson": "016",
+      "source_section": "三者以上选择"
+    },
+    {
+      "sentence": "太郎ちゃんの自転車はどれですか。",
+      "meaning": "太郎的自行车是哪辆？",
+      "label": "三者以上选择",
+      "pattern": "どれ／どの名詞",
+      "lesson": "016",
+      "source_section": "三者以上选择"
+    },
+    {
+      "sentence": "あの青くて、新しい自転車です。",
+      "meaning": "是那辆蓝色的、新的自行车。",
+      "label": "三者以上选择",
+      "pattern": "どれ／どの名詞",
+      "lesson": "016",
+      "source_section": "三者以上选择"
+    },
+    {
+      "sentence": "すみませんが、ちょっと使い方を教えてください。",
+      "meaning": "不好意思，请教我一下使用方法。",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "source_section": "操作说明"
+    },
+    {
+      "sentence": "お引き出しですか。",
+      "meaning": "您是取钱吗？",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "source_section": "操作说明"
+    },
+    {
+      "sentence": "そうです。",
+      "meaning": "是的。",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "source_section": "操作说明"
+    },
+    {
+      "sentence": "じゃ、まずここを押してください。",
+      "meaning": "那么，首先请按这里。",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "source_section": "操作说明"
+    },
+    {
+      "sentence": "次にキャッシュカードをここに入れて、暗証番号を押してください。",
+      "meaning": "接着把银行卡插在这里，然后输入密码。",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "source_section": "操作说明"
+    },
+    {
+      "sentence": "はい。押しました。",
+      "meaning": "好的。按了。",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "source_section": "操作说明"
+    },
+    {
+      "sentence": "じゃ、金額を押してください。",
+      "meaning": "那么，请输入金额。",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "source_section": "操作说明"
+    },
+    {
+      "sentence": "5万円ですが、5……。",
+      "meaning": "是5万日元，5……",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "source_section": "操作说明"
+    },
+    {
+      "sentence": "この「万」「円」を押します。",
+      "meaning": "按这个「万」「円」。",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "source_section": "操作说明"
+    },
+    {
+      "sentence": "それからこの「確認」ボタンを押してください。",
+      "meaning": "然后请按这个“确认”按钮。",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "source_section": "操作说明"
+    },
+    {
+      "sentence": "はい。どうもありがとうございました。",
+      "meaning": "好的。非常感谢。",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "source_section": "操作说明"
+    }
+  ],
+  "dialogues": [],
+  "exercises": [
+    {
+      "prompt": "请把下面中文翻译成日语：\n“早上慢跑，冲澡，然后去公司。”",
+      "answer": "朝ジョギングをして、シャワーを浴びて、会社へ行きます。",
+      "label": "动作连接",
+      "pattern": "動詞て形、動詞て形、動詞",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n朝ジョギングをします、シャワーを浴びて、会社へ行きます。",
+      "answer": "朝ジョギングをして、シャワーを浴びて、会社へ行きます。",
+      "label": "动作连接",
+      "pattern": "動詞て形、動詞て形、動詞",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n朝ジョギングをして、シャワーを浴びて、会社へ行き（　）。",
+      "answer": "ます",
+      "label": "动作连接",
+      "pattern": "動詞て形、動詞て形、動詞",
+      "lesson": "016",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“去了神户，看了电影，然后喝了茶。”",
+      "answer": "神戸へ行って、映画を見て、お茶を飲みました。",
+      "label": "动作连接",
+      "pattern": "動詞て形、動詞て形、動詞",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n神戸へ行っます、映画を見て、お茶を飲みました。",
+      "answer": "神戸へ行って、映画を見て、お茶を飲みました。",
+      "label": "动作连接",
+      "pattern": "動詞て形、動詞て形、動詞",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n神戸へ行って、映画を見て、お茶を飲み（　）。",
+      "answer": "ました",
+      "label": "动作连接",
+      "pattern": "動詞て形、動詞て形、動詞",
+      "lesson": "016",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“昨天做了什么？”",
+      "answer": "きのう何をしましたか。",
+      "label": "动作连接",
+      "pattern": "動詞て形、動詞て形、動詞",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nきのう何（　）しましたか。",
+      "answer": "を",
+      "label": "动作连接",
+      "pattern": "動詞て形、動詞て形、動詞",
+      "lesson": "016",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“去了图书馆，借了书，然后见了朋友。”",
+      "answer": "図書館へ行って、本を借りて、それから友達に会いました。",
+      "label": "动作连接",
+      "pattern": "動詞て形、動詞て形、動詞",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n図書館へ行っます、本を借りて、それから友達に会いました。",
+      "answer": "図書館へ行って、本を借りて、それから友達に会いました。",
+      "label": "动作连接",
+      "pattern": "動詞て形、動詞て形、動詞",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n図書館へ行って、本を借りて、それから友達に会い（　）。",
+      "answer": "ました",
+      "label": "动作连接",
+      "pattern": "動詞て形、動詞て形、動詞",
+      "lesson": "016",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“到大学怎么去？”",
+      "answer": "大学までどうやって行きますか。",
+      "label": "动作连接",
+      "pattern": "動詞て形、動詞て形、動詞",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“从京都站坐16路公共汽车，在大学前下车。”",
+      "answer": "京都駅から16番のバスに乗って、大学前で降ります。",
+      "label": "动作连接",
+      "pattern": "動詞て形、動詞て形、動詞",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n京都駅から16番のバスに乗っます、大学前で降ります。",
+      "answer": "京都駅から16番のバスに乗って、大学前で降ります。",
+      "label": "动作连接",
+      "pattern": "動詞て形、動詞て形、動詞",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n京都駅から16番のバスに乗って、大学前で降り（　）。",
+      "answer": "ます",
+      "label": "动作连接",
+      "pattern": "動詞て形、動詞て形、動詞",
+      "lesson": "016",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这个房间宽敞又明亮。”",
+      "answer": "この部屋は広くて、明るいです。",
+      "label": "い形容词连接",
+      "pattern": "い形容詞くて",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nこの部屋は広いで、明るいです。",
+      "answer": "この部屋は広くて、明るいです。",
+      "label": "い形容词连接",
+      "pattern": "い形容詞くて",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n（　）部屋は広くて、明るいです。",
+      "answer": "この",
+      "label": "い形容词连接",
+      "pattern": "い形容詞くて",
+      "lesson": "016",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生既年轻又健康。”",
+      "answer": "ミラーさんは若くて、元気です。",
+      "label": "い形容词连接",
+      "pattern": "い形容詞くて",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nミラーさんは若いで、元気です。",
+      "answer": "ミラーさんは若くて、元気です。",
+      "label": "い形容词连接",
+      "pattern": "い形容詞くて",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“昨天天气好，也很热。”",
+      "answer": "きのうは天気がよくて、暑かったです。",
+      "label": "い形容词连接",
+      "pattern": "い形容詞くて",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nきのうは天気がよいで、暑かったです。",
+      "answer": "きのうは天気がよくて、暑かったです。",
+      "label": "い形容词连接",
+      "pattern": "い形容詞くて",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是那辆蓝色的、新的自行车。”",
+      "answer": "あの青くて、新しい自転車です。",
+      "label": "い形容词连接",
+      "pattern": "い形容詞くて",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nあの青いで、新しい自転車です。",
+      "answer": "あの青くて、新しい自転車です。",
+      "label": "い形容词连接",
+      "pattern": "い形容詞くて",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这个房间虽小，但是干净。”",
+      "answer": "この部屋は狭いですが、きれいです。",
+      "label": "い形容词连接",
+      "pattern": "い形容詞くて",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n（　）部屋は狭いですが、きれいです。",
+      "answer": "この",
+      "label": "い形容词连接",
+      "pattern": "い形容詞くて",
+      "lesson": "016",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生既英俊又亲切。”",
+      "answer": "ミラーさんはハンサムで、親切です。",
+      "label": "な形容词连接",
+      "pattern": "な形容詞で",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nミラーさんはハンサムな、親切です。",
+      "answer": "ミラーさんはハンサムで、親切です。",
+      "label": "な形容词连接",
+      "pattern": "な形容詞で",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“奈良是一个安静又美丽的城市。”",
+      "answer": "奈良は静かで、きれいな町です。",
+      "label": "な形容词连接",
+      "pattern": "な形容詞で",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n奈良は静かな、きれいな町です。",
+      "answer": "奈良は静かで、きれいな町です。",
+      "label": "な形容词连接",
+      "pattern": "な形容詞で",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那个人健康又开朗。”",
+      "answer": "その人は元気で、明るいです。",
+      "label": "な形容词连接",
+      "pattern": "な形容詞で",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nその人は元気な、明るいです。",
+      "answer": "その人は元気で、明るいです。",
+      "label": "な形容词连接",
+      "pattern": "な形容詞で",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请改正下面句子：\nこの部屋は狭いなすが、きれいです。",
+      "answer": "この部屋は狭いですが、きれいです。",
+      "label": "な形容词连接",
+      "pattern": "な形容詞で",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“卡莉娜是印度尼西亚人，是富士大学的留学生。”",
+      "answer": "カリナさんはインドネシア人で、富士大学の留学生です。",
+      "label": "名词连接",
+      "pattern": "名詞で",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nカリナさんはインドネシア人な、富士大学の留学生です。",
+      "answer": "カリナさんはインドネシア人で、富士大学の留学生です。",
+      "label": "名词连接",
+      "pattern": "名詞で",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“卡莉娜是学生，玛丽亚是家庭主妇。”",
+      "answer": "カリナさんは学生で、マリアさんは主婦です。",
+      "label": "名词连接",
+      "pattern": "名詞で",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nカリナさんは学生な、マリアさんは主婦です。",
+      "answer": "カリナさんは学生で、マリアさんは主婦です。",
+      "label": "名词连接",
+      "pattern": "名詞で",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那个人是谁？”",
+      "answer": "あの人はだれですか。",
+      "label": "名词连接",
+      "pattern": "名詞で",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nあの人はだれなすか。",
+      "answer": "あの人はだれですか。",
+      "label": "名词连接",
+      "pattern": "名詞で",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是卡莉娜。是印度尼西亚人，是富士大学的留学生。”",
+      "answer": "カリナさんです。インドネシア人で、富士大学の留学生です。",
+      "label": "名词连接",
+      "pattern": "名詞で",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nカリナさんなす。インドネシア人で、富士大学の留学生です。",
+      "answer": "カリナさんです。インドネシア人で、富士大学の留学生です。",
+      "label": "名词连接",
+      "pattern": "名詞で",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“音乐会结束后，在餐厅吃了饭。”",
+      "answer": "コンサートが終わってから、レストランで食事しました。",
+      "label": "先后顺序",
+      "pattern": "動詞て形から、動詞",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nコンサートが終わってまで、レストランで食事しました。",
+      "answer": "コンサートが終わってから、レストランで食事しました。",
+      "label": "先后顺序",
+      "pattern": "動詞て形から、動詞",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nコンサートが終わってから、レストランで食事し（　）。",
+      "answer": "ました",
+      "label": "先后顺序",
+      "pattern": "動詞て形から、動詞",
+      "lesson": "016",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“把钱放进去之后，请按按钮。”",
+      "answer": "お金を入れてから、ボタンを押してください。",
+      "label": "先后顺序",
+      "pattern": "動詞て形から、動詞",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nお金を入れてまで、ボタンを押してください。",
+      "answer": "お金を入れてから、ボタンを押してください。",
+      "label": "先后顺序",
+      "pattern": "動詞て形から、動詞",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nお金（　）入れてから、ボタンを押してください。",
+      "answer": "を",
+      "label": "先后顺序",
+      "pattern": "動詞て形から、動詞",
+      "lesson": "016",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“已经吃午饭了吗？”",
+      "answer": "もう昼ごはんを食べましたか。",
+      "label": "先后顺序",
+      "pattern": "動詞て形から、動詞",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nもう昼ごはん（　）食べましたか。",
+      "answer": "を",
+      "label": "先后顺序",
+      "pattern": "動詞て形から、動詞",
+      "lesson": "016",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这项工作结束之后吃。”",
+      "answer": "この仕事が終わってから、食べます。",
+      "label": "先后顺序",
+      "pattern": "動詞て形から、動詞",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nこの仕事が終わってまで、食べます。",
+      "answer": "この仕事が終わってから、食べます。",
+      "label": "先后顺序",
+      "pattern": "動詞て形から、動詞",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nこの仕事が終わってから、食べ（　）。",
+      "answer": "ます",
+      "label": "先后顺序",
+      "pattern": "動詞て形から、動詞",
+      "lesson": "016",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“现在开始参观大阪城吗？”",
+      "answer": "今から大阪城を見学しますか。",
+      "label": "先后顺序",
+      "pattern": "動詞て形から、動詞",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n今から大阪城（　）見学しますか。",
+      "answer": "を",
+      "label": "先后顺序",
+      "pattern": "動詞て形から、動詞",
+      "lesson": "016",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不。吃了午饭之后参观。”",
+      "answer": "いいえ。昼ごはんを食べてから、見学します。",
+      "label": "先后顺序",
+      "pattern": "動詞て形から、動詞",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nいいえ。昼ごはんを食べてまで、見学します。",
+      "answer": "いいえ。昼ごはんを食べてから、見学します。",
+      "label": "先后顺序",
+      "pattern": "動詞て形から、動詞",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいいえ。昼ごはんを食べてから、見学し（　）。",
+      "answer": "ます",
+      "label": "先后顺序",
+      "pattern": "動詞て形から、動詞",
+      "lesson": "016",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“大阪的食物很好吃。”",
+      "answer": "大阪は食べ物がおいしいです。",
+      "label": "属性描述",
+      "pattern": "名詞1は名詞2が形容詞",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n大阪は食べ物をおいしいです。",
+      "answer": "大阪は食べ物がおいしいです。",
+      "label": "属性描述",
+      "pattern": "名詞1は名詞2が形容詞",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“德国的弗兰肯葡萄酒很有名。”",
+      "answer": "ドイツのフランケンはワインが有名です。",
+      "label": "属性描述",
+      "pattern": "名詞1は名詞2が形容詞",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nドイツのフランケンはワインを有名です。",
+      "answer": "ドイツのフランケンはワインが有名です。",
+      "label": "属性描述",
+      "pattern": "名詞1は名詞2が形容詞",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“玛丽亚头发长。”",
+      "answer": "マリアさんは髪が長いです。",
+      "label": "属性描述",
+      "pattern": "名詞1は名詞2が形容詞",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nマリアさんは髪を長いです。",
+      "answer": "マリアさんは髪が長いです。",
+      "label": "属性描述",
+      "pattern": "名詞1は名詞2が形容詞",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“玛丽亚是哪一位？”",
+      "answer": "マリアさんはどの人ですか。",
+      "label": "属性描述",
+      "pattern": "名詞1は名詞2が形容詞",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是那个头发长的人。”",
+      "answer": "あの髪が長い人です。",
+      "label": "属性描述",
+      "pattern": "名詞1は名詞2が形容詞",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nあの髪を長い人です。",
+      "answer": "あの髪が長い人です。",
+      "label": "属性描述",
+      "pattern": "名詞1は名詞2が形容詞",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“7点从家里出去。”",
+      "answer": "7時にうちを出ます。",
+      "label": "起点出处",
+      "pattern": "場所を出ます／乗り物を降ります",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n7時にうちに出ます。",
+      "answer": "7時にうちを出ます。",
+      "label": "起点出处",
+      "pattern": "場所を出ます／乗り物を降ります",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n7時（　）うちを出ます。",
+      "answer": "に",
+      "label": "起点出处",
+      "pattern": "場所を出ます／乗り物を降ります",
+      "lesson": "016",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在梅田下了电车。”",
+      "answer": "梅田で電車を降りました。",
+      "label": "起点出处",
+      "pattern": "場所を出ます／乗り物を降ります",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n梅田で電車に降りました。",
+      "answer": "梅田で電車を降りました。",
+      "label": "起点出处",
+      "pattern": "場所を出ます／乗り物を降ります",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n梅田で電車（　）降りました。",
+      "answer": "を",
+      "label": "起点出处",
+      "pattern": "場所を出ます／乗り物を降ります",
+      "lesson": "016",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在大学前下车。”",
+      "answer": "大学前で降ります。",
+      "label": "起点出处",
+      "pattern": "場所を出ます／乗り物を降ります",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“下电车。”",
+      "answer": "電車を降ります。",
+      "label": "起点出处",
+      "pattern": "場所を出ます／乗り物を降ります",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n電車に降ります。",
+      "answer": "電車を降ります。",
+      "label": "起点出处",
+      "pattern": "場所を出ます／乗り物を降ります",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n電車（　）降ります。",
+      "answer": "を",
+      "label": "起点出处",
+      "pattern": "場所を出ます／乗り物を降ります",
+      "lesson": "016",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请改正下面句子：\n大学まで何行きますか。",
+      "answer": "大学までどうやって行きますか。",
+      "label": "方法询问",
+      "pattern": "どうやって",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n京都駅から16番のバス（　）乗って、大学前で降ります。",
+      "answer": "に",
+      "label": "方法询问",
+      "pattern": "どうやって",
+      "lesson": "016",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“怎么使用？”",
+      "answer": "どうやって使いますか。",
+      "label": "方法询问",
+      "pattern": "どうやって",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n何使いますか。",
+      "answer": "どうやって使いますか。",
+      "label": "方法询问",
+      "pattern": "どうやって",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“首先请按这里。”",
+      "answer": "まずここを押してください。",
+      "label": "方法询问",
+      "pattern": "どうやって",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nまずここ（　）押してください。",
+      "answer": "を",
+      "label": "方法询问",
+      "pattern": "どうやって",
+      "lesson": "016",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生的伞是哪一把？”",
+      "answer": "ミラーさんの傘はどれですか。",
+      "label": "三者以上选择",
+      "pattern": "どれ／どの名詞",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nミラーさんの傘はどこですか。",
+      "answer": "ミラーさんの傘はどれですか。",
+      "label": "三者以上选择",
+      "pattern": "どれ／どの名詞",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是那把蓝色的。”",
+      "answer": "あの青いのです。",
+      "label": "三者以上选择",
+      "pattern": "どれ／どの名詞",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“桑托斯先生是哪一位？”",
+      "answer": "サントスさんはどの人ですか。",
+      "label": "三者以上选择",
+      "pattern": "どれ／どの名詞",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nサントスさんはどこ人ですか。",
+      "answer": "サントスさんはどの人ですか。",
+      "label": "三者以上选择",
+      "pattern": "どれ／どの名詞",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是那个个子高、头发黑的人。”",
+      "answer": "あの背が高くて、髪が黒い人です。",
+      "label": "三者以上选择",
+      "pattern": "どれ／どの名詞",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“太郎的自行车是哪辆？”",
+      "answer": "太郎ちゃんの自転車はどれですか。",
+      "label": "三者以上选择",
+      "pattern": "どれ／どの名詞",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n太郎ちゃんの自転車はどこですか。",
+      "answer": "太郎ちゃんの自転車はどれですか。",
+      "label": "三者以上选择",
+      "pattern": "どれ／どの名詞",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不好意思，请教我一下使用方法。”",
+      "answer": "すみませんが、ちょっと使い方を教えてください。",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nすみませんが、ちょっと使い方（　）教えてください。",
+      "answer": "を",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“您是取钱吗？”",
+      "answer": "お引き出しですか。",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是的。”",
+      "answer": "そうです。",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那么，首先请按这里。”",
+      "answer": "じゃ、まずここを押してください。",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nじゃ、まずここ（　）押してください。",
+      "answer": "を",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“接着把银行卡插在这里，然后输入密码。”",
+      "answer": "次にキャッシュカードをここに入れて、暗証番号を押してください。",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n次（　）キャッシュカードをここに入れて、暗証番号を押してください。",
+      "answer": "に",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“好的。按了。”",
+      "answer": "はい。押しました。",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那么，请输入金额。”",
+      "answer": "じゃ、金額を押してください。",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nじゃ、金額（　）押してください。",
+      "answer": "を",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是5万日元，5……”",
+      "answer": "5万円ですが、5……。",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“按这个「万」「円」。”",
+      "answer": "この「万」「円」を押します。",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n（　）「万」「円」を押します。",
+      "answer": "この",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“然后请按这个“确认”按钮。”",
+      "answer": "それからこの「確認」ボタンを押してください。",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nそれから（　）「確認」ボタンを押してください。",
+      "answer": "この",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“好的。非常感谢。”",
+      "answer": "はい。どうもありがとうございました。",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "type": "translate_zh_to_ja"
+    }
+  ],
+  "training_candidates": [
+    {
+      "text": "朝ジョギングをして、シャワーを浴びて、会社へ行きます。",
+      "label": "动作连接",
+      "pattern": "動詞て形、動詞て形、動詞",
+      "explanation": "按动作先后顺序连接多个动作。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "神戸へ行って、映画を見て、お茶を飲みました。",
+      "label": "动作连接",
+      "pattern": "動詞て形、動詞て形、動詞ました",
+      "explanation": "句子的时态由最后一个动词决定。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きのう何をしましたか。",
+      "label": "动作连接",
+      "pattern": "何をしましたか",
+      "explanation": "询问过去做了什么。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "図書館へ行って、本を借りて、それから友達に会いました。",
+      "label": "动作连接",
+      "pattern": "動詞て形、動詞て形、動詞ました",
+      "explanation": "用て形连接昨天做的多个动作。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "大学までどうやって行きますか。",
+      "label": "动作连接",
+      "pattern": "どうやって行きますか",
+      "explanation": "询问去某处的方法。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "京都駅から16番のバスに乗って、大学前で降ります。",
+      "label": "动作连接",
+      "pattern": "動詞て形、動詞",
+      "explanation": "说明交通路线和动作顺序。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "この部屋は広くて、明るいです。",
+      "label": "い形容词连接",
+      "pattern": "い形容詞くて、い形容詞です",
+      "explanation": "「広い」变成「広くて」。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんは若くて、元気です。",
+      "label": "い形容词连接",
+      "pattern": "い形容詞くて、な形容詞です",
+      "explanation": "连接两个评价方向一致的形容词。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きのうは天気がよくて、暑かったです。",
+      "label": "い形容词连接",
+      "pattern": "い形容詞くて、い形容詞かったです",
+      "explanation": "「いい」连接时变为「よくて」。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あの青くて、新しい自転車です。",
+      "label": "い形容词连接",
+      "pattern": "い形容詞くて、い形容詞名詞",
+      "explanation": "多个い形容词修饰同一名词。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "この部屋は狭いですが、きれいです。",
+      "label": "い形容词连接",
+      "pattern": "い形容詞ですが、な形容詞です",
+      "explanation": "评价相反时用「が」连接。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんはハンサムで、親切です。",
+      "label": "な形容词连接",
+      "pattern": "な形容詞で、な形容詞です",
+      "explanation": "「ハンサム」后接「で」连接后项。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "奈良は静かで、きれいな町です。",
+      "label": "な形容词连接",
+      "pattern": "な形容詞で、な形容詞な名詞です",
+      "explanation": "「静かで」连接后面的说明。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "その人は元気で、明るいです。",
+      "label": "な形容词连接",
+      "pattern": "な形容詞で、い形容詞です",
+      "explanation": "な形容词也可以连接い形容词。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "この部屋は狭いですが、きれいです。",
+      "label": "な形容词连接",
+      "pattern": "い形容詞ですが、な形容詞です",
+      "explanation": "评价相反时不用「て／で」，而用「が」。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "カリナさんはインドネシア人で、富士大学の留学生です。",
+      "label": "名词连接",
+      "pattern": "名詞で、名詞です",
+      "explanation": "用「で」连接同一人物的两个身份。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "カリナさんは学生で、マリアさんは主婦です。",
+      "label": "名词连接",
+      "pattern": "名詞で、名詞です",
+      "explanation": "用「で」连接两个名词句。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あの人はだれですか。",
+      "label": "名词连接",
+      "pattern": "だれですか",
+      "explanation": "询问人物是谁。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "カリナさんです。インドネシア人で、富士大学の留学生です。",
+      "label": "名词连接",
+      "pattern": "名詞で、名詞です",
+      "explanation": "回答人物并补充身份。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "コンサートが終わってから、レストランで食事しました。",
+      "label": "先后顺序",
+      "pattern": "動詞て形から、動詞ました",
+      "explanation": "表示音乐会结束后再吃饭。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "お金を入れてから、ボタンを押してください。",
+      "label": "先后顺序",
+      "pattern": "動詞て形から、動詞て形ください",
+      "explanation": "先放钱，再按按钮。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "もう昼ごはんを食べましたか。",
+      "label": "先后顺序",
+      "pattern": "もう動詞ましたか",
+      "explanation": "询问动作是否完成。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "この仕事が終わってから、食べます。",
+      "label": "先后顺序",
+      "pattern": "動詞て形から、動詞ます",
+      "explanation": "「仕事が」是从句主语。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "今から大阪城を見学しますか。",
+      "label": "先后顺序",
+      "pattern": "今から動詞ますか",
+      "explanation": "询问是否现在开始参观。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ。昼ごはんを食べてから、見学します。",
+      "label": "先后顺序",
+      "pattern": "動詞て形から、動詞ます",
+      "explanation": "说明先吃饭，再参观。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "大阪は食べ物がおいしいです。",
+      "label": "属性描述",
+      "pattern": "名詞1は名詞2が形容詞です",
+      "explanation": "「大阪」这个主题具有食物好吃的特点。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ドイツのフランケンはワインが有名です。",
+      "label": "属性描述",
+      "pattern": "名詞1は名詞2が形容詞です",
+      "explanation": "说明弗兰肯这个地方以葡萄酒有名。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "マリアさんは髪が長いです。",
+      "label": "属性描述",
+      "pattern": "名詞1は名詞2が形容詞です",
+      "explanation": "说明玛丽亚的头发长。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "マリアさんはどの人ですか。",
+      "label": "属性描述",
+      "pattern": "どの名詞ですか",
+      "explanation": "从多个对象中询问是哪一个。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あの髪が長い人です。",
+      "label": "属性描述",
+      "pattern": "名詞が形容詞名詞です",
+      "explanation": "用特征说明是哪一个人。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "7時にうちを出ます。",
+      "label": "起点出处",
+      "pattern": "場所を出ます",
+      "explanation": "「を」表示离开的场所。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "梅田で電車を降りました。",
+      "label": "起点出处",
+      "pattern": "乗り物を降ります",
+      "explanation": "「電車を」表示离开的交通工具。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "大学前で降ります。",
+      "label": "起点出处",
+      "pattern": "場所で降ります",
+      "explanation": "「で」表示下车的地点。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "電車を降ります。",
+      "label": "起点出处",
+      "pattern": "乗り物を降ります",
+      "explanation": "「を」表示从交通工具下来。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "大学までどうやって行きますか。",
+      "label": "方法询问",
+      "pattern": "どうやって行きますか",
+      "explanation": "询问去大学的路线。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "京都駅から16番のバスに乗って、大学前で降ります。",
+      "label": "方法询问",
+      "pattern": "動詞て形、動詞",
+      "explanation": "用动作连接说明路线。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どうやって使いますか。",
+      "label": "方法询问",
+      "pattern": "どうやって動詞ますか",
+      "explanation": "询问使用方法。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "まずここを押してください。",
+      "label": "方法询问",
+      "pattern": "まず動詞て形ください",
+      "explanation": "说明第一步操作。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんの傘はどれですか。",
+      "label": "三者以上选择",
+      "pattern": "名詞はどれですか",
+      "explanation": "「どれ」用于三个以上中选择一个。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あの青いのです。",
+      "label": "三者以上选择",
+      "pattern": "形容詞のです",
+      "explanation": "用「の」代替前面出现的名词。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "サントスさんはどの人ですか。",
+      "label": "三者以上选择",
+      "pattern": "どの名詞ですか",
+      "explanation": "「どの」修饰名词。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あの背が高くて、髪が黒い人です。",
+      "label": "三者以上选择",
+      "pattern": "特徴が形容詞くて、名詞が形容詞名詞です",
+      "explanation": "用特征说明是哪一位。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "太郎ちゃんの自転車はどれですか。",
+      "label": "三者以上选择",
+      "pattern": "名詞はどれですか",
+      "explanation": "询问三辆以上自行车中的哪一辆。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あの青くて、新しい自転車です。",
+      "label": "三者以上选择",
+      "pattern": "い形容詞くて、い形容詞名詞です",
+      "explanation": "用多个形容词修饰名词回答。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "すみませんが、ちょっと使い方を教えてください。",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "explanation": "请求别人教自己使用方法。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "お引き出しですか。",
+      "label": "操作说明",
+      "pattern": "お引き出しですか",
+      "explanation": "确认是否取钱。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そうです。",
+      "label": "操作说明",
+      "pattern": "そうです",
+      "explanation": "肯定回答。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "じゃ、まずここを押してください。",
+      "label": "操作说明",
+      "pattern": "まず動詞て形ください",
+      "explanation": "说明第一步操作。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "次にキャッシュカードをここに入れて、暗証番号を押してください。",
+      "label": "操作说明",
+      "pattern": "次に動詞て形、動詞て形ください",
+      "explanation": "说明接下来的操作顺序。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい。押しました。",
+      "label": "操作说明",
+      "pattern": "動詞ました",
+      "explanation": "说明已完成操作。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "じゃ、金額を押してください。",
+      "label": "操作说明",
+      "pattern": "動詞て形ください",
+      "explanation": "请求输入金额。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "5万円ですが、5……。",
+      "label": "操作说明",
+      "pattern": "金額ですが",
+      "explanation": "说明想输入的金额。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "この「万」「円」を押します。",
+      "label": "操作说明",
+      "pattern": "名詞を押します",
+      "explanation": "说明要按的按钮。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "それからこの「確認」ボタンを押してください。",
+      "label": "操作说明",
+      "pattern": "それから動詞て形ください",
+      "explanation": "说明下一步操作。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい。どうもありがとうございました。",
+      "label": "操作说明",
+      "pattern": "どうもありがとうございました",
+      "explanation": "表示感谢。",
+      "lesson": "016",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    }
+  ],
+  "notes": [
+    "Incremental import batch: 20260523_212948_261fdd02",
+    "Exercises regenerated from structured examples."
+  ]
+}

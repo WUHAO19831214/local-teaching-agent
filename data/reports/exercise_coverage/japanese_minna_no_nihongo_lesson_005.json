@@ -1,0 +1,134 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "005",
+  "generated_at": "2026-05-31T21:08:56+08:00",
+  "grammar_count": 7,
+  "example_count": 27,
+  "training_candidate_count": 27,
+  "material_sentence_count": 27,
+  "translate_zh_to_ja_count": 27,
+  "correction_count": 10,
+  "fill_blank_count": 18,
+  "missing_fill_blank_rules": [
+    {
+      "label": "交通手段",
+      "pattern": "名詞（交通工具）で行きます／来ます／帰ります",
+      "examples": [
+        "新幹線で行きます。",
+        "タクシーで来ました。",
+        "駅から歩いて帰りました。"
+      ]
+    },
+    {
+      "label": "全面否定",
+      "pattern": "どこ［へ］も行きません",
+      "examples": [
+        "だれも来ませんでした。"
+      ]
+    },
+    {
+      "label": "共同动作",
+      "pattern": "名詞（人）と行きます／来ます／帰ります",
+      "examples": [
+        "山田さんと行きます。"
+      ]
+    },
+    {
+      "label": "应答表达",
+      "pattern": "そうですね",
+      "examples": [
+        "そうですか。"
+      ]
+    },
+    {
+      "label": "时间疑问词",
+      "pattern": "いつ",
+      "examples": [
+        "来週行きます。",
+        "誕生日はいつですか。",
+        "6月13日です。"
+      ]
+    }
+  ],
+  "missing_correction_rules": [
+    {
+      "label": "交通手段",
+      "pattern": "名詞（交通工具）で行きます／来ます／帰ります",
+      "examples": [
+        "駅から歩いて帰りました。"
+      ]
+    },
+    {
+      "label": "全面否定",
+      "pattern": "どこ［へ］も行きません",
+      "examples": [
+        "だれも来ませんでした。"
+      ]
+    },
+    {
+      "label": "共同动作",
+      "pattern": "名詞（人）と行きます／来ます／帰ります",
+      "examples": [
+        "だれと京都へ行きますか。",
+        "山田さんと行きます。",
+        "家族と日本へ来ました。",
+        "一人で東京へ行きます。"
+      ]
+    },
+    {
+      "label": "句末助词",
+      "pattern": "〜よ",
+      "examples": [
+        "この電車は甲子園へ行きますか。"
+      ]
+    },
+    {
+      "label": "应答表达",
+      "pattern": "そうですね",
+      "examples": [
+        "あしたは日曜日ですね。",
+        "あ、そうですね。",
+        "そうですか。"
+      ]
+    },
+    {
+      "label": "时间疑问词",
+      "pattern": "いつ",
+      "examples": [
+        "いつ日本へ来ましたか。",
+        "3月25日に来ました。",
+        "いつ広島へ行きますか。",
+        "来週行きます。",
+        "誕生日はいつですか。"
+      ]
+    },
+    {
+      "label": "移动方向",
+      "pattern": "名詞（場所）へ行きます／来ます／帰ります",
+      "examples": [
+        "わたしはタクシーでうちへ帰ります。"
+      ]
+    }
+  ],
+  "unknown_labels": [],
+  "recommendations": [
+    "为「交通手段」补充填空题生成规则。",
+    "为「全面否定」补充填空题生成规则。",
+    "为「共同动作」补充填空题生成规则。",
+    "为「应答表达」补充填空题生成规则。",
+    "为「时间疑问词」补充填空题生成规则。",
+    "为「交通手段」补充纠错题生成规则。",
+    "为「全面否定」补充纠错题生成规则。",
+    "为「共同动作」补充纠错题生成规则。",
+    "为「句末助词」补充纠错题生成规则。",
+    "为「应答表达」补充纠错题生成规则。",
+    "为「时间疑问词」补充纠错题生成规则。",
+    "为「移动方向」补充纠错题生成规则。"
+  ],
+  "checks": {
+    "grammar_csv_loaded": true,
+    "examples_csv_loaded": true,
+    "training_candidates_csv_loaded": true
+  }
+}

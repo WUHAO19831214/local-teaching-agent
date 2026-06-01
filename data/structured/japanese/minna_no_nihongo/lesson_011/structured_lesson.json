@@ -1,0 +1,2310 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "011",
+  "title": "テーブルが7つあります",
+  "source_files": [
+    "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent-inputs/minna_lesson007/lesson007.md"
+  ],
+  "vocabulary": [
+    {
+      "word": "7つ",
+      "reading": "ななつ",
+      "meaning": "7个",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "一年",
+      "reading": "いちねん",
+      "meaning": "一年",
+      "part_of_speech": "助数词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "います",
+      "reading": "います",
+      "meaning": "在；有",
+      "part_of_speech": "动词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "日本にいます",
+      "reading": "にほんにいます",
+      "meaning": "在日本",
+      "part_of_speech": "句子",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "子どもがいます",
+      "reading": "こどもがいます",
+      "meaning": "有孩子",
+      "part_of_speech": "句子",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "りんご",
+      "reading": "りんご",
+      "meaning": "苹果",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "いくつ",
+      "reading": "いくつ",
+      "meaning": "多少",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "4つ",
+      "reading": "よっつ",
+      "meaning": "4个",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "切手",
+      "reading": "きって",
+      "meaning": "邮票",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "一枚",
+      "reading": "いちまい",
+      "meaning": "一枚；一张",
+      "part_of_speech": "助数词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "はがき",
+      "reading": "はがき",
+      "meaning": "明信片",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "全部で",
+      "reading": "ぜんぶで",
+      "meaning": "一共；合计",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "外国",
+      "reading": "がいこく",
+      "meaning": "外国",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "一人",
+      "reading": "ひとり",
+      "meaning": "一个人",
+      "part_of_speech": "助数词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "何人",
+      "reading": "なんにん",
+      "meaning": "几个人",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "みんな",
+      "reading": "みんな",
+      "meaning": "全部；大家",
+      "part_of_speech": "副词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "兄弟",
+      "reading": "きょうだい",
+      "meaning": "兄弟姐妹",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "4人",
+      "reading": "よにん",
+      "meaning": "4个人",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "姉",
+      "reading": "あね",
+      "meaning": "姐姐",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お姉さん",
+      "reading": "おねえさん",
+      "meaning": "姐姐",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "2人",
+      "reading": "ふたり",
+      "meaning": "两个人",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "兄",
+      "reading": "あに",
+      "meaning": "哥哥",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お兄さん",
+      "reading": "おにいさん",
+      "meaning": "哥哥",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "1人",
+      "reading": "ひとり",
+      "meaning": "一个人",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "一週間",
+      "reading": "いっしゅうかん",
+      "meaning": "一周",
+      "part_of_speech": "助数词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "一回",
+      "reading": "いっかい",
+      "meaning": "一次",
+      "part_of_speech": "助数词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "〜ぐらい",
+      "reading": "〜ぐらい",
+      "meaning": "〜左右；大约〜",
+      "part_of_speech": "助词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "どのくらい",
+      "reading": "どのくらい",
+      "meaning": "多长时间",
+      "part_of_speech": "连语",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "一か月",
+      "reading": "いっかげつ",
+      "meaning": "一个月",
+      "part_of_speech": "助数词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "〜だけ",
+      "reading": "〜だけ",
+      "meaning": "只〜",
+      "part_of_speech": "助词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "かかります",
+      "reading": "かかります",
+      "meaning": "花费",
+      "part_of_speech": "动词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お願いします",
+      "reading": "おねがいします",
+      "meaning": "拜托了；请您",
+      "part_of_speech": "寒暄语",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "いい天気ですね",
+      "reading": "いいてんきですね",
+      "meaning": "天气真好啊",
+      "part_of_speech": "寒暄语",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お出かけですか",
+      "reading": "おでかけですか",
+      "meaning": "出门啊",
+      "part_of_speech": "寒暄语",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ちょっと〜まで",
+      "reading": "ちょっと〜まで",
+      "meaning": "到〜去一下",
+      "part_of_speech": "句型",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "行ってらっしゃい",
+      "reading": "いってらっしゃい",
+      "meaning": "走好",
+      "part_of_speech": "寒暄语",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "行ってきます",
+      "reading": "いってきます",
+      "meaning": "我走了",
+      "part_of_speech": "寒暄语",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "オーストラリア",
+      "reading": "オーストラリア",
+      "meaning": "澳大利亚",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "船便",
+      "reading": "ふなびん",
+      "meaning": "平邮；海运",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "航空便",
+      "reading": "こうくうびん",
+      "meaning": "航空邮件；空运",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "みかん",
+      "reading": "みかん",
+      "meaning": "橘子",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "5つ",
+      "reading": "いつつ",
+      "meaning": "5个",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "8つ",
+      "reading": "やっつ",
+      "meaning": "8个",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "10",
+      "reading": "とお",
+      "meaning": "10个",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "クラス",
+      "reading": "クラス",
+      "meaning": "班级",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "留学生",
+      "reading": "りゅうがくせい",
+      "meaning": "留学生",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "一時間",
+      "reading": "いちじかん",
+      "meaning": "一小时",
+      "part_of_speech": "助数词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "3つ",
+      "reading": "みっつ",
+      "meaning": "3个",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "1つ",
+      "reading": "ひとつ",
+      "meaning": "1个",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "2つ",
+      "reading": "ふたつ",
+      "meaning": "2个",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "6つ",
+      "reading": "むっつ",
+      "meaning": "6个",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "一台",
+      "reading": "いちだい",
+      "meaning": "一台",
+      "part_of_speech": "助数词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "封筒",
+      "reading": "ふうとう",
+      "meaning": "信封",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "9つ",
+      "reading": "ここのつ",
+      "meaning": "9个",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "休みます",
+      "reading": "やすみます",
+      "meaning": "请假；休息",
+      "part_of_speech": "动词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "会社を休みます",
+      "reading": "かいしゃをやすみます",
+      "meaning": "向公司请假",
+      "part_of_speech": "句子",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "サンドイッチ",
+      "reading": "サンドイッチ",
+      "meaning": "三明治",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "かしこまりました",
+      "reading": "かしこまりました",
+      "meaning": "明白了",
+      "part_of_speech": "寒暄语",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "カレーライス",
+      "reading": "カレーライス",
+      "meaning": "咖喱饭",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "アイスクリーム",
+      "reading": "アイスクリーム",
+      "meaning": "冰激凌",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "弟",
+      "reading": "おとうと",
+      "meaning": "弟弟",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "弟さん",
+      "reading": "おとうとさん",
+      "meaning": "弟弟",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "妹",
+      "reading": "いもうと",
+      "meaning": "妹妹",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "妹さん",
+      "reading": "いもうとさん",
+      "meaning": "妹妹",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "鹿児島",
+      "reading": "かごしま",
+      "meaning": "鹿儿岛",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "両親",
+      "reading": "りょうしん",
+      "meaning": "父母",
+      "part_of_speech": "名词",
+      "lesson": "011",
+      "source": "lesson007.md"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "数量表达",
+      "pattern": "数量詞",
+      "explanation": "数东西时，可以使用「ひとつ、ふたつ、みっつ……とお」这样的数法。11以上直接用数字的数法来数。数人和物的数量时，数的对象不同，所用的量词也不同。量词接在数字后面使用。",
+      "examples": [
+        "会議室にテーブルが7つあります。",
+        "りんごを4つ買いました。",
+        "みかんを8つ買いました。",
+        "富士大学に外国人の学生が3人います。",
+        "切手を5枚とはがきを2枚ください。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "011"
+    },
+    {
+      "label": "数量词位置",
+      "pattern": "名詞を数量詞動詞",
+      "explanation": "数量词原则上放在「名詞＋助詞」的后面。但是，表示时间长度的数量词不受此限制。",
+      "examples": [
+        "りんごを4つ買いました。",
+        "外国人の学生が2人います。",
+        "国で2か月日本語を勉強しました。",
+        "わたしは日本に1年います。",
+        "田中さんは3か月スペイン語を勉強しました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "011"
+    },
+    {
+      "label": "数量询问",
+      "pattern": "いくつ",
+      "explanation": "询问用「ひとつ、ふたつ、みっつ……」这种数法来数的东西的数量时，用「いくつ」。",
+      "examples": [
+        "りんごをいくつ買いましたか。",
+        "4つ買いました。",
+        "みかんをいくつ買いましたか。",
+        "8つ買いました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "011"
+    },
+    {
+      "label": "量词疑问",
+      "pattern": "なん＋量詞",
+      "explanation": "询问用量词来数的东西的数量时，用「なん＋量詞」。",
+      "examples": [
+        "この会社に外国人が何人いますか。",
+        "5人います。",
+        "富士大学に外国人の学生がいますか。",
+        "はい、3人います。",
+        "兄弟は何人ですか。",
+        "4人です。姉が2人と兄が1人います。",
+        "毎晩何時間日本語を勉強しますか。",
+        "2時間勉強します。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "011"
+    },
+    {
+      "label": "时间长度询问",
+      "pattern": "どのくらい",
+      "explanation": "询问时间长短时，用「どのくらい」。",
+      "examples": [
+        "田中さんはどのくらいスペイン語を勉強しましたか。",
+        "3か月勉強しました。",
+        "どのくらい日本語を勉強しましたか。",
+        "3年勉強しました。",
+        "大阪から東京まで新幹線でどのくらいかかりますか。",
+        "2時間半かかります。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "011"
+    },
+    {
+      "label": "大约数量",
+      "pattern": "数量詞ぐらい",
+      "explanation": "「ぐらい」接在数量词之后，表示大概的数量。",
+      "examples": [
+        "1週間に何回テニスをしますか。",
+        "2回ぐらいします。",
+        "学校に先生が30人ぐらいいます。",
+        "15分ぐらいかかります。",
+        "船便で2か月ぐらいです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "011"
+    },
+    {
+      "label": "频度表达",
+      "pattern": "数量詞（期間）に数量詞",
+      "explanation": "「数量詞（期間）に数量詞」表示频度，用来说明在一定期间内做某事的次数。",
+      "examples": [
+        "1か月に2回映画を見ます。",
+        "1週間に何回テニスをしますか。",
+        "2回ぐらいします。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "011"
+    },
+    {
+      "label": "限定表达",
+      "pattern": "数量詞だけ／名詞だけ",
+      "explanation": "「だけ」接在数量或名词后，意思是只有这些，不会再有超过此的了。",
+      "examples": [
+        "3か月だけですか。上手ですね。",
+        "パワー電気に外国人の社員が1人だけいます。",
+        "休みは日曜日だけです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "011"
+    },
+    {
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "explanation": "在邮局寄东西时，可以用「これ、お願いします」。询问寄送方式时，可以说「船便ですか、航空便ですか」。询问费用时用「いくらですか」，询问时间时用「どのくらいかかりますか」。出门寒暄时，出门的人说「行ってきます」，送出门的人说「行ってらっしゃい」。",
+      "examples": [
+        "いい天気ですね。お出かけですか。",
+        "ええ、ちょっと郵便局まで。",
+        "そうですか。行ってらっしゃい。",
+        "行ってきます。",
+        "これ、オーストラリアまでお願いします。",
+        "船便ですか、航空便ですか。",
+        "航空便はいくらですか。",
+        "7,600円です。",
+        "船便は？",
+        "3,450円です。",
+        "どのくらいかかりますか。",
+        "航空便で1週間、船便で2か月ぐらいです。",
+        "じゃ、船便でお願いします。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "011"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "会議室にテーブルが7つあります。",
+      "meaning": "会议室里有7张桌子。",
+      "label": "数量表达",
+      "pattern": "数量詞",
+      "lesson": "011",
+      "source_section": "数量表达"
+    },
+    {
+      "sentence": "りんごを4つ買いました。",
+      "meaning": "买了4个苹果。",
+      "label": "数量表达",
+      "pattern": "数量詞",
+      "lesson": "011",
+      "source_section": "数量表达"
+    },
+    {
+      "sentence": "みかんを8つ買いました。",
+      "meaning": "买了8个橘子。",
+      "label": "数量表达",
+      "pattern": "数量詞",
+      "lesson": "011",
+      "source_section": "数量表达"
+    },
+    {
+      "sentence": "富士大学に外国人の学生が3人います。",
+      "meaning": "富士大学有3名外国学生。",
+      "label": "数量表达",
+      "pattern": "数量詞",
+      "lesson": "011",
+      "source_section": "数量表达"
+    },
+    {
+      "sentence": "切手を5枚とはがきを2枚ください。",
+      "meaning": "请给我5张邮票和2张明信片。",
+      "label": "数量表达",
+      "pattern": "数量詞",
+      "lesson": "011",
+      "source_section": "数量表达"
+    },
+    {
+      "sentence": "りんごを4つ買いました。",
+      "meaning": "买了4个苹果。",
+      "label": "数量词位置",
+      "pattern": "名詞を数量詞動詞",
+      "lesson": "011",
+      "source_section": "数量词位置"
+    },
+    {
+      "sentence": "外国人の学生が2人います。",
+      "meaning": "有2名外国学生。",
+      "label": "数量词位置",
+      "pattern": "名詞を数量詞動詞",
+      "lesson": "011",
+      "source_section": "数量词位置"
+    },
+    {
+      "sentence": "国で2か月日本語を勉強しました。",
+      "meaning": "在国内学了两个月日语。",
+      "label": "数量词位置",
+      "pattern": "名詞を数量詞動詞",
+      "lesson": "011",
+      "source_section": "数量词位置"
+    },
+    {
+      "sentence": "わたしは日本に1年います。",
+      "meaning": "我在日本待一年。",
+      "label": "数量词位置",
+      "pattern": "名詞を数量詞動詞",
+      "lesson": "011",
+      "source_section": "数量词位置"
+    },
+    {
+      "sentence": "田中さんは3か月スペイン語を勉強しました。",
+      "meaning": "田中先生学了3个月西班牙语。",
+      "label": "数量词位置",
+      "pattern": "名詞を数量詞動詞",
+      "lesson": "011",
+      "source_section": "数量词位置"
+    },
+    {
+      "sentence": "りんごをいくつ買いましたか。",
+      "meaning": "买了几个苹果？",
+      "label": "数量询问",
+      "pattern": "いくつ",
+      "lesson": "011",
+      "source_section": "数量询问"
+    },
+    {
+      "sentence": "4つ買いました。",
+      "meaning": "买了4个。",
+      "label": "数量询问",
+      "pattern": "いくつ",
+      "lesson": "011",
+      "source_section": "数量询问"
+    },
+    {
+      "sentence": "みかんをいくつ買いましたか。",
+      "meaning": "买了几个橘子？",
+      "label": "数量询问",
+      "pattern": "いくつ",
+      "lesson": "011",
+      "source_section": "数量询问"
+    },
+    {
+      "sentence": "8つ買いました。",
+      "meaning": "买了8个。",
+      "label": "数量询问",
+      "pattern": "いくつ",
+      "lesson": "011",
+      "source_section": "数量询问"
+    },
+    {
+      "sentence": "この会社に外国人が何人いますか。",
+      "meaning": "这家公司有几个外国人？",
+      "label": "量词疑问",
+      "pattern": "なん＋量詞",
+      "lesson": "011",
+      "source_section": "量词疑问"
+    },
+    {
+      "sentence": "5人います。",
+      "meaning": "有5个人。",
+      "label": "量词疑问",
+      "pattern": "なん＋量詞",
+      "lesson": "011",
+      "source_section": "量词疑问"
+    },
+    {
+      "sentence": "富士大学に外国人の学生がいますか。",
+      "meaning": "富士大学有外国学生吗？",
+      "label": "量词疑问",
+      "pattern": "なん＋量詞",
+      "lesson": "011",
+      "source_section": "量词疑问"
+    },
+    {
+      "sentence": "はい、3人います。",
+      "meaning": "有，有3个人。",
+      "label": "量词疑问",
+      "pattern": "なん＋量詞",
+      "lesson": "011",
+      "source_section": "量词疑问"
+    },
+    {
+      "sentence": "兄弟は何人ですか。",
+      "meaning": "兄弟姐妹有几个人？",
+      "label": "量词疑问",
+      "pattern": "なん＋量詞",
+      "lesson": "011",
+      "source_section": "量词疑问"
+    },
+    {
+      "sentence": "4人です。姉が2人と兄が1人います。",
+      "meaning": "4个人。有两个姐姐和一个哥哥。",
+      "label": "量词疑问",
+      "pattern": "なん＋量詞",
+      "lesson": "011",
+      "source_section": "量词疑问"
+    },
+    {
+      "sentence": "毎晩何時間日本語を勉強しますか。",
+      "meaning": "每天晚上学几个小时日语？",
+      "label": "量词疑问",
+      "pattern": "なん＋量詞",
+      "lesson": "011",
+      "source_section": "量词疑问"
+    },
+    {
+      "sentence": "2時間勉強します。",
+      "meaning": "学2个小时。",
+      "label": "量词疑问",
+      "pattern": "なん＋量詞",
+      "lesson": "011",
+      "source_section": "量词疑问"
+    },
+    {
+      "sentence": "田中さんはどのくらいスペイン語を勉強しましたか。",
+      "meaning": "田中先生学了多长时间西班牙语？",
+      "label": "时间长度询问",
+      "pattern": "どのくらい",
+      "lesson": "011",
+      "source_section": "时间长度询问"
+    },
+    {
+      "sentence": "3か月勉強しました。",
+      "meaning": "学了3个月。",
+      "label": "时间长度询问",
+      "pattern": "どのくらい",
+      "lesson": "011",
+      "source_section": "时间长度询问"
+    },
+    {
+      "sentence": "どのくらい日本語を勉強しましたか。",
+      "meaning": "学了多长时间日语？",
+      "label": "时间长度询问",
+      "pattern": "どのくらい",
+      "lesson": "011",
+      "source_section": "时间长度询问"
+    },
+    {
+      "sentence": "3年勉強しました。",
+      "meaning": "学了3年。",
+      "label": "时间长度询问",
+      "pattern": "どのくらい",
+      "lesson": "011",
+      "source_section": "时间长度询问"
+    },
+    {
+      "sentence": "大阪から東京まで新幹線でどのくらいかかりますか。",
+      "meaning": "从大阪到东京坐新干线要多长时间？",
+      "label": "时间长度询问",
+      "pattern": "どのくらい",
+      "lesson": "011",
+      "source_section": "时间长度询问"
+    },
+    {
+      "sentence": "2時間半かかります。",
+      "meaning": "要2个半小时。",
+      "label": "时间长度询问",
+      "pattern": "どのくらい",
+      "lesson": "011",
+      "source_section": "时间长度询问"
+    },
+    {
+      "sentence": "1週間に何回テニスをしますか。",
+      "meaning": "一周打几次网球？",
+      "label": "大约数量",
+      "pattern": "数量詞ぐらい",
+      "lesson": "011",
+      "source_section": "大约数量"
+    },
+    {
+      "sentence": "2回ぐらいします。",
+      "meaning": "打2次左右。",
+      "label": "大约数量",
+      "pattern": "数量詞ぐらい",
+      "lesson": "011",
+      "source_section": "大约数量"
+    },
+    {
+      "sentence": "学校に先生が30人ぐらいいます。",
+      "meaning": "学校里大约有30位老师。",
+      "label": "大约数量",
+      "pattern": "数量詞ぐらい",
+      "lesson": "011",
+      "source_section": "大约数量"
+    },
+    {
+      "sentence": "15分ぐらいかかります。",
+      "meaning": "大约要15分钟。",
+      "label": "大约数量",
+      "pattern": "数量詞ぐらい",
+      "lesson": "011",
+      "source_section": "大约数量"
+    },
+    {
+      "sentence": "船便で2か月ぐらいです。",
+      "meaning": "海运大约2个月。",
+      "label": "大约数量",
+      "pattern": "数量詞ぐらい",
+      "lesson": "011",
+      "source_section": "大约数量"
+    },
+    {
+      "sentence": "1か月に2回映画を見ます。",
+      "meaning": "一个月看两次电影。",
+      "label": "频度表达",
+      "pattern": "数量詞（期間）に数量詞",
+      "lesson": "011",
+      "source_section": "频度表达"
+    },
+    {
+      "sentence": "1週間に何回テニスをしますか。",
+      "meaning": "一周打几次网球？",
+      "label": "频度表达",
+      "pattern": "数量詞（期間）に数量詞",
+      "lesson": "011",
+      "source_section": "频度表达"
+    },
+    {
+      "sentence": "2回ぐらいします。",
+      "meaning": "打2次左右。",
+      "label": "频度表达",
+      "pattern": "数量詞（期間）に数量詞",
+      "lesson": "011",
+      "source_section": "频度表达"
+    },
+    {
+      "sentence": "3か月だけですか。上手ですね。",
+      "meaning": "只有3个月吗？真厉害啊。",
+      "label": "限定表达",
+      "pattern": "数量詞だけ／名詞だけ",
+      "lesson": "011",
+      "source_section": "限定表达"
+    },
+    {
+      "sentence": "パワー電気に外国人の社員が1人だけいます。",
+      "meaning": "动力电气公司只有1个外国职员。",
+      "label": "限定表达",
+      "pattern": "数量詞だけ／名詞だけ",
+      "lesson": "011",
+      "source_section": "限定表达"
+    },
+    {
+      "sentence": "休みは日曜日だけです。",
+      "meaning": "休息日只有星期天。",
+      "label": "限定表达",
+      "pattern": "数量詞だけ／名詞だけ",
+      "lesson": "011",
+      "source_section": "限定表达"
+    },
+    {
+      "sentence": "いい天気ですね。お出かけですか。",
+      "meaning": "天气真好啊。出门啊？",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "source_section": "邮寄表达"
+    },
+    {
+      "sentence": "ええ、ちょっと郵便局まで。",
+      "meaning": "是的，到邮局去一下。",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "source_section": "邮寄表达"
+    },
+    {
+      "sentence": "そうですか。行ってらっしゃい。",
+      "meaning": "是吗。走好。",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "source_section": "邮寄表达"
+    },
+    {
+      "sentence": "行ってきます。",
+      "meaning": "我走了。",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "source_section": "邮寄表达"
+    },
+    {
+      "sentence": "これ、オーストラリアまでお願いします。",
+      "meaning": "这个，请寄到澳大利亚。",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "source_section": "邮寄表达"
+    },
+    {
+      "sentence": "船便ですか、航空便ですか。",
+      "meaning": "海运，还是空运？",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "source_section": "邮寄表达"
+    },
+    {
+      "sentence": "航空便はいくらですか。",
+      "meaning": "空运多少钱？",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "source_section": "邮寄表达"
+    },
+    {
+      "sentence": "7,600円です。",
+      "meaning": "7,600日元。",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "source_section": "邮寄表达"
+    },
+    {
+      "sentence": "船便は？",
+      "meaning": "海运呢？",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "source_section": "邮寄表达"
+    },
+    {
+      "sentence": "3,450円です。",
+      "meaning": "3,450日元。",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "source_section": "邮寄表达"
+    },
+    {
+      "sentence": "どのくらいかかりますか。",
+      "meaning": "要多长时间？",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "source_section": "邮寄表达"
+    },
+    {
+      "sentence": "航空便で1週間、船便で2か月ぐらいです。",
+      "meaning": "空运1周，海运大约2个月。",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "source_section": "邮寄表达"
+    },
+    {
+      "sentence": "じゃ、船便でお願いします。",
+      "meaning": "那么，请海运。",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "source_section": "邮寄表达"
+    }
+  ],
+  "dialogues": [],
+  "exercises": [
+    {
+      "prompt": "请把下面中文翻译成日语：\n“会议室里有7张桌子。”",
+      "answer": "会議室にテーブルが7つあります。",
+      "label": "数量表达",
+      "pattern": "数量詞",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n会議室（　）テーブルが7つあります。",
+      "answer": "に",
+      "label": "数量表达",
+      "pattern": "数量詞",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“买了4个苹果。”",
+      "answer": "りんごを4つ買いました。",
+      "label": "数量表达",
+      "pattern": "数量詞",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nりんご4つを買いました。",
+      "answer": "りんごを4つ買いました。",
+      "label": "数量表达",
+      "pattern": "数量詞",
+      "lesson": "011",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nりんご（　）4つ買いました。",
+      "answer": "を",
+      "label": "数量表达",
+      "pattern": "数量詞",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“买了8个橘子。”",
+      "answer": "みかんを8つ買いました。",
+      "label": "数量表达",
+      "pattern": "数量詞",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nみかん8つを買いました。",
+      "answer": "みかんを8つ買いました。",
+      "label": "数量表达",
+      "pattern": "数量詞",
+      "lesson": "011",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nみかん（　）8つ買いました。",
+      "answer": "を",
+      "label": "数量表达",
+      "pattern": "数量詞",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“富士大学有3名外国学生。”",
+      "answer": "富士大学に外国人の学生が3人います。",
+      "label": "数量表达",
+      "pattern": "数量詞",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n富士大学（　）外国人の学生が3人います。",
+      "answer": "に",
+      "label": "数量表达",
+      "pattern": "数量詞",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请给我5张邮票和2张明信片。”",
+      "answer": "切手を5枚とはがきを2枚ください。",
+      "label": "数量表达",
+      "pattern": "数量詞",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n切手5枚をとはがきを2枚ください。",
+      "answer": "切手を5枚とはがきを2枚ください。",
+      "label": "数量表达",
+      "pattern": "数量詞",
+      "lesson": "011",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n切手（　）5枚とはがきを2枚ください。",
+      "answer": "を",
+      "label": "数量表达",
+      "pattern": "数量詞",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nりんごを4つ買い（　）。",
+      "answer": "ました",
+      "label": "数量词位置",
+      "pattern": "名詞を数量詞動詞",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“有2名外国学生。”",
+      "answer": "外国人の学生が2人います。",
+      "label": "数量词位置",
+      "pattern": "名詞を数量詞動詞",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n外国人の学生が2人い（　）。",
+      "answer": "ます",
+      "label": "数量词位置",
+      "pattern": "名詞を数量詞動詞",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在国内学了两个月日语。”",
+      "answer": "国で2か月日本語を勉強しました。",
+      "label": "数量词位置",
+      "pattern": "名詞を数量詞動詞",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n国で2か月日本語を勉強し（　）。",
+      "answer": "ました",
+      "label": "数量词位置",
+      "pattern": "名詞を数量詞動詞",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我在日本待一年。”",
+      "answer": "わたしは日本に1年います。",
+      "label": "数量词位置",
+      "pattern": "名詞を数量詞動詞",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしは日本に1年い（　）。",
+      "answer": "ます",
+      "label": "数量词位置",
+      "pattern": "名詞を数量詞動詞",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“田中先生学了3个月西班牙语。”",
+      "answer": "田中さんは3か月スペイン語を勉強しました。",
+      "label": "数量词位置",
+      "pattern": "名詞を数量詞動詞",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n田中さんは3か月スペイン語を勉強し（　）。",
+      "answer": "ました",
+      "label": "数量词位置",
+      "pattern": "名詞を数量詞動詞",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“买了几个苹果？”",
+      "answer": "りんごをいくつ買いましたか。",
+      "label": "数量询问",
+      "pattern": "いくつ",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nりんご（　）いくつ買いましたか。",
+      "answer": "を",
+      "label": "数量询问",
+      "pattern": "いくつ",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“买了4个。”",
+      "answer": "4つ買いました。",
+      "label": "数量询问",
+      "pattern": "いくつ",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“买了几个橘子？”",
+      "answer": "みかんをいくつ買いましたか。",
+      "label": "数量询问",
+      "pattern": "いくつ",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nみかん（　）いくつ買いましたか。",
+      "answer": "を",
+      "label": "数量询问",
+      "pattern": "いくつ",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“买了8个。”",
+      "answer": "8つ買いました。",
+      "label": "数量询问",
+      "pattern": "いくつ",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这家公司有几个外国人？”",
+      "answer": "この会社に外国人が何人いますか。",
+      "label": "量词疑问",
+      "pattern": "なん＋量詞",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n（　）会社に外国人が何人いますか。",
+      "answer": "この",
+      "label": "量词疑问",
+      "pattern": "なん＋量詞",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“有5个人。”",
+      "answer": "5人います。",
+      "label": "量词疑问",
+      "pattern": "なん＋量詞",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“富士大学有外国学生吗？”",
+      "answer": "富士大学に外国人の学生がいますか。",
+      "label": "量词疑问",
+      "pattern": "なん＋量詞",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n富士大学（　）外国人の学生がいますか。",
+      "answer": "に",
+      "label": "量词疑问",
+      "pattern": "なん＋量詞",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“有，有3个人。”",
+      "answer": "はい、3人います。",
+      "label": "量词疑问",
+      "pattern": "なん＋量詞",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“兄弟姐妹有几个人？”",
+      "answer": "兄弟は何人ですか。",
+      "label": "量词疑问",
+      "pattern": "なん＋量詞",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“4个人。有两个姐姐和一个哥哥。”",
+      "answer": "4人です。姉が2人と兄が1人います。",
+      "label": "量词疑问",
+      "pattern": "なん＋量詞",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“每天晚上学几个小时日语？”",
+      "answer": "毎晩何時間日本語を勉強しますか。",
+      "label": "量词疑问",
+      "pattern": "なん＋量詞",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n毎晩何時間日本語（　）勉強しますか。",
+      "answer": "を",
+      "label": "量词疑问",
+      "pattern": "なん＋量詞",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“学2个小时。”",
+      "answer": "2時間勉強します。",
+      "label": "量词疑问",
+      "pattern": "なん＋量詞",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“田中先生学了多长时间西班牙语？”",
+      "answer": "田中さんはどのくらいスペイン語を勉強しましたか。",
+      "label": "时间长度询问",
+      "pattern": "どのくらい",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n田中さんは何くらいスペイン語を勉強しましたか。",
+      "answer": "田中さんはどのくらいスペイン語を勉強しましたか。",
+      "label": "时间长度询问",
+      "pattern": "どのくらい",
+      "lesson": "011",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n田中さんはどのくらいスペイン語（　）勉強しましたか。",
+      "answer": "を",
+      "label": "时间长度询问",
+      "pattern": "どのくらい",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“学了3个月。”",
+      "answer": "3か月勉強しました。",
+      "label": "时间长度询问",
+      "pattern": "どのくらい",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“学了多长时间日语？”",
+      "answer": "どのくらい日本語を勉強しましたか。",
+      "label": "时间长度询问",
+      "pattern": "どのくらい",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n何くらい日本語を勉強しましたか。",
+      "answer": "どのくらい日本語を勉強しましたか。",
+      "label": "时间长度询问",
+      "pattern": "どのくらい",
+      "lesson": "011",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nどのくらい日本語（　）勉強しましたか。",
+      "answer": "を",
+      "label": "时间长度询问",
+      "pattern": "どのくらい",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“学了3年。”",
+      "answer": "3年勉強しました。",
+      "label": "时间长度询问",
+      "pattern": "どのくらい",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“从大阪到东京坐新干线要多长时间？”",
+      "answer": "大阪から東京まで新幹線でどのくらいかかりますか。",
+      "label": "时间长度询问",
+      "pattern": "どのくらい",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n大阪から東京まで新幹線で何くらいかかりますか。",
+      "answer": "大阪から東京まで新幹線でどのくらいかかりますか。",
+      "label": "时间长度询问",
+      "pattern": "どのくらい",
+      "lesson": "011",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n大阪（　）東京（　）新幹線でどのくらいかかりますか。",
+      "answer": "から／まで",
+      "label": "时间长度询问",
+      "pattern": "どのくらい",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“要2个半小时。”",
+      "answer": "2時間半かかります。",
+      "label": "时间长度询问",
+      "pattern": "どのくらい",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“一周打几次网球？”",
+      "answer": "1週間に何回テニスをしますか。",
+      "label": "大约数量",
+      "pattern": "数量詞ぐらい",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n1週間（　）何回テニスをしますか。",
+      "answer": "に",
+      "label": "大约数量",
+      "pattern": "数量詞ぐらい",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“打2次左右。”",
+      "answer": "2回ぐらいします。",
+      "label": "大约数量",
+      "pattern": "数量詞ぐらい",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n2回だけぐらいします。",
+      "answer": "2回ぐらいします。",
+      "label": "大约数量",
+      "pattern": "数量詞ぐらい",
+      "lesson": "011",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“学校里大约有30位老师。”",
+      "answer": "学校に先生が30人ぐらいいます。",
+      "label": "大约数量",
+      "pattern": "数量詞ぐらい",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n学校に先生が30人だけぐらいいます。",
+      "answer": "学校に先生が30人ぐらいいます。",
+      "label": "大约数量",
+      "pattern": "数量詞ぐらい",
+      "lesson": "011",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n学校（　）先生が30人ぐらいいます。",
+      "answer": "に",
+      "label": "大约数量",
+      "pattern": "数量詞ぐらい",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“大约要15分钟。”",
+      "answer": "15分ぐらいかかります。",
+      "label": "大约数量",
+      "pattern": "数量詞ぐらい",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n15分だけぐらいかかります。",
+      "answer": "15分ぐらいかかります。",
+      "label": "大约数量",
+      "pattern": "数量詞ぐらい",
+      "lesson": "011",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“海运大约2个月。”",
+      "answer": "船便で2か月ぐらいです。",
+      "label": "大约数量",
+      "pattern": "数量詞ぐらい",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n船便で2か月だけぐらいです。",
+      "answer": "船便で2か月ぐらいです。",
+      "label": "大约数量",
+      "pattern": "数量詞ぐらい",
+      "lesson": "011",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“一个月看两次电影。”",
+      "answer": "1か月に2回映画を見ます。",
+      "label": "频度表达",
+      "pattern": "数量詞（期間）に数量詞",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n1か月（　）2回映画を見ます。",
+      "answer": "に",
+      "label": "频度表达",
+      "pattern": "数量詞（期間）に数量詞",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“只有3个月吗？真厉害啊。”",
+      "answer": "3か月だけですか。上手ですね。",
+      "label": "限定表达",
+      "pattern": "数量詞だけ／名詞だけ",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n3か月しかですか。上手ですね。",
+      "answer": "3か月だけですか。上手ですね。",
+      "label": "限定表达",
+      "pattern": "数量詞だけ／名詞だけ",
+      "lesson": "011",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n3か月だけですか。上手です（　）。",
+      "answer": "ね",
+      "label": "限定表达",
+      "pattern": "数量詞だけ／名詞だけ",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“动力电气公司只有1个外国职员。”",
+      "answer": "パワー電気に外国人の社員が1人だけいます。",
+      "label": "限定表达",
+      "pattern": "数量詞だけ／名詞だけ",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nパワー電気に外国人の社員が1人しかいます。",
+      "answer": "パワー電気に外国人の社員が1人だけいます。",
+      "label": "限定表达",
+      "pattern": "数量詞だけ／名詞だけ",
+      "lesson": "011",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nパワー電気（　）外国人の社員が1人だけいます。",
+      "answer": "に",
+      "label": "限定表达",
+      "pattern": "数量詞だけ／名詞だけ",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“休息日只有星期天。”",
+      "answer": "休みは日曜日だけです。",
+      "label": "限定表达",
+      "pattern": "数量詞だけ／名詞だけ",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n休みは日曜日しかです。",
+      "answer": "休みは日曜日だけです。",
+      "label": "限定表达",
+      "pattern": "数量詞だけ／名詞だけ",
+      "lesson": "011",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“天气真好啊。出门啊？”",
+      "answer": "いい天気ですね。お出かけですか。",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是的，到邮局去一下。”",
+      "answer": "ええ、ちょっと郵便局まで。",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是吗。走好。”",
+      "answer": "そうですか。行ってらっしゃい。",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我走了。”",
+      "answer": "行ってきます。",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这个，请寄到澳大利亚。”",
+      "answer": "これ、オーストラリアまでお願いします。",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“海运，还是空运？”",
+      "answer": "船便ですか、航空便ですか。",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“空运多少钱？”",
+      "answer": "航空便はいくらですか。",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“7,600日元。”",
+      "answer": "7,600円です。",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“海运呢？”",
+      "answer": "船便は？",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“3,450日元。”",
+      "answer": "3,450円です。",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“要多长时间？”",
+      "answer": "どのくらいかかりますか。",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“空运1周，海运大约2个月。”",
+      "answer": "航空便で1週間、船便で2か月ぐらいです。",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那么，请海运。”",
+      "answer": "じゃ、船便でお願いします。",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "type": "translate_zh_to_ja"
+    }
+  ],
+  "training_candidates": [
+    {
+      "text": "会議室にテーブルが7つあります。",
+      "label": "数量表达",
+      "pattern": "名詞が数量詞あります",
+      "explanation": "数量词放在「名詞＋助詞」后面。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "りんごを4つ買いました。",
+      "label": "数量表达",
+      "pattern": "名詞を数量詞動詞",
+      "explanation": "「4つ」表示苹果的数量。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "みかんを8つ買いました。",
+      "label": "数量表达",
+      "pattern": "名詞を数量詞動詞",
+      "explanation": "「8つ」用于数一般物品。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "富士大学に外国人の学生が3人います。",
+      "label": "数量表达",
+      "pattern": "名詞が数量詞います",
+      "explanation": "「3人」用于数人。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "切手を5枚とはがきを2枚ください。",
+      "label": "数量表达",
+      "pattern": "名詞を数量詞ください",
+      "explanation": "「枚」用于数纸张、邮票等薄的东西。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "りんごを4つ買いました。",
+      "label": "数量词位置",
+      "pattern": "名詞を数量詞動詞",
+      "explanation": "数量词放在「りんごを」后面。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "外国人の学生が2人います。",
+      "label": "数量词位置",
+      "pattern": "名詞が数量詞います",
+      "explanation": "「2人」说明学生数量。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "国で2か月日本語を勉強しました。",
+      "label": "数量词位置",
+      "pattern": "期間名詞を動詞",
+      "explanation": "表示时间长度的数量词位置较灵活。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしは日本に1年います。",
+      "label": "数量词位置",
+      "pattern": "場所に期間います",
+      "explanation": "「1年」表示停留的时间长度。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "田中さんは3か月スペイン語を勉強しました。",
+      "label": "数量词位置",
+      "pattern": "期間動詞ました",
+      "explanation": "「3か月」表示学习持续的时间。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "りんごをいくつ買いましたか。",
+      "label": "数量询问",
+      "pattern": "名詞をいくつ動詞ましたか",
+      "explanation": "「いくつ」询问一般物品的数量。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "4つ買いました。",
+      "label": "数量询问",
+      "pattern": "数量詞動詞ました",
+      "explanation": "用具体数量回答。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "みかんをいくつ買いましたか。",
+      "label": "数量询问",
+      "pattern": "名詞をいくつ動詞ましたか",
+      "explanation": "询问橘子的数量。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "8つ買いました。",
+      "label": "数量询问",
+      "pattern": "数量詞動詞ました",
+      "explanation": "「8つ」回答数量。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "この会社に外国人が何人いますか。",
+      "label": "量词疑问",
+      "pattern": "何人いますか",
+      "explanation": "「何人」询问人数。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "5人います。",
+      "label": "量词疑问",
+      "pattern": "数量詞います",
+      "explanation": "用人数回答。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "富士大学に外国人の学生がいますか。",
+      "label": "量词疑问",
+      "pattern": "名詞がいますか",
+      "explanation": "询问是否有外国学生。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい、3人います。",
+      "label": "量词疑问",
+      "pattern": "数量詞います",
+      "explanation": "「3人」表示3个人。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "兄弟は何人ですか。",
+      "label": "量词疑问",
+      "pattern": "何人ですか",
+      "explanation": "询问兄弟姐妹人数。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "4人です。姉が2人と兄が1人います。",
+      "label": "量词疑问",
+      "pattern": "数量詞です",
+      "explanation": "用具体人数回答。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "毎晩何時間日本語を勉強しますか。",
+      "label": "量词疑问",
+      "pattern": "何時間動詞ますか",
+      "explanation": "「何時間」询问几个小时。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "2時間勉強します。",
+      "label": "量词疑问",
+      "pattern": "数量詞動詞ます",
+      "explanation": "回答学习时间长度。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "田中さんはどのくらいスペイン語を勉強しましたか。",
+      "label": "时间长度询问",
+      "pattern": "どのくらい動詞ましたか",
+      "explanation": "「どのくらい」询问持续时间。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "3か月勉強しました。",
+      "label": "时间长度询问",
+      "pattern": "期間動詞ました",
+      "explanation": "用时间长度回答。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どのくらい日本語を勉強しましたか。",
+      "label": "时间长度询问",
+      "pattern": "どのくらい動詞ましたか",
+      "explanation": "询问学习日语的时间。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "3年勉強しました。",
+      "label": "时间长度询问",
+      "pattern": "期間動詞ました",
+      "explanation": "「3年」表示持续三年。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "大阪から東京まで新幹線でどのくらいかかりますか。",
+      "label": "时间长度询问",
+      "pattern": "どのくらいかかりますか",
+      "explanation": "询问所需时间。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "2時間半かかります。",
+      "label": "时间长度询问",
+      "pattern": "期間かかります",
+      "explanation": "「かかります」表示花费时间。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "1週間に何回テニスをしますか。",
+      "label": "大约数量",
+      "pattern": "期間に何回動詞ますか",
+      "explanation": "询问一定期间内的次数。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "2回ぐらいします。",
+      "label": "大约数量",
+      "pattern": "数量詞ぐらい動詞ます",
+      "explanation": "「ぐらい」表示大约。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "学校に先生が30人ぐらいいます。",
+      "label": "大约数量",
+      "pattern": "数量詞ぐらいいます",
+      "explanation": "表示大约30人。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "15分ぐらいかかります。",
+      "label": "大约数量",
+      "pattern": "数量詞ぐらいかかります",
+      "explanation": "表示大约所需时间。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "船便で2か月ぐらいです。",
+      "label": "大约数量",
+      "pattern": "数量詞ぐらいです",
+      "explanation": "表示海运大约时间。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "1か月に2回映画を見ます。",
+      "label": "频度表达",
+      "pattern": "期間に回数動詞ます",
+      "explanation": "表示一个月内做某事的次数。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "1週間に何回テニスをしますか。",
+      "label": "频度表达",
+      "pattern": "期間に何回動詞ますか",
+      "explanation": "询问一周内的频度。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "2回ぐらいします。",
+      "label": "频度表达",
+      "pattern": "回数ぐらい動詞ます",
+      "explanation": "回答大概频度。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "3か月だけですか。上手ですね。",
+      "label": "限定表达",
+      "pattern": "数量詞だけですか",
+      "explanation": "「だけ」表示只有3个月。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "パワー電気に外国人の社員が1人だけいます。",
+      "label": "限定表达",
+      "pattern": "数量詞だけいます",
+      "explanation": "表示只有1个人。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "休みは日曜日だけです。",
+      "label": "限定表达",
+      "pattern": "名詞だけです",
+      "explanation": "表示只有星期天。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いい天気ですね。お出かけですか。",
+      "label": "邮寄表达",
+      "pattern": "お出かけですか",
+      "explanation": "碰到附近的人打招呼时使用。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ええ、ちょっと郵便局まで。",
+      "label": "邮寄表达",
+      "pattern": "ちょっと〜まで",
+      "explanation": "回答到某处去一下。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そうですか。行ってらっしゃい。",
+      "label": "邮寄表达",
+      "pattern": "行ってらっしゃい",
+      "explanation": "送人出门时使用。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "行ってきます。",
+      "label": "邮寄表达",
+      "pattern": "行ってきます",
+      "explanation": "自己出门时使用。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "これ、オーストラリアまでお願いします。",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "explanation": "在邮局请求寄送时使用。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "船便ですか、航空便ですか。",
+      "label": "邮寄表达",
+      "pattern": "〜ですか、〜ですか",
+      "explanation": "询问寄送方式。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "航空便はいくらですか。",
+      "label": "邮寄表达",
+      "pattern": "名詞はいくらですか",
+      "explanation": "询问费用。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "7,600円です。",
+      "label": "邮寄表达",
+      "pattern": "金額円です",
+      "explanation": "回答金额。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "船便は？",
+      "label": "邮寄表达",
+      "pattern": "名詞は？",
+      "explanation": "省略问句，询问另一种方式。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "3,450円です。",
+      "label": "邮寄表达",
+      "pattern": "金額円です",
+      "explanation": "回答海运费用。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どのくらいかかりますか。",
+      "label": "邮寄表达",
+      "pattern": "どのくらいかかりますか",
+      "explanation": "询问所需时间。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "航空便で1週間、船便で2か月ぐらいです。",
+      "label": "邮寄表达",
+      "pattern": "手段で期間です",
+      "explanation": "说明不同方式所需时间。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "じゃ、船便でお願いします。",
+      "label": "邮寄表达",
+      "pattern": "名詞でお願いします",
+      "explanation": "选择寄送方式。",
+      "lesson": "011",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    }
+  ],
+  "notes": [
+    "Incremental import batch: 20260523_212200_8132a5b9",
+    "Exercises regenerated from structured examples."
+  ]
+}

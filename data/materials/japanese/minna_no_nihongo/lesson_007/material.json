@@ -2,10 +2,10 @@
   "subject": "japanese",
   "course": "minna_no_nihongo",
   "lesson": "007",
-  "title": "",
-  "import_batch_id": "20260520_212443_fc4a9f7b",
+  "title": "パソコンで映画を見ます",
+  "import_batch_id": "20260522_204952_d253218d",
   "source_files": [
-    "/private/tmp/minna_increment_test2/training_increment_lesson007.csv"
+    "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent-inputs/minna_lesson007/lesson007.md"
   ],
-  "imported_at": "2026-05-20T21:24:43+08:00"
+  "imported_at": "2026-05-22T20:49:53+08:00"
 }

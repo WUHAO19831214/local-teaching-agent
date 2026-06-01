@@ -10,6 +10,8 @@ data/students/
 data/sessions/
 data/student_archives/
 data/backups/
+data/incremental_imports/raw_backup/
+MDCSV/
 data/materials/**/temp_resources/
 data/materials/**/temp_sentences.csv
 data/training.generated.csv

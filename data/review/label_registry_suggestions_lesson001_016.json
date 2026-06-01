@@ -1,0 +1,2022 @@
+[
+  {
+    "label": "い形容词过去",
+    "pattern": "い形容詞かったです",
+    "description": "い形容词过去肯定用「かったです」。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "012"
+    ],
+    "examples": [
+      "きのうは寒かったです。",
+      "きのうは暑かったです。",
+      "きのうのパーティーはあまり楽しくなかったです。"
+    ],
+    "occurrence_count": 7,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "い形容词连接",
+    "pattern": "い形容詞くて、い形容詞です",
+    "description": "「広い」变成「広くて」。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "016"
+    ],
+    "examples": [
+      "この部屋は広くて、明るいです。",
+      "ミラーさんは若くて、元気です。",
+      "きのうは天気がよくて、暑かったです。"
+    ],
+    "occurrence_count": 5,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "て形变化",
+    "pattern": "動詞て形",
+    "description": "ます形最后音是「い」时，变为「って」。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "014"
+    ],
+    "examples": [
+      "買います。",
+      "買って。",
+      "待ちます。"
+    ],
+    "occurrence_count": 30,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "な形容词连接",
+    "pattern": "な形容詞で、な形容詞です",
+    "description": "「ハンサム」后接「で」连接后项。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "016"
+    ],
+    "examples": [
+      "ミラーさんはハンサムで、親切です。",
+      "奈良は静かで、きれいな町です。",
+      "その人は元気で、明るいです。"
+    ],
+    "occurrence_count": 4,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "三者以上选择",
+    "pattern": "名詞はどれですか",
+    "description": "「どれ」用于三个以上中选择一个。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "016"
+    ],
+    "examples": [
+      "ミラーさんの傘はどれですか。",
+      "あの青いのです。",
+      "サントスさんはどの人ですか。"
+    ],
+    "occurrence_count": 6,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "不定表达",
+    "pattern": "どこか行きましたか",
+    "description": "「どこか」表示某个地方，助词「へ」可以省略。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "013"
+    ],
+    "examples": [
+      "冬休みはどこか行きましたか。",
+      "ええ。北海道へスキーに行きました。",
+      "のどが渇きましたから、何か飲みたいです。"
+    ],
+    "occurrence_count": 5,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "主动提议",
+    "pattern": "動詞ます形ましょうか",
+    "description": "主动提出帮对方拿行李。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "014"
+    ],
+    "examples": [
+      "荷物を持ちましょうか。",
+      "窓を開けましょうか。",
+      "すみません。お願いします。"
+    ],
+    "occurrence_count": 8,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "二者比较",
+    "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+    "description": "「どちら」用于两个对象之间比较。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "012"
+    ],
+    "examples": [
+      "サッカーと野球とどちらがおもしろいですか。",
+      "サッカーのほうがおもしろいです。",
+      "北海道と大阪とどちらが涼しいですか。"
+    ],
+    "occurrence_count": 8,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "价格询问",
+    "pattern": "金額円です",
+    "description": "「いくら」询问价格。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "003"
+    ],
+    "examples": [
+      "この時計はいくらですか。",
+      "18,600円です。",
+      "いくらですか。"
+    ],
+    "occurrence_count": 4,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "位置表达",
+    "pattern": "名詞1の名詞2にあります",
+    "description": "「机の上に」表示位置。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "010"
+    ],
+    "examples": [
+      "机の上に写真があります。",
+      "郵便局は銀行の隣にあります。",
+      "本屋は花屋とスーパーの間にあります。"
+    ],
+    "occurrence_count": 9,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "做客寒暄",
+    "pattern": "いらっしゃい",
+    "description": "主人欢迎客人时使用。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "007"
+    ],
+    "examples": [
+      "いらっしゃい。",
+      "どうぞお上がりください。",
+      "失礼します。"
+    ],
+    "occurrence_count": 10,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "先后顺序",
+    "pattern": "動詞て形から、動詞ます",
+    "description": "表示音乐会结束后再吃饭。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "016"
+    ],
+    "examples": [
+      "コンサートが終わってから、レストランで食事しました。",
+      "お金を入れてから、ボタンを押してください。",
+      "もう昼ごはんを食べましたか。"
+    ],
+    "occurrence_count": 6,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "全面否定",
+    "pattern": "どこ［へ］も行きません",
+    "description": "「どこも」表示地点范围内全部否定。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "005",
+      "006"
+    ],
+    "examples": [
+      "どこ［へ］も行きません。",
+      "どこ［へ］も行きませんでした。",
+      "だれも来ませんでした。"
+    ],
+    "occurrence_count": 4,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "出租车表达",
+    "pattern": "動詞て形ください",
+    "description": "告诉司机目的地。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "014"
+    ],
+    "examples": [
+      "みどり町までお願いします。",
+      "すみません。あの信号を右へ曲がってください。",
+      "右ですね。"
+    ],
+    "occurrence_count": 9,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "初次拜访",
+    "pattern": "どなたですか",
+    "description": "询问来访者是谁。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "002"
+    ],
+    "examples": [
+      "はい。どなたですか。",
+      "408のサントスです。",
+      "こんにちは。サントスです。"
+    ],
+    "occurrence_count": 8,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "判断句",
+    "pattern": "名詞1は名詞2です",
+    "description": "「は」提示主题，「です」表示判断。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "001"
+    ],
+    "examples": [
+      "わたしはマイク・ミラーです。",
+      "わたしは会社員です。",
+      "ミラーさんはIMCの社員です。"
+    ],
+    "occurrence_count": 4,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "判断回答",
+    "pattern": "名詞ですか",
+    "description": "询问是否为某物。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "002"
+    ],
+    "examples": [
+      "これはボールペンですか。",
+      "はい、そうです。",
+      "それはノートですか。"
+    ],
+    "occurrence_count": 8,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "动作名词",
+    "pattern": "名詞をします",
+    "description": "「します」接运动名词，表示做该运动。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "006"
+    ],
+    "examples": [
+      "サッカーをします。",
+      "トランプをします。",
+      "パーティーをします。"
+    ],
+    "occurrence_count": 9,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "动作场所",
+    "pattern": "名詞（場所）で動詞",
+    "description": "「駅で」表示买报纸的场所。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "006"
+    ],
+    "examples": [
+      "わたしは駅で新聞を買います。",
+      "どこでそのかばんを買いましたか。",
+      "メキシコで買いました。"
+    ],
+    "occurrence_count": 4,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "动作对象",
+    "pattern": "名詞を動詞",
+    "description": "「本を」表示读的对象。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "006"
+    ],
+    "examples": [
+      "わたしは本を読みます。",
+      "ジュースを飲みます。",
+      "お酒を飲みますか。"
+    ],
+    "occurrence_count": 8,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "动作愿望",
+    "pattern": "名詞を動詞ます形たいです",
+    "description": "「すしを」表示想吃的对象。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "013"
+    ],
+    "examples": [
+      "わたしはすしを食べたいです。",
+      "わたしはすしが食べたいです。",
+      "わたしは沖縄へ行きたいです。"
+    ],
+    "occurrence_count": 8,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "动作时间",
+    "pattern": "名詞（時間）に動詞",
+    "description": "「何時に」询问动作发生的时间。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "004"
+    ],
+    "examples": [
+      "毎晩何時に寝ますか。",
+      "11時に寝ます。",
+      "6時半に起きます。"
+    ],
+    "occurrence_count": 5,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "动作询问",
+    "pattern": "何をしましたか",
+    "description": "询问将要做什么。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "006"
+    ],
+    "examples": [
+      "月曜日何をしますか。",
+      "京都へ行きます。",
+      "きのう何をしましたか。"
+    ],
+    "occurrence_count": 6,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "动作连接",
+    "pattern": "動詞て形、動詞て形、動詞ました",
+    "description": "按动作先后顺序连接多个动作。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "016"
+    ],
+    "examples": [
+      "朝ジョギングをして、シャワーを浴びて、会社へ行きます。",
+      "神戸へ行って、映画を見て、お茶を飲みました。",
+      "きのう何をしましたか。"
+    ],
+    "occurrence_count": 6,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "动词分类",
+    "pattern": "II類動詞",
+    "description": "「書きます」的ます形最后音是い段。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "014"
+    ],
+    "examples": [
+      "書きます。",
+      "飲みます。",
+      "食べます。"
+    ],
+    "occurrence_count": 8,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "动词时态",
+    "pattern": "動詞ます",
+    "description": "「起きます」表示现在的习惯。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "004"
+    ],
+    "examples": [
+      "わたしは毎朝6時に起きます。",
+      "あした6時に起きます。",
+      "けさ6時に起きました。"
+    ],
+    "occurrence_count": 6,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "助词省略",
+    "pattern": "助詞の省略",
+    "description": "补出助词后语义不变。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "007"
+    ],
+    "examples": [
+      "このスプーン、すてきですね。",
+      "このスプーンは、すてきですね。",
+      "コーヒー、もういかがですか。"
+    ],
+    "occurrence_count": 4,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "印象询问",
+    "pattern": "名詞はどうですか",
+    "description": "询问对日本生活的感想。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "008"
+    ],
+    "examples": [
+      "日本の生活はどうですか。",
+      "とても楽しいです。",
+      "大学の寮はどうですか。"
+    ],
+    "occurrence_count": 6,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "原因表达",
+    "pattern": "〜から、〜",
+    "description": "前半句说明早回去的原因。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "009"
+    ],
+    "examples": [
+      "きょうは子どもの誕生日ですから、早く帰ります。",
+      "時間がありませんから、新聞を読みません。",
+      "毎朝新聞を読みますか。"
+    ],
+    "occurrence_count": 5,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "原因询问",
+    "pattern": "〜から",
+    "description": "「どうして」询问原因。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "009"
+    ],
+    "examples": [
+      "どうして朝新聞を読みませんか。",
+      "時間がありませんから。",
+      "きょうは早く帰ります。"
+    ],
+    "occurrence_count": 7,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "同类追加",
+    "pattern": "名詞も",
+    "description": "「も」表示“也”。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "001"
+    ],
+    "examples": [
+      "サントスさんも会社員です。",
+      "ミラーさんは会社員です。グプタさんも会社員です。",
+      "グプタさんは会社員ですか。"
+    ],
+    "occurrence_count": 6,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "名词修饰",
+    "pattern": "名詞1の名詞2",
+    "description": "「IMCの」说明职员所属的公司。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "001",
+      "002"
+    ],
+    "examples": [
+      "ミラーさんはIMCの社員です。",
+      "ワットさんはさくら大学の先生です。",
+      "あの方はどなたですか。"
+    ],
+    "occurrence_count": 10,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "名词形容动词过去",
+    "pattern": "名詞でした",
+    "description": "「でした」表示名词句的过去肯定。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "012"
+    ],
+    "examples": [
+      "きのうは雨でした。",
+      "きのうの試験は簡単じゃありませんでした。",
+      "京都は静かでしたか。"
+    ],
+    "occurrence_count": 6,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "名词省略",
+    "pattern": "名詞のです",
+    "description": "「の」代替前面的「本」。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "002"
+    ],
+    "examples": [
+      "この本はわたしのです。",
+      "あれはだれのかばんですか。",
+      "佐藤さんのです。"
+    ],
+    "occurrence_count": 7,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "名词连接",
+    "pattern": "名詞で、名詞です",
+    "description": "用「で」连接同一人物的两个身份。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "016"
+    ],
+    "examples": [
+      "カリナさんはインドネシア人で、富士大学の留学生です。",
+      "カリナさんは学生で、マリアさんは主婦です。",
+      "あの人はだれですか。"
+    ],
+    "occurrence_count": 4,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "否定判断",
+    "pattern": "名詞1は名詞2ですか",
+    "description": "「じゃありません」表示否定判断。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "001"
+    ],
+    "examples": [
+      "サントスさんは学生じゃありません。",
+      "サントスさんは学生ではありません。",
+      "ミラーさんは学生ですか。"
+    ],
+    "occurrence_count": 6,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "告辞寒暄",
+    "pattern": "名詞はどうですか",
+    "description": "询问对日本生活的感想。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "008"
+    ],
+    "examples": [
+      "マリアさん、日本の生活はどうですか。",
+      "毎日とても楽しいです。",
+      "サントスさん、お仕事はどうですか。"
+    ],
+    "occurrence_count": 9,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "喜好能力",
+    "pattern": "名詞が好きです",
+    "description": "「イタリア料理が」表示喜欢的对象。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "009"
+    ],
+    "examples": [
+      "わたしはイタリア料理が好きです。",
+      "お酒が好きですか。",
+      "いいえ、好きじゃありません。"
+    ],
+    "occurrence_count": 7,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "场所指示",
+    "pattern": "ここは名詞です",
+    "description": "「ここ」表示离说话人近的场所。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "003"
+    ],
+    "examples": [
+      "ここは食堂です。",
+      "エレベーターはあそこです。",
+      "ここは新大阪ですか。"
+    ],
+    "occurrence_count": 6,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "场所疑问词",
+    "pattern": "名詞はどこですか",
+    "description": "「どこ」询问场所。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "003"
+    ],
+    "examples": [
+      "お手洗いはどこですか。",
+      "あそこです。",
+      "エレベーターはどちらですか。"
+    ],
+    "occurrence_count": 8,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "大约数量",
+    "pattern": "期間に何回動詞ますか",
+    "description": "询问一定期间内的次数。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "011"
+    ],
+    "examples": [
+      "1週間に何回テニスをしますか。",
+      "2回ぐらいします。",
+      "学校に先生が30人ぐらいいます。"
+    ],
+    "occurrence_count": 5,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "委婉拒绝",
+    "pattern": "名詞さんですか",
+    "description": "电话中确认对方身份。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "009"
+    ],
+    "examples": [
+      "木村さんですか。ミラーです。",
+      "ああ、ミラーさん、こんばんは。お元気ですか。",
+      "ええ、元気です。"
+    ],
+    "occurrence_count": 11,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "存在场所",
+    "pattern": "場所にだれがいますか",
+    "description": "「部屋に」表示存在场所。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "010"
+    ],
+    "examples": [
+      "わたしの部屋に机があります。",
+      "事務所にミラーさんがいます。",
+      "地下に何がありますか。"
+    ],
+    "occurrence_count": 10,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "存在表达",
+    "pattern": "名詞があります",
+    "description": "「あります」用于不会自己移动的事物。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "010"
+    ],
+    "examples": [
+      "コンピューターがあります。",
+      "桜があります。",
+      "公園があります。"
+    ],
+    "occurrence_count": 7,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "完成表达",
+    "pattern": "もう動詞ましたか",
+    "description": "「もう」表示已经完成。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "007"
+    ],
+    "examples": [
+      "わたしはもうメールを送りました。",
+      "もう新幹線の切符を買いましたか。",
+      "はい、もう買いました。"
+    ],
+    "occurrence_count": 9,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "对象助词",
+    "pattern": "名詞がわかります",
+    "description": "「日本語が」表示懂的对象。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "009"
+    ],
+    "examples": [
+      "わたしは日本語が少しわかります。",
+      "わたしは車があります。",
+      "細かいお金がありますか。"
+    ],
+    "occurrence_count": 6,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "属性描述",
+    "pattern": "名詞1は名詞2が形容詞です",
+    "description": "「大阪」这个主题具有食物好吃的特点。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "016"
+    ],
+    "examples": [
+      "大阪は食べ物がおいしいです。",
+      "ドイツのフランケンはワインが有名です。",
+      "マリアさんは髪が長いです。"
+    ],
+    "occurrence_count": 5,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "工具手段",
+    "pattern": "名詞（工具／手段）で動詞",
+    "description": "「パソコンで」表示使用电脑这一工具。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "007"
+    ],
+    "examples": [
+      "わたしはパソコンで映画を見ます。",
+      "はしで食べます。",
+      "日本語でレポートを書きます。"
+    ],
+    "occurrence_count": 5,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "并列",
+    "pattern": "名詞1と名詞2",
+    "description": "询问休息日是星期几。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "004"
+    ],
+    "examples": [
+      "休みは何曜日ですか。",
+      "土曜日と日曜日です。",
+      "銀行の休みは土曜日と日曜日です。"
+    ],
+    "occurrence_count": 3,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "开场表达",
+    "pattern": "すみませんが",
+    "description": "「が」用于开启话题，不表示转折。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "014"
+    ],
+    "examples": [
+      "すみませんが、塩を取ってください。",
+      "失礼ですが、お名前は？",
+      "すみませんが、この漢字の読み方を教えてください。"
+    ],
+    "occurrence_count": 3,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "形容词",
+    "pattern": "名詞はな形容詞です",
+    "description": "「きれい」是な形容词，作谓语时不加「な」。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "008"
+    ],
+    "examples": [
+      "桜はきれいです。",
+      "富士山は高いです。",
+      "桜はきれいな花です。"
+    ],
+    "occurrence_count": 4,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "形容词修饰名词",
+    "pattern": "な形容詞な名詞",
+    "description": "「きれいな」修饰「花」。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "008"
+    ],
+    "examples": [
+      "桜はきれいな花です。",
+      "富士山は高い山です。",
+      "ワット先生は親切な先生です。"
+    ],
+    "occurrence_count": 7,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "形容词名词化",
+    "pattern": "名詞はどれですか",
+    "description": "询问是哪一个物品。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "012"
+    ],
+    "examples": [
+      "カリナさんのかばんはどれですか。",
+      "あの赤くて、大きいのです。",
+      "このかばんはどれですか。"
+    ],
+    "occurrence_count": 4,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "形容词否定",
+    "pattern": "な形容詞じゃありません",
+    "description": "询问是否有名。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "008"
+    ],
+    "examples": [
+      "さくら大学は有名ですか。",
+      "いいえ、有名じゃありません。",
+      "あそこは静かじゃありません。"
+    ],
+    "occurrence_count": 6,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "形容词谓语",
+    "pattern": "名詞はな形容詞です",
+    "description": "な形容词作谓语时不加「な」。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "008"
+    ],
+    "examples": [
+      "ワット先生は親切です。",
+      "富士山は高いです。",
+      "大阪はにぎやかですか。"
+    ],
+    "occurrence_count": 6,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "思考表达",
+    "pattern": "名詞はどうですか",
+    "description": "询问工作的情况。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "008"
+    ],
+    "examples": [
+      "お仕事はどうですか。",
+      "そうですね。忙しいですが、おもしろいです。",
+      "日本の生活はどうですか。"
+    ],
+    "occurrence_count": 4,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "性质询问",
+    "pattern": "名詞1はどんな名詞2ですか",
+    "description": "「どんな」询问性质。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "008"
+    ],
+    "examples": [
+      "奈良はどんな町ですか。",
+      "古い町です。",
+      "どんなうちですか。"
+    ],
+    "occurrence_count": 4,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "愿望表达",
+    "pattern": "名詞が欲しいです",
+    "description": "「車が」表示想要的对象。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "013"
+    ],
+    "examples": [
+      "わたしは車が欲しいです。",
+      "わたしは友達が欲しいです。",
+      "今何がいちばん欲しいですか。"
+    ],
+    "occurrence_count": 6,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "所在场所",
+    "pattern": "名詞は場所です",
+    "description": "表示洗手间所在的地方。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "003"
+    ],
+    "examples": [
+      "お手洗いはあそこです。",
+      "電話は2階です。",
+      "山田さんは事務所です。"
+    ],
+    "occurrence_count": 7,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "所在替换",
+    "pattern": "名詞はどこですか",
+    "description": "用「です」询问所在地。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "010"
+    ],
+    "examples": [
+      "東京ディズニーランドはどこですか。",
+      "千葉県です。",
+      "郵便局はどこですか。"
+    ],
+    "occurrence_count": 6,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "所在表达",
+    "pattern": "名詞は場所にいます",
+    "description": "「東京ディズニーランドは」提示主题。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "010"
+    ],
+    "examples": [
+      "東京ディズニーランドは千葉県にあります。",
+      "ミラーさんは事務所にいます。",
+      "東京ディズニーランドはどこにありますか。"
+    ],
+    "occurrence_count": 10,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "所属产地",
+    "pattern": "どこの名詞ですか",
+    "description": "询问产品的产地。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "003"
+    ],
+    "examples": [
+      "それはどこの靴ですか。",
+      "イタリアの靴です。",
+      "これはどこのコンピューターですか。"
+    ],
+    "occurrence_count": 7,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "指示词体系",
+    "pattern": "ここは名詞です",
+    "description": "「ここ」属于「こ」系列。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "003"
+    ],
+    "examples": [
+      "ここは食堂です。",
+      "そこはロビーです。",
+      "あそこは受付です。"
+    ],
+    "occurrence_count": 6,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "授受表达",
+    "pattern": "名詞1（人）に名詞2をもらいます",
+    "description": "「木村さんに」表示接受花的对象。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "007"
+    ],
+    "examples": [
+      "わたしは木村さんに花をあげます。",
+      "わたしは木村さんに花をあげました。",
+      "わたしはイーさんに本を貸しました。"
+    ],
+    "occurrence_count": 14,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "提议表达",
+    "pattern": "動詞ましょう",
+    "description": "表示积极地提议休息。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "006"
+    ],
+    "examples": [
+      "ちょっと休みましょう。",
+      "いっしょに昼ごはんを食べませんか。",
+      "ええ、食べましょう。"
+    ],
+    "occurrence_count": 6,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "操作说明",
+    "pattern": "使い方を教えてください",
+    "description": "请求别人教自己使用方法。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "016"
+    ],
+    "examples": [
+      "すみませんが、ちょっと使い方を教えてください。",
+      "お引き出しですか。",
+      "そうです。"
+    ],
+    "occurrence_count": 11,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "放置场所",
+    "pattern": "場所に名詞を動詞",
+    "description": "「ここに」表示停车后的所在位置。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "015"
+    ],
+    "examples": [
+      "ここに車を止めてください。",
+      "ここに住所を書いてください。",
+      "ここに資料を置いてください。"
+    ],
+    "occurrence_count": 3,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "敬意表达",
+    "pattern": "ご〜",
+    "description": "「ご」表示敬意。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "013"
+    ],
+    "examples": [
+      "ご注文は？",
+      "ご注文は何ですか。",
+      "ご家族はお元気ですか。"
+    ],
+    "occurrence_count": 3,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "数量表达",
+    "pattern": "名詞を数量詞動詞",
+    "description": "数量词放在「名詞＋助詞」后面。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "011"
+    ],
+    "examples": [
+      "会議室にテーブルが7つあります。",
+      "りんごを4つ買いました。",
+      "みかんを8つ買いました。"
+    ],
+    "occurrence_count": 5,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "数量词位置",
+    "pattern": "名詞を数量詞動詞",
+    "description": "数量词放在「りんごを」后面。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "011"
+    ],
+    "examples": [
+      "りんごを4つ買いました。",
+      "外国人の学生が2人います。",
+      "国で2か月日本語を勉強しました。"
+    ],
+    "occurrence_count": 5,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "数量询问",
+    "pattern": "名詞をいくつ動詞ましたか",
+    "description": "「いくつ」询问一般物品的数量。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "011"
+    ],
+    "examples": [
+      "りんごをいくつ買いましたか。",
+      "4つ買いました。",
+      "みかんをいくつ買いましたか。"
+    ],
+    "occurrence_count": 4,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "方法询问",
+    "pattern": "どうやって行きますか",
+    "description": "询问去大学的路线。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "016"
+    ],
+    "examples": [
+      "大学までどうやって行きますか。",
+      "京都駅から16番のバスに乗って、大学前で降ります。",
+      "どうやって使いますか。"
+    ],
+    "occurrence_count": 4,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "旅行感想",
+    "pattern": "ただいま",
+    "description": "回家时使用。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "012"
+    ],
+    "examples": [
+      "ただいま。",
+      "お帰りなさい。",
+      "これ、京都のお土産です。"
+    ],
+    "occurrence_count": 12,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "时间表达",
+    "pattern": "時刻です",
+    "description": "「何時」用来询问几点。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "004"
+    ],
+    "examples": [
+      "今、何時ですか。",
+      "2時10分です。",
+      "ニューヨークは今、午前0時10分です。"
+    ],
+    "occurrence_count": 4,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "时间长度询问",
+    "pattern": "どのくらい動詞ましたか",
+    "description": "「どのくらい」询问持续时间。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "011"
+    ],
+    "examples": [
+      "田中さんはどのくらいスペイン語を勉強しましたか。",
+      "3か月勉強しました。",
+      "どのくらい日本語を勉強しましたか。"
+    ],
+    "occurrence_count": 6,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "最高级表达",
+    "pattern": "名詞がいちばん形容詞です",
+    "description": "「1年で」表示范围。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "012"
+    ],
+    "examples": [
+      "わたしは1年で夏がいちばん好きです。",
+      "日本料理の中で何がいちばんおいしいですか。",
+      "てんぷらがいちばんおいしいです。"
+    ],
+    "occurrence_count": 11,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "正在进行",
+    "pattern": "動詞て形います",
+    "description": "「かけています」表示正在打电话。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "014"
+    ],
+    "examples": [
+      "ミラーさんは今電話をかけています。",
+      "佐藤さんはどこですか。",
+      "今会議室で松本さんと話しています。"
+    ],
+    "occurrence_count": 6,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "比较表达",
+    "pattern": "名詞1は名詞2より形容詞です",
+    "description": "「より」表示比较对象。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "012"
+    ],
+    "examples": [
+      "北海道は九州より大きいです。",
+      "この車はあの車より大きいです。",
+      "ニューヨークは大阪より寒いですか。"
+    ],
+    "occurrence_count": 4,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "点餐结账",
+    "pattern": "名詞は名詞",
+    "description": "邀请对方去吃午饭。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "013"
+    ],
+    "examples": [
+      "もう12時ですよ。昼ごはんを食べに行きませんか。",
+      "ええ。",
+      "どこへ行きますか。"
+    ],
+    "occurrence_count": 12,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "状态习惯身份",
+    "pattern": "動詞て形います",
+    "description": "「持っています」表示拥有。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "015"
+    ],
+    "examples": [
+      "サントスさんは電子辞書を持っています。",
+      "わたしは結婚しています。",
+      "わたしは田中さんを知っています。"
+    ],
+    "occurrence_count": 14,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "现象主语",
+    "pattern": "名詞が動詞ています",
+    "description": "自然现象的主语用「が」表示。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "014"
+    ],
+    "examples": [
+      "雨が降っています。",
+      "ミラーさんがいませんね。",
+      "雨が降っていますか。"
+    ],
+    "occurrence_count": 4,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "理解确认",
+    "pattern": "名詞のですか",
+    "description": "询问物品所属。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "002",
+      "006"
+    ],
+    "examples": [
+      "この鍵はあなたのですか。",
+      "いいえ、違います。シュミットさんのです。",
+      "そうですか。"
+    ],
+    "occurrence_count": 8,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "疑问判断",
+    "pattern": "名詞1は名詞2ですか",
+    "description": "在句尾加「か」构成疑问句。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "001"
+    ],
+    "examples": [
+      "ミラーさんは会社員ですか。",
+      "はい、会社員です。",
+      "ミラーさんはアメリカ人ですか。"
+    ],
+    "occurrence_count": 8,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "疑问词",
+    "pattern": "何ですか",
+    "description": "「何」后接「です」时读作「なん」。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "006"
+    ],
+    "examples": [
+      "それは何ですか。",
+      "何の本ですか。",
+      "寝るまえに、何と言いますか。"
+    ],
+    "occurrence_count": 7,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "目的表达",
+    "pattern": "場所へ動詞ます形に行きます",
+    "description": "「習いに」表示去的目的。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "013"
+    ],
+    "examples": [
+      "わたしはフランスへ料理を習いに行きます。",
+      "神戸へインド料理を食べに行きます。",
+      "神戸へ買い物に行きます。"
+    ],
+    "occurrence_count": 9,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "礼貌表达",
+    "pattern": "お〜",
+    "description": "「お」使表达更郑重。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "002",
+      "003"
+    ],
+    "examples": [
+      "お土産です。",
+      "お酒です。",
+      "これ、お土産です。"
+    ],
+    "occurrence_count": 6,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "禁止表达",
+    "pattern": "動詞て形はいけません",
+    "description": "表示禁止在这里玩。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "015"
+    ],
+    "examples": [
+      "ここで遊んではいけません。",
+      "ここでたばこを吸ってはいけません。禁煙ですから。",
+      "ここに入ってはいけません。"
+    ],
+    "occurrence_count": 4,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "种类询问",
+    "pattern": "どんな名詞が好きですか",
+    "description": "「どんな」询问种类。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "009"
+    ],
+    "examples": [
+      "どんなスポーツが好きですか。",
+      "サッカーが好きです。",
+      "どんな音楽が好きですか。"
+    ],
+    "occurrence_count": 4,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "称呼表达",
+    "pattern": "名前さん",
+    "description": "「さん」接在第三者姓名后表示敬意。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "001"
+    ],
+    "examples": [
+      "あの方はミラーさんです。",
+      "テレーザちゃんは何歳ですか。",
+      "9歳です。"
+    ],
+    "occurrence_count": 5,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "程度副词",
+    "pattern": "とてもい形容詞です",
+    "description": "「とても」用于肯定句，表示非常。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "008"
+    ],
+    "examples": [
+      "北京はとても寒いです。",
+      "これはとても有名な映画です。",
+      "上海はあまり寒くないです。"
+    ],
+    "occurrence_count": 8,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "程度数量副词",
+    "pattern": "少しわかります",
+    "description": "「よく」表示程度高。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "009"
+    ],
+    "examples": [
+      "英語がよくわかります。",
+      "英語が少しわかります。",
+      "英語があまりわかりません。"
+    ],
+    "occurrence_count": 8,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "结果存在",
+    "pattern": "場所に入ります",
+    "description": "「に」表示进入后存在的场所。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "015"
+    ],
+    "examples": [
+      "ここに入ってはいけません。",
+      "ここに座ってもいいですか。",
+      "京都駅から16番のバスに乗ってください。"
+    ],
+    "occurrence_count": 3,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "自我介绍",
+    "pattern": "名前です",
+    "description": "说明自己的姓名。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "001"
+    ],
+    "examples": [
+      "おはようございます。",
+      "佐藤さん、こちらはマイク・ミラーさんです。",
+      "初めまして。"
+    ],
+    "occurrence_count": 7,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "许可表达",
+    "pattern": "動詞て形もいいですか",
+    "description": "请求许可拍照。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "015"
+    ],
+    "examples": [
+      "写真を撮ってもいいですか。",
+      "このカタログをもらってもいいですか。",
+      "ええ、いいですよ。どうぞ。"
+    ],
+    "occurrence_count": 8,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "询问商品位置",
+    "pattern": "名詞はどこですか",
+    "description": "询问亚洲超市在哪里。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "010"
+    ],
+    "examples": [
+      "すみません。アジアストアはどこですか。",
+      "アジアストアですか。",
+      "あそこに白いビルがありますね。"
+    ],
+    "occurrence_count": 11,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "询问家人",
+    "pattern": "ご家族は？",
+    "description": "对刚看过的电影表示感想。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "015"
+    ],
+    "examples": [
+      "いい映画でしたね。",
+      "ええ。わたしは家族を思い出しました。",
+      "そうですか。ミラーさんのご家族は？"
+    ],
+    "occurrence_count": 10,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "询问营业时间",
+    "pattern": "電話番号は何番ですか",
+    "description": "「何番」用来询问号码。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "004"
+    ],
+    "examples": [
+      "すみません、「あすか」の電話番号は何番ですか。",
+      "「あすか」ですか。5275の2725です。",
+      "すみません。そちらは何時までですか。"
+    ],
+    "occurrence_count": 6,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "语言表达",
+    "pattern": "語／文は〜語で何ですか",
+    "description": "回答对应的日语表达。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "007"
+    ],
+    "examples": [
+      "「Goodbye」は日本語で何ですか。",
+      "「さようなら」です。",
+      "「ありがとう」は英語で何ですか。"
+    ],
+    "occurrence_count": 6,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "请求指示",
+    "pattern": "動詞て形ください",
+    "description": "「待ってください」表示请求对方等待。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "014"
+    ],
+    "examples": [
+      "ちょっと待ってください。",
+      "すみませんが、この漢字の読み方を教えてください。",
+      "ボールペンで名前を書いてください。"
+    ],
+    "occurrence_count": 7,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "购物表达",
+    "pattern": "いらっしゃいませ",
+    "description": "店员招呼客人时使用。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "003"
+    ],
+    "examples": [
+      "いらっしゃいませ。",
+      "すみません。ワイン売り場はどこですか。",
+      "地下1階です。"
+    ],
+    "occurrence_count": 11,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "起点出处",
+    "pattern": "乗り物を降ります",
+    "description": "「を」表示离开的场所。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "016"
+    ],
+    "examples": [
+      "7時にうちを出ます。",
+      "梅田で電車を降りました。",
+      "大学前で降ります。"
+    ],
+    "occurrence_count": 4,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "起点终点",
+    "pattern": "名詞1から名詞2まで",
+    "description": "「何時から何時まで」询问开始和结束时间。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "004"
+    ],
+    "examples": [
+      "アップル銀行は何時から何時までですか。",
+      "9時から3時までです。",
+      "毎日何時から何時まで勉強しますか。"
+    ],
+    "occurrence_count": 5,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "转折表达",
+    "pattern": "形容詞ですが、形容詞です",
+    "description": "前后评价形成转折。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "008"
+    ],
+    "examples": [
+      "日本の食べ物はおいしいですが、高いです。",
+      "古いですが、便利です。",
+      "仕事は忙しいですが、おもしろいです。"
+    ],
+    "occurrence_count": 4,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "连体指示词",
+    "pattern": "この名詞は〜です",
+    "description": "「この」修饰后面的名词。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "002"
+    ],
+    "examples": [
+      "この本はわたしのです。",
+      "あの方はどなたですか。",
+      "このかぎはだれのですか。"
+    ],
+    "occurrence_count": 5,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "选择疑问",
+    "pattern": "〜か、〜か",
+    "description": "在两个选项之间进行选择。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "002"
+    ],
+    "examples": [
+      "これは「9」ですか、「7」ですか。",
+      "「9」です。",
+      "これはボールペンですか、シャープペンシルですか。"
+    ],
+    "occurrence_count": 4,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "邀请出行",
+    "pattern": "呼びかけ",
+    "description": "称呼对方，引起注意。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "006"
+    ],
+    "examples": [
+      "ミラーさん。",
+      "何ですか。",
+      "あした友達とお花見をします。"
+    ],
+    "occurrence_count": 10,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "邀请表达",
+    "pattern": "動詞ませんか",
+    "description": "「ませんか」表示邀请对方。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "006"
+    ],
+    "examples": [
+      "いっしょに神戸へ行きませんか。",
+      "いっしょに京都へ行きませんか。",
+      "ええ、いいですね。"
+    ],
+    "occurrence_count": 5,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "邮寄表达",
+    "pattern": "金額円です",
+    "description": "碰到附近的人打招呼时使用。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "011"
+    ],
+    "examples": [
+      "いい天気ですね。お出かけですか。",
+      "ええ、ちょっと郵便局まで。",
+      "そうですか。行ってらっしゃい。"
+    ],
+    "occurrence_count": 13,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "部分列举",
+    "pattern": "名詞1や名詞2があります",
+    "description": "「や」表示代表性列举。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "010"
+    ],
+    "examples": [
+      "箱の中に手紙や写真があります。",
+      "箱の中に手紙や写真などがあります。",
+      "箱の中に何がありますか。"
+    ],
+    "occurrence_count": 4,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "量词疑问",
+    "pattern": "数量詞います",
+    "description": "「何人」询问人数。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "011"
+    ],
+    "examples": [
+      "この会社に外国人が何人いますか。",
+      "5人います。",
+      "富士大学に外国人の学生がいますか。"
+    ],
+    "occurrence_count": 8,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "限定表达",
+    "pattern": "数量詞だけですか",
+    "description": "「だけ」表示只有3个月。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "011"
+    ],
+    "examples": [
+      "3か月だけですか。上手ですね。",
+      "パワー電気に外国人の社員が1人だけいます。",
+      "休みは日曜日だけです。"
+    ],
+    "occurrence_count": 3,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  },
+  {
+    "label": "频度表达",
+    "pattern": "期間に回数動詞ます",
+    "description": "表示一个月内做某事的次数。",
+    "subject": "japanese",
+    "course": "minna_no_nihongo",
+    "lessons": [
+      "011"
+    ],
+    "examples": [
+      "1か月に2回映画を見ます。",
+      "1週間に何回テニスをしますか。",
+      "2回ぐらいします。"
+    ],
+    "occurrence_count": 3,
+    "source": "label_registry_audit",
+    "review_status": "pending"
+  }
+]

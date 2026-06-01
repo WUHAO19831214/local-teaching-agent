@@ -1,0 +1,1705 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "004",
+  "title": "今、何時ですか",
+  "source_files": [
+    "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent-inputs/minna_lesson007/lesson007.md"
+  ],
+  "vocabulary": [
+    {
+      "word": "今",
+      "reading": "いま",
+      "meaning": "现在",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "一時",
+      "reading": "いちじ",
+      "meaning": "一点",
+      "part_of_speech": "助数词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "一分",
+      "reading": "いっぷん",
+      "meaning": "一分",
+      "part_of_speech": "助数词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "毎朝",
+      "reading": "まいあさ",
+      "meaning": "每天早晨",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "起きます",
+      "reading": "おきます",
+      "meaning": "起床",
+      "part_of_speech": "动词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "昨日",
+      "reading": "きのう",
+      "meaning": "昨天",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "勉強します",
+      "reading": "べんきょうします",
+      "meaning": "学习",
+      "part_of_speech": "动词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "何時",
+      "reading": "なんじ",
+      "meaning": "几点",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "何分",
+      "reading": "なんぷん",
+      "meaning": "几分",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ニューヨーク",
+      "reading": "ニューヨーク",
+      "meaning": "纽约",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "午前",
+      "reading": "ごぜん",
+      "meaning": "上午",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "休み",
+      "reading": "やすみ",
+      "meaning": "休息；休假",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "何曜日",
+      "reading": "なんようび",
+      "meaning": "星期几",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "土曜日",
+      "reading": "どようび",
+      "meaning": "星期六",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "〜と〜",
+      "reading": "〜と〜",
+      "meaning": "〜和〜",
+      "part_of_speech": "助词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "日曜日",
+      "reading": "にちようび",
+      "meaning": "星期天",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "アップル銀行",
+      "reading": "アップルぎんこう",
+      "meaning": "苹果银行",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "〜から",
+      "reading": "〜から",
+      "meaning": "从〜",
+      "part_of_speech": "助词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "〜まで",
+      "reading": "〜まで",
+      "meaning": "到〜",
+      "part_of_speech": "助词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "毎晩",
+      "reading": "まいばん",
+      "meaning": "每天晚上",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "寝ます",
+      "reading": "ねます",
+      "meaning": "睡觉",
+      "part_of_speech": "动词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "毎日",
+      "reading": "まいにち",
+      "meaning": "每天",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "朝",
+      "reading": "あさ",
+      "meaning": "早晨",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "午後",
+      "reading": "ごご",
+      "meaning": "下午",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "働きます",
+      "reading": "はたらきます",
+      "meaning": "工作；劳动",
+      "part_of_speech": "动词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "そちら",
+      "reading": "そちら",
+      "meaning": "那边；你那边",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "あすか",
+      "reading": "あすか",
+      "meaning": "明日香",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "番号",
+      "reading": "ばんごう",
+      "meaning": "号码",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "何番",
+      "reading": "なんばん",
+      "meaning": "几号",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "半",
+      "reading": "はん",
+      "meaning": "半",
+      "part_of_speech": "接尾词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "九時半",
+      "reading": "きゅうじはん",
+      "meaning": "9点半",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "水曜日",
+      "reading": "すいようび",
+      "meaning": "星期三",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "昼休み",
+      "reading": "ひるやすみ",
+      "meaning": "午休",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "月曜日",
+      "reading": "げつようび",
+      "meaning": "星期一",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "金曜日",
+      "reading": "きんようび",
+      "meaning": "星期五",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "明日",
+      "reading": "あした",
+      "meaning": "明天",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "一昨日",
+      "reading": "おととい",
+      "meaning": "前天",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "東京",
+      "reading": "とうきょう",
+      "meaning": "东京",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "北京",
+      "reading": "ペキン",
+      "meaning": "北京",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ロンドン",
+      "reading": "ロンドン",
+      "meaning": "伦敦",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ロサンゼルス",
+      "reading": "ロサンゼルス",
+      "meaning": "洛杉矶",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "今日",
+      "reading": "きょう",
+      "meaning": "今天",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "火曜日",
+      "reading": "かようび",
+      "meaning": "星期二",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "会議",
+      "reading": "かいぎ",
+      "meaning": "会议",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "試験",
+      "reading": "しけん",
+      "meaning": "考试",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "銀行",
+      "reading": "ぎんこう",
+      "meaning": "银行",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "郵便局",
+      "reading": "ゆうびんきょく",
+      "meaning": "邮局",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "デパート",
+      "reading": "デパート",
+      "meaning": "百货商店",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "図書館",
+      "reading": "としょかん",
+      "meaning": "图书馆",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "今晩",
+      "reading": "こんばん",
+      "meaning": "今晚；今天晚上",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "昼",
+      "reading": "ひる",
+      "meaning": "白天；中午",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "休みます",
+      "reading": "やすみます",
+      "meaning": "休息",
+      "part_of_speech": "动词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "晩",
+      "reading": "ばん",
+      "meaning": "晚上",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "明後日",
+      "reading": "あさって",
+      "meaning": "后天",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "今朝",
+      "reading": "けさ",
+      "meaning": "今天早上",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "大和美術館",
+      "reading": "やまとびじゅつかん",
+      "meaning": "大和美术馆",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "緑図書館",
+      "reading": "みどりとしょかん",
+      "meaning": "绿图书馆",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "木曜日",
+      "reading": "もくようび",
+      "meaning": "星期四",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "終わります",
+      "reading": "おわります",
+      "meaning": "结束",
+      "part_of_speech": "动词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "映画",
+      "reading": "えいが",
+      "meaning": "电影",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "大変ですね",
+      "reading": "たいへんですね",
+      "meaning": "够辛苦的啊；够累人的啊",
+      "part_of_speech": "寒暄语",
+      "lesson": "004",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "美術館",
+      "reading": "びじゅつかん",
+      "meaning": "美术馆",
+      "part_of_speech": "名词",
+      "lesson": "004",
+      "source": "lesson007.md"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "时间表达",
+      "pattern": "今、何時何分ですか",
+      "explanation": "在数字后面加上量词「時」「分」表示时刻。询问时间时，在「時」「分」前加上「何」，说成「何時」「何分」。",
+      "examples": [
+        "今、何時ですか。",
+        "2時10分です。",
+        "ニューヨークは今、午前0時10分です。",
+        "4時5分です。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "004"
+    },
+    {
+      "label": "动词时态",
+      "pattern": "動詞ます／動詞ません／動詞ました／動詞ませんでした",
+      "explanation": "「ます」是动词的礼貌形，表示说话人对听话人的礼貌态度。「動詞ます」用来叙述现在的习惯、真理或将来会发生的事情、行为。过去时和否定形分别为「ました」「ません」「ませんでした」。",
+      "examples": [
+        "わたしは毎朝6時に起きます。",
+        "あした6時に起きます。",
+        "けさ6時に起きました。",
+        "わたしはきのう勉強しました。",
+        "きのう勉強しましたか。",
+        "いいえ、勉強しませんでした。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "004"
+    },
+    {
+      "label": "动作时间",
+      "pattern": "名詞（時間）に動詞",
+      "explanation": "在表示时间的名词后加助词「に」，表示动作发生的时间。但是「きょう」「あした」「きのう」「けさ」「こんばん」「いま」「まいあさ」「まいばん」「まいにち」等词后面不加「に」。",
+      "examples": [
+        "毎晩何時に寝ますか。",
+        "11時に寝ます。",
+        "6時半に起きます。",
+        "7月2日に日本へ来ました。",
+        "きのう勉強しました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "004"
+    },
+    {
+      "label": "起点终点",
+      "pattern": "名詞1から名詞2まで",
+      "explanation": "「から」表示起点，「まで」表示终点。可以表示时间或场所的起点和终点。「から」和「まで」经常一起使用，也可以分别单独使用。",
+      "examples": [
+        "アップル銀行は何時から何時までですか。",
+        "9時から3時までです。",
+        "毎日何時から何時まで勉強しますか。",
+        "朝9時から午後3時まで勉強します。",
+        "9時から働きます。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "004"
+    },
+    {
+      "label": "并列",
+      "pattern": "名詞1と名詞2",
+      "explanation": "名词并列时，名词与名词之间用助词「と」连接，相当于汉语的“和”。",
+      "examples": [
+        "休みは何曜日ですか。",
+        "土曜日と日曜日です。",
+        "銀行の休みは土曜日と日曜日です。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "004"
+    },
+    {
+      "label": "句末助词",
+      "pattern": "〜ね",
+      "explanation": "助词「ね」接在句尾，可以表示说话人希望得到听话人的同意，也可以表示说话人对某一事物加以确认、叮嘱的语气。",
+      "examples": [
+        "毎日10時まで勉強します。",
+        "大変ですね。",
+        "山田さんの電話番号は871の6813です。",
+        "871の6813ですね。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "004"
+    },
+    {
+      "label": "询问营业时间",
+      "pattern": "そちらは何時までですか",
+      "explanation": "打电话询问店铺、机构等营业到几点时，可以用「そちらは何時までですか」。询问休息日时，可以用「休みは何曜日ですか」。",
+      "examples": [
+        "すみません、「あすか」の電話番号は何番ですか。",
+        "「あすか」ですか。5275の2725です。",
+        "すみません。そちらは何時までですか。",
+        "10時までです。",
+        "休みは何曜日ですか。",
+        "日曜日です。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "004"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "今、何時ですか。",
+      "meaning": "现在几点？",
+      "label": "时间表达",
+      "pattern": "今、何時何分ですか",
+      "lesson": "004",
+      "source_section": "时间表达"
+    },
+    {
+      "sentence": "2時10分です。",
+      "meaning": "2点10分。",
+      "label": "时间表达",
+      "pattern": "今、何時何分ですか",
+      "lesson": "004",
+      "source_section": "时间表达"
+    },
+    {
+      "sentence": "ニューヨークは今、午前0時10分です。",
+      "meaning": "纽约现在是上午0点10分。",
+      "label": "时间表达",
+      "pattern": "今、何時何分ですか",
+      "lesson": "004",
+      "source_section": "时间表达"
+    },
+    {
+      "sentence": "4時5分です。",
+      "meaning": "4点5分。",
+      "label": "时间表达",
+      "pattern": "今、何時何分ですか",
+      "lesson": "004",
+      "source_section": "时间表达"
+    },
+    {
+      "sentence": "わたしは毎朝6時に起きます。",
+      "meaning": "我每天早上6点起床。",
+      "label": "动词时态",
+      "pattern": "動詞ます／動詞ません／動詞ました／動詞ませんでした",
+      "lesson": "004",
+      "source_section": "动词时态"
+    },
+    {
+      "sentence": "あした6時に起きます。",
+      "meaning": "明天6点起床。",
+      "label": "动词时态",
+      "pattern": "動詞ます／動詞ません／動詞ました／動詞ませんでした",
+      "lesson": "004",
+      "source_section": "动词时态"
+    },
+    {
+      "sentence": "けさ6時に起きました。",
+      "meaning": "今天早上6点起床了。",
+      "label": "动词时态",
+      "pattern": "動詞ます／動詞ません／動詞ました／動詞ませんでした",
+      "lesson": "004",
+      "source_section": "动词时态"
+    },
+    {
+      "sentence": "わたしはきのう勉強しました。",
+      "meaning": "我昨天学习了。",
+      "label": "动词时态",
+      "pattern": "動詞ます／動詞ません／動詞ました／動詞ませんでした",
+      "lesson": "004",
+      "source_section": "动词时态"
+    },
+    {
+      "sentence": "きのう勉強しましたか。",
+      "meaning": "昨天学习了吗？",
+      "label": "动词时态",
+      "pattern": "動詞ます／動詞ません／動詞ました／動詞ませんでした",
+      "lesson": "004",
+      "source_section": "动词时态"
+    },
+    {
+      "sentence": "いいえ、勉強しませんでした。",
+      "meaning": "不，没有学习。",
+      "label": "动词时态",
+      "pattern": "動詞ます／動詞ません／動詞ました／動詞ませんでした",
+      "lesson": "004",
+      "source_section": "动词时态"
+    },
+    {
+      "sentence": "毎晩何時に寝ますか。",
+      "meaning": "每天晚上几点睡觉？",
+      "label": "动作时间",
+      "pattern": "名詞（時間）に動詞",
+      "lesson": "004",
+      "source_section": "动作时间"
+    },
+    {
+      "sentence": "11時に寝ます。",
+      "meaning": "11点睡觉。",
+      "label": "动作时间",
+      "pattern": "名詞（時間）に動詞",
+      "lesson": "004",
+      "source_section": "动作时间"
+    },
+    {
+      "sentence": "6時半に起きます。",
+      "meaning": "6点半起床。",
+      "label": "动作时间",
+      "pattern": "名詞（時間）に動詞",
+      "lesson": "004",
+      "source_section": "动作时间"
+    },
+    {
+      "sentence": "7月2日に日本へ来ました。",
+      "meaning": "7月2日来日本的。",
+      "label": "动作时间",
+      "pattern": "名詞（時間）に動詞",
+      "lesson": "004",
+      "source_section": "动作时间"
+    },
+    {
+      "sentence": "きのう勉強しました。",
+      "meaning": "昨天学习了。",
+      "label": "动作时间",
+      "pattern": "名詞（時間）に動詞",
+      "lesson": "004",
+      "source_section": "动作时间"
+    },
+    {
+      "sentence": "アップル銀行は何時から何時までですか。",
+      "meaning": "苹果银行从几点到几点？",
+      "label": "起点终点",
+      "pattern": "名詞1から名詞2まで",
+      "lesson": "004",
+      "source_section": "起点终点"
+    },
+    {
+      "sentence": "9時から3時までです。",
+      "meaning": "从9点到3点。",
+      "label": "起点终点",
+      "pattern": "名詞1から名詞2まで",
+      "lesson": "004",
+      "source_section": "起点终点"
+    },
+    {
+      "sentence": "毎日何時から何時まで勉強しますか。",
+      "meaning": "每天从几点到几点学习？",
+      "label": "起点终点",
+      "pattern": "名詞1から名詞2まで",
+      "lesson": "004",
+      "source_section": "起点终点"
+    },
+    {
+      "sentence": "朝9時から午後3時まで勉強します。",
+      "meaning": "从早上9点到下午3点学习。",
+      "label": "起点终点",
+      "pattern": "名詞1から名詞2まで",
+      "lesson": "004",
+      "source_section": "起点终点"
+    },
+    {
+      "sentence": "9時から働きます。",
+      "meaning": "从9点开始工作。",
+      "label": "起点终点",
+      "pattern": "名詞1から名詞2まで",
+      "lesson": "004",
+      "source_section": "起点终点"
+    },
+    {
+      "sentence": "休みは何曜日ですか。",
+      "meaning": "休息日是星期几？",
+      "label": "并列",
+      "pattern": "名詞1と名詞2",
+      "lesson": "004",
+      "source_section": "并列"
+    },
+    {
+      "sentence": "土曜日と日曜日です。",
+      "meaning": "是星期六和星期天。",
+      "label": "并列",
+      "pattern": "名詞1と名詞2",
+      "lesson": "004",
+      "source_section": "并列"
+    },
+    {
+      "sentence": "銀行の休みは土曜日と日曜日です。",
+      "meaning": "银行星期六和星期天休息。",
+      "label": "并列",
+      "pattern": "名詞1と名詞2",
+      "lesson": "004",
+      "source_section": "并列"
+    },
+    {
+      "sentence": "毎日10時まで勉強します。",
+      "meaning": "每天学习到10点。",
+      "label": "句末助词",
+      "pattern": "〜ね",
+      "lesson": "004",
+      "source_section": "句末助词"
+    },
+    {
+      "sentence": "大変ですね。",
+      "meaning": "够辛苦的啊。",
+      "label": "句末助词",
+      "pattern": "〜ね",
+      "lesson": "004",
+      "source_section": "句末助词"
+    },
+    {
+      "sentence": "山田さんの電話番号は871の6813です。",
+      "meaning": "山田先生的电话号码是871-6813。",
+      "label": "句末助词",
+      "pattern": "〜ね",
+      "lesson": "004",
+      "source_section": "句末助词"
+    },
+    {
+      "sentence": "871の6813ですね。",
+      "meaning": "是871-6813，对吧。",
+      "label": "句末助词",
+      "pattern": "〜ね",
+      "lesson": "004",
+      "source_section": "句末助词"
+    },
+    {
+      "sentence": "すみません、「あすか」の電話番号は何番ですか。",
+      "meaning": "请问，“明日香”的电话号码是多少？",
+      "label": "询问营业时间",
+      "pattern": "そちらは何時までですか",
+      "lesson": "004",
+      "source_section": "询问营业时间"
+    },
+    {
+      "sentence": "「あすか」ですか。5275の2725です。",
+      "meaning": "“明日香”吗？是5275-2725。",
+      "label": "询问营业时间",
+      "pattern": "そちらは何時までですか",
+      "lesson": "004",
+      "source_section": "询问营业时间"
+    },
+    {
+      "sentence": "すみません。そちらは何時までですか。",
+      "meaning": "请问，你们那里到几点？",
+      "label": "询问营业时间",
+      "pattern": "そちらは何時までですか",
+      "lesson": "004",
+      "source_section": "询问营业时间"
+    },
+    {
+      "sentence": "10時までです。",
+      "meaning": "到10点。",
+      "label": "询问营业时间",
+      "pattern": "そちらは何時までですか",
+      "lesson": "004",
+      "source_section": "询问营业时间"
+    },
+    {
+      "sentence": "休みは何曜日ですか。",
+      "meaning": "休息日是星期几？",
+      "label": "询问营业时间",
+      "pattern": "そちらは何時までですか",
+      "lesson": "004",
+      "source_section": "询问营业时间"
+    },
+    {
+      "sentence": "日曜日です。",
+      "meaning": "是星期天。",
+      "label": "询问营业时间",
+      "pattern": "そちらは何時までですか",
+      "lesson": "004",
+      "source_section": "询问营业时间"
+    }
+  ],
+  "dialogues": [],
+  "exercises": [
+    {
+      "prompt": "请把下面中文翻译成日语：\n“现在几点？”",
+      "answer": "今、何時ですか。",
+      "label": "时间表达",
+      "pattern": "今、何時何分ですか",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“2点10分。”",
+      "answer": "2時10分です。",
+      "label": "时间表达",
+      "pattern": "今、何時何分ですか",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“纽约现在是上午0点10分。”",
+      "answer": "ニューヨークは今、午前0時10分です。",
+      "label": "时间表达",
+      "pattern": "今、何時何分ですか",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“4点5分。”",
+      "answer": "4時5分です。",
+      "label": "时间表达",
+      "pattern": "今、何時何分ですか",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我每天早上6点起床。”",
+      "answer": "わたしは毎朝6時に起きます。",
+      "label": "动词时态",
+      "pattern": "動詞ます／動詞ません／動詞ました／動詞ませんでした",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしは毎朝6時に起き（　）。",
+      "answer": "ます",
+      "label": "动词时态",
+      "pattern": "動詞ます／動詞ません／動詞ました／動詞ませんでした",
+      "lesson": "004",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“明天6点起床。”",
+      "answer": "あした6時に起きます。",
+      "label": "动词时态",
+      "pattern": "動詞ます／動詞ません／動詞ました／動詞ませんでした",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあした6時に起き（　）。",
+      "answer": "ます",
+      "label": "动词时态",
+      "pattern": "動詞ます／動詞ません／動詞ました／動詞ませんでした",
+      "lesson": "004",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“今天早上6点起床了。”",
+      "answer": "けさ6時に起きました。",
+      "label": "动词时态",
+      "pattern": "動詞ます／動詞ません／動詞ました／動詞ませんでした",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nけさ6時に起き（　）。",
+      "answer": "ました",
+      "label": "动词时态",
+      "pattern": "動詞ます／動詞ません／動詞ました／動詞ませんでした",
+      "lesson": "004",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我昨天学习了。”",
+      "answer": "わたしはきのう勉強しました。",
+      "label": "动词时态",
+      "pattern": "動詞ます／動詞ません／動詞ました／動詞ませんでした",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしはきのう勉強し（　）。",
+      "answer": "ました",
+      "label": "动词时态",
+      "pattern": "動詞ます／動詞ません／動詞ました／動詞ませんでした",
+      "lesson": "004",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“昨天学习了吗？”",
+      "answer": "きのう勉強しましたか。",
+      "label": "动词时态",
+      "pattern": "動詞ます／動詞ません／動詞ました／動詞ませんでした",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，没有学习。”",
+      "answer": "いいえ、勉強しませんでした。",
+      "label": "动词时态",
+      "pattern": "動詞ます／動詞ません／動詞ました／動詞ませんでした",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいいえ、勉強し（　）。",
+      "answer": "ませんでした",
+      "label": "动词时态",
+      "pattern": "動詞ます／動詞ません／動詞ました／動詞ませんでした",
+      "lesson": "004",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“每天晚上几点睡觉？”",
+      "answer": "毎晩何時に寝ますか。",
+      "label": "动作时间",
+      "pattern": "名詞（時間）に動詞",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n毎晩何時（　）寝ますか。",
+      "answer": "に",
+      "label": "动作时间",
+      "pattern": "名詞（時間）に動詞",
+      "lesson": "004",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“11点睡觉。”",
+      "answer": "11時に寝ます。",
+      "label": "动作时间",
+      "pattern": "名詞（時間）に動詞",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n11時寝ます。",
+      "answer": "11時に寝ます。",
+      "label": "动作时间",
+      "pattern": "名詞（時間）に動詞",
+      "lesson": "004",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n11時（　）寝ます。",
+      "answer": "に",
+      "label": "动作时间",
+      "pattern": "名詞（時間）に動詞",
+      "lesson": "004",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“6点半起床。”",
+      "answer": "6時半に起きます。",
+      "label": "动作时间",
+      "pattern": "名詞（時間）に動詞",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n6時半起きます。",
+      "answer": "6時半に起きます。",
+      "label": "动作时间",
+      "pattern": "名詞（時間）に動詞",
+      "lesson": "004",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n6時半（　）起きます。",
+      "answer": "に",
+      "label": "动作时间",
+      "pattern": "名詞（時間）に動詞",
+      "lesson": "004",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“7月2日来日本的。”",
+      "answer": "7月2日に日本へ来ました。",
+      "label": "动作时间",
+      "pattern": "名詞（時間）に動詞",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n7月2日日本へ来ました。",
+      "answer": "7月2日に日本へ来ました。",
+      "label": "动作时间",
+      "pattern": "名詞（時間）に動詞",
+      "lesson": "004",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n7月2日（　）日本へ来ました。",
+      "answer": "に",
+      "label": "动作时间",
+      "pattern": "名詞（時間）に動詞",
+      "lesson": "004",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“昨天学习了。”",
+      "answer": "きのう勉強しました。",
+      "label": "动作时间",
+      "pattern": "名詞（時間）に動詞",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nきのう勉強し（　）。",
+      "answer": "ました",
+      "label": "动作时间",
+      "pattern": "名詞（時間）に動詞",
+      "lesson": "004",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“苹果银行从几点到几点？”",
+      "answer": "アップル銀行は何時から何時までですか。",
+      "label": "起点终点",
+      "pattern": "名詞1から名詞2まで",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nアップル銀行は何時から何時ですか。",
+      "answer": "アップル銀行は何時から何時までですか。",
+      "label": "起点终点",
+      "pattern": "名詞1から名詞2まで",
+      "lesson": "004",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nアップル銀行は何時（　）何時（　）ですか。",
+      "answer": "から／まで",
+      "label": "起点终点",
+      "pattern": "名詞1から名詞2まで",
+      "lesson": "004",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“从9点到3点。”",
+      "answer": "9時から3時までです。",
+      "label": "起点终点",
+      "pattern": "名詞1から名詞2まで",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n9時から3時です。",
+      "answer": "9時から3時までです。",
+      "label": "起点终点",
+      "pattern": "名詞1から名詞2まで",
+      "lesson": "004",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n9時（　）3時（　）です。",
+      "answer": "から／まで",
+      "label": "起点终点",
+      "pattern": "名詞1から名詞2まで",
+      "lesson": "004",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“每天从几点到几点学习？”",
+      "answer": "毎日何時から何時まで勉強しますか。",
+      "label": "起点终点",
+      "pattern": "名詞1から名詞2まで",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n毎日何時から何時勉強しますか。",
+      "answer": "毎日何時から何時まで勉強しますか。",
+      "label": "起点终点",
+      "pattern": "名詞1から名詞2まで",
+      "lesson": "004",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n毎日何時（　）何時（　）勉強しますか。",
+      "answer": "から／まで",
+      "label": "起点终点",
+      "pattern": "名詞1から名詞2まで",
+      "lesson": "004",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“从早上9点到下午3点学习。”",
+      "answer": "朝9時から午後3時まで勉強します。",
+      "label": "起点终点",
+      "pattern": "名詞1から名詞2まで",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n朝9時から午後3時勉強します。",
+      "answer": "朝9時から午後3時まで勉強します。",
+      "label": "起点终点",
+      "pattern": "名詞1から名詞2まで",
+      "lesson": "004",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n朝9時（　）午後3時（　）勉強します。",
+      "answer": "から／まで",
+      "label": "起点终点",
+      "pattern": "名詞1から名詞2まで",
+      "lesson": "004",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“从9点开始工作。”",
+      "answer": "9時から働きます。",
+      "label": "起点终点",
+      "pattern": "名詞1から名詞2まで",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“休息日是星期几？”",
+      "answer": "休みは何曜日ですか。",
+      "label": "并列",
+      "pattern": "名詞1と名詞2",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是星期六和星期天。”",
+      "answer": "土曜日と日曜日です。",
+      "label": "并列",
+      "pattern": "名詞1と名詞2",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n土曜日を日曜日です。",
+      "answer": "土曜日と日曜日です。",
+      "label": "并列",
+      "pattern": "名詞1と名詞2",
+      "lesson": "004",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n土曜日（　）日曜日です。",
+      "answer": "と",
+      "label": "并列",
+      "pattern": "名詞1と名詞2",
+      "lesson": "004",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“银行星期六和星期天休息。”",
+      "answer": "銀行の休みは土曜日と日曜日です。",
+      "label": "并列",
+      "pattern": "名詞1と名詞2",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n銀行の休みは土曜日を日曜日です。",
+      "answer": "銀行の休みは土曜日と日曜日です。",
+      "label": "并列",
+      "pattern": "名詞1と名詞2",
+      "lesson": "004",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n銀行の休みは土曜日（　）日曜日です。",
+      "answer": "と",
+      "label": "并列",
+      "pattern": "名詞1と名詞2",
+      "lesson": "004",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“每天学习到10点。”",
+      "answer": "毎日10時まで勉強します。",
+      "label": "句末助词",
+      "pattern": "〜ね",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“够辛苦的啊。”",
+      "answer": "大変ですね。",
+      "label": "句末助词",
+      "pattern": "〜ね",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n大変です。",
+      "answer": "大変ですね。",
+      "label": "句末助词",
+      "pattern": "〜ね",
+      "lesson": "004",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n大変です（　）。",
+      "answer": "ね",
+      "label": "句末助词",
+      "pattern": "〜ね",
+      "lesson": "004",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“山田先生的电话号码是871-6813。”",
+      "answer": "山田さんの電話番号は871の6813です。",
+      "label": "句末助词",
+      "pattern": "〜ね",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是871-6813，对吧。”",
+      "answer": "871の6813ですね。",
+      "label": "句末助词",
+      "pattern": "〜ね",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n871の6813です。",
+      "answer": "871の6813ですね。",
+      "label": "句末助词",
+      "pattern": "〜ね",
+      "lesson": "004",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n871の6813です（　）。",
+      "answer": "ね",
+      "label": "句末助词",
+      "pattern": "〜ね",
+      "lesson": "004",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请问，“明日香”的电话号码是多少？”",
+      "answer": "すみません、「あすか」の電話番号は何番ですか。",
+      "label": "询问营业时间",
+      "pattern": "そちらは何時までですか",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n““明日香”吗？是5275-2725。”",
+      "answer": "「あすか」ですか。5275の2725です。",
+      "label": "询问营业时间",
+      "pattern": "そちらは何時までですか",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请问，你们那里到几点？”",
+      "answer": "すみません。そちらは何時までですか。",
+      "label": "询问营业时间",
+      "pattern": "そちらは何時までですか",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“到10点。”",
+      "answer": "10時までです。",
+      "label": "询问营业时间",
+      "pattern": "そちらは何時までですか",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是星期天。”",
+      "answer": "日曜日です。",
+      "label": "询问营业时间",
+      "pattern": "そちらは何時までですか",
+      "lesson": "004",
+      "type": "translate_zh_to_ja"
+    }
+  ],
+  "training_candidates": [
+    {
+      "text": "今、何時ですか。",
+      "label": "时间表达",
+      "pattern": "今、何時ですか",
+      "explanation": "「何時」用来询问几点。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "2時10分です。",
+      "label": "时间表达",
+      "pattern": "時刻です",
+      "explanation": "用「時」「分」表示具体时刻。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ニューヨークは今、午前0時10分です。",
+      "label": "时间表达",
+      "pattern": "午前〜時〜分です",
+      "explanation": "「午前」表示上午。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "4時5分です。",
+      "label": "时间表达",
+      "pattern": "時刻です",
+      "explanation": "数字后接「時」「分」表示时刻。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしは毎朝6時に起きます。",
+      "label": "动词时态",
+      "pattern": "動詞ます",
+      "explanation": "「起きます」表示现在的习惯。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あした6時に起きます。",
+      "label": "动词时态",
+      "pattern": "動詞ます",
+      "explanation": "「ます」也可以表示将来的动作。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "けさ6時に起きました。",
+      "label": "动词时态",
+      "pattern": "動詞ました",
+      "explanation": "「ました」表示过去的动作。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしはきのう勉強しました。",
+      "label": "动词时态",
+      "pattern": "動詞ました",
+      "explanation": "「勉強しました」表示过去学习了。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きのう勉強しましたか。",
+      "label": "动词时态",
+      "pattern": "動詞ましたか",
+      "explanation": "疑问句在句尾加「か」。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、勉強しませんでした。",
+      "label": "动词时态",
+      "pattern": "動詞ませんでした",
+      "explanation": "「ませんでした」表示过去否定。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "毎晩何時に寝ますか。",
+      "label": "动作时间",
+      "pattern": "名詞（時間）に動詞",
+      "explanation": "「何時に」询问动作发生的时间。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "11時に寝ます。",
+      "label": "动作时间",
+      "pattern": "名詞（時間）に動詞",
+      "explanation": "具体时刻后接「に」。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "6時半に起きます。",
+      "label": "动作时间",
+      "pattern": "名詞（時間）に動詞",
+      "explanation": "「6時半に」表示动作发生的时间。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "7月2日に日本へ来ました。",
+      "label": "动作时间",
+      "pattern": "名詞（時間）に動詞",
+      "explanation": "具体日期后接「に」。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きのう勉強しました。",
+      "label": "动作时间",
+      "pattern": "時間名詞＋動詞",
+      "explanation": "「きのう」后不加「に」。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "アップル銀行は何時から何時までですか。",
+      "label": "起点终点",
+      "pattern": "名詞1から名詞2まで",
+      "explanation": "「何時から何時まで」询问开始和结束时间。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "9時から3時までです。",
+      "label": "起点终点",
+      "pattern": "名詞1から名詞2まで",
+      "explanation": "「から」表示起点，「まで」表示终点。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "毎日何時から何時まで勉強しますか。",
+      "label": "起点终点",
+      "pattern": "名詞1から名詞2まで",
+      "explanation": "询问学习的起止时间。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "朝9時から午後3時まで勉強します。",
+      "label": "起点终点",
+      "pattern": "名詞1から名詞2まで",
+      "explanation": "表示从早上9点到下午3点。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "9時から働きます。",
+      "label": "起点终点",
+      "pattern": "名詞から動詞",
+      "explanation": "「から」可以单独使用。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "休みは何曜日ですか。",
+      "label": "并列",
+      "pattern": "名詞1と名詞2",
+      "explanation": "询问休息日是星期几。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "土曜日と日曜日です。",
+      "label": "并列",
+      "pattern": "名詞1と名詞2",
+      "explanation": "「と」连接两个名词。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "銀行の休みは土曜日と日曜日です。",
+      "label": "并列",
+      "pattern": "名詞1と名詞2",
+      "explanation": "「土曜日と日曜日」表示星期六和星期天。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "毎日10時まで勉強します。",
+      "label": "句末助词",
+      "pattern": "〜ね",
+      "explanation": "对对方所说内容表示感受。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "大変ですね。",
+      "label": "句末助词",
+      "pattern": "〜ね",
+      "explanation": "「ね」表示同感或感叹。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "山田さんの電話番号は871の6813です。",
+      "label": "句末助词",
+      "pattern": "〜ね",
+      "explanation": "提供电话号码信息。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "871の6813ですね。",
+      "label": "句末助词",
+      "pattern": "〜ね",
+      "explanation": "「ね」表示确认。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "すみません、「あすか」の電話番号は何番ですか。",
+      "label": "询问营业时间",
+      "pattern": "電話番号は何番ですか",
+      "explanation": "「何番」用来询问号码。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "「あすか」ですか。5275の2725です。",
+      "label": "询问营业时间",
+      "pattern": "番号です",
+      "explanation": "电话号码用数字回答。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "すみません。そちらは何時までですか。",
+      "label": "询问营业时间",
+      "pattern": "そちらは何時までですか",
+      "explanation": "「そちら」指对方那里。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "10時までです。",
+      "label": "询问营业时间",
+      "pattern": "時間までです",
+      "explanation": "「まで」表示结束时间。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "休みは何曜日ですか。",
+      "label": "询问营业时间",
+      "pattern": "休みは何曜日ですか",
+      "explanation": "询问休息日是星期几。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "日曜日です。",
+      "label": "询问营业时间",
+      "pattern": "曜日です",
+      "explanation": "用星期回答。",
+      "lesson": "004",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    }
+  ],
+  "notes": [
+    "Incremental import batch: 20260521_211424_1bb88b13",
+    "Exercises regenerated from structured examples."
+  ]
+}

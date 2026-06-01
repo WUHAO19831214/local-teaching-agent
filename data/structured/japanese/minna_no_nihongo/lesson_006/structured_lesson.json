@@ -2,114 +2,18 @@
   "subject": "japanese",
   "course": "minna_no_nihongo",
   "lesson": "006",
-  "title": "minna_no_nihongo lesson 006",
+  "title": "本を読みます",
   "source_files": [
-    "data/raw_md/lesson6.md"
+    "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent-inputs/minna_lesson007/lesson007.md"
   ],
   "vocabulary": [
     {
-      "word": "ジュース",
-      "reading": "",
-      "meaning": "果汁",
-      "part_of_speech": "名词",
-      "lesson": "006",
-      "source_text": "ジュースを飲みます"
-    },
-    {
-      "word": "飲みます",
-      "reading": "のみます",
-      "meaning": "喝",
+      "word": "読みます",
+      "reading": "よみます",
+      "meaning": "读",
       "part_of_speech": "动词",
       "lesson": "006",
-      "source_text": "ジュースを飲みます"
-    },
-    {
-      "word": "パン",
-      "reading": "",
-      "meaning": "面包",
-      "part_of_speech": "名词",
-      "lesson": "006",
-      "source_text": "パンを食べます"
-    },
-    {
-      "word": "食べます",
-      "reading": "たべます",
-      "meaning": "吃",
-      "part_of_speech": "动词",
-      "lesson": "006",
-      "source_text": "パンを食べます"
-    },
-    {
-      "word": "サッカー",
-      "reading": "",
-      "meaning": "足球",
-      "part_of_speech": "名词",
-      "lesson": "006",
-      "source_text": "サッカーをします"
-    },
-    {
-      "word": "します",
-      "reading": "",
-      "meaning": "做",
-      "part_of_speech": "动词",
-      "lesson": "006",
-      "source_text": "サッカーをします"
-    },
-    {
-      "word": "テニス",
-      "reading": "",
-      "meaning": "网球",
-      "part_of_speech": "名词",
-      "lesson": "006",
-      "source_text": "テニスをします"
-    },
-    {
-      "word": "宿題",
-      "reading": "しゅくだい",
-      "meaning": "作业",
-      "part_of_speech": "名词",
-      "lesson": "006",
-      "source_text": "宿題をします"
-    },
-    {
-      "word": "電話",
-      "reading": "でんわ",
-      "meaning": "电话",
-      "part_of_speech": "名词",
-      "lesson": "006",
-      "source_text": "電話をします"
-    },
-    {
-      "word": "京都",
-      "reading": "きょうと",
-      "meaning": "京都",
-      "part_of_speech": "地名",
-      "lesson": "006",
-      "source_text": "京都へ行きます"
-    },
-    {
-      "word": "行きます",
-      "reading": "いきます",
-      "meaning": "去",
-      "part_of_speech": "动词",
-      "lesson": "006",
-      "source_text": "京都へ行きます"
-    },
-    {
-      "word": "駅",
-      "reading": "えき",
-      "meaning": "车站",
-      "part_of_speech": "名词",
-      "lesson": "006",
-      "source_text": "駅で新聞を買います"
-    },
-    {
-      "word": "新聞",
-      "reading": "しんぶん",
-      "meaning": "报纸",
-      "part_of_speech": "名词",
-      "lesson": "006",
-      "source_text": "駅で新聞を買います"
+      "source": "lesson007.md"
     },
     {
       "word": "買います",
@@ -117,15 +21,207 @@
       "meaning": "买",
       "part_of_speech": "动词",
       "lesson": "006",
-      "source_text": "駅で新聞を買います"
+      "source": "lesson007.md"
     },
     {
-      "word": "デパート",
-      "reading": "",
-      "meaning": "百货商店",
+      "word": "一緒に",
+      "reading": "いっしょに",
+      "meaning": "一起",
+      "part_of_speech": "副词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ちょっと",
+      "reading": "ちょっと",
+      "meaning": "一会儿；一点儿",
+      "part_of_speech": "副词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お酒",
+      "reading": "おさけ",
+      "meaning": "酒；日本酒",
       "part_of_speech": "名词",
       "lesson": "006",
-      "source_text": "デパートで紅茶を買いました"
+      "source": "lesson007.md"
+    },
+    {
+      "word": "飲みます",
+      "reading": "のみます",
+      "meaning": "喝",
+      "part_of_speech": "动词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "何",
+      "reading": "なに",
+      "meaning": "什么",
+      "part_of_speech": "名词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "食べます",
+      "reading": "たべます",
+      "meaning": "吃",
+      "part_of_speech": "动词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "パン",
+      "reading": "パン",
+      "meaning": "面包",
+      "part_of_speech": "名词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "卵",
+      "reading": "たまご",
+      "meaning": "蛋",
+      "part_of_speech": "名词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "します",
+      "reading": "します",
+      "meaning": "做；干",
+      "part_of_speech": "动词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "それから",
+      "reading": "それから",
+      "meaning": "然后",
+      "part_of_speech": "接续词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "見ます",
+      "reading": "みます",
+      "meaning": "看",
+      "part_of_speech": "动词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "メキシコ",
+      "reading": "メキシコ",
+      "meaning": "墨西哥",
+      "part_of_speech": "名词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ええ",
+      "reading": "ええ",
+      "meaning": "嗯；是",
+      "part_of_speech": "感叹词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "いいですね",
+      "reading": "いいですね",
+      "meaning": "好啊",
+      "part_of_speech": "寒暄语",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "会います",
+      "reading": "あいます",
+      "meaning": "见面",
+      "part_of_speech": "动词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "友達に会います",
+      "reading": "ともだちにあいます",
+      "meaning": "跟朋友见面",
+      "part_of_speech": "词组",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "分かりました",
+      "reading": "わかりました",
+      "meaning": "明白了",
+      "part_of_speech": "寒暄语",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "何ですか",
+      "reading": "なんですか",
+      "meaning": "什么事",
+      "part_of_speech": "寒暄语",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お花見",
+      "reading": "おはなみ",
+      "meaning": "看花；赏花",
+      "part_of_speech": "名词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "じゃ、また",
+      "reading": "じゃ、また",
+      "meaning": "那么，再见",
+      "part_of_speech": "寒暄语",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "果物",
+      "reading": "くだもの",
+      "meaning": "水果",
+      "part_of_speech": "名词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "肉",
+      "reading": "にく",
+      "meaning": "肉",
+      "part_of_speech": "名词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "野菜",
+      "reading": "やさい",
+      "meaning": "蔬菜",
+      "part_of_speech": "名词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "サッカー",
+      "reading": "サッカー",
+      "meaning": "足球",
+      "part_of_speech": "名词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ビデオ",
+      "reading": "ビデオ",
+      "meaning": "录像带；录像机",
+      "part_of_speech": "名词",
+      "lesson": "006",
+      "source": "lesson007.md"
     },
     {
       "word": "紅茶",
@@ -133,23 +229,135 @@
       "meaning": "红茶",
       "part_of_speech": "名词",
       "lesson": "006",
-      "source_text": "デパートで紅茶を買いました"
+      "source": "lesson007.md"
     },
     {
-      "word": "買いました",
-      "reading": "かいました",
-      "meaning": "买了",
-      "part_of_speech": "动词",
+      "word": "店",
+      "reading": "みせ",
+      "meaning": "店",
+      "part_of_speech": "名词",
       "lesson": "006",
-      "source_text": "デパートで紅茶を買いました"
+      "source": "lesson007.md"
     },
     {
-      "word": "休みましょう",
-      "reading": "やすみましょう",
-      "meaning": "休息吧",
+      "word": "お茶",
+      "reading": "おちゃ",
+      "meaning": "茶；日本茶",
+      "part_of_speech": "名词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "聞きます",
+      "reading": "ききます",
+      "meaning": "听",
       "part_of_speech": "动词",
       "lesson": "006",
-      "source_text": "ちょっと休みましょう"
+      "source": "lesson007.md"
+    },
+    {
+      "word": "水",
+      "reading": "みず",
+      "meaning": "水",
+      "part_of_speech": "名词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "手紙",
+      "reading": "てがみ",
+      "meaning": "信",
+      "part_of_speech": "名词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "書きます",
+      "reading": "かきます",
+      "meaning": "写",
+      "part_of_speech": "动词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "写真",
+      "reading": "しゃしん",
+      "meaning": "照片",
+      "part_of_speech": "名词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "撮ります",
+      "reading": "とります",
+      "meaning": "拍摄；照",
+      "part_of_speech": "动词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "写真を撮ります",
+      "reading": "しゃしんをとります",
+      "meaning": "照相",
+      "part_of_speech": "词组",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "たばこ",
+      "reading": "たばこ",
+      "meaning": "香烟",
+      "part_of_speech": "名词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "吸います",
+      "reading": "すいます",
+      "meaning": "吸；抽",
+      "part_of_speech": "动词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "たばこを吸います",
+      "reading": "たばこをすいます",
+      "meaning": "抽烟",
+      "part_of_speech": "词组",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ジュース",
+      "reading": "ジュース",
+      "meaning": "果汁",
+      "part_of_speech": "名词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "魚",
+      "reading": "さかな",
+      "meaning": "鱼",
+      "part_of_speech": "名词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "レポート",
+      "reading": "レポート",
+      "meaning": "报告；小论文",
+      "part_of_speech": "名词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "庭",
+      "reading": "にわ",
+      "meaning": "庭院；院子",
+      "part_of_speech": "名词",
+      "lesson": "006",
+      "source": "lesson007.md"
     },
     {
       "word": "昼ごはん",
@@ -157,119 +365,258 @@
       "meaning": "午饭",
       "part_of_speech": "名词",
       "lesson": "006",
-      "source_text": "いっしょに昼ごはんを食べませんか"
+      "source": "lesson007.md"
     },
     {
-      "word": "行きました",
-      "reading": "いきました",
-      "meaning": "去了",
-      "part_of_speech": "动词",
+      "word": "牛乳",
+      "reading": "ぎゅうにゅう",
+      "meaning": "牛奶",
+      "part_of_speech": "名词",
       "lesson": "006",
-      "source_text": "日曜日京都へ行きました"
+      "source": "lesson007.md"
+    },
+    {
+      "word": "宿題",
+      "reading": "しゅくだい",
+      "meaning": "作业",
+      "part_of_speech": "名词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ごはん",
+      "reading": "ごはん",
+      "meaning": "米饭；饭",
+      "part_of_speech": "名词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ビール",
+      "reading": "ビール",
+      "meaning": "啤酒",
+      "part_of_speech": "名词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "いつも",
+      "reading": "いつも",
+      "meaning": "经常；总是",
+      "part_of_speech": "副词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "毎日屋",
+      "reading": "まいにちや",
+      "meaning": "每日屋",
+      "part_of_speech": "名词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "時々",
+      "reading": "ときどき",
+      "meaning": "有时",
+      "part_of_speech": "副词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "フランス屋",
+      "reading": "フランスや",
+      "meaning": "法国屋",
+      "part_of_speech": "名词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "大阪デパート",
+      "reading": "おおさかデパート",
+      "meaning": "大阪百货商店",
+      "part_of_speech": "名词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "鶴屋",
+      "reading": "つるや",
+      "meaning": "鹤屋",
+      "part_of_speech": "名词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "テニス",
+      "reading": "テニス",
+      "meaning": "网球",
+      "part_of_speech": "名词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "朝ごはん",
+      "reading": "あさごはん",
+      "meaning": "早饭",
+      "part_of_speech": "名词",
+      "lesson": "006",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "晩ごはん",
+      "reading": "ばんごはん",
+      "meaning": "晚饭",
+      "part_of_speech": "名词",
+      "lesson": "006",
+      "source": "lesson007.md"
     }
   ],
   "grammar_points": [
     {
-      "label": "名词を动词",
-      "pattern": "NをVます",
-      "explanation": "「を」标记动作对象，后接礼貌形动词。",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
+      "explanation": "他动词的宾语用助词「を」表示。「を」只用作助词，读作「お」。",
       "examples": [
-        "ジュースを飲みます",
-        "パンを食べます"
+        "わたしは本を読みます。",
+        "ジュースを飲みます。",
+        "お酒を飲みますか。",
+        "いいえ、飲みません。",
+        "毎朝何を食べますか。",
+        "パンと卵を食べます。",
+        "けさ何を食べましたか。",
+        "何も食べませんでした。"
       ],
       "negative_examples": [],
       "common_errors": [],
       "lesson": "006"
     },
     {
-      "label": "名词をします",
-      "pattern": "Nをします",
-      "explanation": "「Nをします」表示做某项活动、运动、任务或事情。",
+      "label": "动作名词",
+      "pattern": "名詞をします",
+      "explanation": "「します」可以接在很多名词后，使其作为动词使用，意思是做该名词所表示的内容。可以用于运动、游戏、集会、活动以及其他行为。",
       "examples": [
-        "サッカーをします",
-        "テニスをします",
-        "宿題をします",
-        "電話をします"
+        "サッカーをします。",
+        "トランプをします。",
+        "パーティーをします。",
+        "会議をします。",
+        "宿題をします。",
+        "電話をします。",
+        "仕事をします。",
+        "土曜日何をしましたか。",
+        "日本語を勉強しました。それから友達と映画を見ました。"
       ],
       "negative_examples": [],
       "common_errors": [],
       "lesson": "006"
     },
     {
-      "label": "何をしますか",
-      "pattern": "何をVますか",
-      "explanation": "「何を」用于询问动作对象。",
+      "label": "动作询问",
+      "pattern": "何をしますか",
+      "explanation": "「何をしますか」是询问要做什么的疑问句。询问过去做了什么时，用「何をしましたか」。",
       "examples": [
-        "何を食べますか"
+        "月曜日何をしますか。",
+        "京都へ行きます。",
+        "きのう何をしましたか。",
+        "サッカーをしました。",
+        "土曜日何をしましたか。",
+        "日本語を勉強しました。それから友達と映画を見ました。"
       ],
       "negative_examples": [],
       "common_errors": [],
       "lesson": "006"
     },
     {
-      "label": "地点で动词",
-      "pattern": "場所でVます",
-      "explanation": "「で」表示动作发生的地点。",
+      "label": "疑问词",
+      "pattern": "なん／なに",
+      "explanation": "「なん」和「なに」意思相同，都表示“什么”。后续词的第一个音属于「た行」「だ行」「な行」时，一般读作「なん」。带有量词时也读作「なん」。其他情况一般读作「なに」。",
       "examples": [
-        "駅で新聞を買います"
+        "それは何ですか。",
+        "何の本ですか。",
+        "寝るまえに、何と言いますか。",
+        "何で東京へ行きますか。",
+        "新幹線で行きます。",
+        "テレーザちゃんは何歳ですか。",
+        "何を買いますか。"
       ],
       "negative_examples": [],
       "common_errors": [],
       "lesson": "006"
     },
     {
-      "label": "地点へ行きます",
-      "pattern": "場所へ行きます",
-      "explanation": "「へ」表示移动方向，后接「行きます」表示去某地。",
+      "label": "动作场所",
+      "pattern": "名詞（場所）で動詞",
+      "explanation": "助词「で」接在表示场所的名词后，表示动作发生的场所。",
       "examples": [
-        "京都へ行きます"
+        "わたしは駅で新聞を買います。",
+        "どこでそのかばんを買いましたか。",
+        "メキシコで買いました。",
+        "駅で新聞を買います。"
       ],
       "negative_examples": [],
       "common_errors": [],
       "lesson": "006"
     },
     {
-      "label": "动词ませんか",
-      "pattern": "Vませんか",
-      "explanation": "「ませんか」用于邀请或提议对方一起做某事。",
+      "label": "邀请表达",
+      "pattern": "動詞ませんか",
+      "explanation": "「動詞ませんか」表示邀请听话人一起来做某事。语气比「動詞ましょう」更尊重对方。",
       "examples": [
-        "いっしょに京都へ行きませんか",
-        "いっしょに昼ごはんを食べませんか"
+        "いっしょに神戸へ行きませんか。",
+        "いっしょに京都へ行きませんか。",
+        "ええ、いいですね。",
+        "あしたテニスをしませんか。",
+        "ええ、いいですね。",
+        "ミラーさんもいっしょに行きませんか。"
       ],
       "negative_examples": [],
       "common_errors": [],
       "lesson": "006"
     },
     {
-      "label": "动词ましょう",
-      "pattern": "Vましょう",
-      "explanation": "「ましょう」用于提出一起做某事或回应提议。",
+      "label": "提议表达",
+      "pattern": "動詞ましょう",
+      "explanation": "「動詞ましょう」表示积极地提议、邀请。也可以表示积极响应对方的提议或邀请。",
       "examples": [
-        "ちょっと休みましょう",
-        "ええ、食べましょう"
+        "ちょっと休みましょう。",
+        "いっしょに昼ごはんを食べませんか。",
+        "ええ、食べましょう。",
+        "あした10時に駅で会いましょう。",
+        "わかりました。",
+        "10時に大阪駅で会いましょう。"
       ],
       "negative_examples": [],
       "common_errors": [],
       "lesson": "006"
     },
     {
-      "label": "过去式",
-      "pattern": "Vました",
-      "explanation": "「ました」表示过去发生的动作。",
+      "label": "理解确认",
+      "pattern": "〜か",
+      "explanation": "「か」是说话人在得到自己所不知道的新信息后表示认可、理解时的表达方式。这和「そうですか」中的「か」是相同的用法。",
       "examples": [
-        "デパートで紅茶を買いました",
-        "日曜日京都へ行きました"
+        "日曜日京都へ行きました。",
+        "京都ですか。いいですね。",
+        "そうですか。"
       ],
       "negative_examples": [],
       "common_errors": [],
       "lesson": "006"
     },
     {
-      "label": "过去式疑问句",
-      "pattern": "何をしましたか",
-      "explanation": "「何をしましたか」用于询问过去做了什么。",
+      "label": "邀请出行",
+      "pattern": "いっしょに行きませんか",
+      "explanation": "邀请别人一起外出或参加活动时，可以用「いっしょに行きませんか」。约定时间和地点时，可以用「時間に場所で会いましょう」。",
       "examples": [
-        "きのう何をしましたか"
+        "ミラーさん。",
+        "何ですか。",
+        "あした友達とお花見をします。",
+        "ミラーさんもいっしょに行きませんか。",
+        "いいですね。どこへ行きますか。",
+        "大阪城です。",
+        "何時に行きますか。",
+        "10時に大阪駅で会いましょう。",
+        "わかりました。",
+        "じゃ、またあした。"
       ],
       "negative_examples": [],
       "common_errors": [],
@@ -278,372 +625,2003 @@
   ],
   "examples": [
     {
-      "sentence": "ジュースを飲みます",
-      "meaning": "",
-      "label": "名词を动词",
-      "pattern": "NをVます",
+      "sentence": "わたしは本を読みます。",
+      "meaning": "我读书。",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
       "lesson": "006",
-      "source_section": "大家的日语 初级1 第6课测试素材"
+      "source_section": "动作对象"
     },
     {
-      "sentence": "パンを食べます",
-      "meaning": "",
-      "label": "名词を动词",
-      "pattern": "NをVます",
+      "sentence": "ジュースを飲みます。",
+      "meaning": "喝果汁。",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
       "lesson": "006",
-      "source_section": "大家的日语 初级1 第6课测试素材"
+      "source_section": "动作对象"
     },
     {
-      "sentence": "サッカーをします",
-      "meaning": "",
-      "label": "名词をします",
-      "pattern": "Nをします",
+      "sentence": "お酒を飲みますか。",
+      "meaning": "喝酒吗？",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
       "lesson": "006",
-      "source_section": "大家的日语 初级1 第6课测试素材"
+      "source_section": "动作对象"
     },
     {
-      "sentence": "テニスをします",
-      "meaning": "",
-      "label": "名词をします",
-      "pattern": "Nをします",
+      "sentence": "いいえ、飲みません。",
+      "meaning": "不，不喝。",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
       "lesson": "006",
-      "source_section": "大家的日语 初级1 第6课测试素材"
+      "source_section": "动作对象"
     },
     {
-      "sentence": "宿題をします",
-      "meaning": "",
-      "label": "名词をします",
-      "pattern": "Nをします",
+      "sentence": "毎朝何を食べますか。",
+      "meaning": "每天早上吃什么？",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
       "lesson": "006",
-      "source_section": "大家的日语 初级1 第6课测试素材"
+      "source_section": "动作对象"
     },
     {
-      "sentence": "電話をします",
-      "meaning": "",
-      "label": "名词をします",
-      "pattern": "Nをします",
+      "sentence": "パンと卵を食べます。",
+      "meaning": "吃面包和鸡蛋。",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
       "lesson": "006",
-      "source_section": "大家的日语 初级1 第6课测试素材"
+      "source_section": "动作对象"
     },
     {
-      "sentence": "京都へ行きます",
-      "meaning": "",
-      "label": "地点へ行きます",
-      "pattern": "場所へ行きます",
+      "sentence": "けさ何を食べましたか。",
+      "meaning": "今天早上吃了什么？",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
       "lesson": "006",
-      "source_section": "大家的日语 初级1 第6课测试素材"
+      "source_section": "动作对象"
     },
     {
-      "sentence": "駅で新聞を買います",
-      "meaning": "",
-      "label": "地点で动词",
-      "pattern": "場所でVます",
+      "sentence": "何も食べませんでした。",
+      "meaning": "什么也没吃。",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
       "lesson": "006",
-      "source_section": "大家的日语 初级1 第6课测试素材"
+      "source_section": "动作对象"
     },
     {
-      "sentence": "デパートで紅茶を買いました",
-      "meaning": "",
-      "label": "过去式",
-      "pattern": "Vました",
+      "sentence": "サッカーをします。",
+      "meaning": "踢足球。",
+      "label": "动作名词",
+      "pattern": "名詞をします",
       "lesson": "006",
-      "source_section": "大家的日语 初级1 第6课测试素材"
+      "source_section": "动作名词"
     },
     {
-      "sentence": "きのう何をしましたか",
-      "meaning": "",
-      "label": "过去式疑问句",
-      "pattern": "何をしましたか",
+      "sentence": "トランプをします。",
+      "meaning": "打牌。",
+      "label": "动作名词",
+      "pattern": "名詞をします",
       "lesson": "006",
-      "source_section": "大家的日语 初级1 第6课测试素材"
+      "source_section": "动作名词"
     },
     {
-      "sentence": "何を食べますか",
-      "meaning": "",
-      "label": "何をしますか",
-      "pattern": "何をVますか",
+      "sentence": "パーティーをします。",
+      "meaning": "举行晚会。",
+      "label": "动作名词",
+      "pattern": "名詞をします",
       "lesson": "006",
-      "source_section": "大家的日语 初级1 第6课测试素材"
+      "source_section": "动作名词"
     },
     {
-      "sentence": "いっしょに京都へ行きませんか",
-      "meaning": "",
-      "label": "动词ませんか",
-      "pattern": "Vませんか",
+      "sentence": "会議をします。",
+      "meaning": "开会。",
+      "label": "动作名词",
+      "pattern": "名詞をします",
       "lesson": "006",
-      "source_section": "大家的日语 初级1 第6课测试素材"
+      "source_section": "动作名词"
     },
     {
-      "sentence": "ちょっと休みましょう",
-      "meaning": "",
-      "label": "动词ましょう",
-      "pattern": "Vましょう",
+      "sentence": "宿題をします。",
+      "meaning": "写作业。",
+      "label": "动作名词",
+      "pattern": "名詞をします",
       "lesson": "006",
-      "source_section": "大家的日语 初级1 第6课测试素材"
+      "source_section": "动作名词"
     },
     {
-      "sentence": "いっしょに昼ごはんを食べませんか",
-      "meaning": "",
-      "label": "动词ませんか",
-      "pattern": "Vませんか",
+      "sentence": "電話をします。",
+      "meaning": "打电话。",
+      "label": "动作名词",
+      "pattern": "名詞をします",
       "lesson": "006",
-      "source_section": "大家的日语 初级1 第6课测试素材"
+      "source_section": "动作名词"
     },
     {
-      "sentence": "ええ、食べましょう",
-      "meaning": "",
-      "label": "动词ましょう",
-      "pattern": "Vましょう",
+      "sentence": "仕事をします。",
+      "meaning": "工作。",
+      "label": "动作名词",
+      "pattern": "名詞をします",
       "lesson": "006",
-      "source_section": "大家的日语 初级1 第6课测试素材"
+      "source_section": "动作名词"
     },
     {
-      "sentence": "日曜日京都へ行きました",
-      "meaning": "",
-      "label": "过去式",
-      "pattern": "Vました",
+      "sentence": "土曜日何をしましたか。",
+      "meaning": "星期六做了什么？",
+      "label": "动作名词",
+      "pattern": "名詞をします",
       "lesson": "006",
-      "source_section": "大家的日语 初级1 第6课测试素材"
+      "source_section": "动作名词"
     },
     {
-      "sentence": "京都ですか。いいですね",
-      "meaning": "",
-      "label": "unknown",
-      "pattern": "unknown",
+      "sentence": "日本語を勉強しました。それから友達と映画を見ました。",
+      "meaning": "学习了日语。然后和朋友看了电影。",
+      "label": "动作名词",
+      "pattern": "名詞をします",
       "lesson": "006",
-      "source_section": "大家的日语 初级1 第6课测试素材"
+      "source_section": "动作名词"
+    },
+    {
+      "sentence": "月曜日何をしますか。",
+      "meaning": "星期一做什么？",
+      "label": "动作询问",
+      "pattern": "何をしますか",
+      "lesson": "006",
+      "source_section": "动作询问"
+    },
+    {
+      "sentence": "京都へ行きます。",
+      "meaning": "去京都。",
+      "label": "动作询问",
+      "pattern": "何をしますか",
+      "lesson": "006",
+      "source_section": "动作询问"
+    },
+    {
+      "sentence": "きのう何をしましたか。",
+      "meaning": "昨天做了什么？",
+      "label": "动作询问",
+      "pattern": "何をしますか",
+      "lesson": "006",
+      "source_section": "动作询问"
+    },
+    {
+      "sentence": "サッカーをしました。",
+      "meaning": "踢足球了。",
+      "label": "动作询问",
+      "pattern": "何をしますか",
+      "lesson": "006",
+      "source_section": "动作询问"
+    },
+    {
+      "sentence": "土曜日何をしましたか。",
+      "meaning": "星期六做了什么？",
+      "label": "动作询问",
+      "pattern": "何をしますか",
+      "lesson": "006",
+      "source_section": "动作询问"
+    },
+    {
+      "sentence": "日本語を勉強しました。それから友達と映画を見ました。",
+      "meaning": "学习了日语。然后和朋友看了电影。",
+      "label": "动作询问",
+      "pattern": "何をしますか",
+      "lesson": "006",
+      "source_section": "动作询问"
+    },
+    {
+      "sentence": "それは何ですか。",
+      "meaning": "那是什么？",
+      "label": "疑问词",
+      "pattern": "なん／なに",
+      "lesson": "006",
+      "source_section": "疑问词"
+    },
+    {
+      "sentence": "何の本ですか。",
+      "meaning": "是什么书？",
+      "label": "疑问词",
+      "pattern": "なん／なに",
+      "lesson": "006",
+      "source_section": "疑问词"
+    },
+    {
+      "sentence": "寝るまえに、何と言いますか。",
+      "meaning": "睡觉之前说什么？",
+      "label": "疑问词",
+      "pattern": "なん／なに",
+      "lesson": "006",
+      "source_section": "疑问词"
+    },
+    {
+      "sentence": "何で東京へ行きますか。",
+      "meaning": "坐什么去东京？",
+      "label": "疑问词",
+      "pattern": "なん／なに",
+      "lesson": "006",
+      "source_section": "疑问词"
+    },
+    {
+      "sentence": "新幹線で行きます。",
+      "meaning": "坐新干线去。",
+      "label": "疑问词",
+      "pattern": "なん／なに",
+      "lesson": "006",
+      "source_section": "疑问词"
+    },
+    {
+      "sentence": "テレーザちゃんは何歳ですか。",
+      "meaning": "特蕾莎几岁？",
+      "label": "疑问词",
+      "pattern": "なん／なに",
+      "lesson": "006",
+      "source_section": "疑问词"
+    },
+    {
+      "sentence": "何を買いますか。",
+      "meaning": "买什么？",
+      "label": "疑问词",
+      "pattern": "なん／なに",
+      "lesson": "006",
+      "source_section": "疑问词"
+    },
+    {
+      "sentence": "わたしは駅で新聞を買います。",
+      "meaning": "我在车站买报纸。",
+      "label": "动作场所",
+      "pattern": "名詞（場所）で動詞",
+      "lesson": "006",
+      "source_section": "动作场所"
+    },
+    {
+      "sentence": "どこでそのかばんを買いましたか。",
+      "meaning": "在哪里买了那个包？",
+      "label": "动作场所",
+      "pattern": "名詞（場所）で動詞",
+      "lesson": "006",
+      "source_section": "动作场所"
+    },
+    {
+      "sentence": "メキシコで買いました。",
+      "meaning": "在墨西哥买的。",
+      "label": "动作场所",
+      "pattern": "名詞（場所）で動詞",
+      "lesson": "006",
+      "source_section": "动作场所"
+    },
+    {
+      "sentence": "駅で新聞を買います。",
+      "meaning": "在车站买报纸。",
+      "label": "动作场所",
+      "pattern": "名詞（場所）で動詞",
+      "lesson": "006",
+      "source_section": "动作场所"
+    },
+    {
+      "sentence": "いっしょに神戸へ行きませんか。",
+      "meaning": "一起去神户好吗？",
+      "label": "邀请表达",
+      "pattern": "動詞ませんか",
+      "lesson": "006",
+      "source_section": "邀请表达"
+    },
+    {
+      "sentence": "いっしょに京都へ行きませんか。",
+      "meaning": "一起去京都好吗？",
+      "label": "邀请表达",
+      "pattern": "動詞ませんか",
+      "lesson": "006",
+      "source_section": "邀请表达"
+    },
+    {
+      "sentence": "ええ、いいですね。",
+      "meaning": "嗯，好啊。",
+      "label": "邀请表达",
+      "pattern": "動詞ませんか",
+      "lesson": "006",
+      "source_section": "邀请表达"
+    },
+    {
+      "sentence": "あしたテニスをしませんか。",
+      "meaning": "明天打网球好吗？",
+      "label": "邀请表达",
+      "pattern": "動詞ませんか",
+      "lesson": "006",
+      "source_section": "邀请表达"
+    },
+    {
+      "sentence": "ええ、いいですね。",
+      "meaning": "嗯，好啊。",
+      "label": "邀请表达",
+      "pattern": "動詞ませんか",
+      "lesson": "006",
+      "source_section": "邀请表达"
+    },
+    {
+      "sentence": "ミラーさんもいっしょに行きませんか。",
+      "meaning": "米勒先生也一起去好吗？",
+      "label": "邀请表达",
+      "pattern": "動詞ませんか",
+      "lesson": "006",
+      "source_section": "邀请表达"
+    },
+    {
+      "sentence": "ちょっと休みましょう。",
+      "meaning": "稍微休息一下吧。",
+      "label": "提议表达",
+      "pattern": "動詞ましょう",
+      "lesson": "006",
+      "source_section": "提议表达"
+    },
+    {
+      "sentence": "いっしょに昼ごはんを食べませんか。",
+      "meaning": "一起吃午饭好吗？",
+      "label": "提议表达",
+      "pattern": "動詞ましょう",
+      "lesson": "006",
+      "source_section": "提议表达"
+    },
+    {
+      "sentence": "ええ、食べましょう。",
+      "meaning": "好啊，一起吃吧。",
+      "label": "提议表达",
+      "pattern": "動詞ましょう",
+      "lesson": "006",
+      "source_section": "提议表达"
+    },
+    {
+      "sentence": "あした10時に駅で会いましょう。",
+      "meaning": "明天10点在车站见吧。",
+      "label": "提议表达",
+      "pattern": "動詞ましょう",
+      "lesson": "006",
+      "source_section": "提议表达"
+    },
+    {
+      "sentence": "わかりました。",
+      "meaning": "明白了。",
+      "label": "提议表达",
+      "pattern": "動詞ましょう",
+      "lesson": "006",
+      "source_section": "提议表达"
+    },
+    {
+      "sentence": "10時に大阪駅で会いましょう。",
+      "meaning": "10点在大阪站见吧。",
+      "label": "提议表达",
+      "pattern": "動詞ましょう",
+      "lesson": "006",
+      "source_section": "提议表达"
+    },
+    {
+      "sentence": "日曜日京都へ行きました。",
+      "meaning": "星期天去京都了。",
+      "label": "理解确认",
+      "pattern": "〜か",
+      "lesson": "006",
+      "source_section": "理解确认"
+    },
+    {
+      "sentence": "京都ですか。いいですね。",
+      "meaning": "京都呀，挺好的呢。",
+      "label": "理解确认",
+      "pattern": "〜か",
+      "lesson": "006",
+      "source_section": "理解确认"
+    },
+    {
+      "sentence": "そうですか。",
+      "meaning": "是吗？",
+      "label": "理解确认",
+      "pattern": "〜か",
+      "lesson": "006",
+      "source_section": "理解确认"
+    },
+    {
+      "sentence": "ミラーさん。",
+      "meaning": "米勒先生。",
+      "label": "邀请出行",
+      "pattern": "いっしょに行きませんか",
+      "lesson": "006",
+      "source_section": "邀请出行"
+    },
+    {
+      "sentence": "何ですか。",
+      "meaning": "什么事？",
+      "label": "邀请出行",
+      "pattern": "いっしょに行きませんか",
+      "lesson": "006",
+      "source_section": "邀请出行"
+    },
+    {
+      "sentence": "あした友達とお花見をします。",
+      "meaning": "明天和朋友去赏花。",
+      "label": "邀请出行",
+      "pattern": "いっしょに行きませんか",
+      "lesson": "006",
+      "source_section": "邀请出行"
+    },
+    {
+      "sentence": "ミラーさんもいっしょに行きませんか。",
+      "meaning": "米勒先生也一起去好吗？",
+      "label": "邀请出行",
+      "pattern": "いっしょに行きませんか",
+      "lesson": "006",
+      "source_section": "邀请出行"
+    },
+    {
+      "sentence": "いいですね。どこへ行きますか。",
+      "meaning": "好啊。去哪里？",
+      "label": "邀请出行",
+      "pattern": "いっしょに行きませんか",
+      "lesson": "006",
+      "source_section": "邀请出行"
+    },
+    {
+      "sentence": "大阪城です。",
+      "meaning": "大阪城。",
+      "label": "邀请出行",
+      "pattern": "いっしょに行きませんか",
+      "lesson": "006",
+      "source_section": "邀请出行"
+    },
+    {
+      "sentence": "何時に行きますか。",
+      "meaning": "几点去？",
+      "label": "邀请出行",
+      "pattern": "いっしょに行きませんか",
+      "lesson": "006",
+      "source_section": "邀请出行"
+    },
+    {
+      "sentence": "10時に大阪駅で会いましょう。",
+      "meaning": "10点在大阪站见吧。",
+      "label": "邀请出行",
+      "pattern": "いっしょに行きませんか",
+      "lesson": "006",
+      "source_section": "邀请出行"
+    },
+    {
+      "sentence": "わかりました。",
+      "meaning": "明白了。",
+      "label": "邀请出行",
+      "pattern": "いっしょに行きませんか",
+      "lesson": "006",
+      "source_section": "邀请出行"
+    },
+    {
+      "sentence": "じゃ、またあした。",
+      "meaning": "那么，明天见。",
+      "label": "邀请出行",
+      "pattern": "いっしょに行きませんか",
+      "lesson": "006",
+      "source_section": "邀请出行"
     }
   ],
   "dialogues": [],
   "exercises": [
     {
-      "prompt": "きのう何をしましたか",
-      "answer": "",
-      "label": "过去式疑问句",
-      "pattern": "何をしましたか",
+      "prompt": "请把下面中文翻译成日语：\n“我读书。”",
+      "answer": "わたしは本を読みます。",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
       "lesson": "006",
-      "type": "recognition"
+      "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "何を食べますか",
-      "answer": "",
-      "label": "何をしますか",
-      "pattern": "何をVますか",
+      "prompt": "请改正下面句子：\nわたしは本読みます。",
+      "answer": "わたしは本を読みます。",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
       "lesson": "006",
-      "type": "recognition"
+      "type": "correction"
     },
     {
-      "prompt": "いっしょに京都へ行きませんか",
-      "answer": "",
-      "label": "动词ませんか",
-      "pattern": "Vませんか",
+      "prompt": "请填写括号中的关键语法：\nわたしは本を読み（　）。",
+      "answer": "ます",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
       "lesson": "006",
-      "type": "recognition"
+      "type": "fill_blank"
     },
     {
-      "prompt": "ちょっと休みましょう",
-      "answer": "",
-      "label": "动词ましょう",
-      "pattern": "Vましょう",
+      "prompt": "请把下面中文翻译成日语：\n“喝果汁。”",
+      "answer": "ジュースを飲みます。",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
       "lesson": "006",
-      "type": "recognition"
+      "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "いっしょに昼ごはんを食べませんか",
-      "answer": "",
-      "label": "动词ませんか",
-      "pattern": "Vませんか",
+      "prompt": "请改正下面句子：\nジュース飲みます。",
+      "answer": "ジュースを飲みます。",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
       "lesson": "006",
-      "type": "recognition"
+      "type": "correction"
     },
     {
-      "prompt": "ええ、食べましょう",
-      "answer": "",
-      "label": "动词ましょう",
-      "pattern": "Vましょう",
+      "prompt": "请填写括号中的关键语法：\nジュースを飲み（　）。",
+      "answer": "ます",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
       "lesson": "006",
-      "type": "recognition"
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“喝酒吗？”",
+      "answer": "お酒を飲みますか。",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nお酒飲みますか。",
+      "answer": "お酒を飲みますか。",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
+      "lesson": "006",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nお酒（　）飲みますか。",
+      "answer": "を",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，不喝。”",
+      "answer": "いいえ、飲みません。",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいいえ、飲み（　）。",
+      "answer": "ません",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“每天早上吃什么？”",
+      "answer": "毎朝何を食べますか。",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n毎朝何食べますか。",
+      "answer": "毎朝何を食べますか。",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
+      "lesson": "006",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n毎朝何（　）食べますか。",
+      "answer": "を",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“吃面包和鸡蛋。”",
+      "answer": "パンと卵を食べます。",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nパンと卵食べます。",
+      "answer": "パンと卵を食べます。",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
+      "lesson": "006",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nパンと卵を食べ（　）。",
+      "answer": "ます",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“今天早上吃了什么？”",
+      "answer": "けさ何を食べましたか。",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nけさ何食べましたか。",
+      "answer": "けさ何を食べましたか。",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
+      "lesson": "006",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nけさ何（　）食べましたか。",
+      "answer": "を",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“什么也没吃。”",
+      "answer": "何も食べませんでした。",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n何も食べ（　）。",
+      "answer": "ませんでした",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“踢足球。”",
+      "answer": "サッカーをします。",
+      "label": "动作名词",
+      "pattern": "名詞をします",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nサッカー（　）します。",
+      "answer": "を",
+      "label": "动作名词",
+      "pattern": "名詞をします",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“打牌。”",
+      "answer": "トランプをします。",
+      "label": "动作名词",
+      "pattern": "名詞をします",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nトランプ（　）します。",
+      "answer": "を",
+      "label": "动作名词",
+      "pattern": "名詞をします",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“举行晚会。”",
+      "answer": "パーティーをします。",
+      "label": "动作名词",
+      "pattern": "名詞をします",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nパーティー（　）します。",
+      "answer": "を",
+      "label": "动作名词",
+      "pattern": "名詞をします",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“开会。”",
+      "answer": "会議をします。",
+      "label": "动作名词",
+      "pattern": "名詞をします",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n会議（　）します。",
+      "answer": "を",
+      "label": "动作名词",
+      "pattern": "名詞をします",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“写作业。”",
+      "answer": "宿題をします。",
+      "label": "动作名词",
+      "pattern": "名詞をします",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n宿題（　）します。",
+      "answer": "を",
+      "label": "动作名词",
+      "pattern": "名詞をします",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“打电话。”",
+      "answer": "電話をします。",
+      "label": "动作名词",
+      "pattern": "名詞をします",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n電話（　）します。",
+      "answer": "を",
+      "label": "动作名词",
+      "pattern": "名詞をします",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“工作。”",
+      "answer": "仕事をします。",
+      "label": "动作名词",
+      "pattern": "名詞をします",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n仕事（　）します。",
+      "answer": "を",
+      "label": "动作名词",
+      "pattern": "名詞をします",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“星期六做了什么？”",
+      "answer": "土曜日何をしましたか。",
+      "label": "动作名词",
+      "pattern": "名詞をします",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n土曜日何（　）しましたか。",
+      "answer": "を",
+      "label": "动作名词",
+      "pattern": "名詞をします",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“学习了日语。然后和朋友看了电影。”",
+      "answer": "日本語を勉強しました。それから友達と映画を見ました。",
+      "label": "动作名词",
+      "pattern": "名詞をします",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n日本語を勉強しました。（　）から友達と映画を見ました。",
+      "answer": "それ",
+      "label": "动作名词",
+      "pattern": "名詞をします",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“星期一做什么？”",
+      "answer": "月曜日何をしますか。",
+      "label": "动作询问",
+      "pattern": "何をしますか",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n月曜日何（　）しますか。",
+      "answer": "を",
+      "label": "动作询问",
+      "pattern": "何をしますか",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“去京都。”",
+      "answer": "京都へ行きます。",
+      "label": "动作询问",
+      "pattern": "何をしますか",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n京都（　）行きます。",
+      "answer": "へ",
+      "label": "动作询问",
+      "pattern": "何をしますか",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“昨天做了什么？”",
+      "answer": "きのう何をしましたか。",
+      "label": "动作询问",
+      "pattern": "何をしますか",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nきのう何（　）しましたか。",
+      "answer": "を",
+      "label": "动作询问",
+      "pattern": "何をしますか",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“踢足球了。”",
+      "answer": "サッカーをしました。",
+      "label": "动作询问",
+      "pattern": "何をしますか",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nサッカー（　）しました。",
+      "answer": "を",
+      "label": "动作询问",
+      "pattern": "何をしますか",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那是什么？”",
+      "answer": "それは何ですか。",
+      "label": "疑问词",
+      "pattern": "なん／なに",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n（　）は何ですか。",
+      "answer": "それ",
+      "label": "疑问词",
+      "pattern": "なん／なに",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是什么书？”",
+      "answer": "何の本ですか。",
+      "label": "疑问词",
+      "pattern": "なん／なに",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“睡觉之前说什么？”",
+      "answer": "寝るまえに、何と言いますか。",
+      "label": "疑问词",
+      "pattern": "なん／なに",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n寝るまえ（　）、何と言いますか。",
+      "answer": "に",
+      "label": "疑问词",
+      "pattern": "なん／なに",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“坐什么去东京？”",
+      "answer": "何で東京へ行きますか。",
+      "label": "疑问词",
+      "pattern": "なん／なに",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n何で東京（　）行きますか。",
+      "answer": "へ",
+      "label": "疑问词",
+      "pattern": "なん／なに",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“坐新干线去。”",
+      "answer": "新幹線で行きます。",
+      "label": "疑问词",
+      "pattern": "なん／なに",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“特蕾莎几岁？”",
+      "answer": "テレーザちゃんは何歳ですか。",
+      "label": "疑问词",
+      "pattern": "なん／なに",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“买什么？”",
+      "answer": "何を買いますか。",
+      "label": "疑问词",
+      "pattern": "なん／なに",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n何（　）買いますか。",
+      "answer": "を",
+      "label": "疑问词",
+      "pattern": "なん／なに",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我在车站买报纸。”",
+      "answer": "わたしは駅で新聞を買います。",
+      "label": "动作场所",
+      "pattern": "名詞（場所）で動詞",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nわたしは駅に新聞を買います。",
+      "answer": "わたしは駅で新聞を買います。",
+      "label": "动作场所",
+      "pattern": "名詞（場所）で動詞",
+      "lesson": "006",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしは駅で新聞を買い（　）。",
+      "answer": "ます",
+      "label": "动作场所",
+      "pattern": "名詞（場所）で動詞",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在哪里买了那个包？”",
+      "answer": "どこでそのかばんを買いましたか。",
+      "label": "动作场所",
+      "pattern": "名詞（場所）で動詞",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nどこにそのかばんを買いましたか。",
+      "answer": "どこでそのかばんを買いましたか。",
+      "label": "动作场所",
+      "pattern": "名詞（場所）で動詞",
+      "lesson": "006",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nどこでそのかばん（　）買いましたか。",
+      "answer": "を",
+      "label": "动作场所",
+      "pattern": "名詞（場所）で動詞",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在墨西哥买的。”",
+      "answer": "メキシコで買いました。",
+      "label": "动作场所",
+      "pattern": "名詞（場所）で動詞",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nメキシコに買いました。",
+      "answer": "メキシコで買いました。",
+      "label": "动作场所",
+      "pattern": "名詞（場所）で動詞",
+      "lesson": "006",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nメキシコで買い（　）。",
+      "answer": "ました",
+      "label": "动作场所",
+      "pattern": "名詞（場所）で動詞",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在车站买报纸。”",
+      "answer": "駅で新聞を買います。",
+      "label": "动作场所",
+      "pattern": "名詞（場所）で動詞",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n駅に新聞を買います。",
+      "answer": "駅で新聞を買います。",
+      "label": "动作场所",
+      "pattern": "名詞（場所）で動詞",
+      "lesson": "006",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n駅で新聞を買い（　）。",
+      "answer": "ます",
+      "label": "动作场所",
+      "pattern": "名詞（場所）で動詞",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“一起去神户好吗？”",
+      "answer": "いっしょに神戸へ行きませんか。",
+      "label": "邀请表达",
+      "pattern": "動詞ませんか",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nいっしょに神戸へ行きますか。",
+      "answer": "いっしょに神戸へ行きませんか。",
+      "label": "邀请表达",
+      "pattern": "動詞ませんか",
+      "lesson": "006",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいっしょに神戸へ行き（　）。",
+      "answer": "ませんか",
+      "label": "邀请表达",
+      "pattern": "動詞ませんか",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“一起去京都好吗？”",
+      "answer": "いっしょに京都へ行きませんか。",
+      "label": "邀请表达",
+      "pattern": "動詞ませんか",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nいっしょに京都へ行きますか。",
+      "answer": "いっしょに京都へ行きませんか。",
+      "label": "邀请表达",
+      "pattern": "動詞ませんか",
+      "lesson": "006",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいっしょに京都へ行き（　）。",
+      "answer": "ませんか",
+      "label": "邀请表达",
+      "pattern": "動詞ませんか",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“嗯，好啊。”",
+      "answer": "ええ、いいですね。",
+      "label": "邀请表达",
+      "pattern": "動詞ませんか",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nええ、いいです（　）。",
+      "answer": "ね",
+      "label": "邀请表达",
+      "pattern": "動詞ませんか",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“明天打网球好吗？”",
+      "answer": "あしたテニスをしませんか。",
+      "label": "邀请表达",
+      "pattern": "動詞ませんか",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nあしたテニスをしますか。",
+      "answer": "あしたテニスをしませんか。",
+      "label": "邀请表达",
+      "pattern": "動詞ませんか",
+      "lesson": "006",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあしたテニスをし（　）。",
+      "answer": "ませんか",
+      "label": "邀请表达",
+      "pattern": "動詞ませんか",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生也一起去好吗？”",
+      "answer": "ミラーさんもいっしょに行きませんか。",
+      "label": "邀请表达",
+      "pattern": "動詞ませんか",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nミラーさんもいっしょに行きますか。",
+      "answer": "ミラーさんもいっしょに行きませんか。",
+      "label": "邀请表达",
+      "pattern": "動詞ませんか",
+      "lesson": "006",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nミラーさんもいっしょに行き（　）。",
+      "answer": "ませんか",
+      "label": "邀请表达",
+      "pattern": "動詞ませんか",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“稍微休息一下吧。”",
+      "answer": "ちょっと休みましょう。",
+      "label": "提议表达",
+      "pattern": "動詞ましょう",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nちょっと休みます。",
+      "answer": "ちょっと休みましょう。",
+      "label": "提议表达",
+      "pattern": "動詞ましょう",
+      "lesson": "006",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nちょっと休み（　）。",
+      "answer": "ましょう",
+      "label": "提议表达",
+      "pattern": "動詞ましょう",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“一起吃午饭好吗？”",
+      "answer": "いっしょに昼ごはんを食べませんか。",
+      "label": "提议表达",
+      "pattern": "動詞ましょう",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいっしょに昼ごはんを食べ（　）。",
+      "answer": "ませんか",
+      "label": "提议表达",
+      "pattern": "動詞ましょう",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“好啊，一起吃吧。”",
+      "answer": "ええ、食べましょう。",
+      "label": "提议表达",
+      "pattern": "動詞ましょう",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nええ、食べます。",
+      "answer": "ええ、食べましょう。",
+      "label": "提议表达",
+      "pattern": "動詞ましょう",
+      "lesson": "006",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nええ、食べ（　）。",
+      "answer": "ましょう",
+      "label": "提议表达",
+      "pattern": "動詞ましょう",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“明天10点在车站见吧。”",
+      "answer": "あした10時に駅で会いましょう。",
+      "label": "提议表达",
+      "pattern": "動詞ましょう",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nあした10時に駅で会います。",
+      "answer": "あした10時に駅で会いましょう。",
+      "label": "提议表达",
+      "pattern": "動詞ましょう",
+      "lesson": "006",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあした10時に駅で会い（　）。",
+      "answer": "ましょう",
+      "label": "提议表达",
+      "pattern": "動詞ましょう",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“明白了。”",
+      "answer": "わかりました。",
+      "label": "提议表达",
+      "pattern": "動詞ましょう",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわかり（　）。",
+      "answer": "ました",
+      "label": "提议表达",
+      "pattern": "動詞ましょう",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“10点在大阪站见吧。”",
+      "answer": "10時に大阪駅で会いましょう。",
+      "label": "提议表达",
+      "pattern": "動詞ましょう",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n10時に大阪駅で会います。",
+      "answer": "10時に大阪駅で会いましょう。",
+      "label": "提议表达",
+      "pattern": "動詞ましょう",
+      "lesson": "006",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n10時に大阪駅で会い（　）。",
+      "answer": "ましょう",
+      "label": "提议表达",
+      "pattern": "動詞ましょう",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“星期天去京都了。”",
+      "answer": "日曜日京都へ行きました。",
+      "label": "理解确认",
+      "pattern": "〜か",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n日曜日京都（　）行きました。",
+      "answer": "へ",
+      "label": "理解确认",
+      "pattern": "〜か",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“京都呀，挺好的呢。”",
+      "answer": "京都ですか。いいですね。",
+      "label": "理解确认",
+      "pattern": "〜か",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n京都ですか。いいです（　）。",
+      "answer": "ね",
+      "label": "理解确认",
+      "pattern": "〜か",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是吗？”",
+      "answer": "そうですか。",
+      "label": "理解确认",
+      "pattern": "〜か",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生。”",
+      "answer": "ミラーさん。",
+      "label": "邀请出行",
+      "pattern": "いっしょに行きませんか",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“什么事？”",
+      "answer": "何ですか。",
+      "label": "邀请出行",
+      "pattern": "いっしょに行きませんか",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“明天和朋友去赏花。”",
+      "answer": "あした友達とお花見をします。",
+      "label": "邀请出行",
+      "pattern": "いっしょに行きませんか",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあした友達とお花見（　）します。",
+      "answer": "を",
+      "label": "邀请出行",
+      "pattern": "いっしょに行きませんか",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“好啊。去哪里？”",
+      "answer": "いいですね。どこへ行きますか。",
+      "label": "邀请出行",
+      "pattern": "いっしょに行きませんか",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいいですね。どこ（　）行きますか。",
+      "answer": "へ",
+      "label": "邀请出行",
+      "pattern": "いっしょに行きませんか",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“大阪城。”",
+      "answer": "大阪城です。",
+      "label": "邀请出行",
+      "pattern": "いっしょに行きませんか",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“几点去？”",
+      "answer": "何時に行きますか。",
+      "label": "邀请出行",
+      "pattern": "いっしょに行きませんか",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n何時（　）行きますか。",
+      "answer": "に",
+      "label": "邀请出行",
+      "pattern": "いっしょに行きませんか",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那么，明天见。”",
+      "answer": "じゃ、またあした。",
+      "label": "邀请出行",
+      "pattern": "いっしょに行きませんか",
+      "lesson": "006",
+      "type": "translate_zh_to_ja"
     }
   ],
   "training_candidates": [
     {
-      "text": "ジュースを飲みます",
-      "label": "名词を动词",
-      "explanation": "「を」标记动作对象，后接礼貌形动词。",
-      "pattern": "NをVます",
+      "text": "わたしは本を読みます。",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
+      "explanation": "「本を」表示读的对象。",
       "lesson": "006",
       "subject": "japanese",
       "course": "minna_no_nihongo",
-      "source": "structured_lesson.json",
-      "status": "pending"
+      "source": "lesson007.md"
     },
     {
-      "text": "パンを食べます",
-      "label": "名词を动词",
-      "explanation": "「を」标记动作对象，后接礼貌形动词。",
-      "pattern": "NをVます",
+      "text": "ジュースを飲みます。",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
+      "explanation": "「ジュースを」表示喝的对象。",
       "lesson": "006",
       "subject": "japanese",
       "course": "minna_no_nihongo",
-      "source": "structured_lesson.json",
-      "status": "pending"
+      "source": "lesson007.md"
     },
     {
-      "text": "サッカーをします",
-      "label": "名词をします",
-      "explanation": "「Nをします」表示做某项活动、运动、任务或事情。",
-      "pattern": "Nをします",
+      "text": "お酒を飲みますか。",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
+      "explanation": "「お酒を」表示喝的对象。",
       "lesson": "006",
       "subject": "japanese",
       "course": "minna_no_nihongo",
-      "source": "structured_lesson.json",
-      "status": "pending"
+      "source": "lesson007.md"
     },
     {
-      "text": "テニスをします",
-      "label": "名词をします",
-      "explanation": "「Nをします」表示做某项活动、运动、任务或事情。",
-      "pattern": "Nをします",
+      "text": "いいえ、飲みません。",
+      "label": "动作对象",
+      "pattern": "動詞ません",
+      "explanation": "否定回答时动词用否定形。",
       "lesson": "006",
       "subject": "japanese",
       "course": "minna_no_nihongo",
-      "source": "structured_lesson.json",
-      "status": "pending"
+      "source": "lesson007.md"
     },
     {
-      "text": "宿題をします",
-      "label": "名词をします",
-      "explanation": "「Nをします」表示做某项活动、运动、任务或事情。",
-      "pattern": "Nをします",
+      "text": "毎朝何を食べますか。",
+      "label": "动作对象",
+      "pattern": "何を動詞ますか",
+      "explanation": "「何を」询问动作对象。",
       "lesson": "006",
       "subject": "japanese",
       "course": "minna_no_nihongo",
-      "source": "structured_lesson.json",
-      "status": "pending"
+      "source": "lesson007.md"
     },
     {
-      "text": "電話をします",
-      "label": "名词をします",
-      "explanation": "「Nをします」表示做某项活动、运动、任务或事情。",
-      "pattern": "Nをします",
+      "text": "パンと卵を食べます。",
+      "label": "动作对象",
+      "pattern": "名詞を動詞",
+      "explanation": "「パンと卵を」表示吃的对象。",
       "lesson": "006",
       "subject": "japanese",
       "course": "minna_no_nihongo",
-      "source": "structured_lesson.json",
-      "status": "pending"
+      "source": "lesson007.md"
     },
     {
-      "text": "京都へ行きます",
-      "label": "地点へ行きます",
-      "explanation": "「へ」表示移动方向，后接「行きます」表示去某地。",
-      "pattern": "場所へ行きます",
+      "text": "けさ何を食べましたか。",
+      "label": "动作对象",
+      "pattern": "何を動詞ましたか",
+      "explanation": "询问过去吃了什么。",
       "lesson": "006",
       "subject": "japanese",
       "course": "minna_no_nihongo",
-      "source": "structured_lesson.json",
-      "status": "pending"
+      "source": "lesson007.md"
     },
     {
-      "text": "駅で新聞を買います",
-      "label": "地点で动词",
-      "explanation": "「で」表示动作发生的地点。",
-      "pattern": "場所でVます",
+      "text": "何も食べませんでした。",
+      "label": "全面否定",
+      "pattern": "何も動詞ませんでした",
+      "explanation": "「何も」与否定形连用，表示什么也没做。",
       "lesson": "006",
       "subject": "japanese",
       "course": "minna_no_nihongo",
-      "source": "structured_lesson.json",
-      "status": "pending"
+      "source": "lesson007.md"
     },
     {
-      "text": "デパートで紅茶を買いました",
-      "label": "过去式",
-      "explanation": "「ました」表示过去发生的动作。",
-      "pattern": "Vました",
+      "text": "サッカーをします。",
+      "label": "动作名词",
+      "pattern": "名詞をします",
+      "explanation": "「します」接运动名词，表示做该运动。",
       "lesson": "006",
       "subject": "japanese",
       "course": "minna_no_nihongo",
-      "source": "structured_lesson.json",
-      "status": "pending"
+      "source": "lesson007.md"
     },
     {
-      "text": "きのう何をしましたか",
-      "label": "过去式疑问句",
-      "explanation": "「何をしましたか」用于询问过去做了什么。",
+      "text": "トランプをします。",
+      "label": "动作名词",
+      "pattern": "名詞をします",
+      "explanation": "「します」接游戏名词，表示玩该游戏。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "パーティーをします。",
+      "label": "动作名词",
+      "pattern": "名詞をします",
+      "explanation": "「します」接活动名词，表示举行活动。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "会議をします。",
+      "label": "动作名词",
+      "pattern": "名詞をします",
+      "explanation": "「します」接集会名词，表示开会。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "宿題をします。",
+      "label": "动作名词",
+      "pattern": "名詞をします",
+      "explanation": "「します」接行为名词，表示做作业。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "電話をします。",
+      "label": "动作名词",
+      "pattern": "名詞をします",
+      "explanation": "「します」接行为名词，表示打电话。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "仕事をします。",
+      "label": "动作名词",
+      "pattern": "名詞をします",
+      "explanation": "「します」接行为名词，表示工作。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "土曜日何をしましたか。",
+      "label": "动作名词",
       "pattern": "何をしましたか",
+      "explanation": "询问过去做了什么。",
       "lesson": "006",
       "subject": "japanese",
       "course": "minna_no_nihongo",
-      "source": "structured_lesson.json",
-      "status": "pending"
+      "source": "lesson007.md"
     },
     {
-      "text": "何を食べますか",
-      "label": "何をしますか",
-      "explanation": "「何を」用于询问动作对象。",
-      "pattern": "何をVますか",
+      "text": "日本語を勉強しました。それから友達と映画を見ました。",
+      "label": "动作名词",
+      "pattern": "名詞をします",
+      "explanation": "「勉強しました」表示学习了。",
       "lesson": "006",
       "subject": "japanese",
       "course": "minna_no_nihongo",
-      "source": "structured_lesson.json",
-      "status": "pending"
+      "source": "lesson007.md"
     },
     {
-      "text": "いっしょに京都へ行きませんか",
-      "label": "动词ませんか",
-      "explanation": "「ませんか」用于邀请或提议对方一起做某事。",
-      "pattern": "Vませんか",
+      "text": "月曜日何をしますか。",
+      "label": "动作询问",
+      "pattern": "何をしますか",
+      "explanation": "询问将要做什么。",
       "lesson": "006",
       "subject": "japanese",
       "course": "minna_no_nihongo",
-      "source": "structured_lesson.json",
-      "status": "pending"
+      "source": "lesson007.md"
     },
     {
-      "text": "ちょっと休みましょう",
-      "label": "动词ましょう",
-      "explanation": "「ましょう」用于提出一起做某事或回应提议。",
-      "pattern": "Vましょう",
+      "text": "京都へ行きます。",
+      "label": "动作询问",
+      "pattern": "場所へ行きます",
+      "explanation": "回答具体行为。",
       "lesson": "006",
       "subject": "japanese",
       "course": "minna_no_nihongo",
-      "source": "structured_lesson.json",
-      "status": "pending"
+      "source": "lesson007.md"
     },
     {
-      "text": "いっしょに昼ごはんを食べませんか",
-      "label": "动词ませんか",
-      "explanation": "「ませんか」用于邀请或提议对方一起做某事。",
-      "pattern": "Vませんか",
+      "text": "きのう何をしましたか。",
+      "label": "动作询问",
+      "pattern": "何をしましたか",
+      "explanation": "询问过去做了什么。",
       "lesson": "006",
       "subject": "japanese",
       "course": "minna_no_nihongo",
-      "source": "structured_lesson.json",
-      "status": "pending"
+      "source": "lesson007.md"
     },
     {
-      "text": "ええ、食べましょう",
-      "label": "动词ましょう",
-      "explanation": "「ましょう」用于提出一起做某事或回应提议。",
-      "pattern": "Vましょう",
+      "text": "サッカーをしました。",
+      "label": "动作询问",
+      "pattern": "名詞をしました",
+      "explanation": "回答过去做的事情。",
       "lesson": "006",
       "subject": "japanese",
       "course": "minna_no_nihongo",
-      "source": "structured_lesson.json",
-      "status": "pending"
+      "source": "lesson007.md"
     },
     {
-      "text": "日曜日京都へ行きました",
-      "label": "过去式",
-      "explanation": "「ました」表示过去发生的动作。",
-      "pattern": "Vました",
+      "text": "土曜日何をしましたか。",
+      "label": "动作询问",
+      "pattern": "何をしましたか",
+      "explanation": "询问星期六做了什么。",
       "lesson": "006",
       "subject": "japanese",
       "course": "minna_no_nihongo",
-      "source": "structured_lesson.json",
-      "status": "pending"
+      "source": "lesson007.md"
+    },
+    {
+      "text": "日本語を勉強しました。それから友達と映画を見ました。",
+      "label": "动作询问",
+      "pattern": "動詞ました",
+      "explanation": "用过去形回答过去的行为。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "それは何ですか。",
+      "label": "疑问词",
+      "pattern": "何ですか",
+      "explanation": "「何」后接「です」时读作「なん」。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "何の本ですか。",
+      "label": "疑问词",
+      "pattern": "何の名詞ですか",
+      "explanation": "「何」后接「の」时读作「なん」。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "寝るまえに、何と言いますか。",
+      "label": "疑问词",
+      "pattern": "何と言いますか",
+      "explanation": "「何」后接「と」时读作「なん」。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "何で東京へ行きますか。",
+      "label": "疑问词",
+      "pattern": "何で行きますか",
+      "explanation": "「何で」可以询问手段、方法。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "新幹線で行きます。",
+      "label": "疑问词",
+      "pattern": "名詞で行きます",
+      "explanation": "用交通工具回答手段。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "テレーザちゃんは何歳ですか。",
+      "label": "疑问词",
+      "pattern": "何歳ですか",
+      "explanation": "带有量词时读作「なん」。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "何を買いますか。",
+      "label": "疑问词",
+      "pattern": "何を動詞ますか",
+      "explanation": "「何を」一般读作「なにを」。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしは駅で新聞を買います。",
+      "label": "动作场所",
+      "pattern": "名詞（場所）で動詞",
+      "explanation": "「駅で」表示买报纸的场所。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どこでそのかばんを買いましたか。",
+      "label": "动作场所",
+      "pattern": "どこで動詞ましたか",
+      "explanation": "「どこで」询问动作发生的场所。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "メキシコで買いました。",
+      "label": "动作场所",
+      "pattern": "名詞（場所）で動詞ました",
+      "explanation": "「メキシコで」表示购买的场所。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "駅で新聞を買います。",
+      "label": "动作场所",
+      "pattern": "名詞（場所）で動詞",
+      "explanation": "「で」表示动作发生的地点。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いっしょに神戸へ行きませんか。",
+      "label": "邀请表达",
+      "pattern": "動詞ませんか",
+      "explanation": "「ませんか」表示邀请对方。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いっしょに京都へ行きませんか。",
+      "label": "邀请表达",
+      "pattern": "動詞ませんか",
+      "explanation": "邀请对方一起去京都。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ええ、いいですね。",
+      "label": "邀请表达",
+      "pattern": "いいですね",
+      "explanation": "接受邀请时使用。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あしたテニスをしませんか。",
+      "label": "邀请表达",
+      "pattern": "動詞ませんか",
+      "explanation": "邀请对方明天打网球。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ええ、いいですね。",
+      "label": "邀请表达",
+      "pattern": "いいですね",
+      "explanation": "表示赞成邀请。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんもいっしょに行きませんか。",
+      "label": "邀请表达",
+      "pattern": "動詞ませんか",
+      "explanation": "「も」表示米勒先生也一起。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ちょっと休みましょう。",
+      "label": "提议表达",
+      "pattern": "動詞ましょう",
+      "explanation": "表示积极地提议休息。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いっしょに昼ごはんを食べませんか。",
+      "label": "提议表达",
+      "pattern": "動詞ませんか",
+      "explanation": "用「ませんか」邀请对方。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ええ、食べましょう。",
+      "label": "提议表达",
+      "pattern": "動詞ましょう",
+      "explanation": "积极响应对方的邀请。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あした10時に駅で会いましょう。",
+      "label": "提议表达",
+      "pattern": "動詞ましょう",
+      "explanation": "提议约定见面的时间和地点。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わかりました。",
+      "label": "提议表达",
+      "pattern": "分かりました",
+      "explanation": "表示明白或同意安排。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "10時に大阪駅で会いましょう。",
+      "label": "提议表达",
+      "pattern": "動詞ましょう",
+      "explanation": "约定见面的时间和地点。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "日曜日京都へ行きました。",
+      "label": "理解确认",
+      "pattern": "〜ました",
+      "explanation": "说话人提供新信息。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "京都ですか。いいですね。",
+      "label": "理解确认",
+      "pattern": "〜ですか",
+      "explanation": "「か」表示听到新信息后的认可、理解。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そうですか。",
+      "label": "理解确认",
+      "pattern": "そうですか",
+      "explanation": "表示听到新信息后的理解。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさん。",
+      "label": "邀请出行",
+      "pattern": "呼びかけ",
+      "explanation": "称呼对方，引起注意。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "何ですか。",
+      "label": "邀请出行",
+      "pattern": "何ですか",
+      "explanation": "询问有什么事。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あした友達とお花見をします。",
+      "label": "邀请出行",
+      "pattern": "名詞をします",
+      "explanation": "「お花見をします」表示赏花。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんもいっしょに行きませんか。",
+      "label": "邀请出行",
+      "pattern": "動詞ませんか",
+      "explanation": "邀请对方一起去。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいですね。どこへ行きますか。",
+      "label": "邀请出行",
+      "pattern": "いいですね",
+      "explanation": "表示赞成，并询问目的地。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "大阪城です。",
+      "label": "邀请出行",
+      "pattern": "名詞です",
+      "explanation": "回答目的地。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "何時に行きますか。",
+      "label": "邀请出行",
+      "pattern": "何時に動詞ますか",
+      "explanation": "询问出发时间。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "10時に大阪駅で会いましょう。",
+      "label": "邀请出行",
+      "pattern": "時間に場所で会いましょう",
+      "explanation": "约定见面的时间和地点。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わかりました。",
+      "label": "邀请出行",
+      "pattern": "分かりました",
+      "explanation": "表示明白安排。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "じゃ、またあした。",
+      "label": "邀请出行",
+      "pattern": "じゃ、また［あした］",
+      "explanation": "分别时使用的寒暄语。",
+      "lesson": "006",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
     }
   ],
   "notes": [
-    "Rule-based first pass from OCR Markdown. Please review before approving training samples."
+    "Incremental import batch: 20260522_205427_bb98122c",
+    "Exercises regenerated from structured examples."
   ]
 }

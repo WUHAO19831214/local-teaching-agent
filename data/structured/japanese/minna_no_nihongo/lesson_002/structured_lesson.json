@@ -1,0 +1,2118 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "002",
+  "title": "これは辞書です",
+  "source_files": [
+    "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent-inputs/minna_lesson007/lesson007.md"
+  ],
+  "vocabulary": [
+    {
+      "word": "これ",
+      "reading": "これ",
+      "meaning": "这",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "辞書",
+      "reading": "じしょ",
+      "meaning": "字典",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "それ",
+      "reading": "それ",
+      "meaning": "那",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "傘",
+      "reading": "かさ",
+      "meaning": "伞",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "この〜",
+      "reading": "この〜",
+      "meaning": "这个〜",
+      "part_of_speech": "连体词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ボールペン",
+      "reading": "ボールペン",
+      "meaning": "圆珠笔",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "そう",
+      "reading": "そう",
+      "meaning": "是的",
+      "part_of_speech": "副词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "そうです",
+      "reading": "そうです",
+      "meaning": "是这样",
+      "part_of_speech": "句子",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ノート",
+      "reading": "ノート",
+      "meaning": "笔记本",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "手帳",
+      "reading": "てちょう",
+      "meaning": "记事本",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "何",
+      "reading": "なん",
+      "meaning": "什么",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "名刺",
+      "reading": "めいし",
+      "meaning": "名片",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "雑誌",
+      "reading": "ざっし",
+      "meaning": "杂志",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "コンピューター",
+      "reading": "コンピューター",
+      "meaning": "电脑",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "あれ",
+      "reading": "あれ",
+      "meaning": "那",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "鞄",
+      "reading": "かばん",
+      "meaning": "皮包；提包",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "鍵",
+      "reading": "かぎ",
+      "meaning": "钥匙",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "これからお世話になります",
+      "reading": "これからおせわになります",
+      "meaning": "今后会承蒙您关照",
+      "part_of_speech": "寒暄语",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "こんにちは",
+      "reading": "こんにちは",
+      "meaning": "你好",
+      "part_of_speech": "感叹词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "こちらこそよろしくお願いします",
+      "reading": "こちらこそよろしくおねがいします",
+      "meaning": "哪里，也请您多多关照",
+      "part_of_speech": "寒暄语",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "あのう",
+      "reading": "あのう",
+      "meaning": "那个……",
+      "part_of_speech": "感叹词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "えっ",
+      "reading": "えっ",
+      "meaning": "啊",
+      "part_of_speech": "感叹词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "コーヒー",
+      "reading": "コーヒー",
+      "meaning": "咖啡",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "どうぞ",
+      "reading": "どうぞ",
+      "meaning": "请",
+      "part_of_speech": "副词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ありがとう",
+      "reading": "ありがとう",
+      "meaning": "谢谢",
+      "part_of_speech": "寒暄语",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ありがとうございます",
+      "reading": "ありがとうございます",
+      "meaning": "谢谢",
+      "part_of_speech": "寒暄语",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "机",
+      "reading": "つくえ",
+      "meaning": "桌子",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "新聞",
+      "reading": "しんぶん",
+      "meaning": "报纸",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "シャープペンシル",
+      "reading": "シャープペンシル",
+      "meaning": "自动铅笔",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "車",
+      "reading": "くるま",
+      "meaning": "汽车",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "本",
+      "reading": "ほん",
+      "meaning": "书",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "日本語",
+      "reading": "にほんご",
+      "meaning": "日语",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "〜語",
+      "reading": "〜ご",
+      "meaning": "〜语",
+      "part_of_speech": "接尾词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "テレビ",
+      "reading": "テレビ",
+      "meaning": "电视",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "時計",
+      "reading": "とけい",
+      "meaning": "钟表",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ラジオ",
+      "reading": "ラジオ",
+      "meaning": "收音机",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "カメラ",
+      "reading": "カメラ",
+      "meaning": "照相机",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "鉛筆",
+      "reading": "えんぴつ",
+      "meaning": "铅笔",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "椅子",
+      "reading": "いす",
+      "meaning": "椅子",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "CD",
+      "reading": "シーディー",
+      "meaning": "CD；光盘",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お土産",
+      "reading": "おみやげ",
+      "meaning": "礼物；土特产",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "チョコレート",
+      "reading": "チョコレート",
+      "meaning": "巧克力",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "英語",
+      "reading": "えいご",
+      "meaning": "英语",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "そうですか",
+      "reading": "そうですか",
+      "meaning": "是吗",
+      "part_of_speech": "寒暄语",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "カード",
+      "reading": "カード",
+      "meaning": "卡片",
+      "part_of_speech": "名词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "違います",
+      "reading": "ちがいます",
+      "meaning": "不是",
+      "part_of_speech": "寒暄语",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "あ",
+      "reading": "あ",
+      "meaning": "啊",
+      "part_of_speech": "感叹词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "その〜",
+      "reading": "その〜",
+      "meaning": "那个〜",
+      "part_of_speech": "连体词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "あの〜",
+      "reading": "あの〜",
+      "meaning": "那个〜",
+      "part_of_speech": "连体词",
+      "lesson": "002",
+      "source": "lesson007.md"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "指示代词",
+      "pattern": "これ／それ／あれ",
+      "explanation": "「これ」「それ」「あれ」作名词使用，指代物体。「これ」指离说话人近的物体。「それ」指离听话人近的物体。「あれ」指离说话人和听话人都比较远的物体。",
+      "examples": [
+        "これは辞書です。",
+        "それはわたしの傘です。",
+        "それは辞書ですか。",
+        "これはだれの傘ですか。",
+        "それは何ですか。",
+        "名刺です。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "002"
+    },
+    {
+      "label": "连体指示词",
+      "pattern": "この名詞／その名詞／あの名詞",
+      "explanation": "修饰名词时使用「この」「その」「あの」。「この」修饰离说话人近的事物，「その」修饰离听话人近的事物，「あの」修饰离说话人和听话人都比较远的事物。",
+      "examples": [
+        "この本はわたしのです。",
+        "あの方はどなたですか。",
+        "このかぎはだれのですか。",
+        "わたしのです。",
+        "その雑誌はコンピューターの雑誌です。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "002"
+    },
+    {
+      "label": "判断回答",
+      "pattern": "そうです",
+      "explanation": "名词句中，在回答判断是否的疑问句时，肯定回答常常使用「そう」，可以回答「はい、そうです」。否定回答时一般不用「そう」，而多使用「違います」，或直接告知正确的答案。",
+      "examples": [
+        "これはボールペンですか。",
+        "はい、そうです。",
+        "それはノートですか。",
+        "いいえ、手帳です。",
+        "それはミラーさんのですか。",
+        "いいえ、違います。",
+        "それはシャープペンシルですか。",
+        "いいえ、ボールペンです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "002"
+    },
+    {
+      "label": "选择疑问",
+      "pattern": "〜か、〜か",
+      "explanation": "这是对两个及两个以上的并列内容进行回答的疑问句。回答时不用加「はい」或「いいえ」，直接重复自己选择的内容即可。",
+      "examples": [
+        "これは「9」ですか、「7」ですか。",
+        "「9」です。",
+        "これはボールペンですか、シャープペンシルですか。",
+        "ボールペンです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "002"
+    },
+    {
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "explanation": "「の」用于名词1修饰名词2。名词1可以说明名词2，与事物有关；也可以表示名词2的所属。",
+      "examples": [
+        "それは何の雑誌ですか。",
+        "コンピューターの雑誌です。",
+        "これはコンピューターの本です。",
+        "これはわたしの本です。",
+        "あれはだれのかばんですか。",
+        "佐藤さんのかばんです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "002"
+    },
+    {
+      "label": "名词省略",
+      "pattern": "名詞のです",
+      "explanation": "答句中，「の」可以代替问句中出现的名词。这样的「の」可以用来代替物品，但不能用来代替人。",
+      "examples": [
+        "この本はわたしのです。",
+        "あれはだれのかばんですか。",
+        "佐藤さんのです。",
+        "このかばんはあなたのですか。",
+        "いいえ、わたしのじゃありません。",
+        "ミラーさんはIMCの社員ですか。",
+        "はい、IMCの社員です。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "002"
+    },
+    {
+      "label": "礼貌表达",
+      "pattern": "お〜",
+      "explanation": "「お」可以接在名词前，表示郑重的语气。",
+      "examples": [
+        "お土産です。",
+        "お酒です。",
+        "これ、お土産です。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "002"
+    },
+    {
+      "label": "理解确认",
+      "pattern": "そうですか",
+      "explanation": "在听到新的信息时，用这句话表示知道了。句尾语调下降。",
+      "examples": [
+        "この鍵はあなたのですか。",
+        "いいえ、違います。シュミットさんのです。",
+        "そうですか。",
+        "これはミラーさんのですか。",
+        "いいえ、わたしのじゃありません。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "002"
+    },
+    {
+      "label": "初次拜访",
+      "pattern": "これからお世話になります",
+      "explanation": "搬家、初次拜访或今后要受到对方照顾时，可以说「これからお世話になります」「どうぞよろしくお願いします」。对方回应时可以说「こちらこそよろしくお願いします」。",
+      "examples": [
+        "はい。どなたですか。",
+        "408のサントスです。",
+        "こんにちは。サントスです。",
+        "これからお世話になります。",
+        "どうぞよろしくお願いします。",
+        "こちらこそよろしくお願いします。",
+        "あのう、これ、コーヒーです。どうぞ。",
+        "どうもありがとうございます。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "002"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "これは辞書です。",
+      "meaning": "这是字典。",
+      "label": "指示代词",
+      "pattern": "これ／それ／あれ",
+      "lesson": "002",
+      "source_section": "指示代词"
+    },
+    {
+      "sentence": "それはわたしの傘です。",
+      "meaning": "那是我的伞。",
+      "label": "指示代词",
+      "pattern": "これ／それ／あれ",
+      "lesson": "002",
+      "source_section": "指示代词"
+    },
+    {
+      "sentence": "それは辞書ですか。",
+      "meaning": "那是字典吗？",
+      "label": "指示代词",
+      "pattern": "これ／それ／あれ",
+      "lesson": "002",
+      "source_section": "指示代词"
+    },
+    {
+      "sentence": "これはだれの傘ですか。",
+      "meaning": "这是谁的伞？",
+      "label": "指示代词",
+      "pattern": "これ／それ／あれ",
+      "lesson": "002",
+      "source_section": "指示代词"
+    },
+    {
+      "sentence": "それは何ですか。",
+      "meaning": "那是什么？",
+      "label": "指示代词",
+      "pattern": "これ／それ／あれ",
+      "lesson": "002",
+      "source_section": "指示代词"
+    },
+    {
+      "sentence": "名刺です。",
+      "meaning": "是名片。",
+      "label": "指示代词",
+      "pattern": "これ／それ／あれ",
+      "lesson": "002",
+      "source_section": "指示代词"
+    },
+    {
+      "sentence": "この本はわたしのです。",
+      "meaning": "这本书是我的。",
+      "label": "连体指示词",
+      "pattern": "この名詞／その名詞／あの名詞",
+      "lesson": "002",
+      "source_section": "连体指示词"
+    },
+    {
+      "sentence": "あの方はどなたですか。",
+      "meaning": "那一位是谁？",
+      "label": "连体指示词",
+      "pattern": "この名詞／その名詞／あの名詞",
+      "lesson": "002",
+      "source_section": "连体指示词"
+    },
+    {
+      "sentence": "このかぎはだれのですか。",
+      "meaning": "这把钥匙是谁的？",
+      "label": "连体指示词",
+      "pattern": "この名詞／その名詞／あの名詞",
+      "lesson": "002",
+      "source_section": "连体指示词"
+    },
+    {
+      "sentence": "わたしのです。",
+      "meaning": "是我的。",
+      "label": "连体指示词",
+      "pattern": "この名詞／その名詞／あの名詞",
+      "lesson": "002",
+      "source_section": "连体指示词"
+    },
+    {
+      "sentence": "その雑誌はコンピューターの雑誌です。",
+      "meaning": "那本杂志是电脑杂志。",
+      "label": "连体指示词",
+      "pattern": "この名詞／その名詞／あの名詞",
+      "lesson": "002",
+      "source_section": "连体指示词"
+    },
+    {
+      "sentence": "これはボールペンですか。",
+      "meaning": "这是圆珠笔吗？",
+      "label": "判断回答",
+      "pattern": "そうです",
+      "lesson": "002",
+      "source_section": "判断回答"
+    },
+    {
+      "sentence": "はい、そうです。",
+      "meaning": "是的，是。",
+      "label": "判断回答",
+      "pattern": "そうです",
+      "lesson": "002",
+      "source_section": "判断回答"
+    },
+    {
+      "sentence": "それはノートですか。",
+      "meaning": "那是笔记本吗？",
+      "label": "判断回答",
+      "pattern": "そうです",
+      "lesson": "002",
+      "source_section": "判断回答"
+    },
+    {
+      "sentence": "いいえ、手帳です。",
+      "meaning": "不，是记事本。",
+      "label": "判断回答",
+      "pattern": "そうです",
+      "lesson": "002",
+      "source_section": "判断回答"
+    },
+    {
+      "sentence": "それはミラーさんのですか。",
+      "meaning": "那是米勒先生的吗？",
+      "label": "判断回答",
+      "pattern": "そうです",
+      "lesson": "002",
+      "source_section": "判断回答"
+    },
+    {
+      "sentence": "いいえ、違います。",
+      "meaning": "不，不是。",
+      "label": "判断回答",
+      "pattern": "そうです",
+      "lesson": "002",
+      "source_section": "判断回答"
+    },
+    {
+      "sentence": "それはシャープペンシルですか。",
+      "meaning": "那是自动铅笔吗？",
+      "label": "判断回答",
+      "pattern": "そうです",
+      "lesson": "002",
+      "source_section": "判断回答"
+    },
+    {
+      "sentence": "いいえ、ボールペンです。",
+      "meaning": "不，是圆珠笔。",
+      "label": "判断回答",
+      "pattern": "そうです",
+      "lesson": "002",
+      "source_section": "判断回答"
+    },
+    {
+      "sentence": "これは「9」ですか、「7」ですか。",
+      "meaning": "这是“9”，还是“7”？",
+      "label": "选择疑问",
+      "pattern": "〜か、〜か",
+      "lesson": "002",
+      "source_section": "选择疑问"
+    },
+    {
+      "sentence": "「9」です。",
+      "meaning": "是“9”。",
+      "label": "选择疑问",
+      "pattern": "〜か、〜か",
+      "lesson": "002",
+      "source_section": "选择疑问"
+    },
+    {
+      "sentence": "これはボールペンですか、シャープペンシルですか。",
+      "meaning": "这是圆珠笔，还是自动铅笔？",
+      "label": "选择疑问",
+      "pattern": "〜か、〜か",
+      "lesson": "002",
+      "source_section": "选择疑问"
+    },
+    {
+      "sentence": "ボールペンです。",
+      "meaning": "是圆珠笔。",
+      "label": "选择疑问",
+      "pattern": "〜か、〜か",
+      "lesson": "002",
+      "source_section": "选择疑问"
+    },
+    {
+      "sentence": "それは何の雑誌ですか。",
+      "meaning": "那是什么杂志？",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "lesson": "002",
+      "source_section": "名词修饰"
+    },
+    {
+      "sentence": "コンピューターの雑誌です。",
+      "meaning": "是电脑杂志。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "lesson": "002",
+      "source_section": "名词修饰"
+    },
+    {
+      "sentence": "これはコンピューターの本です。",
+      "meaning": "这是电脑方面的书。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "lesson": "002",
+      "source_section": "名词修饰"
+    },
+    {
+      "sentence": "これはわたしの本です。",
+      "meaning": "这是我的书。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "lesson": "002",
+      "source_section": "名词修饰"
+    },
+    {
+      "sentence": "あれはだれのかばんですか。",
+      "meaning": "那是谁的包？",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "lesson": "002",
+      "source_section": "名词修饰"
+    },
+    {
+      "sentence": "佐藤さんのかばんです。",
+      "meaning": "是佐藤先生的包。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "lesson": "002",
+      "source_section": "名词修饰"
+    },
+    {
+      "sentence": "この本はわたしのです。",
+      "meaning": "这本书是我的。",
+      "label": "名词省略",
+      "pattern": "名詞のです",
+      "lesson": "002",
+      "source_section": "名词省略"
+    },
+    {
+      "sentence": "あれはだれのかばんですか。",
+      "meaning": "那是谁的包？",
+      "label": "名词省略",
+      "pattern": "名詞のです",
+      "lesson": "002",
+      "source_section": "名词省略"
+    },
+    {
+      "sentence": "佐藤さんのです。",
+      "meaning": "是佐藤先生的。",
+      "label": "名词省略",
+      "pattern": "名詞のです",
+      "lesson": "002",
+      "source_section": "名词省略"
+    },
+    {
+      "sentence": "このかばんはあなたのですか。",
+      "meaning": "这个包是你的吗？",
+      "label": "名词省略",
+      "pattern": "名詞のです",
+      "lesson": "002",
+      "source_section": "名词省略"
+    },
+    {
+      "sentence": "いいえ、わたしのじゃありません。",
+      "meaning": "不，不是我的。",
+      "label": "名词省略",
+      "pattern": "名詞のです",
+      "lesson": "002",
+      "source_section": "名词省略"
+    },
+    {
+      "sentence": "ミラーさんはIMCの社員ですか。",
+      "meaning": "米勒先生是IMC公司的职员吗？",
+      "label": "名词省略",
+      "pattern": "名詞のです",
+      "lesson": "002",
+      "source_section": "名词省略"
+    },
+    {
+      "sentence": "はい、IMCの社員です。",
+      "meaning": "是的，是IMC公司的职员。",
+      "label": "名词省略",
+      "pattern": "名詞のです",
+      "lesson": "002",
+      "source_section": "名词省略"
+    },
+    {
+      "sentence": "お土産です。",
+      "meaning": "是礼物。",
+      "label": "礼貌表达",
+      "pattern": "お〜",
+      "lesson": "002",
+      "source_section": "礼貌表达"
+    },
+    {
+      "sentence": "お酒です。",
+      "meaning": "是酒。",
+      "label": "礼貌表达",
+      "pattern": "お〜",
+      "lesson": "002",
+      "source_section": "礼貌表达"
+    },
+    {
+      "sentence": "これ、お土産です。",
+      "meaning": "这是礼物。",
+      "label": "礼貌表达",
+      "pattern": "お〜",
+      "lesson": "002",
+      "source_section": "礼貌表达"
+    },
+    {
+      "sentence": "この鍵はあなたのですか。",
+      "meaning": "这把钥匙是你的吗？",
+      "label": "理解确认",
+      "pattern": "そうですか",
+      "lesson": "002",
+      "source_section": "理解确认"
+    },
+    {
+      "sentence": "いいえ、違います。シュミットさんのです。",
+      "meaning": "不，不是。是施密特先生的。",
+      "label": "理解确认",
+      "pattern": "そうですか",
+      "lesson": "002",
+      "source_section": "理解确认"
+    },
+    {
+      "sentence": "そうですか。",
+      "meaning": "是吗。",
+      "label": "理解确认",
+      "pattern": "そうですか",
+      "lesson": "002",
+      "source_section": "理解确认"
+    },
+    {
+      "sentence": "これはミラーさんのですか。",
+      "meaning": "这是米勒先生的吗？",
+      "label": "理解确认",
+      "pattern": "そうですか",
+      "lesson": "002",
+      "source_section": "理解确认"
+    },
+    {
+      "sentence": "いいえ、わたしのじゃありません。",
+      "meaning": "不，不是我的。",
+      "label": "理解确认",
+      "pattern": "そうですか",
+      "lesson": "002",
+      "source_section": "理解确认"
+    },
+    {
+      "sentence": "はい。どなたですか。",
+      "meaning": "是的。是哪位？",
+      "label": "初次拜访",
+      "pattern": "これからお世話になります",
+      "lesson": "002",
+      "source_section": "初次拜访"
+    },
+    {
+      "sentence": "408のサントスです。",
+      "meaning": "我是408的桑托斯。",
+      "label": "初次拜访",
+      "pattern": "これからお世話になります",
+      "lesson": "002",
+      "source_section": "初次拜访"
+    },
+    {
+      "sentence": "こんにちは。サントスです。",
+      "meaning": "你好。我是桑托斯。",
+      "label": "初次拜访",
+      "pattern": "これからお世話になります",
+      "lesson": "002",
+      "source_section": "初次拜访"
+    },
+    {
+      "sentence": "これからお世話になります。",
+      "meaning": "今后会承蒙您关照。",
+      "label": "初次拜访",
+      "pattern": "これからお世話になります",
+      "lesson": "002",
+      "source_section": "初次拜访"
+    },
+    {
+      "sentence": "どうぞよろしくお願いします。",
+      "meaning": "请多多关照。",
+      "label": "初次拜访",
+      "pattern": "これからお世話になります",
+      "lesson": "002",
+      "source_section": "初次拜访"
+    },
+    {
+      "sentence": "こちらこそよろしくお願いします。",
+      "meaning": "哪里，也请您多多关照。",
+      "label": "初次拜访",
+      "pattern": "これからお世話になります",
+      "lesson": "002",
+      "source_section": "初次拜访"
+    },
+    {
+      "sentence": "あのう、これ、コーヒーです。どうぞ。",
+      "meaning": "那个，这是咖啡。请收下。",
+      "label": "初次拜访",
+      "pattern": "これからお世話になります",
+      "lesson": "002",
+      "source_section": "初次拜访"
+    },
+    {
+      "sentence": "どうもありがとうございます。",
+      "meaning": "非常感谢。",
+      "label": "初次拜访",
+      "pattern": "これからお世話になります",
+      "lesson": "002",
+      "source_section": "初次拜访"
+    }
+  ],
+  "dialogues": [],
+  "exercises": [
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这是字典。”",
+      "answer": "これは辞書です。",
+      "label": "指示代词",
+      "pattern": "これ／それ／あれ",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nこのは辞書です。",
+      "answer": "これは辞書です。",
+      "label": "指示代词",
+      "pattern": "これ／それ／あれ",
+      "lesson": "002",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那是我的伞。”",
+      "answer": "それはわたしの傘です。",
+      "label": "指示代词",
+      "pattern": "これ／それ／あれ",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nそのはわたしの傘です。",
+      "answer": "それはわたしの傘です。",
+      "label": "指示代词",
+      "pattern": "これ／それ／あれ",
+      "lesson": "002",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n（　）はわたしの傘です。",
+      "answer": "それ",
+      "label": "指示代词",
+      "pattern": "これ／それ／あれ",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那是字典吗？”",
+      "answer": "それは辞書ですか。",
+      "label": "指示代词",
+      "pattern": "これ／それ／あれ",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nそのは辞書ですか。",
+      "answer": "それは辞書ですか。",
+      "label": "指示代词",
+      "pattern": "これ／それ／あれ",
+      "lesson": "002",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n（　）は辞書ですか。",
+      "answer": "それ",
+      "label": "指示代词",
+      "pattern": "これ／それ／あれ",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这是谁的伞？”",
+      "answer": "これはだれの傘ですか。",
+      "label": "指示代词",
+      "pattern": "これ／それ／あれ",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nこのはだれの傘ですか。",
+      "answer": "これはだれの傘ですか。",
+      "label": "指示代词",
+      "pattern": "これ／それ／あれ",
+      "lesson": "002",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那是什么？”",
+      "answer": "それは何ですか。",
+      "label": "指示代词",
+      "pattern": "これ／それ／あれ",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nそのは何ですか。",
+      "answer": "それは何ですか。",
+      "label": "指示代词",
+      "pattern": "これ／それ／あれ",
+      "lesson": "002",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n（　）は何ですか。",
+      "answer": "それ",
+      "label": "指示代词",
+      "pattern": "これ／それ／あれ",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是名片。”",
+      "answer": "名刺です。",
+      "label": "指示代词",
+      "pattern": "これ／それ／あれ",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这本书是我的。”",
+      "answer": "この本はわたしのです。",
+      "label": "连体指示词",
+      "pattern": "この名詞／その名詞／あの名詞",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nこれ本はわたしのです。",
+      "answer": "この本はわたしのです。",
+      "label": "连体指示词",
+      "pattern": "この名詞／その名詞／あの名詞",
+      "lesson": "002",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n（　）本はわたしのです。",
+      "answer": "この",
+      "label": "连体指示词",
+      "pattern": "この名詞／その名詞／あの名詞",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那一位是谁？”",
+      "answer": "あの方はどなたですか。",
+      "label": "连体指示词",
+      "pattern": "この名詞／その名詞／あの名詞",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nあれ方はどなたですか。",
+      "answer": "あの方はどなたですか。",
+      "label": "连体指示词",
+      "pattern": "この名詞／その名詞／あの名詞",
+      "lesson": "002",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这把钥匙是谁的？”",
+      "answer": "このかぎはだれのですか。",
+      "label": "连体指示词",
+      "pattern": "この名詞／その名詞／あの名詞",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nこれかぎはだれのですか。",
+      "answer": "このかぎはだれのですか。",
+      "label": "连体指示词",
+      "pattern": "この名詞／その名詞／あの名詞",
+      "lesson": "002",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n（　）かぎはだれのですか。",
+      "answer": "この",
+      "label": "连体指示词",
+      "pattern": "この名詞／その名詞／あの名詞",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是我的。”",
+      "answer": "わたしのです。",
+      "label": "连体指示词",
+      "pattern": "この名詞／その名詞／あの名詞",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那本杂志是电脑杂志。”",
+      "answer": "その雑誌はコンピューターの雑誌です。",
+      "label": "连体指示词",
+      "pattern": "この名詞／その名詞／あの名詞",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nそれ雑誌はコンピューターの雑誌です。",
+      "answer": "その雑誌はコンピューターの雑誌です。",
+      "label": "连体指示词",
+      "pattern": "この名詞／その名詞／あの名詞",
+      "lesson": "002",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这是圆珠笔吗？”",
+      "answer": "これはボールペンですか。",
+      "label": "判断回答",
+      "pattern": "そうです",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是的，是。”",
+      "answer": "はい、そうです。",
+      "label": "判断回答",
+      "pattern": "そうです",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那是笔记本吗？”",
+      "answer": "それはノートですか。",
+      "label": "判断回答",
+      "pattern": "そうです",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n（　）はノートですか。",
+      "answer": "それ",
+      "label": "判断回答",
+      "pattern": "そうです",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，是记事本。”",
+      "answer": "いいえ、手帳です。",
+      "label": "判断回答",
+      "pattern": "そうです",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那是米勒先生的吗？”",
+      "answer": "それはミラーさんのですか。",
+      "label": "判断回答",
+      "pattern": "そうです",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n（　）はミラーさんのですか。",
+      "answer": "それ",
+      "label": "判断回答",
+      "pattern": "そうです",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，不是。”",
+      "answer": "いいえ、違います。",
+      "label": "判断回答",
+      "pattern": "そうです",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那是自动铅笔吗？”",
+      "answer": "それはシャープペンシルですか。",
+      "label": "判断回答",
+      "pattern": "そうです",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n（　）はシャープペンシルですか。",
+      "answer": "それ",
+      "label": "判断回答",
+      "pattern": "そうです",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，是圆珠笔。”",
+      "answer": "いいえ、ボールペンです。",
+      "label": "判断回答",
+      "pattern": "そうです",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这是“9”，还是“7”？”",
+      "answer": "これは「9」ですか、「7」ですか。",
+      "label": "选择疑问",
+      "pattern": "〜か、〜か",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是“9”。”",
+      "answer": "「9」です。",
+      "label": "选择疑问",
+      "pattern": "〜か、〜か",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这是圆珠笔，还是自动铅笔？”",
+      "answer": "これはボールペンですか、シャープペンシルですか。",
+      "label": "选择疑问",
+      "pattern": "〜か、〜か",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是圆珠笔。”",
+      "answer": "ボールペンです。",
+      "label": "选择疑问",
+      "pattern": "〜か、〜か",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那是什么杂志？”",
+      "answer": "それは何の雑誌ですか。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nそれは何雑誌ですか。",
+      "answer": "それは何の雑誌ですか。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "lesson": "002",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n（　）は何の雑誌ですか。",
+      "answer": "それ",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是电脑杂志。”",
+      "answer": "コンピューターの雑誌です。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nコンピューター雑誌です。",
+      "answer": "コンピューターの雑誌です。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "lesson": "002",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这是电脑方面的书。”",
+      "answer": "これはコンピューターの本です。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nこれはコンピューター本です。",
+      "answer": "これはコンピューターの本です。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "lesson": "002",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这是我的书。”",
+      "answer": "これはわたしの本です。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nこれはわたし本です。",
+      "answer": "これはわたしの本です。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "lesson": "002",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那是谁的包？”",
+      "answer": "あれはだれのかばんですか。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nあれはだれかばんですか。",
+      "answer": "あれはだれのかばんですか。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "lesson": "002",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是佐藤先生的包。”",
+      "answer": "佐藤さんのかばんです。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n佐藤さんかばんです。",
+      "answer": "佐藤さんのかばんです。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "lesson": "002",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是佐藤先生的。”",
+      "answer": "佐藤さんのです。",
+      "label": "名词省略",
+      "pattern": "名詞のです",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这个包是你的吗？”",
+      "answer": "このかばんはあなたのですか。",
+      "label": "名词省略",
+      "pattern": "名詞のです",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n（　）かばんはあなたのですか。",
+      "answer": "この",
+      "label": "名词省略",
+      "pattern": "名詞のです",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，不是我的。”",
+      "answer": "いいえ、わたしのじゃありません。",
+      "label": "名词省略",
+      "pattern": "名詞のです",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいいえ、わたしの（　）。",
+      "answer": "じゃありません",
+      "label": "名词省略",
+      "pattern": "名詞のです",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生是IMC公司的职员吗？”",
+      "answer": "ミラーさんはIMCの社員ですか。",
+      "label": "名词省略",
+      "pattern": "名詞のです",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是的，是IMC公司的职员。”",
+      "answer": "はい、IMCの社員です。",
+      "label": "名词省略",
+      "pattern": "名詞のです",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是礼物。”",
+      "answer": "お土産です。",
+      "label": "礼貌表达",
+      "pattern": "お〜",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是酒。”",
+      "answer": "お酒です。",
+      "label": "礼貌表达",
+      "pattern": "お〜",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这是礼物。”",
+      "answer": "これ、お土産です。",
+      "label": "礼貌表达",
+      "pattern": "お〜",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这把钥匙是你的吗？”",
+      "answer": "この鍵はあなたのですか。",
+      "label": "理解确认",
+      "pattern": "そうですか",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n（　）鍵はあなたのですか。",
+      "answer": "この",
+      "label": "理解确认",
+      "pattern": "そうですか",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，不是。是施密特先生的。”",
+      "answer": "いいえ、違います。シュミットさんのです。",
+      "label": "理解确认",
+      "pattern": "そうですか",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是吗。”",
+      "answer": "そうですか。",
+      "label": "理解确认",
+      "pattern": "そうですか",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这是米勒先生的吗？”",
+      "answer": "これはミラーさんのですか。",
+      "label": "理解确认",
+      "pattern": "そうですか",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是的。是哪位？”",
+      "answer": "はい。どなたですか。",
+      "label": "初次拜访",
+      "pattern": "これからお世話になります",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我是408的桑托斯。”",
+      "answer": "408のサントスです。",
+      "label": "初次拜访",
+      "pattern": "これからお世話になります",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“你好。我是桑托斯。”",
+      "answer": "こんにちは。サントスです。",
+      "label": "初次拜访",
+      "pattern": "これからお世話になります",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nこん（　）ちは。サントスです。",
+      "answer": "に",
+      "label": "初次拜访",
+      "pattern": "これからお世話になります",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“今后会承蒙您关照。”",
+      "answer": "これからお世話になります。",
+      "label": "初次拜访",
+      "pattern": "これからお世話になります",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nこれからお世話（　）なります。",
+      "answer": "に",
+      "label": "初次拜访",
+      "pattern": "これからお世話になります",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请多多关照。”",
+      "answer": "どうぞよろしくお願いします。",
+      "label": "初次拜访",
+      "pattern": "これからお世話になります",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“哪里，也请您多多关照。”",
+      "answer": "こちらこそよろしくお願いします。",
+      "label": "初次拜访",
+      "pattern": "これからお世話になります",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那个，这是咖啡。请收下。”",
+      "answer": "あのう、これ、コーヒーです。どうぞ。",
+      "label": "初次拜访",
+      "pattern": "これからお世話になります",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“非常感谢。”",
+      "answer": "どうもありがとうございます。",
+      "label": "初次拜访",
+      "pattern": "これからお世話になります",
+      "lesson": "002",
+      "type": "translate_zh_to_ja"
+    }
+  ],
+  "training_candidates": [
+    {
+      "text": "これは辞書です。",
+      "label": "指示代词",
+      "pattern": "これは名詞です",
+      "explanation": "「これ」指离说话人近的物体。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "それはわたしの傘です。",
+      "label": "指示代词",
+      "pattern": "それは名詞です",
+      "explanation": "「それ」指离听话人近的物体。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "それは辞書ですか。",
+      "label": "指示代词",
+      "pattern": "それは名詞ですか",
+      "explanation": "询问离听话人近的物体是什么。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "これはだれの傘ですか。",
+      "label": "指示代词",
+      "pattern": "これはだれの名詞ですか",
+      "explanation": "询问物品的所属。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "それは何ですか。",
+      "label": "指示代词",
+      "pattern": "それは何ですか",
+      "explanation": "询问物品是什么。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "名刺です。",
+      "label": "指示代词",
+      "pattern": "名詞です",
+      "explanation": "用名词回答。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "この本はわたしのです。",
+      "label": "连体指示词",
+      "pattern": "この名詞は〜です",
+      "explanation": "「この」修饰后面的名词。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あの方はどなたですか。",
+      "label": "连体指示词",
+      "pattern": "あの名詞はどなたですか",
+      "explanation": "「あの」修饰离双方都远的人。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "このかぎはだれのですか。",
+      "label": "连体指示词",
+      "pattern": "この名詞はだれのですか",
+      "explanation": "询问这件物品是谁的。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしのです。",
+      "label": "连体指示词",
+      "pattern": "名詞のです",
+      "explanation": "用「の」代替前面出现的名词。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "その雑誌はコンピューターの雑誌です。",
+      "label": "连体指示词",
+      "pattern": "その名詞は〜です",
+      "explanation": "「その」修饰离听话人近的名词。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "これはボールペンですか。",
+      "label": "判断回答",
+      "pattern": "名詞ですか",
+      "explanation": "询问是否为某物。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい、そうです。",
+      "label": "判断回答",
+      "pattern": "はい、そうです",
+      "explanation": "肯定回答时使用。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "それはノートですか。",
+      "label": "判断回答",
+      "pattern": "名詞ですか",
+      "explanation": "询问离听话人近的物体。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、手帳です。",
+      "label": "判断回答",
+      "pattern": "いいえ、名詞です",
+      "explanation": "否定回答时直接告知正确答案。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "それはミラーさんのですか。",
+      "label": "判断回答",
+      "pattern": "名詞のですか",
+      "explanation": "询问所属。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、違います。",
+      "label": "判断回答",
+      "pattern": "いいえ、違います",
+      "explanation": "否定回答时表示不是。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "それはシャープペンシルですか。",
+      "label": "判断回答",
+      "pattern": "名詞ですか",
+      "explanation": "询问物品名称。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、ボールペンです。",
+      "label": "判断回答",
+      "pattern": "いいえ、名詞です",
+      "explanation": "否定后说明正确答案。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "これは「9」ですか、「7」ですか。",
+      "label": "选择疑问",
+      "pattern": "〜か、〜か",
+      "explanation": "在两个选项之间进行选择。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "「9」です。",
+      "label": "选择疑问",
+      "pattern": "名詞です",
+      "explanation": "回答时不用「はい」或「いいえ」。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "これはボールペンですか、シャープペンシルですか。",
+      "label": "选择疑问",
+      "pattern": "〜か、〜か",
+      "explanation": "询问两个名词中的哪一个。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ボールペンです。",
+      "label": "选择疑问",
+      "pattern": "名詞です",
+      "explanation": "直接回答所选择的内容。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "それは何の雑誌ですか。",
+      "label": "名词修饰",
+      "pattern": "何の名詞ですか",
+      "explanation": "询问名词的内容或种类。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "コンピューターの雑誌です。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "explanation": "「コンピューターの」说明杂志内容。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "これはコンピューターの本です。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "explanation": "表示与电脑有关的书。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "これはわたしの本です。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "explanation": "「わたしの」表示所属。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あれはだれのかばんですか。",
+      "label": "名词修饰",
+      "pattern": "だれの名詞ですか",
+      "explanation": "询问物品属于谁。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "佐藤さんのかばんです。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "explanation": "表示佐藤先生的包。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "この本はわたしのです。",
+      "label": "名词省略",
+      "pattern": "名詞のです",
+      "explanation": "「の」代替前面的「本」。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あれはだれのかばんですか。",
+      "label": "名词省略",
+      "pattern": "だれの名詞ですか",
+      "explanation": "询问包的所属。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "佐藤さんのです。",
+      "label": "名词省略",
+      "pattern": "名詞のです",
+      "explanation": "「の」代替「かばん」。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "このかばんはあなたのですか。",
+      "label": "名词省略",
+      "pattern": "名詞のですか",
+      "explanation": "询问包是否属于对方。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、わたしのじゃありません。",
+      "label": "名词省略",
+      "pattern": "名詞のじゃありません",
+      "explanation": "表示不是自己的。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんはIMCの社員ですか。",
+      "label": "名词省略",
+      "pattern": "名詞の名詞ですか",
+      "explanation": "询问人的身份时不能用「の」代替人。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい、IMCの社員です。",
+      "label": "名词省略",
+      "pattern": "名詞の名詞です",
+      "explanation": "回答人的身份时保留名词。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "お土産です。",
+      "label": "礼貌表达",
+      "pattern": "お〜",
+      "explanation": "「お」使表达更郑重。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "お酒です。",
+      "label": "礼貌表达",
+      "pattern": "お〜",
+      "explanation": "「お」接在名词前表示礼貌。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "これ、お土産です。",
+      "label": "礼貌表达",
+      "pattern": "お〜",
+      "explanation": "会话中常用于赠送礼物时说明物品。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "この鍵はあなたのですか。",
+      "label": "理解确认",
+      "pattern": "名詞のですか",
+      "explanation": "询问物品所属。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、違います。シュミットさんのです。",
+      "label": "理解确认",
+      "pattern": "いいえ、違います",
+      "explanation": "提供新的信息。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そうですか。",
+      "label": "理解确认",
+      "pattern": "そうですか",
+      "explanation": "听到新信息后表示知道了。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "これはミラーさんのですか。",
+      "label": "理解确认",
+      "pattern": "名詞のですか",
+      "explanation": "询问是否属于某人。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、わたしのじゃありません。",
+      "label": "理解确认",
+      "pattern": "名詞のじゃありません",
+      "explanation": "说明不是自己的。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい。どなたですか。",
+      "label": "初次拜访",
+      "pattern": "どなたですか",
+      "explanation": "询问来访者是谁。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "408のサントスです。",
+      "label": "初次拜访",
+      "pattern": "名詞の名詞です",
+      "explanation": "说明自己是408号的桑托斯。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "こんにちは。サントスです。",
+      "label": "初次拜访",
+      "pattern": "こんにちは",
+      "explanation": "见面问候。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "これからお世話になります。",
+      "label": "初次拜访",
+      "pattern": "これからお世話になります",
+      "explanation": "今后要受到对方照顾时使用。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どうぞよろしくお願いします。",
+      "label": "初次拜访",
+      "pattern": "どうぞよろしくお願いします",
+      "explanation": "请求对方关照。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "こちらこそよろしくお願いします。",
+      "label": "初次拜访",
+      "pattern": "こちらこそよろしくお願いします",
+      "explanation": "回应对方的请多关照。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あのう、これ、コーヒーです。どうぞ。",
+      "label": "初次拜访",
+      "pattern": "これ、名詞です",
+      "explanation": "递交礼物时说明物品。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どうもありがとうございます。",
+      "label": "初次拜访",
+      "pattern": "どうもありがとうございます",
+      "explanation": "表示感谢。",
+      "lesson": "002",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    }
+  ],
+  "notes": [
+    "Incremental import batch: 20260523_210141_2ed20f97",
+    "Exercises regenerated from structured examples."
+  ]
+}

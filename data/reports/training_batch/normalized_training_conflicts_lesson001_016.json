@@ -1,0 +1,232 @@
+{
+  "conflict_count": 14,
+  "conflicts": [
+    {
+      "text": "ミラーさんはIMCの社員です。",
+      "all_original_labels": [
+        "判断句",
+        "名词修饰"
+      ],
+      "all_normalized_labels": [
+        "判断句",
+        "名词修饰"
+      ],
+      "selected_label": "判断句",
+      "dropped_labels": [
+        "名词修饰"
+      ],
+      "reason": "同一句出现多个 normalized_label，按主语法优先级保留最高优先级标签。"
+    },
+    {
+      "text": "あの方はどなたですか。",
+      "all_original_labels": [
+        "名词修饰",
+        "连体指示词"
+      ],
+      "all_normalized_labels": [
+        "名词修饰",
+        "指示连体词"
+      ],
+      "selected_label": "指示连体词",
+      "dropped_labels": [
+        "名词修饰"
+      ],
+      "reason": "同一句出现多个 normalized_label，按主语法优先级保留最高优先级标签。"
+    },
+    {
+      "text": "それは何ですか。",
+      "all_original_labels": [
+        "指示代词",
+        "授受表达",
+        "疑问词"
+      ],
+      "all_normalized_labels": [
+        "指示代词",
+        "授受表达",
+        "疑问词"
+      ],
+      "selected_label": "指示代词",
+      "dropped_labels": [
+        "授受表达",
+        "疑问词"
+      ],
+      "reason": "同一句出现多个 normalized_label，按主语法优先级保留最高优先级标签。"
+    },
+    {
+      "text": "この本はわたしのです。",
+      "all_original_labels": [
+        "名词省略",
+        "连体指示词"
+      ],
+      "all_normalized_labels": [
+        "名词省略",
+        "指示连体词"
+      ],
+      "selected_label": "指示连体词",
+      "dropped_labels": [
+        "名词省略"
+      ],
+      "reason": "同一句出现多个 normalized_label，按主语法优先级保留最高优先级标签。"
+    },
+    {
+      "text": "あれはだれのかばんですか。",
+      "all_original_labels": [
+        "名词修饰",
+        "名词省略"
+      ],
+      "all_normalized_labels": [
+        "名词修饰",
+        "名词省略"
+      ],
+      "selected_label": "名词修饰",
+      "dropped_labels": [
+        "名词省略"
+      ],
+      "reason": "同一句出现多个 normalized_label，按主语法优先级保留最高优先级标签。"
+    },
+    {
+      "text": "新幹線で行きます。",
+      "all_original_labels": [
+        "交通手段",
+        "疑问词"
+      ],
+      "all_normalized_labels": [
+        "交通手段",
+        "疑问词"
+      ],
+      "selected_label": "交通手段",
+      "dropped_labels": [
+        "疑问词"
+      ],
+      "reason": "同一句出现多个 normalized_label，按主语法优先级保留最高优先级标签。"
+    },
+    {
+      "text": "わかりました。",
+      "all_original_labels": [
+        "提议表达",
+        "邀请出行"
+      ],
+      "all_normalized_labels": [
+        "提议表达",
+        "邀请表达"
+      ],
+      "selected_label": "提议表达",
+      "dropped_labels": [
+        "邀请表达"
+      ],
+      "reason": "同一句出现多个 normalized_label，按主语法优先级保留最高优先级标签。"
+    },
+    {
+      "text": "10時に大阪駅で会いましょう。",
+      "all_original_labels": [
+        "提议表达",
+        "邀请出行"
+      ],
+      "all_normalized_labels": [
+        "提议表达",
+        "邀请表达"
+      ],
+      "selected_label": "提议表达",
+      "dropped_labels": [
+        "邀请表达"
+      ],
+      "reason": "同一句出现多个 normalized_label，按主语法优先级保留最高优先级标签。"
+    },
+    {
+      "text": "書きます。",
+      "all_original_labels": [
+        "て形变化",
+        "动词分类"
+      ],
+      "all_normalized_labels": [
+        "て形变化",
+        "动词分类"
+      ],
+      "selected_label": "て形变化",
+      "dropped_labels": [
+        "动词分类"
+      ],
+      "reason": "同一句出现多个 normalized_label，按主语法优先级保留最高优先级标签。"
+    },
+    {
+      "text": "飲みます。",
+      "all_original_labels": [
+        "て形变化",
+        "动词分类"
+      ],
+      "all_normalized_labels": [
+        "て形变化",
+        "动词分类"
+      ],
+      "selected_label": "て形变化",
+      "dropped_labels": [
+        "动词分类"
+      ],
+      "reason": "同一句出现多个 normalized_label，按主语法优先级保留最高优先级标签。"
+    },
+    {
+      "text": "食べます。",
+      "all_original_labels": [
+        "て形变化",
+        "动词分类"
+      ],
+      "all_normalized_labels": [
+        "て形变化",
+        "动词分类"
+      ],
+      "selected_label": "て形变化",
+      "dropped_labels": [
+        "动词分类"
+      ],
+      "reason": "同一句出现多个 normalized_label，按主语法优先级保留最高优先级标签。"
+    },
+    {
+      "text": "来ます。",
+      "all_original_labels": [
+        "て形变化",
+        "动词分类"
+      ],
+      "all_normalized_labels": [
+        "て形变化",
+        "动词分类"
+      ],
+      "selected_label": "て形变化",
+      "dropped_labels": [
+        "动词分类"
+      ],
+      "reason": "同一句出现多个 normalized_label，按主语法优先级保留最高优先级标签。"
+    },
+    {
+      "text": "します。",
+      "all_original_labels": [
+        "て形变化",
+        "动词分类"
+      ],
+      "all_normalized_labels": [
+        "て形变化",
+        "动词分类"
+      ],
+      "selected_label": "て形变化",
+      "dropped_labels": [
+        "动词分类"
+      ],
+      "reason": "同一句出现多个 normalized_label，按主语法优先级保留最高优先级标签。"
+    },
+    {
+      "text": "この部屋は狭いですが、きれいです。",
+      "all_original_labels": [
+        "い形容词连接",
+        "な形容词连接"
+      ],
+      "all_normalized_labels": [
+        "い形容词连接",
+        "な形容词连接"
+      ],
+      "selected_label": "い形容词连接",
+      "dropped_labels": [
+        "な形容词连接"
+      ],
+      "reason": "同一句出现多个 normalized_label，按主语法优先级保留最高优先级标签。"
+    }
+  ]
+}

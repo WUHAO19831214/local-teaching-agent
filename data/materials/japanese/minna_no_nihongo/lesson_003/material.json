@@ -1,0 +1,11 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "003",
+  "title": "ここは食堂です",
+  "import_batch_id": "20260523_205850_9f19c592",
+  "source_files": [
+    "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent-inputs/minna_lesson007/lesson007.md"
+  ],
+  "imported_at": "2026-05-23T20:58:50+08:00"
+}

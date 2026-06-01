@@ -43,6 +43,10 @@ from scripts.incremental_import_knowledge import incremental_import_knowledge
 from scripts.import_ocr_package import import_ocr_package
 from scripts.import_training_candidates import import_training_candidates
 from scripts.train_ann import train_ann
+from textbook_parser.exercise_generation import (
+    correction_variant as generate_correction_variant,
+    fill_blank_variant as generate_fill_blank_variant,
+)
 from textbook_parser.parse_minna import structure_textbook
 
 
@@ -311,98 +315,11 @@ def read_material_sentences(subject: str, course: str, lessons: list[str]) -> li
 
 
 def correction_variant(item: dict[str, str]) -> str:
-    sentence = item.get("sentence", "")
-    label = item.get("label", "")
-    if label == "地点へ行きます" or "へ行きます" in sentence or "に行きます" in sentence:
-        return sentence.replace("へ行きます", "を行きます").replace("に行きます", "を行きます")
-    if label == "过去式疑问句" and "何をしましたか" in sentence:
-        return sentence.replace("何をしましたか", "何しましたか")
-    if label == "名词否定" and "じゃありません" in sentence:
-        return sentence.replace("じゃありません", "ありません")
-    if label == "指示连体词" and sentence.startswith("この"):
-        return sentence.replace("この", "これ", 1)
-    if label == "指示代词" and sentence.startswith("それ"):
-        return sentence.replace("それ", "その", 1)
-    return ""
+    return generate_correction_variant(item)
 
 
 def fill_blank_variant(item: dict[str, str]) -> dict[str, str] | None:
-    sentence = item.get("sentence", "")
-    label = item.get("label", "")
-    pattern = item.get("pattern", "")
-    context = f"{label} {pattern}"
-    if not sentence:
-        return None
-
-    if "から" in sentence and "まで" in sentence:
-        return {
-            "prompt_sentence": sentence.replace("から", "（　）", 1).replace("まで", "（　）", 1),
-            "answer": "から／まで",
-            "hint": "请填写表示起点和终点的助词。",
-        }
-    if "と" in sentence and ("名詞1と名詞2" in context or "並列" in context or "并列" in context):
-        return {
-            "prompt_sentence": sentence.replace("と", "（　）", 1),
-            "answer": "と",
-            "hint": "请填写连接两个名词的助词。",
-        }
-
-    if "時間" in context or "时间" in context or "动作时间" in context:
-        match = re.search(r"([0-9０-９一二三四五六七八九十百半]+時(?:半|[0-9０-９一二三四五六七八九十]+分)?|[0-9０-９一二三四五六七八九十]+月[0-9０-９一二三四五六七八九十]+日)に", sentence)
-        if match:
-            return {
-                "prompt_sentence": sentence[: match.end() - 1] + "（　）" + sentence[match.end():],
-                "answer": "に",
-                "hint": "具体时间后常用「に」表示动作发生时间。",
-            }
-
-    verb_endings = [
-        ("ませんでした", "ませんでした", "请填写动词的礼貌过去否定形式。"),
-        ("ません", "ません", "请填写动词的礼貌否定形式。"),
-        ("ました", "ました", "请填写动词的礼貌过去形式。"),
-        ("ます", "ます", "请填写动词的礼貌现在/习惯形式。"),
-    ]
-    if any(key in context for key in ("動詞", "动词", "时态", "状態", "状态")):
-        for token, answer, hint in verb_endings:
-            if sentence.endswith(f"{token}。") or sentence.endswith(token):
-                return {
-                    "prompt_sentence": re.sub(f"{re.escape(token)}。?$", "（　）。" if sentence.endswith("。") else "（　）", sentence, count=1),
-                    "answer": answer,
-                    "hint": hint,
-                }
-
-    sentence_endings = [
-        ("ですよ。", "よ", "请填写表示提醒、告知或强调的句末助词。"),
-        ("ますよ。", "よ", "请填写表示提醒、告知或强调的句末助词。"),
-        ("ですね。", "ね", "请填写表示确认、共感或寻求认同的句末助词。"),
-        ("ますね。", "ね", "请填写表示确认、共感或寻求认同的句末助词。"),
-    ]
-    for ending, answer, hint in sentence_endings:
-        if sentence.endswith(ending):
-            return {
-                "prompt_sentence": sentence[: -2] + "（　）。",
-                "answer": answer,
-                "hint": hint,
-            }
-
-    replacements = [
-        ("ませんか", "ませんか"),
-        ("ましょう", "ましょう"),
-        ("じゃありません", "じゃありません"),
-        ("この", "この"),
-        ("それ", "それ"),
-        ("へ", "へ"),
-        ("に", "に"),
-        ("を", "を"),
-    ]
-    for token, answer in replacements:
-        if token in sentence:
-            return {
-                "prompt_sentence": sentence.replace(token, "（　）", 1),
-                "answer": answer,
-                "hint": "可以只填写括号中的关键语法，也可以写完整句。",
-            }
-    return None
+    return generate_fill_blank_variant(item)
 
 
 def normalize_answer(value: str) -> str:

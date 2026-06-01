@@ -1,0 +1,2474 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "010",
+  "title": "コンビニがあります",
+  "source_files": [
+    "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent-inputs/minna_lesson007/lesson007.md"
+  ],
+  "vocabulary": [
+    {
+      "word": "コンビニ",
+      "reading": "コンビニ",
+      "meaning": "便利店",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "あります",
+      "reading": "あります",
+      "meaning": "在；有",
+      "part_of_speech": "动词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "います",
+      "reading": "います",
+      "meaning": "在；有",
+      "part_of_speech": "动词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "東京ディズニーランド",
+      "reading": "とうきょうディズニーランド",
+      "meaning": "东京迪士尼乐园",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "県",
+      "reading": "けん",
+      "meaning": "县",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "千葉県",
+      "reading": "ちばけん",
+      "meaning": "千叶县",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ATM",
+      "reading": "エー・ティー・エム",
+      "meaning": "自动取款机",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "男の人",
+      "reading": "おとこのひと",
+      "meaning": "男人",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "猫",
+      "reading": "ねこ",
+      "meaning": "猫",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "箱",
+      "reading": "はこ",
+      "meaning": "箱子",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "中",
+      "reading": "なか",
+      "meaning": "中间；里面",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "外",
+      "reading": "そと",
+      "meaning": "外边",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "〜や〜など",
+      "reading": "〜や〜など",
+      "meaning": "〜什么的；等",
+      "part_of_speech": "助词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "近く",
+      "reading": "ちかく",
+      "meaning": "附近",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "前",
+      "reading": "まえ",
+      "meaning": "前面",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ナンプラー",
+      "reading": "ナンプラー",
+      "meaning": "鱼露",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "アジアストア",
+      "reading": "アジアストア",
+      "meaning": "亚洲超市",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ストア",
+      "reading": "ストア",
+      "meaning": "商店",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "どうもすみません",
+      "reading": "どうもすみません",
+      "meaning": "谢谢",
+      "part_of_speech": "寒暄语",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "コーナー",
+      "reading": "コーナー",
+      "meaning": "柜台；角落",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "一番下",
+      "reading": "いちばんした",
+      "meaning": "最下面",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "下",
+      "reading": "した",
+      "meaning": "下面",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ビル",
+      "reading": "ビル",
+      "meaning": "高楼",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "公園",
+      "reading": "こうえん",
+      "meaning": "公园",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "女の人",
+      "reading": "おんなのひと",
+      "meaning": "女人",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "隣",
+      "reading": "となり",
+      "meaning": "旁边；隔壁",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "喫茶店",
+      "reading": "きっさてん",
+      "meaning": "咖啡馆",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "右",
+      "reading": "みぎ",
+      "meaning": "右",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "左",
+      "reading": "ひだり",
+      "meaning": "左",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ポスト",
+      "reading": "ポスト",
+      "meaning": "信箱",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ドア",
+      "reading": "ドア",
+      "meaning": "门",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "スイッチ",
+      "reading": "スイッチ",
+      "meaning": "开关",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "木",
+      "reading": "き",
+      "meaning": "树木",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "男の子",
+      "reading": "おとこのこ",
+      "meaning": "男孩儿",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "女の子",
+      "reading": "おんなのこ",
+      "meaning": "女孩儿",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "冷蔵庫",
+      "reading": "れいぞうこ",
+      "meaning": "冰箱",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "色々",
+      "reading": "いろいろ",
+      "meaning": "各种各样",
+      "part_of_speech": "な形容词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "物",
+      "reading": "もの",
+      "meaning": "东西",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "上",
+      "reading": "うえ",
+      "meaning": "上面",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "テーブル",
+      "reading": "テーブル",
+      "meaning": "桌子",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ベッド",
+      "reading": "ベッド",
+      "meaning": "床",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "窓",
+      "reading": "まど",
+      "meaning": "窗户",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "後ろ",
+      "reading": "うしろ",
+      "meaning": "后面",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "犬",
+      "reading": "いぬ",
+      "meaning": "狗",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "乗り場",
+      "reading": "のりば",
+      "meaning": "乘车处",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "パンダ",
+      "reading": "パンダ",
+      "meaning": "熊猫",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "象",
+      "reading": "ぞう",
+      "meaning": "大象",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "〜屋",
+      "reading": "〜や",
+      "meaning": "〜店",
+      "part_of_speech": "接尾词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お土産屋",
+      "reading": "おみやげや",
+      "meaning": "礼品店",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "電池",
+      "reading": "でんち",
+      "meaning": "电池",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "本屋",
+      "reading": "ほんや",
+      "meaning": "书店",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "間",
+      "reading": "あいだ",
+      "meaning": "之间",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "棚",
+      "reading": "たな",
+      "meaning": "架子",
+      "part_of_speech": "名词",
+      "lesson": "010",
+      "source": "lesson007.md"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "存在表达",
+      "pattern": "名詞があります／います",
+      "explanation": "「あります」「います」表示物和人的存在。本句型将物或人的存在告知对方，作为存在主体的名词用助词「が」来表示。「あります」用于事物、植物等不会自己移动的主体。「います」用于人、动物等可以自己移动的主体。",
+      "examples": [
+        "コンピューターがあります。",
+        "桜があります。",
+        "公園があります。",
+        "男の人がいます。",
+        "犬がいます。",
+        "あそこにコンビニがあります。",
+        "ロビーに佐藤さんがいます。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "010"
+    },
+    {
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "explanation": "这一句型用来表示在某一场所有某物或某人存在。物和人存在的场所用助词「に」表示。询问存在的物体时用疑问词「何」，询问存在的人时用疑问词「だれ」。疑问词后要接助词「が」。",
+      "examples": [
+        "わたしの部屋に机があります。",
+        "事務所にミラーさんがいます。",
+        "地下に何がありますか。",
+        "レストランがあります。",
+        "受付にだれがいますか。",
+        "木村さんがいます。",
+        "このビルにATMがありますか。",
+        "はい、2階にあります。",
+        "庭にだれがいますか。",
+        "だれもいません。猫がいます。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "010"
+    },
+    {
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "explanation": "这一句型是把「場所に名詞があります／います」中的名词，也就是存在的东西或人作为主题来说明其所在场所的句型。名词放在句首，用「は」来提示。该名词必须是说话人和听话人双方都知道的人或物。",
+      "examples": [
+        "東京ディズニーランドは千葉県にあります。",
+        "ミラーさんは事務所にいます。",
+        "東京ディズニーランドはどこにありますか。",
+        "千葉県にあります。",
+        "ミラーさんはどこにいますか。",
+        "事務所にいます。",
+        "家族はニューヨークにいます。",
+        "郵便局はどこにありますか。",
+        "駅の近くです。銀行の前にあります。",
+        "ミラーさんはどこにいますか。",
+        "会議室にいます。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "010"
+    },
+    {
+      "label": "所在替换",
+      "pattern": "名詞は場所です",
+      "explanation": "「名詞は場所にあります／います」这一句型也可以用「名詞は場所です」来替换。要注意，「です」之前表示场所的疑问词「どこ」以及名词后面不接「に」。",
+      "examples": [
+        "東京ディズニーランドはどこですか。",
+        "千葉県です。",
+        "郵便局はどこですか。",
+        "駅の近くです。",
+        "ミラーさんはどこですか。",
+        "会議室です。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "010"
+    },
+    {
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "explanation": "「上」「下」「前」「後ろ」「右」「左」「中」「外」「隣」「近く」「間」等词可以表示方向和位置。表示方向和位置的名词与表示场所的名词一样，可以接助词「で」来表示动作发生的场所。",
+      "examples": [
+        "机の上に写真があります。",
+        "郵便局は銀行の隣にあります。",
+        "本屋は花屋とスーパーの間にあります。",
+        "駅の近くで友達に会いました。",
+        "箱の中に何がありますか。",
+        "写真などがあります。",
+        "あのビルの中です。",
+        "あちらにタイ料理のコーナーがあります。",
+        "ナンプラーはいちばん下です。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "010"
+    },
+    {
+      "label": "部分列举",
+      "pattern": "名詞1や名詞2",
+      "explanation": "第4课学习的助词「と」用于把全部名词加以列举，而助词「や」是用几个具有代表性的名词加以列举。有时在列出的最后一个名词后加上「など」，更明确地表示除了列出的以外还有其他名词。",
+      "examples": [
+        "箱の中に手紙や写真があります。",
+        "箱の中に手紙や写真などがあります。",
+        "箱の中に何がありますか。",
+        "写真などがあります。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "010"
+    },
+    {
+      "label": "询问商品位置",
+      "pattern": "ナンプラー、ありますか",
+      "explanation": "在询问商店、设施等地点时，可以用「〜はどこですか」。在商店询问是否有某种商品时，可以用「〜、ありますか」。会话中不立即回答，而是在确认对方问题重点之后再回答的情况比较多。",
+      "examples": [
+        "すみません。アジアストアはどこですか。",
+        "アジアストアですか。",
+        "あそこに白いビルがありますね。",
+        "あのビルの中です。",
+        "そうですか。どうもすみません。",
+        "いいえ。",
+        "あのう、ナンプラー、ありますか。",
+        "はい。",
+        "あちらにタイ料理のコーナーがあります。",
+        "ナンプラーはいちばん下です。",
+        "わかりました。どうも。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "010"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "コンピューターがあります。",
+      "meaning": "有一台电脑。",
+      "label": "存在表达",
+      "pattern": "名詞があります／います",
+      "lesson": "010",
+      "source_section": "存在表达"
+    },
+    {
+      "sentence": "桜があります。",
+      "meaning": "有樱花树。",
+      "label": "存在表达",
+      "pattern": "名詞があります／います",
+      "lesson": "010",
+      "source_section": "存在表达"
+    },
+    {
+      "sentence": "公園があります。",
+      "meaning": "有一个公园。",
+      "label": "存在表达",
+      "pattern": "名詞があります／います",
+      "lesson": "010",
+      "source_section": "存在表达"
+    },
+    {
+      "sentence": "男の人がいます。",
+      "meaning": "有一个男人。",
+      "label": "存在表达",
+      "pattern": "名詞があります／います",
+      "lesson": "010",
+      "source_section": "存在表达"
+    },
+    {
+      "sentence": "犬がいます。",
+      "meaning": "有一条狗。",
+      "label": "存在表达",
+      "pattern": "名詞があります／います",
+      "lesson": "010",
+      "source_section": "存在表达"
+    },
+    {
+      "sentence": "あそこにコンビニがあります。",
+      "meaning": "那里有便利店。",
+      "label": "存在表达",
+      "pattern": "名詞があります／います",
+      "lesson": "010",
+      "source_section": "存在表达"
+    },
+    {
+      "sentence": "ロビーに佐藤さんがいます。",
+      "meaning": "大厅里有佐藤先生。",
+      "label": "存在表达",
+      "pattern": "名詞があります／います",
+      "lesson": "010",
+      "source_section": "存在表达"
+    },
+    {
+      "sentence": "わたしの部屋に机があります。",
+      "meaning": "我的房间里有桌子。",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "source_section": "存在场所"
+    },
+    {
+      "sentence": "事務所にミラーさんがいます。",
+      "meaning": "米勒先生在事务所里。",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "source_section": "存在场所"
+    },
+    {
+      "sentence": "地下に何がありますか。",
+      "meaning": "地下有什么？",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "source_section": "存在场所"
+    },
+    {
+      "sentence": "レストランがあります。",
+      "meaning": "有餐厅。",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "source_section": "存在场所"
+    },
+    {
+      "sentence": "受付にだれがいますか。",
+      "meaning": "接待处有谁？",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "source_section": "存在场所"
+    },
+    {
+      "sentence": "木村さんがいます。",
+      "meaning": "木村先生在。",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "source_section": "存在场所"
+    },
+    {
+      "sentence": "このビルにATMがありますか。",
+      "meaning": "这栋楼里有ATM吗？",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "source_section": "存在场所"
+    },
+    {
+      "sentence": "はい、2階にあります。",
+      "meaning": "有，在二楼。",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "source_section": "存在场所"
+    },
+    {
+      "sentence": "庭にだれがいますか。",
+      "meaning": "院子里有谁？",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "source_section": "存在场所"
+    },
+    {
+      "sentence": "だれもいません。猫がいます。",
+      "meaning": "谁也没有。有猫。",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "source_section": "存在场所"
+    },
+    {
+      "sentence": "東京ディズニーランドは千葉県にあります。",
+      "meaning": "东京迪士尼乐园在千叶县。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "source_section": "所在表达"
+    },
+    {
+      "sentence": "ミラーさんは事務所にいます。",
+      "meaning": "米勒先生在事务所。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "source_section": "所在表达"
+    },
+    {
+      "sentence": "東京ディズニーランドはどこにありますか。",
+      "meaning": "东京迪士尼乐园在哪里？",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "source_section": "所在表达"
+    },
+    {
+      "sentence": "千葉県にあります。",
+      "meaning": "在千叶县。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "source_section": "所在表达"
+    },
+    {
+      "sentence": "ミラーさんはどこにいますか。",
+      "meaning": "米勒先生在哪里？",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "source_section": "所在表达"
+    },
+    {
+      "sentence": "事務所にいます。",
+      "meaning": "在事务所。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "source_section": "所在表达"
+    },
+    {
+      "sentence": "家族はニューヨークにいます。",
+      "meaning": "家人在纽约。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "source_section": "所在表达"
+    },
+    {
+      "sentence": "郵便局はどこにありますか。",
+      "meaning": "邮局在哪里？",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "source_section": "所在表达"
+    },
+    {
+      "sentence": "駅の近くです。銀行の前にあります。",
+      "meaning": "在车站附近。在银行前面。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "source_section": "所在表达"
+    },
+    {
+      "sentence": "ミラーさんはどこにいますか。",
+      "meaning": "米勒先生在哪里？",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "source_section": "所在表达"
+    },
+    {
+      "sentence": "会議室にいます。",
+      "meaning": "在会议室。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "source_section": "所在表达"
+    },
+    {
+      "sentence": "東京ディズニーランドはどこですか。",
+      "meaning": "东京迪士尼乐园在哪里？",
+      "label": "所在替换",
+      "pattern": "名詞は場所です",
+      "lesson": "010",
+      "source_section": "所在替换"
+    },
+    {
+      "sentence": "千葉県です。",
+      "meaning": "在千叶县。",
+      "label": "所在替换",
+      "pattern": "名詞は場所です",
+      "lesson": "010",
+      "source_section": "所在替换"
+    },
+    {
+      "sentence": "郵便局はどこですか。",
+      "meaning": "邮局在哪里？",
+      "label": "所在替换",
+      "pattern": "名詞は場所です",
+      "lesson": "010",
+      "source_section": "所在替换"
+    },
+    {
+      "sentence": "駅の近くです。",
+      "meaning": "在车站附近。",
+      "label": "所在替换",
+      "pattern": "名詞は場所です",
+      "lesson": "010",
+      "source_section": "所在替换"
+    },
+    {
+      "sentence": "ミラーさんはどこですか。",
+      "meaning": "米勒先生在哪里？",
+      "label": "所在替换",
+      "pattern": "名詞は場所です",
+      "lesson": "010",
+      "source_section": "所在替换"
+    },
+    {
+      "sentence": "会議室です。",
+      "meaning": "在会议室。",
+      "label": "所在替换",
+      "pattern": "名詞は場所です",
+      "lesson": "010",
+      "source_section": "所在替换"
+    },
+    {
+      "sentence": "机の上に写真があります。",
+      "meaning": "桌子上有照片。",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "source_section": "位置表达"
+    },
+    {
+      "sentence": "郵便局は銀行の隣にあります。",
+      "meaning": "邮局在银行的旁边。",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "source_section": "位置表达"
+    },
+    {
+      "sentence": "本屋は花屋とスーパーの間にあります。",
+      "meaning": "书店在花店和超市之间。",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "source_section": "位置表达"
+    },
+    {
+      "sentence": "駅の近くで友達に会いました。",
+      "meaning": "在车站附近遇见了朋友。",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "source_section": "位置表达"
+    },
+    {
+      "sentence": "箱の中に何がありますか。",
+      "meaning": "箱子里有什么？",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "source_section": "位置表达"
+    },
+    {
+      "sentence": "写真などがあります。",
+      "meaning": "有照片等。",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "source_section": "位置表达"
+    },
+    {
+      "sentence": "あのビルの中です。",
+      "meaning": "在那栋楼里。",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "source_section": "位置表达"
+    },
+    {
+      "sentence": "あちらにタイ料理のコーナーがあります。",
+      "meaning": "那边有泰国菜的柜台。",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "source_section": "位置表达"
+    },
+    {
+      "sentence": "ナンプラーはいちばん下です。",
+      "meaning": "鱼露在最下面。",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "source_section": "位置表达"
+    },
+    {
+      "sentence": "箱の中に手紙や写真があります。",
+      "meaning": "盒子里有信和照片。",
+      "label": "部分列举",
+      "pattern": "名詞1や名詞2",
+      "lesson": "010",
+      "source_section": "部分列举"
+    },
+    {
+      "sentence": "箱の中に手紙や写真などがあります。",
+      "meaning": "盒子里有信和照片等。",
+      "label": "部分列举",
+      "pattern": "名詞1や名詞2",
+      "lesson": "010",
+      "source_section": "部分列举"
+    },
+    {
+      "sentence": "箱の中に何がありますか。",
+      "meaning": "箱子里有什么？",
+      "label": "部分列举",
+      "pattern": "名詞1や名詞2",
+      "lesson": "010",
+      "source_section": "部分列举"
+    },
+    {
+      "sentence": "写真などがあります。",
+      "meaning": "有照片等。",
+      "label": "部分列举",
+      "pattern": "名詞1や名詞2",
+      "lesson": "010",
+      "source_section": "部分列举"
+    },
+    {
+      "sentence": "すみません。アジアストアはどこですか。",
+      "meaning": "请问，亚洲超市在哪里？",
+      "label": "询问商品位置",
+      "pattern": "ナンプラー、ありますか",
+      "lesson": "010",
+      "source_section": "询问商品位置"
+    },
+    {
+      "sentence": "アジアストアですか。",
+      "meaning": "亚洲超市吗？",
+      "label": "询问商品位置",
+      "pattern": "ナンプラー、ありますか",
+      "lesson": "010",
+      "source_section": "询问商品位置"
+    },
+    {
+      "sentence": "あそこに白いビルがありますね。",
+      "meaning": "那里有一栋白色的大楼吧。",
+      "label": "询问商品位置",
+      "pattern": "ナンプラー、ありますか",
+      "lesson": "010",
+      "source_section": "询问商品位置"
+    },
+    {
+      "sentence": "あのビルの中です。",
+      "meaning": "在那栋楼里面。",
+      "label": "询问商品位置",
+      "pattern": "ナンプラー、ありますか",
+      "lesson": "010",
+      "source_section": "询问商品位置"
+    },
+    {
+      "sentence": "そうですか。どうもすみません。",
+      "meaning": "是吗。谢谢。",
+      "label": "询问商品位置",
+      "pattern": "ナンプラー、ありますか",
+      "lesson": "010",
+      "source_section": "询问商品位置"
+    },
+    {
+      "sentence": "いいえ。",
+      "meaning": "不用谢。",
+      "label": "询问商品位置",
+      "pattern": "ナンプラー、ありますか",
+      "lesson": "010",
+      "source_section": "询问商品位置"
+    },
+    {
+      "sentence": "あのう、ナンプラー、ありますか。",
+      "meaning": "请问，有鱼露吗？",
+      "label": "询问商品位置",
+      "pattern": "ナンプラー、ありますか",
+      "lesson": "010",
+      "source_section": "询问商品位置"
+    },
+    {
+      "sentence": "はい。",
+      "meaning": "有。",
+      "label": "询问商品位置",
+      "pattern": "ナンプラー、ありますか",
+      "lesson": "010",
+      "source_section": "询问商品位置"
+    },
+    {
+      "sentence": "あちらにタイ料理のコーナーがあります。",
+      "meaning": "那边有泰国菜的柜台。",
+      "label": "询问商品位置",
+      "pattern": "ナンプラー、ありますか",
+      "lesson": "010",
+      "source_section": "询问商品位置"
+    },
+    {
+      "sentence": "ナンプラーはいちばん下です。",
+      "meaning": "鱼露在最下面。",
+      "label": "询问商品位置",
+      "pattern": "ナンプラー、ありますか",
+      "lesson": "010",
+      "source_section": "询问商品位置"
+    },
+    {
+      "sentence": "わかりました。どうも。",
+      "meaning": "明白了。谢谢。",
+      "label": "询问商品位置",
+      "pattern": "ナンプラー、ありますか",
+      "lesson": "010",
+      "source_section": "询问商品位置"
+    }
+  ],
+  "dialogues": [],
+  "exercises": [
+    {
+      "prompt": "请把下面中文翻译成日语：\n“有一台电脑。”",
+      "answer": "コンピューターがあります。",
+      "label": "存在表达",
+      "pattern": "名詞があります／います",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“有樱花树。”",
+      "answer": "桜があります。",
+      "label": "存在表达",
+      "pattern": "名詞があります／います",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“有一个公园。”",
+      "answer": "公園があります。",
+      "label": "存在表达",
+      "pattern": "名詞があります／います",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“有一个男人。”",
+      "answer": "男の人がいます。",
+      "label": "存在表达",
+      "pattern": "名詞があります／います",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“有一条狗。”",
+      "answer": "犬がいます。",
+      "label": "存在表达",
+      "pattern": "名詞があります／います",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那里有便利店。”",
+      "answer": "あそこにコンビニがあります。",
+      "label": "存在表达",
+      "pattern": "名詞があります／います",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nあそこでコンビニがあります。",
+      "answer": "あそこにコンビニがあります。",
+      "label": "存在表达",
+      "pattern": "名詞があります／います",
+      "lesson": "010",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあそこ（　）コンビニがあります。",
+      "answer": "に",
+      "label": "存在表达",
+      "pattern": "名詞があります／います",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“大厅里有佐藤先生。”",
+      "answer": "ロビーに佐藤さんがいます。",
+      "label": "存在表达",
+      "pattern": "名詞があります／います",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nロビーで佐藤さんがいます。",
+      "answer": "ロビーに佐藤さんがいます。",
+      "label": "存在表达",
+      "pattern": "名詞があります／います",
+      "lesson": "010",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nロビー（　）佐藤さんがいます。",
+      "answer": "に",
+      "label": "存在表达",
+      "pattern": "名詞があります／います",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我的房间里有桌子。”",
+      "answer": "わたしの部屋に机があります。",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nわたしの部屋で机があります。",
+      "answer": "わたしの部屋に机があります。",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしの部屋（　）机があります。",
+      "answer": "に",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生在事务所里。”",
+      "answer": "事務所にミラーさんがいます。",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n事務所でミラーさんがいます。",
+      "answer": "事務所にミラーさんがいます。",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n事務所（　）ミラーさんがいます。",
+      "answer": "に",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“地下有什么？”",
+      "answer": "地下に何がありますか。",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n地下で何がありますか。",
+      "answer": "地下に何がありますか。",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n地下（　）何がありますか。",
+      "answer": "に",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“有餐厅。”",
+      "answer": "レストランがあります。",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“接待处有谁？”",
+      "answer": "受付にだれがいますか。",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n受付でだれがいますか。",
+      "answer": "受付にだれがいますか。",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n受付（　）だれがいますか。",
+      "answer": "に",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“木村先生在。”",
+      "answer": "木村さんがいます。",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这栋楼里有ATM吗？”",
+      "answer": "このビルにATMがありますか。",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nこのビルでATMがありますか。",
+      "answer": "このビルにATMがありますか。",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n（　）ビルにATMがありますか。",
+      "answer": "この",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“有，在二楼。”",
+      "answer": "はい、2階にあります。",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nはい、2階であります。",
+      "answer": "はい、2階にあります。",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nはい、2階（　）あります。",
+      "answer": "に",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“院子里有谁？”",
+      "answer": "庭にだれがいますか。",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n庭でだれがいますか。",
+      "answer": "庭にだれがいますか。",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n庭（　）だれがいますか。",
+      "answer": "に",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“谁也没有。有猫。”",
+      "answer": "だれもいません。猫がいます。",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“东京迪士尼乐园在千叶县。”",
+      "answer": "東京ディズニーランドは千葉県にあります。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n東京ディズニーランドは千葉県であります。",
+      "answer": "東京ディズニーランドは千葉県にあります。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n東京ディズニーランドは千葉県（　）あります。",
+      "answer": "に",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生在事务所。”",
+      "answer": "ミラーさんは事務所にいます。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nミラーさんは事務所でいます。",
+      "answer": "ミラーさんは事務所にいます。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nミラーさんは事務所（　）います。",
+      "answer": "に",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“东京迪士尼乐园在哪里？”",
+      "answer": "東京ディズニーランドはどこにありますか。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n東京ディズニーランドはどこでありますか。",
+      "answer": "東京ディズニーランドはどこにありますか。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n東京ディズニーランドはどこ（　）ありますか。",
+      "answer": "に",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在千叶县。”",
+      "answer": "千葉県にあります。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n千葉県であります。",
+      "answer": "千葉県にあります。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n千葉県（　）あります。",
+      "answer": "に",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生在哪里？”",
+      "answer": "ミラーさんはどこにいますか。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nミラーさんはどこでいますか。",
+      "answer": "ミラーさんはどこにいますか。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nミラーさんはどこ（　）いますか。",
+      "answer": "に",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在事务所。”",
+      "answer": "事務所にいます。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n事務所でいます。",
+      "answer": "事務所にいます。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n事務所（　）います。",
+      "answer": "に",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“家人在纽约。”",
+      "answer": "家族はニューヨークにいます。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n家族はニューヨークでいます。",
+      "answer": "家族はニューヨークにいます。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n家族はニューヨーク（　）います。",
+      "answer": "に",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“邮局在哪里？”",
+      "answer": "郵便局はどこにありますか。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n郵便局はどこでありますか。",
+      "answer": "郵便局はどこにありますか。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n郵便局はどこ（　）ありますか。",
+      "answer": "に",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在车站附近。在银行前面。”",
+      "answer": "駅の近くです。銀行の前にあります。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n駅の近くです。銀行の前であります。",
+      "answer": "駅の近くです。銀行の前にあります。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n駅の近くです。銀行の前（　）あります。",
+      "answer": "に",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在会议室。”",
+      "answer": "会議室にいます。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n会議室でいます。",
+      "answer": "会議室にいます。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n会議室（　）います。",
+      "answer": "に",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります／います",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“东京迪士尼乐园在哪里？”",
+      "answer": "東京ディズニーランドはどこですか。",
+      "label": "所在替换",
+      "pattern": "名詞は場所です",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在千叶县。”",
+      "answer": "千葉県です。",
+      "label": "所在替换",
+      "pattern": "名詞は場所です",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“邮局在哪里？”",
+      "answer": "郵便局はどこですか。",
+      "label": "所在替换",
+      "pattern": "名詞は場所です",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在车站附近。”",
+      "answer": "駅の近くです。",
+      "label": "所在替换",
+      "pattern": "名詞は場所です",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生在哪里？”",
+      "answer": "ミラーさんはどこですか。",
+      "label": "所在替换",
+      "pattern": "名詞は場所です",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在会议室。”",
+      "answer": "会議室です。",
+      "label": "所在替换",
+      "pattern": "名詞は場所です",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“桌子上有照片。”",
+      "answer": "机の上に写真があります。",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n机の上で写真があります。",
+      "answer": "机の上に写真があります。",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n机の上（　）写真があります。",
+      "answer": "に",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“邮局在银行的旁边。”",
+      "answer": "郵便局は銀行の隣にあります。",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n郵便局は銀行の隣であります。",
+      "answer": "郵便局は銀行の隣にあります。",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n郵便局は銀行の隣（　）あります。",
+      "answer": "に",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“书店在花店和超市之间。”",
+      "answer": "本屋は花屋とスーパーの間にあります。",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n本屋は花屋とスーパーの間であります。",
+      "answer": "本屋は花屋とスーパーの間にあります。",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n本屋は花屋とスーパーの間（　）あります。",
+      "answer": "に",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在车站附近遇见了朋友。”",
+      "answer": "駅の近くで友達に会いました。",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n駅の近くで友達で会いました。",
+      "answer": "駅の近くで友達に会いました。",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n駅の近くで友達（　）会いました。",
+      "answer": "に",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“箱子里有什么？”",
+      "answer": "箱の中に何がありますか。",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n箱の中で何がありますか。",
+      "answer": "箱の中に何がありますか。",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n箱の中（　）何がありますか。",
+      "answer": "に",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“有照片等。”",
+      "answer": "写真などがあります。",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在那栋楼里。”",
+      "answer": "あのビルの中です。",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那边有泰国菜的柜台。”",
+      "answer": "あちらにタイ料理のコーナーがあります。",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nあちらでタイ料理のコーナーがあります。",
+      "answer": "あちらにタイ料理のコーナーがあります。",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあちら（　）タイ料理のコーナーがあります。",
+      "answer": "に",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“鱼露在最下面。”",
+      "answer": "ナンプラーはいちばん下です。",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“盒子里有信和照片。”",
+      "answer": "箱の中に手紙や写真があります。",
+      "label": "部分列举",
+      "pattern": "名詞1や名詞2",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n箱の中に手紙写真があります。",
+      "answer": "箱の中に手紙や写真があります。",
+      "label": "部分列举",
+      "pattern": "名詞1や名詞2",
+      "lesson": "010",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n箱の中（　）手紙や写真があります。",
+      "answer": "に",
+      "label": "部分列举",
+      "pattern": "名詞1や名詞2",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“盒子里有信和照片等。”",
+      "answer": "箱の中に手紙や写真などがあります。",
+      "label": "部分列举",
+      "pattern": "名詞1や名詞2",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n箱の中に手紙写真などがあります。",
+      "answer": "箱の中に手紙や写真などがあります。",
+      "label": "部分列举",
+      "pattern": "名詞1や名詞2",
+      "lesson": "010",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n箱の中（　）手紙や写真などがあります。",
+      "answer": "に",
+      "label": "部分列举",
+      "pattern": "名詞1や名詞2",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请问，亚洲超市在哪里？”",
+      "answer": "すみません。アジアストアはどこですか。",
+      "label": "询问商品位置",
+      "pattern": "ナンプラー、ありますか",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“亚洲超市吗？”",
+      "answer": "アジアストアですか。",
+      "label": "询问商品位置",
+      "pattern": "ナンプラー、ありますか",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那里有一栋白色的大楼吧。”",
+      "answer": "あそこに白いビルがありますね。",
+      "label": "询问商品位置",
+      "pattern": "ナンプラー、ありますか",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあそこに白いビルがあります（　）。",
+      "answer": "ね",
+      "label": "询问商品位置",
+      "pattern": "ナンプラー、ありますか",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在那栋楼里面。”",
+      "answer": "あのビルの中です。",
+      "label": "询问商品位置",
+      "pattern": "ナンプラー、ありますか",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是吗。谢谢。”",
+      "answer": "そうですか。どうもすみません。",
+      "label": "询问商品位置",
+      "pattern": "ナンプラー、ありますか",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不用谢。”",
+      "answer": "いいえ。",
+      "label": "询问商品位置",
+      "pattern": "ナンプラー、ありますか",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请问，有鱼露吗？”",
+      "answer": "あのう、ナンプラー、ありますか。",
+      "label": "询问商品位置",
+      "pattern": "ナンプラー、ありますか",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“有。”",
+      "answer": "はい。",
+      "label": "询问商品位置",
+      "pattern": "ナンプラー、ありますか",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“明白了。谢谢。”",
+      "answer": "わかりました。どうも。",
+      "label": "询问商品位置",
+      "pattern": "ナンプラー、ありますか",
+      "lesson": "010",
+      "type": "translate_zh_to_ja"
+    }
+  ],
+  "training_candidates": [
+    {
+      "text": "コンピューターがあります。",
+      "label": "存在表达",
+      "pattern": "名詞があります",
+      "explanation": "「あります」用于不会自己移动的事物。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "桜があります。",
+      "label": "存在表达",
+      "pattern": "名詞があります",
+      "explanation": "植物的存在用「あります」。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "公園があります。",
+      "label": "存在表达",
+      "pattern": "名詞があります",
+      "explanation": "场所、设施的存在用「あります」。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "男の人がいます。",
+      "label": "存在表达",
+      "pattern": "名詞がいます",
+      "explanation": "人的存在用「います」。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "犬がいます。",
+      "label": "存在表达",
+      "pattern": "名詞がいます",
+      "explanation": "动物的存在用「います」。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あそこにコンビニがあります。",
+      "label": "存在表达",
+      "pattern": "場所に名詞があります",
+      "explanation": "「コンビニが」表示存在主体。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ロビーに佐藤さんがいます。",
+      "label": "存在表达",
+      "pattern": "場所に名詞がいます",
+      "explanation": "「佐藤さんが」表示存在主体。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしの部屋に机があります。",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります",
+      "explanation": "「部屋に」表示存在场所。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "事務所にミラーさんがいます。",
+      "label": "存在场所",
+      "pattern": "場所に名詞がいます",
+      "explanation": "「事務所に」表示人所在的场所。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "地下に何がありますか。",
+      "label": "存在场所",
+      "pattern": "場所に何がありますか",
+      "explanation": "询问某地有什么。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "レストランがあります。",
+      "label": "存在场所",
+      "pattern": "名詞があります",
+      "explanation": "回答存在的事物。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "受付にだれがいますか。",
+      "label": "存在场所",
+      "pattern": "場所にだれがいますか",
+      "explanation": "询问某地有谁。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "木村さんがいます。",
+      "label": "存在场所",
+      "pattern": "名詞がいます",
+      "explanation": "回答存在的人。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "このビルにATMがありますか。",
+      "label": "存在场所",
+      "pattern": "場所に名詞がありますか",
+      "explanation": "询问楼里是否有ATM。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい、2階にあります。",
+      "label": "存在场所",
+      "pattern": "場所にあります",
+      "explanation": "回答具体所在楼层。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "庭にだれがいますか。",
+      "label": "存在场所",
+      "pattern": "場所にだれがいますか",
+      "explanation": "「だれが」询问存在的人。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "だれもいません。猫がいます。",
+      "label": "存在场所",
+      "pattern": "だれもいません",
+      "explanation": "「だれも」与否定形连用，表示谁也没有。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "東京ディズニーランドは千葉県にあります。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にあります",
+      "explanation": "「東京ディズニーランドは」提示主题。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんは事務所にいます。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にいます",
+      "explanation": "人的所在用「います」。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "東京ディズニーランドはどこにありますか。",
+      "label": "所在表达",
+      "pattern": "名詞はどこにありますか",
+      "explanation": "询问事物所在的地方。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "千葉県にあります。",
+      "label": "所在表达",
+      "pattern": "場所にあります",
+      "explanation": "回答所在地点。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんはどこにいますか。",
+      "label": "所在表达",
+      "pattern": "名詞はどこにいますか",
+      "explanation": "询问人在哪里。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "事務所にいます。",
+      "label": "所在表达",
+      "pattern": "場所にいます",
+      "explanation": "回答人的所在场所。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "家族はニューヨークにいます。",
+      "label": "所在表达",
+      "pattern": "名詞は場所にいます",
+      "explanation": "家人作为主题，说明所在地。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "郵便局はどこにありますか。",
+      "label": "所在表达",
+      "pattern": "名詞はどこにありますか",
+      "explanation": "询问邮局的位置。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "駅の近くです。銀行の前にあります。",
+      "label": "所在表达",
+      "pattern": "場所にあります",
+      "explanation": "用位置名词说明所在地。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "会議室にいます。",
+      "label": "所在表达",
+      "pattern": "場所にいます",
+      "explanation": "说明米勒先生在会议室。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "東京ディズニーランドはどこですか。",
+      "label": "所在替换",
+      "pattern": "名詞はどこですか",
+      "explanation": "用「です」询问所在地。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "千葉県です。",
+      "label": "所在替换",
+      "pattern": "場所です",
+      "explanation": "回答时场所名词后不加「に」。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "郵便局はどこですか。",
+      "label": "所在替换",
+      "pattern": "名詞はどこですか",
+      "explanation": "询问邮局所在地。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "駅の近くです。",
+      "label": "所在替换",
+      "pattern": "場所です",
+      "explanation": "用场所名词回答。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんはどこですか。",
+      "label": "所在替换",
+      "pattern": "名詞はどこですか",
+      "explanation": "询问人的所在地。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "会議室です。",
+      "label": "所在替换",
+      "pattern": "場所です",
+      "explanation": "说明人在会议室。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "机の上に写真があります。",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2にあります",
+      "explanation": "「机の上に」表示位置。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "郵便局は銀行の隣にあります。",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2にあります",
+      "explanation": "「銀行の隣に」表示在银行旁边。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "本屋は花屋とスーパーの間にあります。",
+      "label": "位置表达",
+      "pattern": "名詞1と名詞2の間にあります",
+      "explanation": "「間」表示两者之间。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "駅の近くで友達に会いました。",
+      "label": "位置表达",
+      "pattern": "場所で動詞",
+      "explanation": "位置名词后接「で」表示动作发生的场所。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "箱の中に何がありますか。",
+      "label": "位置表达",
+      "pattern": "名詞の中に何がありますか",
+      "explanation": "询问箱子里有什么。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "写真などがあります。",
+      "label": "位置表达",
+      "pattern": "名詞などがあります",
+      "explanation": "「など」表示列举之外还有其他事物。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あのビルの中です。",
+      "label": "位置表达",
+      "pattern": "名詞の中です",
+      "explanation": "说明在那栋楼里面。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あちらにタイ料理のコーナーがあります。",
+      "label": "位置表达",
+      "pattern": "場所に名詞があります",
+      "explanation": "「あちらに」表示柜台所在位置。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ナンプラーはいちばん下です。",
+      "label": "位置表达",
+      "pattern": "いちばん下です",
+      "explanation": "说明鱼露在最下面。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "箱の中に手紙や写真があります。",
+      "label": "部分列举",
+      "pattern": "名詞1や名詞2があります",
+      "explanation": "「や」表示代表性列举。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "箱の中に手紙や写真などがあります。",
+      "label": "部分列举",
+      "pattern": "名詞1や名詞2などがあります",
+      "explanation": "「など」表示还有其他同类事物。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "箱の中に何がありますか。",
+      "label": "部分列举",
+      "pattern": "何がありますか",
+      "explanation": "询问有什么。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "写真などがあります。",
+      "label": "部分列举",
+      "pattern": "名詞などがあります",
+      "explanation": "用「など」表示列举不完全。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "すみません。アジアストアはどこですか。",
+      "label": "询问商品位置",
+      "pattern": "名詞はどこですか",
+      "explanation": "询问亚洲超市在哪里。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "アジアストアですか。",
+      "label": "询问商品位置",
+      "pattern": "名詞ですか",
+      "explanation": "确认对方问题的重点。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あそこに白いビルがありますね。",
+      "label": "询问商品位置",
+      "pattern": "場所に名詞がありますね",
+      "explanation": "提示远处有一栋白色大楼。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あのビルの中です。",
+      "label": "询问商品位置",
+      "pattern": "名詞の中です",
+      "explanation": "说明亚洲超市在楼里面。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そうですか。どうもすみません。",
+      "label": "询问商品位置",
+      "pattern": "どうもすみません",
+      "explanation": "表示感谢。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ。",
+      "label": "询问商品位置",
+      "pattern": "いいえ",
+      "explanation": "回应感谢。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あのう、ナンプラー、ありますか。",
+      "label": "询问商品位置",
+      "pattern": "名詞、ありますか",
+      "explanation": "询问是否有某种商品。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい。",
+      "label": "询问商品位置",
+      "pattern": "はい",
+      "explanation": "表示有。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あちらにタイ料理のコーナーがあります。",
+      "label": "询问商品位置",
+      "pattern": "場所に名詞があります",
+      "explanation": "说明柜台所在的位置。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ナンプラーはいちばん下です。",
+      "label": "询问商品位置",
+      "pattern": "名詞はいちばん下です",
+      "explanation": "说明商品在最下面。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わかりました。どうも。",
+      "label": "询问商品位置",
+      "pattern": "わかりました",
+      "explanation": "表示明白并感谢。",
+      "lesson": "010",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    }
+  ],
+  "notes": [
+    "Incremental import batch: 20260523_212026_fd20cc05",
+    "Exercises regenerated from structured examples."
+  ]
+}

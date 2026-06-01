@@ -2,29 +2,526 @@
   "subject": "japanese",
   "course": "minna_no_nihongo",
   "lesson": "007",
-  "title": "",
+  "title": "パソコンで映画を見ます",
   "source_files": [
-    "/private/tmp/minna_increment_test2/training_increment_lesson007.csv"
+    "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent-inputs/minna_lesson007/lesson007.md"
   ],
-  "vocabulary": [],
+  "vocabulary": [
+    {
+      "word": "パソコン",
+      "reading": "パソコン",
+      "meaning": "个人电脑",
+      "part_of_speech": "名词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "花",
+      "reading": "はな",
+      "meaning": "花",
+      "part_of_speech": "名词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "あげます",
+      "reading": "あげます",
+      "meaning": "给",
+      "part_of_speech": "动词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "もらいます",
+      "reading": "もらいます",
+      "meaning": "得到",
+      "part_of_speech": "动词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "メール",
+      "reading": "メール",
+      "meaning": "电子邮件",
+      "part_of_speech": "名词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "さようなら",
+      "reading": "さようなら",
+      "meaning": "再见",
+      "part_of_speech": "感叹词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "年賀状",
+      "reading": "ねんがじょう",
+      "meaning": "贺年卡",
+      "part_of_speech": "名词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "もう",
+      "reading": "もう",
+      "meaning": "已经",
+      "part_of_speech": "副词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "もう6時ですね",
+      "reading": "もうろくじですね",
+      "meaning": "已经6点了啊",
+      "part_of_speech": "句子",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "切符",
+      "reading": "きっぷ",
+      "meaning": "车票",
+      "part_of_speech": "名词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "まだ",
+      "reading": "まだ",
+      "meaning": "还；尚未",
+      "part_of_speech": "副词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "これから",
+      "reading": "これから",
+      "meaning": "现在；从现在起",
+      "part_of_speech": "副词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "いらっしゃい",
+      "reading": "いらっしゃい",
+      "meaning": "欢迎",
+      "part_of_speech": "寒暄语",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "どうぞお上がりください",
+      "reading": "どうぞおあがりください",
+      "meaning": "请进",
+      "part_of_speech": "寒暄语",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "失礼します",
+      "reading": "しつれいします",
+      "meaning": "打扰了",
+      "part_of_speech": "寒暄语",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "いかがですか",
+      "reading": "いかがですか",
+      "meaning": "怎么样",
+      "part_of_speech": "寒暄语",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "いただきます",
+      "reading": "いただきます",
+      "meaning": "我吃了；我喝了",
+      "part_of_speech": "寒暄语",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ごちそうさまでした",
+      "reading": "ごちそうさまでした",
+      "meaning": "我吃好了",
+      "part_of_speech": "寒暄语",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "スプーン",
+      "reading": "スプーン",
+      "meaning": "勺子",
+      "part_of_speech": "名词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "素敵ですね",
+      "reading": "すてきですね",
+      "meaning": "真棒啊",
+      "part_of_speech": "寒暄语",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "箸",
+      "reading": "はし",
+      "meaning": "筷子",
+      "part_of_speech": "名词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "フォーク",
+      "reading": "フォーク",
+      "meaning": "叉子",
+      "part_of_speech": "名词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ナイフ",
+      "reading": "ナイフ",
+      "meaning": "刀子",
+      "part_of_speech": "名词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "スペイン",
+      "reading": "スペイン",
+      "meaning": "西班牙",
+      "part_of_speech": "名词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "荷物",
+      "reading": "にもつ",
+      "meaning": "行李；包裹",
+      "part_of_speech": "名词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "送ります",
+      "reading": "おくります",
+      "meaning": "寄；送",
+      "part_of_speech": "动词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "プレゼント",
+      "reading": "プレゼント",
+      "meaning": "礼物",
+      "part_of_speech": "名词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "紙",
+      "reading": "かみ",
+      "meaning": "纸",
+      "part_of_speech": "名词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "切ります",
+      "reading": "きります",
+      "meaning": "切；剪",
+      "part_of_speech": "动词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "鋏",
+      "reading": "はさみ",
+      "meaning": "剪子",
+      "part_of_speech": "名词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "手",
+      "reading": "て",
+      "meaning": "手",
+      "part_of_speech": "名词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "携帯",
+      "reading": "けいたい",
+      "meaning": "手机",
+      "part_of_speech": "名词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "パンチ",
+      "reading": "パンチ",
+      "meaning": "打孔机",
+      "part_of_speech": "名词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "セロテープ",
+      "reading": "セロテープ",
+      "meaning": "透明胶带",
+      "part_of_speech": "名词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ホッチキス",
+      "reading": "ホッチキス",
+      "meaning": "订书机",
+      "part_of_speech": "名词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "消しゴム",
+      "reading": "けしゴム",
+      "meaning": "橡皮",
+      "part_of_speech": "名词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "貸します",
+      "reading": "かします",
+      "meaning": "借给；借出",
+      "part_of_speech": "动词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "教えます",
+      "reading": "おしえます",
+      "meaning": "教；告诉",
+      "part_of_speech": "动词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "母",
+      "reading": "はは",
+      "meaning": "母亲",
+      "part_of_speech": "名词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "父",
+      "reading": "ちち",
+      "meaning": "父亲",
+      "part_of_speech": "名词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "シャツ",
+      "reading": "シャツ",
+      "meaning": "衬衫",
+      "part_of_speech": "名词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "借ります",
+      "reading": "かります",
+      "meaning": "借入",
+      "part_of_speech": "动词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "習います",
+      "reading": "ならいます",
+      "meaning": "学习",
+      "part_of_speech": "动词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "かけます",
+      "reading": "かけます",
+      "meaning": "打",
+      "part_of_speech": "动词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "電話をかけます",
+      "reading": "でんわをかけます",
+      "meaning": "打电话",
+      "part_of_speech": "词组",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お金",
+      "reading": "おかね",
+      "meaning": "钱",
+      "part_of_speech": "名词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お母さん",
+      "reading": "おかあさん",
+      "meaning": "母亲",
+      "part_of_speech": "名词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お父さん",
+      "reading": "おとうさん",
+      "meaning": "父亲",
+      "part_of_speech": "名词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "クリスマス",
+      "reading": "クリスマス",
+      "meaning": "圣诞节",
+      "part_of_speech": "名词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "クリスマスカード",
+      "reading": "クリスマスカード",
+      "meaning": "圣诞贺卡",
+      "part_of_speech": "名词",
+      "lesson": "007",
+      "source": "lesson007.md"
+    }
+  ],
   "grammar_points": [
     {
-      "label": "指示代词",
-      "pattern": "これ／それ／あれ",
-      "explanation": "「それ」指离听话人近的物体。",
+      "label": "工具手段",
+      "pattern": "名詞（工具／手段）で動詞",
+      "explanation": "本课学习表示手段、方法的助词「で」。在表示工具、手段、方法的名词后加「で」，表示使用该工具、手段或方法来做某个动作。",
       "examples": [
-        "それは辞書ですか。"
+        "わたしはパソコンで映画を見ます。",
+        "はしで食べます。",
+        "日本語でレポートを書きます。",
+        "テレビで日本語を勉強しましたか。",
+        "いいえ、ラジオで勉強しました。"
       ],
       "negative_examples": [],
       "common_errors": [],
       "lesson": "007"
     },
     {
-      "label": "指示连体词",
-      "pattern": "このN／そのN／あのN",
-      "explanation": "「この」修饰后面的名词「本」。",
+      "label": "语言表达",
+      "pattern": "語／文は〜語で何ですか",
+      "explanation": "询问某个词或句子用其他语言怎么说时，使用这一疑问句型。",
       "examples": [
-        "この本はわたしのです。"
+        "「Goodbye」は日本語で何ですか。",
+        "「さようなら」です。",
+        "「ありがとう」は英語で何ですか。",
+        "「Thank you」です。",
+        "「Thank you」は日本語で何ですか。",
+        "「ありがとう」です。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "007"
+    },
+    {
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をあげます",
+      "explanation": "「あげます」「貸します」「教えます」等动词表示提供事物或信息，需要有接受这些事物、信息的对象。该对象用助词「に」表示。",
+      "examples": [
+        "わたしは木村さんに花をあげます。",
+        "わたしは木村さんに花をあげました。",
+        "わたしはイーさんに本を貸しました。",
+        "わたしは山田さんに英語を教えます。",
+        "だれに年賀状を書きますか。",
+        "先生と友達に書きます。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "007"
+    },
+    {
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "explanation": "「もらいます」「借ります」「習います」等动词表示得到事物或信息，需要有提供这些事物、信息的对象。该对象用助词「に」表示。这一句型中，可以用「から」代替「に」。特别是当对象不是个人，而是公司、学校等组织时，不用「に」，而用「から」。",
+      "examples": [
+        "わたしはカリナさんにチョコレートをもらいました。",
+        "わたしはカリナさんからチョコレートをもらいました。",
+        "わたしは山田さんに花をもらいました。",
+        "わたしはカリナさんにCDを借りました。",
+        "わたしはワンさんに中国語を習います。",
+        "銀行からお金を借りました。",
+        "それは何ですか。",
+        "手帳です。山田さんにもらいました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "007"
+    },
+    {
+      "label": "完成表达",
+      "pattern": "もう動詞ました",
+      "explanation": "「もう」是“已经”的意思，与「ました」一起使用。这时的「動詞ました」表示此时的行为已经结束。询问行为是否已经结束时，使用「もう動詞ましたか」。如果行为已经结束，用「はい、もう動詞ました」回答；如果行为尚未结束，用「いいえ、まだです」或「いいえ、まだ動詞ていません」回答。「いいえ、動詞ませんでした」表示过去没有做过某事，不能作为这一句型的否定回答。",
+      "examples": [
+        "わたしはもうメールを送りました。",
+        "もう新幹線の切符を買いましたか。",
+        "はい、もう買いました。",
+        "もう昼ごはんを食べましたか。",
+        "いいえ、まだです。これから食べます。",
+        "もう荷物を送りましたか。",
+        "はい、もう送りました。",
+        "いいえ、まだ送っていません。",
+        "いいえ、まだです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "007"
+    },
+    {
+      "label": "助词省略",
+      "pattern": "助詞の省略",
+      "explanation": "在会话中，如果根据前后关系可以明白语意，助词往往会被省略。",
+      "examples": [
+        "このスプーン、すてきですね。",
+        "このスプーンは、すてきですね。",
+        "コーヒー、もういかがですか。",
+        "コーヒーを、もういかがですか。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "007"
+    },
+    {
+      "label": "做客寒暄",
+      "pattern": "いらっしゃい",
+      "explanation": "拜访别人家时，主人可以说「いらっしゃい」「どうぞお上がりください」。客人进门时可以说「失礼します」。吃喝前说「いただきます」，吃喝后说「ごちそうさま［でした］」。",
+      "examples": [
+        "いらっしゃい。",
+        "どうぞお上がりください。",
+        "失礼します。",
+        "コーヒーはいかがですか。",
+        "ありがとうございます。",
+        "どうぞ。",
+        "いただきます。",
+        "このスプーン、すてきですね。",
+        "ええ。会社の人にもらいました。",
+        "メキシコのお土産です。"
       ],
       "negative_examples": [],
       "common_errors": [],
@@ -33,47 +530,1637 @@
   ],
   "examples": [
     {
-      "sentence": "それは辞書ですか。",
-      "meaning": "",
-      "label": "指示代词",
-      "pattern": "これ／それ／あれ",
+      "sentence": "わたしはパソコンで映画を見ます。",
+      "meaning": "我用电脑看电影。",
+      "label": "工具手段",
+      "pattern": "名詞（工具／手段）で動詞",
       "lesson": "007",
-      "source_section": "training_increment_lesson007.csv"
+      "source_section": "工具手段"
     },
     {
-      "sentence": "この本はわたしのです。",
-      "meaning": "",
-      "label": "指示连体词",
-      "pattern": "このN／そのN／あのN",
+      "sentence": "はしで食べます。",
+      "meaning": "用筷子吃饭。",
+      "label": "工具手段",
+      "pattern": "名詞（工具／手段）で動詞",
       "lesson": "007",
-      "source_section": "training_increment_lesson007.csv"
+      "source_section": "工具手段"
+    },
+    {
+      "sentence": "日本語でレポートを書きます。",
+      "meaning": "用日语写报告。",
+      "label": "工具手段",
+      "pattern": "名詞（工具／手段）で動詞",
+      "lesson": "007",
+      "source_section": "工具手段"
+    },
+    {
+      "sentence": "テレビで日本語を勉強しましたか。",
+      "meaning": "用电视学习日语了吗？",
+      "label": "工具手段",
+      "pattern": "名詞（工具／手段）で動詞",
+      "lesson": "007",
+      "source_section": "工具手段"
+    },
+    {
+      "sentence": "いいえ、ラジオで勉強しました。",
+      "meaning": "不，用收音机学习了。",
+      "label": "工具手段",
+      "pattern": "名詞（工具／手段）で動詞",
+      "lesson": "007",
+      "source_section": "工具手段"
+    },
+    {
+      "sentence": "「Goodbye」は日本語で何ですか。",
+      "meaning": "“Goodbye”用日语怎么说？",
+      "label": "语言表达",
+      "pattern": "語／文は〜語で何ですか",
+      "lesson": "007",
+      "source_section": "语言表达"
+    },
+    {
+      "sentence": "「さようなら」です。",
+      "meaning": "是「さようなら」。",
+      "label": "语言表达",
+      "pattern": "語／文は〜語で何ですか",
+      "lesson": "007",
+      "source_section": "语言表达"
+    },
+    {
+      "sentence": "「ありがとう」は英語で何ですか。",
+      "meaning": "「ありがとう」用英语怎么说？",
+      "label": "语言表达",
+      "pattern": "語／文は〜語で何ですか",
+      "lesson": "007",
+      "source_section": "语言表达"
+    },
+    {
+      "sentence": "「Thank you」です。",
+      "meaning": "是“Thank you”。",
+      "label": "语言表达",
+      "pattern": "語／文は〜語で何ですか",
+      "lesson": "007",
+      "source_section": "语言表达"
+    },
+    {
+      "sentence": "「Thank you」は日本語で何ですか。",
+      "meaning": "“Thank you”用日语怎么说？",
+      "label": "语言表达",
+      "pattern": "語／文は〜語で何ですか",
+      "lesson": "007",
+      "source_section": "语言表达"
+    },
+    {
+      "sentence": "「ありがとう」です。",
+      "meaning": "是「ありがとう」。",
+      "label": "语言表达",
+      "pattern": "語／文は〜語で何ですか",
+      "lesson": "007",
+      "source_section": "语言表达"
+    },
+    {
+      "sentence": "わたしは木村さんに花をあげます。",
+      "meaning": "我给木村先生花。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をあげます",
+      "lesson": "007",
+      "source_section": "授受表达"
+    },
+    {
+      "sentence": "わたしは木村さんに花をあげました。",
+      "meaning": "我给木村先生送花了。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をあげます",
+      "lesson": "007",
+      "source_section": "授受表达"
+    },
+    {
+      "sentence": "わたしはイーさんに本を貸しました。",
+      "meaning": "我把书借给小李了。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をあげます",
+      "lesson": "007",
+      "source_section": "授受表达"
+    },
+    {
+      "sentence": "わたしは山田さんに英語を教えます。",
+      "meaning": "我教山田先生英语。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をあげます",
+      "lesson": "007",
+      "source_section": "授受表达"
+    },
+    {
+      "sentence": "だれに年賀状を書きますか。",
+      "meaning": "给谁写贺年卡？",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をあげます",
+      "lesson": "007",
+      "source_section": "授受表达"
+    },
+    {
+      "sentence": "先生と友達に書きます。",
+      "meaning": "给老师和朋友写。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をあげます",
+      "lesson": "007",
+      "source_section": "授受表达"
+    },
+    {
+      "sentence": "わたしはカリナさんにチョコレートをもらいました。",
+      "meaning": "我从卡莉娜那里收到了巧克力。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "lesson": "007",
+      "source_section": "授受表达"
+    },
+    {
+      "sentence": "わたしはカリナさんからチョコレートをもらいました。",
+      "meaning": "我从卡莉娜那里收到了巧克力。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "lesson": "007",
+      "source_section": "授受表达"
+    },
+    {
+      "sentence": "わたしは山田さんに花をもらいました。",
+      "meaning": "我收到了山田先生送的花。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "lesson": "007",
+      "source_section": "授受表达"
+    },
+    {
+      "sentence": "わたしはカリナさんにCDを借りました。",
+      "meaning": "我从卡莉娜那里借了CD。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "lesson": "007",
+      "source_section": "授受表达"
+    },
+    {
+      "sentence": "わたしはワンさんに中国語を習います。",
+      "meaning": "我跟小王学习中文。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "lesson": "007",
+      "source_section": "授受表达"
+    },
+    {
+      "sentence": "銀行からお金を借りました。",
+      "meaning": "我从银行贷了款。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "lesson": "007",
+      "source_section": "授受表达"
+    },
+    {
+      "sentence": "それは何ですか。",
+      "meaning": "那是什么？",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "lesson": "007",
+      "source_section": "授受表达"
+    },
+    {
+      "sentence": "手帳です。山田さんにもらいました。",
+      "meaning": "是记事本。山田先生给我的。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "lesson": "007",
+      "source_section": "授受表达"
+    },
+    {
+      "sentence": "わたしはもうメールを送りました。",
+      "meaning": "我已经发了邮件。",
+      "label": "完成表达",
+      "pattern": "もう動詞ました",
+      "lesson": "007",
+      "source_section": "完成表达"
+    },
+    {
+      "sentence": "もう新幹線の切符を買いましたか。",
+      "meaning": "已经买新干线的车票了吗？",
+      "label": "完成表达",
+      "pattern": "もう動詞ました",
+      "lesson": "007",
+      "source_section": "完成表达"
+    },
+    {
+      "sentence": "はい、もう買いました。",
+      "meaning": "是的，已经买了。",
+      "label": "完成表达",
+      "pattern": "もう動詞ました",
+      "lesson": "007",
+      "source_section": "完成表达"
+    },
+    {
+      "sentence": "もう昼ごはんを食べましたか。",
+      "meaning": "已经吃午饭了吗？",
+      "label": "完成表达",
+      "pattern": "もう動詞ました",
+      "lesson": "007",
+      "source_section": "完成表达"
+    },
+    {
+      "sentence": "いいえ、まだです。これから食べます。",
+      "meaning": "不，还没有。现在吃。",
+      "label": "完成表达",
+      "pattern": "もう動詞ました",
+      "lesson": "007",
+      "source_section": "完成表达"
+    },
+    {
+      "sentence": "もう荷物を送りましたか。",
+      "meaning": "行李已经寄走了吗？",
+      "label": "完成表达",
+      "pattern": "もう動詞ました",
+      "lesson": "007",
+      "source_section": "完成表达"
+    },
+    {
+      "sentence": "はい、もう送りました。",
+      "meaning": "是的，已经寄走了。",
+      "label": "完成表达",
+      "pattern": "もう動詞ました",
+      "lesson": "007",
+      "source_section": "完成表达"
+    },
+    {
+      "sentence": "いいえ、まだ送っていません。",
+      "meaning": "不，还没寄。",
+      "label": "完成表达",
+      "pattern": "もう動詞ました",
+      "lesson": "007",
+      "source_section": "完成表达"
+    },
+    {
+      "sentence": "いいえ、まだです。",
+      "meaning": "不，还没有。",
+      "label": "完成表达",
+      "pattern": "もう動詞ました",
+      "lesson": "007",
+      "source_section": "完成表达"
+    },
+    {
+      "sentence": "このスプーン、すてきですね。",
+      "meaning": "这个勺子真漂亮啊！",
+      "label": "助词省略",
+      "pattern": "助詞の省略",
+      "lesson": "007",
+      "source_section": "助词省略"
+    },
+    {
+      "sentence": "このスプーンは、すてきですね。",
+      "meaning": "这个勺子真漂亮啊！",
+      "label": "助词省略",
+      "pattern": "助詞の省略",
+      "lesson": "007",
+      "source_section": "助词省略"
+    },
+    {
+      "sentence": "コーヒー、もういかがですか。",
+      "meaning": "再来一杯咖啡怎么样？",
+      "label": "助词省略",
+      "pattern": "助詞の省略",
+      "lesson": "007",
+      "source_section": "助词省略"
+    },
+    {
+      "sentence": "コーヒーを、もういかがですか。",
+      "meaning": "再来一杯咖啡怎么样？",
+      "label": "助词省略",
+      "pattern": "助詞の省略",
+      "lesson": "007",
+      "source_section": "助词省略"
+    },
+    {
+      "sentence": "いらっしゃい。",
+      "meaning": "欢迎。",
+      "label": "做客寒暄",
+      "pattern": "いらっしゃい",
+      "lesson": "007",
+      "source_section": "做客寒暄"
+    },
+    {
+      "sentence": "どうぞお上がりください。",
+      "meaning": "请进。",
+      "label": "做客寒暄",
+      "pattern": "いらっしゃい",
+      "lesson": "007",
+      "source_section": "做客寒暄"
+    },
+    {
+      "sentence": "失礼します。",
+      "meaning": "打扰了。",
+      "label": "做客寒暄",
+      "pattern": "いらっしゃい",
+      "lesson": "007",
+      "source_section": "做客寒暄"
+    },
+    {
+      "sentence": "コーヒーはいかがですか。",
+      "meaning": "咖啡怎么样？",
+      "label": "做客寒暄",
+      "pattern": "いらっしゃい",
+      "lesson": "007",
+      "source_section": "做客寒暄"
+    },
+    {
+      "sentence": "ありがとうございます。",
+      "meaning": "谢谢。",
+      "label": "做客寒暄",
+      "pattern": "いらっしゃい",
+      "lesson": "007",
+      "source_section": "做客寒暄"
+    },
+    {
+      "sentence": "どうぞ。",
+      "meaning": "请。",
+      "label": "做客寒暄",
+      "pattern": "いらっしゃい",
+      "lesson": "007",
+      "source_section": "做客寒暄"
+    },
+    {
+      "sentence": "いただきます。",
+      "meaning": "我吃了；我喝了。",
+      "label": "做客寒暄",
+      "pattern": "いらっしゃい",
+      "lesson": "007",
+      "source_section": "做客寒暄"
+    },
+    {
+      "sentence": "このスプーン、すてきですね。",
+      "meaning": "这个勺子真漂亮啊。",
+      "label": "做客寒暄",
+      "pattern": "いらっしゃい",
+      "lesson": "007",
+      "source_section": "做客寒暄"
+    },
+    {
+      "sentence": "ええ。会社の人にもらいました。",
+      "meaning": "是啊。公司的人送的。",
+      "label": "做客寒暄",
+      "pattern": "いらっしゃい",
+      "lesson": "007",
+      "source_section": "做客寒暄"
+    },
+    {
+      "sentence": "メキシコのお土産です。",
+      "meaning": "是墨西哥的特产。",
+      "label": "做客寒暄",
+      "pattern": "いらっしゃい",
+      "lesson": "007",
+      "source_section": "做客寒暄"
     }
   ],
   "dialogues": [],
-  "exercises": [],
-  "training_candidates": [
+  "exercises": [
     {
-      "text": "それは辞書ですか。",
-      "label": "指示代词",
-      "pattern": "これ／それ／あれ",
-      "explanation": "「それ」指离听话人近的物体。",
+      "prompt": "请把下面中文翻译成日语：\n“我用电脑看电影。”",
+      "answer": "わたしはパソコンで映画を見ます。",
+      "label": "工具手段",
+      "pattern": "名詞（工具／手段）で動詞",
       "lesson": "007",
-      "subject": "japanese",
-      "course": "minna_no_nihongo",
-      "source": "training_increment_lesson007.csv"
+      "type": "translate_zh_to_ja"
     },
     {
-      "text": "この本はわたしのです。",
-      "label": "指示连体词",
-      "pattern": "このN／そのN／あのN",
-      "explanation": "「この」修饰后面的名词「本」。",
+      "prompt": "请改正下面句子：\nわたしはパソコンに映画を見ます。",
+      "answer": "わたしはパソコンで映画を見ます。",
+      "label": "工具手段",
+      "pattern": "名詞（工具／手段）で動詞",
+      "lesson": "007",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしはパソコンで映画を見（　）。",
+      "answer": "ます",
+      "label": "工具手段",
+      "pattern": "名詞（工具／手段）で動詞",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“用筷子吃饭。”",
+      "answer": "はしで食べます。",
+      "label": "工具手段",
+      "pattern": "名詞（工具／手段）で動詞",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nはしに食べます。",
+      "answer": "はしで食べます。",
+      "label": "工具手段",
+      "pattern": "名詞（工具／手段）で動詞",
+      "lesson": "007",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nはしで食べ（　）。",
+      "answer": "ます",
+      "label": "工具手段",
+      "pattern": "名詞（工具／手段）で動詞",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“用日语写报告。”",
+      "answer": "日本語でレポートを書きます。",
+      "label": "工具手段",
+      "pattern": "名詞（工具／手段）で動詞",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n日本語にレポートを書きます。",
+      "answer": "日本語でレポートを書きます。",
+      "label": "工具手段",
+      "pattern": "名詞（工具／手段）で動詞",
+      "lesson": "007",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n日本語でレポートを書き（　）。",
+      "answer": "ます",
+      "label": "工具手段",
+      "pattern": "名詞（工具／手段）で動詞",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“用电视学习日语了吗？”",
+      "answer": "テレビで日本語を勉強しましたか。",
+      "label": "工具手段",
+      "pattern": "名詞（工具／手段）で動詞",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nテレビに日本語を勉強しましたか。",
+      "answer": "テレビで日本語を勉強しましたか。",
+      "label": "工具手段",
+      "pattern": "名詞（工具／手段）で動詞",
+      "lesson": "007",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nテレビで日本語（　）勉強しましたか。",
+      "answer": "を",
+      "label": "工具手段",
+      "pattern": "名詞（工具／手段）で動詞",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，用收音机学习了。”",
+      "answer": "いいえ、ラジオで勉強しました。",
+      "label": "工具手段",
+      "pattern": "名詞（工具／手段）で動詞",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nいいえ、ラジオに勉強しました。",
+      "answer": "いいえ、ラジオで勉強しました。",
+      "label": "工具手段",
+      "pattern": "名詞（工具／手段）で動詞",
+      "lesson": "007",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいいえ、ラジオで勉強し（　）。",
+      "answer": "ました",
+      "label": "工具手段",
+      "pattern": "名詞（工具／手段）で動詞",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n““Goodbye”用日语怎么说？”",
+      "answer": "「Goodbye」は日本語で何ですか。",
+      "label": "语言表达",
+      "pattern": "語／文は〜語で何ですか",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是「さようなら」。”",
+      "answer": "「さようなら」です。",
+      "label": "语言表达",
+      "pattern": "語／文は〜語で何ですか",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“「ありがとう」用英语怎么说？”",
+      "answer": "「ありがとう」は英語で何ですか。",
+      "label": "语言表达",
+      "pattern": "語／文は〜語で何ですか",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是“Thank you”。”",
+      "answer": "「Thank you」です。",
+      "label": "语言表达",
+      "pattern": "語／文は〜語で何ですか",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n““Thank you”用日语怎么说？”",
+      "answer": "「Thank you」は日本語で何ですか。",
+      "label": "语言表达",
+      "pattern": "語／文は〜語で何ですか",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是「ありがとう」。”",
+      "answer": "「ありがとう」です。",
+      "label": "语言表达",
+      "pattern": "語／文は〜語で何ですか",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我给木村先生花。”",
+      "answer": "わたしは木村さんに花をあげます。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をあげます",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nわたしは木村さんを花をあげます。",
+      "answer": "わたしは木村さんに花をあげます。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をあげます",
+      "lesson": "007",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしは木村さん（　）花をあげます。",
+      "answer": "に",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をあげます",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我给木村先生送花了。”",
+      "answer": "わたしは木村さんに花をあげました。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をあげます",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nわたしは木村さんを花をあげました。",
+      "answer": "わたしは木村さんに花をあげました。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をあげます",
+      "lesson": "007",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしは木村さん（　）花をあげました。",
+      "answer": "に",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をあげます",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我把书借给小李了。”",
+      "answer": "わたしはイーさんに本を貸しました。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をあげます",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nわたしはイーさんを本を貸しました。",
+      "answer": "わたしはイーさんに本を貸しました。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をあげます",
+      "lesson": "007",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしはイーさん（　）本を貸しました。",
+      "answer": "に",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をあげます",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我教山田先生英语。”",
+      "answer": "わたしは山田さんに英語を教えます。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をあげます",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nわたしは山田さんを英語を教えます。",
+      "answer": "わたしは山田さんに英語を教えます。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をあげます",
+      "lesson": "007",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしは山田さん（　）英語を教えます。",
+      "answer": "に",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をあげます",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“给谁写贺年卡？”",
+      "answer": "だれに年賀状を書きますか。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をあげます",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nだれを年賀状を書きますか。",
+      "answer": "だれに年賀状を書きますか。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をあげます",
+      "lesson": "007",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nだれ（　）年賀状を書きますか。",
+      "answer": "に",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をあげます",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“给老师和朋友写。”",
+      "answer": "先生と友達に書きます。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をあげます",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n先生と友達を書きます。",
+      "answer": "先生と友達に書きます。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をあげます",
+      "lesson": "007",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n先生と友達（　）書きます。",
+      "answer": "に",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をあげます",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我从卡莉娜那里收到了巧克力。”",
+      "answer": "わたしはカリナさんにチョコレートをもらいました。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nわたしはカリナさんをチョコレートをもらいました。",
+      "answer": "わたしはカリナさんにチョコレートをもらいました。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "lesson": "007",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしはカリナさん（　）チョコレートをもらいました。",
+      "answer": "に",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我从卡莉娜那里收到了巧克力。”",
+      "answer": "わたしはカリナさんからチョコレートをもらいました。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしはカリナさんからチョコレート（　）もらいました。",
+      "answer": "を",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我收到了山田先生送的花。”",
+      "answer": "わたしは山田さんに花をもらいました。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nわたしは山田さんを花をもらいました。",
+      "answer": "わたしは山田さんに花をもらいました。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "lesson": "007",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしは山田さん（　）花をもらいました。",
+      "answer": "に",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我从卡莉娜那里借了CD。”",
+      "answer": "わたしはカリナさんにCDを借りました。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nわたしはカリナさんをCDを借りました。",
+      "answer": "わたしはカリナさんにCDを借りました。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "lesson": "007",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしはカリナさん（　）CDを借りました。",
+      "answer": "に",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我跟小王学习中文。”",
+      "answer": "わたしはワンさんに中国語を習います。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nわたしはワンさんを中国語を習います。",
+      "answer": "わたしはワンさんに中国語を習います。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "lesson": "007",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしはワンさん（　）中国語を習います。",
+      "answer": "に",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我从银行贷了款。”",
+      "answer": "銀行からお金を借りました。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n銀行からお金（　）借りました。",
+      "answer": "を",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那是什么？”",
+      "answer": "それは何ですか。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n（　）は何ですか。",
+      "answer": "それ",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是记事本。山田先生给我的。”",
+      "answer": "手帳です。山田さんにもらいました。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n手帳です。山田さんをもらいました。",
+      "answer": "手帳です。山田さんにもらいました。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "lesson": "007",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n手帳です。山田さん（　）もらいました。",
+      "answer": "に",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我已经发了邮件。”",
+      "answer": "わたしはもうメールを送りました。",
+      "label": "完成表达",
+      "pattern": "もう動詞ました",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしはもうメールを送り（　）。",
+      "answer": "ました",
+      "label": "完成表达",
+      "pattern": "もう動詞ました",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“已经买新干线的车票了吗？”",
+      "answer": "もう新幹線の切符を買いましたか。",
+      "label": "完成表达",
+      "pattern": "もう動詞ました",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nもう新幹線の切符（　）買いましたか。",
+      "answer": "を",
+      "label": "完成表达",
+      "pattern": "もう動詞ました",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是的，已经买了。”",
+      "answer": "はい、もう買いました。",
+      "label": "完成表达",
+      "pattern": "もう動詞ました",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nはい、もう買い（　）。",
+      "answer": "ました",
+      "label": "完成表达",
+      "pattern": "もう動詞ました",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“已经吃午饭了吗？”",
+      "answer": "もう昼ごはんを食べましたか。",
+      "label": "完成表达",
+      "pattern": "もう動詞ました",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nもう昼ごはん（　）食べましたか。",
+      "answer": "を",
+      "label": "完成表达",
+      "pattern": "もう動詞ました",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，还没有。现在吃。”",
+      "answer": "いいえ、まだです。これから食べます。",
+      "label": "完成表达",
+      "pattern": "もう動詞ました",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいいえ、まだです。これから食べ（　）。",
+      "answer": "ます",
+      "label": "完成表达",
+      "pattern": "もう動詞ました",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“行李已经寄走了吗？”",
+      "answer": "もう荷物を送りましたか。",
+      "label": "完成表达",
+      "pattern": "もう動詞ました",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nもう荷物（　）送りましたか。",
+      "answer": "を",
+      "label": "完成表达",
+      "pattern": "もう動詞ました",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是的，已经寄走了。”",
+      "answer": "はい、もう送りました。",
+      "label": "完成表达",
+      "pattern": "もう動詞ました",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nはい、もう送り（　）。",
+      "answer": "ました",
+      "label": "完成表达",
+      "pattern": "もう動詞ました",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，还没寄。”",
+      "answer": "いいえ、まだ送っていません。",
+      "label": "完成表达",
+      "pattern": "もう動詞ました",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいいえ、まだ送ってい（　）。",
+      "answer": "ません",
+      "label": "完成表达",
+      "pattern": "もう動詞ました",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，还没有。”",
+      "answer": "いいえ、まだです。",
+      "label": "完成表达",
+      "pattern": "もう動詞ました",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这个勺子真漂亮啊！”",
+      "answer": "このスプーン、すてきですね。",
+      "label": "助词省略",
+      "pattern": "助詞の省略",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nこのスプーン、すてきです（　）。",
+      "answer": "ね",
+      "label": "助词省略",
+      "pattern": "助詞の省略",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这个勺子真漂亮啊！”",
+      "answer": "このスプーンは、すてきですね。",
+      "label": "助词省略",
+      "pattern": "助詞の省略",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nこのスプーンは、すてきです（　）。",
+      "answer": "ね",
+      "label": "助词省略",
+      "pattern": "助詞の省略",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“再来一杯咖啡怎么样？”",
+      "answer": "コーヒー、もういかがですか。",
+      "label": "助词省略",
+      "pattern": "助詞の省略",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“再来一杯咖啡怎么样？”",
+      "answer": "コーヒーを、もういかがですか。",
+      "label": "助词省略",
+      "pattern": "助詞の省略",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nコーヒー（　）、もういかがですか。",
+      "answer": "を",
+      "label": "助词省略",
+      "pattern": "助詞の省略",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“欢迎。”",
+      "answer": "いらっしゃい。",
+      "label": "做客寒暄",
+      "pattern": "いらっしゃい",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请进。”",
+      "answer": "どうぞお上がりください。",
+      "label": "做客寒暄",
+      "pattern": "いらっしゃい",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“打扰了。”",
+      "answer": "失礼します。",
+      "label": "做客寒暄",
+      "pattern": "いらっしゃい",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“咖啡怎么样？”",
+      "answer": "コーヒーはいかがですか。",
+      "label": "做客寒暄",
+      "pattern": "いらっしゃい",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“谢谢。”",
+      "answer": "ありがとうございます。",
+      "label": "做客寒暄",
+      "pattern": "いらっしゃい",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请。”",
+      "answer": "どうぞ。",
+      "label": "做客寒暄",
+      "pattern": "いらっしゃい",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我吃了；我喝了。”",
+      "answer": "いただきます。",
+      "label": "做客寒暄",
+      "pattern": "いらっしゃい",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这个勺子真漂亮啊。”",
+      "answer": "このスプーン、すてきですね。",
+      "label": "做客寒暄",
+      "pattern": "いらっしゃい",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是啊。公司的人送的。”",
+      "answer": "ええ。会社の人にもらいました。",
+      "label": "做客寒暄",
+      "pattern": "いらっしゃい",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nええ。会社の人（　）もらいました。",
+      "answer": "に",
+      "label": "做客寒暄",
+      "pattern": "いらっしゃい",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是墨西哥的特产。”",
+      "answer": "メキシコのお土産です。",
+      "label": "做客寒暄",
+      "pattern": "いらっしゃい",
+      "lesson": "007",
+      "type": "translate_zh_to_ja"
+    }
+  ],
+  "training_candidates": [
+    {
+      "text": "わたしはパソコンで映画を見ます。",
+      "label": "工具手段",
+      "pattern": "名詞（工具／手段）で動詞",
+      "explanation": "「パソコンで」表示使用电脑这一工具。",
       "lesson": "007",
       "subject": "japanese",
       "course": "minna_no_nihongo",
-      "source": "training_increment_lesson007.csv"
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はしで食べます。",
+      "label": "工具手段",
+      "pattern": "名詞（工具／手段）で動詞",
+      "explanation": "「はしで」表示用筷子。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "日本語でレポートを書きます。",
+      "label": "工具手段",
+      "pattern": "名詞（工具／手段）で動詞",
+      "explanation": "「日本語で」表示使用日语这一语言手段。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "テレビで日本語を勉強しましたか。",
+      "label": "工具手段",
+      "pattern": "名詞（工具／手段）で動詞",
+      "explanation": "「テレビで」表示通过电视这一手段。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、ラジオで勉強しました。",
+      "label": "工具手段",
+      "pattern": "名詞（工具／手段）で動詞",
+      "explanation": "「ラジオで」表示通过收音机这一手段。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "「Goodbye」は日本語で何ですか。",
+      "label": "语言表达",
+      "pattern": "語／文は〜語で何ですか",
+      "explanation": "询问某个词用日语怎么说。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "「さようなら」です。",
+      "label": "语言表达",
+      "pattern": "〜です",
+      "explanation": "回答对应的日语表达。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "「ありがとう」は英語で何ですか。",
+      "label": "语言表达",
+      "pattern": "語／文は〜語で何ですか",
+      "explanation": "询问某个词用英语怎么说。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "「Thank you」です。",
+      "label": "语言表达",
+      "pattern": "〜です",
+      "explanation": "回答对应的英语表达。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "「Thank you」は日本語で何ですか。",
+      "label": "语言表达",
+      "pattern": "語／文は〜語で何ですか",
+      "explanation": "询问英语表达对应的日语。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "「ありがとう」です。",
+      "label": "语言表达",
+      "pattern": "〜です",
+      "explanation": "回答对应的日语表达。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしは木村さんに花をあげます。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をあげます",
+      "explanation": "「木村さんに」表示接受花的对象。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしは木村さんに花をあげました。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をあげました",
+      "explanation": "「あげました」表示过去给了。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしはイーさんに本を貸しました。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2を貸します",
+      "explanation": "「に」表示借出对象。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしは山田さんに英語を教えます。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2を教えます",
+      "explanation": "「に」表示教授对象。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "だれに年賀状を書きますか。",
+      "label": "授受表达",
+      "pattern": "だれに〜を書きますか",
+      "explanation": "「だれに」询问写给谁。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "先生と友達に書きます。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に書きます",
+      "explanation": "「先生と友達に」表示写给老师和朋友。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしはカリナさんにチョコレートをもらいました。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "explanation": "「カリナさんに」表示给予者。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしはカリナさんからチョコレートをもらいました。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）から名詞2をもらいます",
+      "explanation": "「から」可以代替「に」。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしは山田さんに花をもらいました。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "explanation": "「もらいました」表示收到了。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしはカリナさんにCDを借りました。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2を借ります",
+      "explanation": "「に」表示借入对象。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしはワンさんに中国語を習います。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）に名詞2を習います",
+      "explanation": "「に」表示学习对象。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "銀行からお金を借りました。",
+      "label": "授受表达",
+      "pattern": "名詞1（組織）から名詞2を借ります",
+      "explanation": "组织作提供者时用「から」。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "それは何ですか。",
+      "label": "授受表达",
+      "pattern": "それは何ですか",
+      "explanation": "询问物品是什么。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "手帳です。山田さんにもらいました。",
+      "label": "授受表达",
+      "pattern": "名詞1（人）にもらいました",
+      "explanation": "说明物品的来源。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしはもうメールを送りました。",
+      "label": "完成表达",
+      "pattern": "もう動詞ました",
+      "explanation": "「もう」表示已经完成。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "もう新幹線の切符を買いましたか。",
+      "label": "完成表达",
+      "pattern": "もう動詞ましたか",
+      "explanation": "询问动作是否已经完成。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい、もう買いました。",
+      "label": "完成表达",
+      "pattern": "はい、もう動詞ました",
+      "explanation": "肯定回答表示已经完成。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "もう昼ごはんを食べましたか。",
+      "label": "完成表达",
+      "pattern": "もう動詞ましたか",
+      "explanation": "询问是否已经吃了午饭。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、まだです。これから食べます。",
+      "label": "完成表达",
+      "pattern": "いいえ、まだです",
+      "explanation": "否定回答表示还没有完成。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "もう荷物を送りましたか。",
+      "label": "完成表达",
+      "pattern": "もう動詞ましたか",
+      "explanation": "询问寄送行为是否完成。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい、もう送りました。",
+      "label": "完成表达",
+      "pattern": "はい、もう動詞ました",
+      "explanation": "表示已经寄走。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、まだ送っていません。",
+      "label": "完成表达",
+      "pattern": "いいえ、まだ動詞ていません",
+      "explanation": "表示动作还未完成。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、まだです。",
+      "label": "完成表达",
+      "pattern": "いいえ、まだです",
+      "explanation": "表示还没有。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "このスプーン、すてきですね。",
+      "label": "助词省略",
+      "pattern": "助詞の省略",
+      "explanation": "会话中省略了「は」。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "このスプーンは、すてきですね。",
+      "label": "助词省略",
+      "pattern": "名詞は〜です",
+      "explanation": "补出助词后语义不变。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "コーヒー、もういかがですか。",
+      "label": "助词省略",
+      "pattern": "助詞の省略",
+      "explanation": "会话中省略了「を」。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "コーヒーを、もういかがですか。",
+      "label": "助词省略",
+      "pattern": "名詞を〜",
+      "explanation": "补出助词后语义不变。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いらっしゃい。",
+      "label": "做客寒暄",
+      "pattern": "いらっしゃい",
+      "explanation": "主人欢迎客人时使用。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どうぞお上がりください。",
+      "label": "做客寒暄",
+      "pattern": "どうぞお上がりください",
+      "explanation": "请客人进屋时使用。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "失礼します。",
+      "label": "做客寒暄",
+      "pattern": "失礼します",
+      "explanation": "进入别人家或打扰别人时使用。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "コーヒーはいかがですか。",
+      "label": "做客寒暄",
+      "pattern": "［〜は］いかがですか",
+      "explanation": "询问对方是否要喝咖啡。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ありがとうございます。",
+      "label": "做客寒暄",
+      "pattern": "ありがとうございます",
+      "explanation": "表示感谢。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どうぞ。",
+      "label": "做客寒暄",
+      "pattern": "どうぞ",
+      "explanation": "请对方享用时使用。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いただきます。",
+      "label": "做客寒暄",
+      "pattern": "いただきます",
+      "explanation": "吃喝之前使用。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "このスプーン、すてきですね。",
+      "label": "做客寒暄",
+      "pattern": "助詞の省略",
+      "explanation": "会话中省略了「は」。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ええ。会社の人にもらいました。",
+      "label": "做客寒暄",
+      "pattern": "名詞1（人）に名詞2をもらいます",
+      "explanation": "说明东西是公司的人给的。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "メキシコのお土産です。",
+      "label": "做客寒暄",
+      "pattern": "名詞です",
+      "explanation": "说明物品是墨西哥的特产。",
+      "lesson": "007",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
     }
   ],
   "notes": [
-    "Incremental import batch: 20260520_212443_fc4a9f7b"
+    "Incremental import batch: 20260522_204952_d253218d",
+    "Exercises regenerated from structured examples."
   ]
 }

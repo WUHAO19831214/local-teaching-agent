@@ -1,0 +1,2253 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "008",
+  "title": "桜はきれいです",
+  "source_files": [
+    "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent-inputs/minna_lesson007/lesson007.md"
+  ],
+  "vocabulary": [
+    {
+      "word": "桜",
+      "reading": "さくら",
+      "meaning": "樱花",
+      "part_of_speech": "名词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "きれい",
+      "reading": "きれい",
+      "meaning": "漂亮",
+      "part_of_speech": "な形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "富士山",
+      "reading": "ふじさん",
+      "meaning": "富士山",
+      "part_of_speech": "名词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "高い",
+      "reading": "たかい",
+      "meaning": "贵；高",
+      "part_of_speech": "い形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "山",
+      "reading": "やま",
+      "meaning": "山",
+      "part_of_speech": "名词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "にぎやか",
+      "reading": "にぎやか",
+      "meaning": "热闹",
+      "part_of_speech": "な形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "有名",
+      "reading": "ゆうめい",
+      "meaning": "有名",
+      "part_of_speech": "な形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "寒い",
+      "reading": "さむい",
+      "meaning": "冷",
+      "part_of_speech": "い形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "とても",
+      "reading": "とても",
+      "meaning": "非常",
+      "part_of_speech": "副词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "上海",
+      "reading": "シャンハイ",
+      "meaning": "上海",
+      "part_of_speech": "名词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "あまり",
+      "reading": "あまり",
+      "meaning": "太〜",
+      "part_of_speech": "副词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "寮",
+      "reading": "りょう",
+      "meaning": "宿舍",
+      "part_of_speech": "名词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "どう",
+      "reading": "どう",
+      "meaning": "怎么样",
+      "part_of_speech": "副词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "古い",
+      "reading": "ふるい",
+      "meaning": "旧",
+      "part_of_speech": "い形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "便利",
+      "reading": "べんり",
+      "meaning": "方便",
+      "part_of_speech": "な形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "〜が、〜",
+      "reading": "〜が、〜",
+      "meaning": "〜，但是〜",
+      "part_of_speech": "接续助词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "古いですが、便利です",
+      "reading": "ふるいですが、べんりです",
+      "meaning": "很旧，但是方便",
+      "part_of_speech": "句子",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "どんな〜",
+      "reading": "どんな〜",
+      "meaning": "什么样的〜",
+      "part_of_speech": "连体词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "そして",
+      "reading": "そして",
+      "meaning": "而且；然后",
+      "part_of_speech": "接续词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "おもしろい",
+      "reading": "おもしろい",
+      "meaning": "有意思",
+      "part_of_speech": "い形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "大きい",
+      "reading": "おおきい",
+      "meaning": "大",
+      "part_of_speech": "い形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "七人の侍",
+      "reading": "しちにんのさむらい",
+      "meaning": "七武士",
+      "part_of_speech": "名词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "そろそろ失礼します",
+      "reading": "そろそろしつれいします",
+      "meaning": "该告辞了",
+      "part_of_speech": "寒暄语",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "生活",
+      "reading": "せいかつ",
+      "meaning": "生活",
+      "part_of_speech": "名词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "楽しい",
+      "reading": "たのしい",
+      "meaning": "愉快；高兴",
+      "part_of_speech": "い形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お仕事",
+      "reading": "おしごと",
+      "meaning": "工作",
+      "part_of_speech": "名词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "そうですね",
+      "reading": "そうですね",
+      "meaning": "嗯",
+      "part_of_speech": "寒暄语",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "忙しい",
+      "reading": "いそがしい",
+      "meaning": "忙",
+      "part_of_speech": "い形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "もう〜ですね",
+      "reading": "もう〜ですね",
+      "meaning": "已经〜了吧",
+      "part_of_speech": "句型",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "一杯",
+      "reading": "いっぱい",
+      "meaning": "一杯；一碗",
+      "part_of_speech": "数词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "もう一杯いかがですか",
+      "reading": "もういっぱいいかがですか",
+      "meaning": "再来一杯怎么样",
+      "part_of_speech": "寒暄语",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "けっこうです",
+      "reading": "けっこうです",
+      "meaning": "已经够了；不用了",
+      "part_of_speech": "寒暄语",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "いいえ",
+      "reading": "いいえ",
+      "meaning": "不；没什么",
+      "part_of_speech": "感叹词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "また",
+      "reading": "また",
+      "meaning": "又；再",
+      "part_of_speech": "副词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "またいらっしゃってください",
+      "reading": "またいらっしゃってください",
+      "meaning": "请再来",
+      "part_of_speech": "寒暄语",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "いい",
+      "reading": "いい",
+      "meaning": "好",
+      "part_of_speech": "い形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "悪い",
+      "reading": "わるい",
+      "meaning": "坏",
+      "part_of_speech": "い形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "元気",
+      "reading": "げんき",
+      "meaning": "健康",
+      "part_of_speech": "な形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "おいしい",
+      "reading": "おいしい",
+      "meaning": "好吃",
+      "part_of_speech": "い形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "町",
+      "reading": "まち",
+      "meaning": "市；街道",
+      "part_of_speech": "名词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "静か",
+      "reading": "しずか",
+      "meaning": "安静",
+      "part_of_speech": "な形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "親切",
+      "reading": "しんせつ",
+      "meaning": "亲切",
+      "part_of_speech": "な形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "暑い",
+      "reading": "あつい",
+      "meaning": "热",
+      "part_of_speech": "い形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "暇",
+      "reading": "ひま",
+      "meaning": "有空",
+      "part_of_speech": "な形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "新しい",
+      "reading": "あたらしい",
+      "meaning": "新；新鲜",
+      "part_of_speech": "い形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "易しい",
+      "reading": "やさしい",
+      "meaning": "容易",
+      "part_of_speech": "い形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ハンサム",
+      "reading": "ハンサム",
+      "meaning": "英俊；美男子",
+      "part_of_speech": "な形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "レストラン",
+      "reading": "レストラン",
+      "meaning": "餐厅",
+      "part_of_speech": "名词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "安い",
+      "reading": "やすい",
+      "meaning": "便宜",
+      "part_of_speech": "い形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "低い",
+      "reading": "ひくい",
+      "meaning": "低；矮",
+      "part_of_speech": "い形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "食べ物",
+      "reading": "たべもの",
+      "meaning": "食物",
+      "part_of_speech": "名词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "青い",
+      "reading": "あおい",
+      "meaning": "蓝色",
+      "part_of_speech": "い形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "冷たい",
+      "reading": "つめたい",
+      "meaning": "凉",
+      "part_of_speech": "い形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "素敵",
+      "reading": "すてき",
+      "meaning": "特别好",
+      "part_of_speech": "な形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お元気ですか",
+      "reading": "おげんきですか",
+      "meaning": "你身体好吗",
+      "part_of_speech": "寒暄语",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "難しい",
+      "reading": "むずかしい",
+      "meaning": "难",
+      "part_of_speech": "い形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "赤い",
+      "reading": "あかい",
+      "meaning": "红色",
+      "part_of_speech": "い形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "白い",
+      "reading": "しろい",
+      "meaning": "白色",
+      "part_of_speech": "い形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "黒い",
+      "reading": "くろい",
+      "meaning": "黑色",
+      "part_of_speech": "い形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "金閣寺",
+      "reading": "きんかくじ",
+      "meaning": "金阁寺",
+      "part_of_speech": "名词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "所",
+      "reading": "ところ",
+      "meaning": "地方",
+      "part_of_speech": "名词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "長崎",
+      "reading": "ながさき",
+      "meaning": "长崎",
+      "part_of_speech": "名词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "奈良公園",
+      "reading": "ならこうえん",
+      "meaning": "奈良公园",
+      "part_of_speech": "名词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "小さい",
+      "reading": "ちいさい",
+      "meaning": "小",
+      "part_of_speech": "い形容词",
+      "lesson": "008",
+      "source": "lesson007.md"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "形容词",
+      "pattern": "形容詞",
+      "explanation": "形容词可以作句子的谓语，在「名詞は形容詞です」这样的句子中表示名词的状态，也可以用来修饰名词。日语中，形容词分为「い形容詞」和「な形容詞」两种，它们的活用方式不同。",
+      "examples": [
+        "桜はきれいです。",
+        "富士山は高いです。",
+        "桜はきれいな花です。",
+        "富士山は高い山です。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "008"
+    },
+    {
+      "label": "形容词谓语",
+      "pattern": "名詞はな形容詞です／名詞はい形容詞です",
+      "explanation": "非过去肯定形的形容词句以「です」结句。「です」表示对听话人的礼貌态度。在接续「です」时，「な形容詞」要去掉「な」，「い形容詞」用原形「〜い」。",
+      "examples": [
+        "ワット先生は親切です。",
+        "富士山は高いです。",
+        "大阪はにぎやかですか。",
+        "はい、にぎやかです。",
+        "北京は寒いですか。",
+        "はい、とても寒いです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "008"
+    },
+    {
+      "label": "形容词否定",
+      "pattern": "な形容詞じゃありません／い形容詞くないです",
+      "explanation": "「な形容詞」的非过去否定形是去掉「な」之后接「じゃありません」或「ではありません」。「い形容詞」的非过去否定形是去掉词尾的「い」，后接「くないです」。「いいです」的否定形是「よくないです」。",
+      "examples": [
+        "さくら大学は有名ですか。",
+        "いいえ、有名じゃありません。",
+        "あそこは静かじゃありません。",
+        "この映画はおもしろくないです。",
+        "上海も寒いですか。",
+        "いいえ、あまり寒くないです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "008"
+    },
+    {
+      "label": "形容词修饰名词",
+      "pattern": "な形容詞な名詞／い形容詞名詞",
+      "explanation": "形容词修饰名词时，放在名词前面。「な形容詞」以保留「な」的形式修饰名词。「い形容詞」直接以「〜い」的形式修饰名词。",
+      "examples": [
+        "桜はきれいな花です。",
+        "富士山は高い山です。",
+        "ワット先生は親切な先生です。",
+        "これはとても有名な映画です。",
+        "きのうおもしろい映画を見ました。",
+        "どんなうちですか。",
+        "きれいなうちです。そして、大きいうちです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "008"
+    },
+    {
+      "label": "转折表达",
+      "pattern": "〜が、〜",
+      "explanation": "「が」表示转折。在同一主语的形容词句中，说话人在前半句给出正面评价时，后半句常给出负面评价。相反，前半句给出负面评价时，后半句常给出正面评价。",
+      "examples": [
+        "日本の食べ物はおいしいですが、高いです。",
+        "古いですが、便利です。",
+        "仕事は忙しいですが、おもしろいです。",
+        "大学の寮はどうですか。",
+        "古いですが、便利です。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "008"
+    },
+    {
+      "label": "程度副词",
+      "pattern": "とても／あまり",
+      "explanation": "「とても」和「あまり」都是表示程度的副词，在修饰形容词时放在形容词前。「とても」用在肯定句中，是“很、非常”的意思。「あまり」用于否定句，表示“不太……”的意思。",
+      "examples": [
+        "北京はとても寒いです。",
+        "これはとても有名な映画です。",
+        "上海はあまり寒くないです。",
+        "さくら大学はあまり有名な大学じゃありません。",
+        "北京は今寒いですか。",
+        "はい、とても寒いです。",
+        "上海も寒いですか。",
+        "いいえ、あまり寒くないです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "008"
+    },
+    {
+      "label": "印象询问",
+      "pattern": "名詞はどうですか",
+      "explanation": "询问对方对其经历过的事情、去过的场所、见过的人的印象、意见和感想时，使用「名詞はどうですか」这一句型。",
+      "examples": [
+        "日本の生活はどうですか。",
+        "とても楽しいです。",
+        "大学の寮はどうですか。",
+        "古いですが、便利です。",
+        "お仕事はどうですか。",
+        "忙しいですが、おもしろいです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "008"
+    },
+    {
+      "label": "性质询问",
+      "pattern": "名詞1はどんな名詞2ですか",
+      "explanation": "「どんな」是询问人物、事物的状态和性质的疑问词，修饰名词。",
+      "examples": [
+        "奈良はどんな町ですか。",
+        "古い町です。",
+        "どんなうちですか。",
+        "きれいなうちです。そして、大きいうちです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "008"
+    },
+    {
+      "label": "思考表达",
+      "pattern": "そうですね",
+      "explanation": "第5课学习的「そうですね」表示同意或有同感。本课会话中出现的「そうですね」表示说话人正在思考对方的问题。",
+      "examples": [
+        "お仕事はどうですか。",
+        "そうですね。忙しいですが、おもしろいです。",
+        "日本の生活はどうですか。",
+        "とても楽しいです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "008"
+    },
+    {
+      "label": "告辞寒暄",
+      "pattern": "そろそろ失礼します",
+      "explanation": "到别人家做客，准备告辞时可以说「そろそろ失礼します」。主人请客人再来时可以说「またいらっしゃってください」。客人表示感谢时可以说「きょうはどうもありがとうございました」。",
+      "examples": [
+        "マリアさん、日本の生活はどうですか。",
+        "毎日とても楽しいです。",
+        "サントスさん、お仕事はどうですか。",
+        "そうですね。忙しいですが、おもしろいです。",
+        "コーヒー、もう一杯いかがですか。",
+        "いいえ、けっこうです。",
+        "あ、もう6時ですね。そろそろ失礼します。",
+        "きょうはどうもありがとうございました。",
+        "いいえ。またいらっしゃってください。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "008"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "桜はきれいです。",
+      "meaning": "樱花很漂亮。",
+      "label": "形容词",
+      "pattern": "形容詞",
+      "lesson": "008",
+      "source_section": "形容词"
+    },
+    {
+      "sentence": "富士山は高いです。",
+      "meaning": "富士山很高。",
+      "label": "形容词",
+      "pattern": "形容詞",
+      "lesson": "008",
+      "source_section": "形容词"
+    },
+    {
+      "sentence": "桜はきれいな花です。",
+      "meaning": "樱花是漂亮的花。",
+      "label": "形容词",
+      "pattern": "形容詞",
+      "lesson": "008",
+      "source_section": "形容词"
+    },
+    {
+      "sentence": "富士山は高い山です。",
+      "meaning": "富士山是高山。",
+      "label": "形容词",
+      "pattern": "形容詞",
+      "lesson": "008",
+      "source_section": "形容词"
+    },
+    {
+      "sentence": "ワット先生は親切です。",
+      "meaning": "瓦特老师很和气。",
+      "label": "形容词谓语",
+      "pattern": "名詞はな形容詞です／名詞はい形容詞です",
+      "lesson": "008",
+      "source_section": "形容词谓语"
+    },
+    {
+      "sentence": "富士山は高いです。",
+      "meaning": "富士山很高。",
+      "label": "形容词谓语",
+      "pattern": "名詞はな形容詞です／名詞はい形容詞です",
+      "lesson": "008",
+      "source_section": "形容词谓语"
+    },
+    {
+      "sentence": "大阪はにぎやかですか。",
+      "meaning": "大阪热闹吗？",
+      "label": "形容词谓语",
+      "pattern": "名詞はな形容詞です／名詞はい形容詞です",
+      "lesson": "008",
+      "source_section": "形容词谓语"
+    },
+    {
+      "sentence": "はい、にぎやかです。",
+      "meaning": "是的，很热闹。",
+      "label": "形容词谓语",
+      "pattern": "名詞はな形容詞です／名詞はい形容詞です",
+      "lesson": "008",
+      "source_section": "形容词谓语"
+    },
+    {
+      "sentence": "北京は寒いですか。",
+      "meaning": "北京冷吗？",
+      "label": "形容词谓语",
+      "pattern": "名詞はな形容詞です／名詞はい形容詞です",
+      "lesson": "008",
+      "source_section": "形容词谓语"
+    },
+    {
+      "sentence": "はい、とても寒いです。",
+      "meaning": "是的，非常冷。",
+      "label": "形容词谓语",
+      "pattern": "名詞はな形容詞です／名詞はい形容詞です",
+      "lesson": "008",
+      "source_section": "形容词谓语"
+    },
+    {
+      "sentence": "さくら大学は有名ですか。",
+      "meaning": "樱花大学有名吗？",
+      "label": "形容词否定",
+      "pattern": "な形容詞じゃありません／い形容詞くないです",
+      "lesson": "008",
+      "source_section": "形容词否定"
+    },
+    {
+      "sentence": "いいえ、有名じゃありません。",
+      "meaning": "不，不有名。",
+      "label": "形容词否定",
+      "pattern": "な形容詞じゃありません／い形容詞くないです",
+      "lesson": "008",
+      "source_section": "形容词否定"
+    },
+    {
+      "sentence": "あそこは静かじゃありません。",
+      "meaning": "那里不安静。",
+      "label": "形容词否定",
+      "pattern": "な形容詞じゃありません／い形容詞くないです",
+      "lesson": "008",
+      "source_section": "形容词否定"
+    },
+    {
+      "sentence": "この映画はおもしろくないです。",
+      "meaning": "这部电影没意思。",
+      "label": "形容词否定",
+      "pattern": "な形容詞じゃありません／い形容詞くないです",
+      "lesson": "008",
+      "source_section": "形容词否定"
+    },
+    {
+      "sentence": "上海も寒いですか。",
+      "meaning": "上海也冷吗？",
+      "label": "形容词否定",
+      "pattern": "な形容詞じゃありません／い形容詞くないです",
+      "lesson": "008",
+      "source_section": "形容词否定"
+    },
+    {
+      "sentence": "いいえ、あまり寒くないです。",
+      "meaning": "不，不太冷。",
+      "label": "形容词否定",
+      "pattern": "な形容詞じゃありません／い形容詞くないです",
+      "lesson": "008",
+      "source_section": "形容词否定"
+    },
+    {
+      "sentence": "桜はきれいな花です。",
+      "meaning": "樱花是漂亮的花。",
+      "label": "形容词修饰名词",
+      "pattern": "な形容詞な名詞／い形容詞名詞",
+      "lesson": "008",
+      "source_section": "形容词修饰名词"
+    },
+    {
+      "sentence": "富士山は高い山です。",
+      "meaning": "富士山是高山。",
+      "label": "形容词修饰名词",
+      "pattern": "な形容詞な名詞／い形容詞名詞",
+      "lesson": "008",
+      "source_section": "形容词修饰名词"
+    },
+    {
+      "sentence": "ワット先生は親切な先生です。",
+      "meaning": "瓦特老师是一位很和气的老师。",
+      "label": "形容词修饰名词",
+      "pattern": "な形容詞な名詞／い形容詞名詞",
+      "lesson": "008",
+      "source_section": "形容词修饰名词"
+    },
+    {
+      "sentence": "これはとても有名な映画です。",
+      "meaning": "这是很有名的电影。",
+      "label": "形容词修饰名词",
+      "pattern": "な形容詞な名詞／い形容詞名詞",
+      "lesson": "008",
+      "source_section": "形容词修饰名词"
+    },
+    {
+      "sentence": "きのうおもしろい映画を見ました。",
+      "meaning": "昨天看了有意思的电影。",
+      "label": "形容词修饰名词",
+      "pattern": "な形容詞な名詞／い形容詞名詞",
+      "lesson": "008",
+      "source_section": "形容词修饰名词"
+    },
+    {
+      "sentence": "どんなうちですか。",
+      "meaning": "是什么样的房子？",
+      "label": "形容词修饰名词",
+      "pattern": "な形容詞な名詞／い形容詞名詞",
+      "lesson": "008",
+      "source_section": "形容词修饰名词"
+    },
+    {
+      "sentence": "きれいなうちです。そして、大きいうちです。",
+      "meaning": "是漂亮的房子。而且是大房子。",
+      "label": "形容词修饰名词",
+      "pattern": "な形容詞な名詞／い形容詞名詞",
+      "lesson": "008",
+      "source_section": "形容词修饰名词"
+    },
+    {
+      "sentence": "日本の食べ物はおいしいですが、高いです。",
+      "meaning": "日本的食物很好吃，但是贵。",
+      "label": "转折表达",
+      "pattern": "〜が、〜",
+      "lesson": "008",
+      "source_section": "转折表达"
+    },
+    {
+      "sentence": "古いですが、便利です。",
+      "meaning": "很旧，但是方便。",
+      "label": "转折表达",
+      "pattern": "〜が、〜",
+      "lesson": "008",
+      "source_section": "转折表达"
+    },
+    {
+      "sentence": "仕事は忙しいですが、おもしろいです。",
+      "meaning": "工作很忙，但是有意思。",
+      "label": "转折表达",
+      "pattern": "〜が、〜",
+      "lesson": "008",
+      "source_section": "转折表达"
+    },
+    {
+      "sentence": "大学の寮はどうですか。",
+      "meaning": "大学宿舍怎么样？",
+      "label": "转折表达",
+      "pattern": "〜が、〜",
+      "lesson": "008",
+      "source_section": "转折表达"
+    },
+    {
+      "sentence": "古いですが、便利です。",
+      "meaning": "很旧，但是方便。",
+      "label": "转折表达",
+      "pattern": "〜が、〜",
+      "lesson": "008",
+      "source_section": "转折表达"
+    },
+    {
+      "sentence": "北京はとても寒いです。",
+      "meaning": "北京非常冷。",
+      "label": "程度副词",
+      "pattern": "とても／あまり",
+      "lesson": "008",
+      "source_section": "程度副词"
+    },
+    {
+      "sentence": "これはとても有名な映画です。",
+      "meaning": "这是很有名的电影。",
+      "label": "程度副词",
+      "pattern": "とても／あまり",
+      "lesson": "008",
+      "source_section": "程度副词"
+    },
+    {
+      "sentence": "上海はあまり寒くないです。",
+      "meaning": "上海不太冷。",
+      "label": "程度副词",
+      "pattern": "とても／あまり",
+      "lesson": "008",
+      "source_section": "程度副词"
+    },
+    {
+      "sentence": "さくら大学はあまり有名な大学じゃありません。",
+      "meaning": "樱花大学不是很有名的大学。",
+      "label": "程度副词",
+      "pattern": "とても／あまり",
+      "lesson": "008",
+      "source_section": "程度副词"
+    },
+    {
+      "sentence": "北京は今寒いですか。",
+      "meaning": "北京现在冷吗？",
+      "label": "程度副词",
+      "pattern": "とても／あまり",
+      "lesson": "008",
+      "source_section": "程度副词"
+    },
+    {
+      "sentence": "はい、とても寒いです。",
+      "meaning": "是的，非常冷。",
+      "label": "程度副词",
+      "pattern": "とても／あまり",
+      "lesson": "008",
+      "source_section": "程度副词"
+    },
+    {
+      "sentence": "上海も寒いですか。",
+      "meaning": "上海也冷吗？",
+      "label": "程度副词",
+      "pattern": "とても／あまり",
+      "lesson": "008",
+      "source_section": "程度副词"
+    },
+    {
+      "sentence": "いいえ、あまり寒くないです。",
+      "meaning": "不，不太冷。",
+      "label": "程度副词",
+      "pattern": "とても／あまり",
+      "lesson": "008",
+      "source_section": "程度副词"
+    },
+    {
+      "sentence": "日本の生活はどうですか。",
+      "meaning": "在日本的生活怎么样？",
+      "label": "印象询问",
+      "pattern": "名詞はどうですか",
+      "lesson": "008",
+      "source_section": "印象询问"
+    },
+    {
+      "sentence": "とても楽しいです。",
+      "meaning": "非常愉快。",
+      "label": "印象询问",
+      "pattern": "名詞はどうですか",
+      "lesson": "008",
+      "source_section": "印象询问"
+    },
+    {
+      "sentence": "大学の寮はどうですか。",
+      "meaning": "大学宿舍怎么样？",
+      "label": "印象询问",
+      "pattern": "名詞はどうですか",
+      "lesson": "008",
+      "source_section": "印象询问"
+    },
+    {
+      "sentence": "古いですが、便利です。",
+      "meaning": "很旧，但是方便。",
+      "label": "印象询问",
+      "pattern": "名詞はどうですか",
+      "lesson": "008",
+      "source_section": "印象询问"
+    },
+    {
+      "sentence": "お仕事はどうですか。",
+      "meaning": "工作怎么样？",
+      "label": "印象询问",
+      "pattern": "名詞はどうですか",
+      "lesson": "008",
+      "source_section": "印象询问"
+    },
+    {
+      "sentence": "忙しいですが、おもしろいです。",
+      "meaning": "很忙，但是有意思。",
+      "label": "印象询问",
+      "pattern": "名詞はどうですか",
+      "lesson": "008",
+      "source_section": "印象询问"
+    },
+    {
+      "sentence": "奈良はどんな町ですか。",
+      "meaning": "奈良是个什么样的城市？",
+      "label": "性质询问",
+      "pattern": "名詞1はどんな名詞2ですか",
+      "lesson": "008",
+      "source_section": "性质询问"
+    },
+    {
+      "sentence": "古い町です。",
+      "meaning": "是个古老的城市。",
+      "label": "性质询问",
+      "pattern": "名詞1はどんな名詞2ですか",
+      "lesson": "008",
+      "source_section": "性质询问"
+    },
+    {
+      "sentence": "どんなうちですか。",
+      "meaning": "是什么样的房子？",
+      "label": "性质询问",
+      "pattern": "名詞1はどんな名詞2ですか",
+      "lesson": "008",
+      "source_section": "性质询问"
+    },
+    {
+      "sentence": "きれいなうちです。そして、大きいうちです。",
+      "meaning": "是漂亮的房子。而且是大房子。",
+      "label": "性质询问",
+      "pattern": "名詞1はどんな名詞2ですか",
+      "lesson": "008",
+      "source_section": "性质询问"
+    },
+    {
+      "sentence": "お仕事はどうですか。",
+      "meaning": "工作怎么样？",
+      "label": "思考表达",
+      "pattern": "そうですね",
+      "lesson": "008",
+      "source_section": "思考表达"
+    },
+    {
+      "sentence": "そうですね。忙しいですが、おもしろいです。",
+      "meaning": "嗯……很忙，但是有意思。",
+      "label": "思考表达",
+      "pattern": "そうですね",
+      "lesson": "008",
+      "source_section": "思考表达"
+    },
+    {
+      "sentence": "日本の生活はどうですか。",
+      "meaning": "在日本的生活怎么样？",
+      "label": "思考表达",
+      "pattern": "そうですね",
+      "lesson": "008",
+      "source_section": "思考表达"
+    },
+    {
+      "sentence": "とても楽しいです。",
+      "meaning": "非常愉快。",
+      "label": "思考表达",
+      "pattern": "そうですね",
+      "lesson": "008",
+      "source_section": "思考表达"
+    },
+    {
+      "sentence": "マリアさん、日本の生活はどうですか。",
+      "meaning": "玛丽亚，日本的生活怎么样？",
+      "label": "告辞寒暄",
+      "pattern": "そろそろ失礼します",
+      "lesson": "008",
+      "source_section": "告辞寒暄"
+    },
+    {
+      "sentence": "毎日とても楽しいです。",
+      "meaning": "每天都非常愉快。",
+      "label": "告辞寒暄",
+      "pattern": "そろそろ失礼します",
+      "lesson": "008",
+      "source_section": "告辞寒暄"
+    },
+    {
+      "sentence": "サントスさん、お仕事はどうですか。",
+      "meaning": "桑托斯先生，工作怎么样？",
+      "label": "告辞寒暄",
+      "pattern": "そろそろ失礼します",
+      "lesson": "008",
+      "source_section": "告辞寒暄"
+    },
+    {
+      "sentence": "そうですね。忙しいですが、おもしろいです。",
+      "meaning": "嗯……很忙，但是有意思。",
+      "label": "告辞寒暄",
+      "pattern": "そろそろ失礼します",
+      "lesson": "008",
+      "source_section": "告辞寒暄"
+    },
+    {
+      "sentence": "コーヒー、もう一杯いかがですか。",
+      "meaning": "咖啡，再来一杯怎么样？",
+      "label": "告辞寒暄",
+      "pattern": "そろそろ失礼します",
+      "lesson": "008",
+      "source_section": "告辞寒暄"
+    },
+    {
+      "sentence": "いいえ、けっこうです。",
+      "meaning": "不用了，够了，谢谢。",
+      "label": "告辞寒暄",
+      "pattern": "そろそろ失礼します",
+      "lesson": "008",
+      "source_section": "告辞寒暄"
+    },
+    {
+      "sentence": "あ、もう6時ですね。そろそろ失礼します。",
+      "meaning": "啊，已经6点了。该告辞了。",
+      "label": "告辞寒暄",
+      "pattern": "そろそろ失礼します",
+      "lesson": "008",
+      "source_section": "告辞寒暄"
+    },
+    {
+      "sentence": "きょうはどうもありがとうございました。",
+      "meaning": "今天非常感谢。",
+      "label": "告辞寒暄",
+      "pattern": "そろそろ失礼します",
+      "lesson": "008",
+      "source_section": "告辞寒暄"
+    },
+    {
+      "sentence": "いいえ。またいらっしゃってください。",
+      "meaning": "不用谢。请再来。",
+      "label": "告辞寒暄",
+      "pattern": "そろそろ失礼します",
+      "lesson": "008",
+      "source_section": "告辞寒暄"
+    }
+  ],
+  "dialogues": [],
+  "exercises": [
+    {
+      "prompt": "请把下面中文翻译成日语：\n“樱花很漂亮。”",
+      "answer": "桜はきれいです。",
+      "label": "形容词",
+      "pattern": "形容詞",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“富士山很高。”",
+      "answer": "富士山は高いです。",
+      "label": "形容词",
+      "pattern": "形容詞",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“樱花是漂亮的花。”",
+      "answer": "桜はきれいな花です。",
+      "label": "形容词",
+      "pattern": "形容詞",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“富士山是高山。”",
+      "answer": "富士山は高い山です。",
+      "label": "形容词",
+      "pattern": "形容詞",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“瓦特老师很和气。”",
+      "answer": "ワット先生は親切です。",
+      "label": "形容词谓语",
+      "pattern": "名詞はな形容詞です／名詞はい形容詞です",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“大阪热闹吗？”",
+      "answer": "大阪はにぎやかですか。",
+      "label": "形容词谓语",
+      "pattern": "名詞はな形容詞です／名詞はい形容詞です",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n大阪は（　）ぎやかですか。",
+      "answer": "に",
+      "label": "形容词谓语",
+      "pattern": "名詞はな形容詞です／名詞はい形容詞です",
+      "lesson": "008",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是的，很热闹。”",
+      "answer": "はい、にぎやかです。",
+      "label": "形容词谓语",
+      "pattern": "名詞はな形容詞です／名詞はい形容詞です",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nはい、（　）ぎやかです。",
+      "answer": "に",
+      "label": "形容词谓语",
+      "pattern": "名詞はな形容詞です／名詞はい形容詞です",
+      "lesson": "008",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“北京冷吗？”",
+      "answer": "北京は寒いですか。",
+      "label": "形容词谓语",
+      "pattern": "名詞はな形容詞です／名詞はい形容詞です",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是的，非常冷。”",
+      "answer": "はい、とても寒いです。",
+      "label": "形容词谓语",
+      "pattern": "名詞はな形容詞です／名詞はい形容詞です",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“樱花大学有名吗？”",
+      "answer": "さくら大学は有名ですか。",
+      "label": "形容词否定",
+      "pattern": "な形容詞じゃありません／い形容詞くないです",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，不有名。”",
+      "answer": "いいえ、有名じゃありません。",
+      "label": "形容词否定",
+      "pattern": "な形容詞じゃありません／い形容詞くないです",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nいいえ、有名くないです。",
+      "answer": "いいえ、有名じゃありません。",
+      "label": "形容词否定",
+      "pattern": "な形容詞じゃありません／い形容詞くないです",
+      "lesson": "008",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいいえ、有名（　）。",
+      "answer": "じゃありません",
+      "label": "形容词否定",
+      "pattern": "な形容詞じゃありません／い形容詞くないです",
+      "lesson": "008",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那里不安静。”",
+      "answer": "あそこは静かじゃありません。",
+      "label": "形容词否定",
+      "pattern": "な形容詞じゃありません／い形容詞くないです",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nあそこは静かくないです。",
+      "answer": "あそこは静かじゃありません。",
+      "label": "形容词否定",
+      "pattern": "な形容詞じゃありません／い形容詞くないです",
+      "lesson": "008",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあそこは静か（　）。",
+      "answer": "じゃありません",
+      "label": "形容词否定",
+      "pattern": "な形容詞じゃありません／い形容詞くないです",
+      "lesson": "008",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这部电影没意思。”",
+      "answer": "この映画はおもしろくないです。",
+      "label": "形容词否定",
+      "pattern": "な形容詞じゃありません／い形容詞くないです",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nこの映画はおもしろいじゃありません。",
+      "answer": "この映画はおもしろくないです。",
+      "label": "形容词否定",
+      "pattern": "な形容詞じゃありません／い形容詞くないです",
+      "lesson": "008",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n（　）映画はおもしろくないです。",
+      "answer": "この",
+      "label": "形容词否定",
+      "pattern": "な形容詞じゃありません／い形容詞くないです",
+      "lesson": "008",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“上海也冷吗？”",
+      "answer": "上海も寒いですか。",
+      "label": "形容词否定",
+      "pattern": "な形容詞じゃありません／い形容詞くないです",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，不太冷。”",
+      "answer": "いいえ、あまり寒くないです。",
+      "label": "形容词否定",
+      "pattern": "な形容詞じゃありません／い形容詞くないです",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nいいえ、あまり寒いじゃありません。",
+      "answer": "いいえ、あまり寒くないです。",
+      "label": "形容词否定",
+      "pattern": "な形容詞じゃありません／い形容詞くないです",
+      "lesson": "008",
+      "type": "correction"
+    },
+    {
+      "prompt": "请改正下面句子：\n桜はきれい花です。",
+      "answer": "桜はきれいな花です。",
+      "label": "形容词修饰名词",
+      "pattern": "な形容詞な名詞／い形容詞名詞",
+      "lesson": "008",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“瓦特老师是一位很和气的老师。”",
+      "answer": "ワット先生は親切な先生です。",
+      "label": "形容词修饰名词",
+      "pattern": "な形容詞な名詞／い形容詞名詞",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nワット先生は親切先生です。",
+      "answer": "ワット先生は親切な先生です。",
+      "label": "形容词修饰名词",
+      "pattern": "な形容詞な名詞／い形容詞名詞",
+      "lesson": "008",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这是很有名的电影。”",
+      "answer": "これはとても有名な映画です。",
+      "label": "形容词修饰名词",
+      "pattern": "な形容詞な名詞／い形容詞名詞",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nこれはとても有名映画です。",
+      "answer": "これはとても有名な映画です。",
+      "label": "形容词修饰名词",
+      "pattern": "な形容詞な名詞／い形容詞名詞",
+      "lesson": "008",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“昨天看了有意思的电影。”",
+      "answer": "きのうおもしろい映画を見ました。",
+      "label": "形容词修饰名词",
+      "pattern": "な形容詞な名詞／い形容詞名詞",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nきのうおもしろい映画（　）見ました。",
+      "answer": "を",
+      "label": "形容词修饰名词",
+      "pattern": "な形容詞な名詞／い形容詞名詞",
+      "lesson": "008",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是什么样的房子？”",
+      "answer": "どんなうちですか。",
+      "label": "形容词修饰名词",
+      "pattern": "な形容詞な名詞／い形容詞名詞",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nどんうちですか。",
+      "answer": "どんなうちですか。",
+      "label": "形容词修饰名词",
+      "pattern": "な形容詞な名詞／い形容詞名詞",
+      "lesson": "008",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是漂亮的房子。而且是大房子。”",
+      "answer": "きれいなうちです。そして、大きいうちです。",
+      "label": "形容词修饰名词",
+      "pattern": "な形容詞な名詞／い形容詞名詞",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nきれいうちです。そして、大きいうちです。",
+      "answer": "きれいなうちです。そして、大きいうちです。",
+      "label": "形容词修饰名词",
+      "pattern": "な形容詞な名詞／い形容詞名詞",
+      "lesson": "008",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“日本的食物很好吃，但是贵。”",
+      "answer": "日本の食べ物はおいしいですが、高いです。",
+      "label": "转折表达",
+      "pattern": "〜が、〜",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n日本の食べ物はおいしいです、高いです。",
+      "answer": "日本の食べ物はおいしいですが、高いです。",
+      "label": "转折表达",
+      "pattern": "〜が、〜",
+      "lesson": "008",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“很旧，但是方便。”",
+      "answer": "古いですが、便利です。",
+      "label": "转折表达",
+      "pattern": "〜が、〜",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n古いです、便利です。",
+      "answer": "古いですが、便利です。",
+      "label": "转折表达",
+      "pattern": "〜が、〜",
+      "lesson": "008",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“工作很忙，但是有意思。”",
+      "answer": "仕事は忙しいですが、おもしろいです。",
+      "label": "转折表达",
+      "pattern": "〜が、〜",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n仕事は忙しいです、おもしろいです。",
+      "answer": "仕事は忙しいですが、おもしろいです。",
+      "label": "转折表达",
+      "pattern": "〜が、〜",
+      "lesson": "008",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“大学宿舍怎么样？”",
+      "answer": "大学の寮はどうですか。",
+      "label": "转折表达",
+      "pattern": "〜が、〜",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“北京非常冷。”",
+      "answer": "北京はとても寒いです。",
+      "label": "程度副词",
+      "pattern": "とても／あまり",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“上海不太冷。”",
+      "answer": "上海はあまり寒くないです。",
+      "label": "程度副词",
+      "pattern": "とても／あまり",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“樱花大学不是很有名的大学。”",
+      "answer": "さくら大学はあまり有名な大学じゃありません。",
+      "label": "程度副词",
+      "pattern": "とても／あまり",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nさくら大学はあまり有名な大学（　）。",
+      "answer": "じゃありません",
+      "label": "程度副词",
+      "pattern": "とても／あまり",
+      "lesson": "008",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“北京现在冷吗？”",
+      "answer": "北京は今寒いですか。",
+      "label": "程度副词",
+      "pattern": "とても／あまり",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在日本的生活怎么样？”",
+      "answer": "日本の生活はどうですか。",
+      "label": "印象询问",
+      "pattern": "名詞はどうですか",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“非常愉快。”",
+      "answer": "とても楽しいです。",
+      "label": "印象询问",
+      "pattern": "名詞はどうですか",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“工作怎么样？”",
+      "answer": "お仕事はどうですか。",
+      "label": "印象询问",
+      "pattern": "名詞はどうですか",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“很忙，但是有意思。”",
+      "answer": "忙しいですが、おもしろいです。",
+      "label": "印象询问",
+      "pattern": "名詞はどうですか",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“奈良是个什么样的城市？”",
+      "answer": "奈良はどんな町ですか。",
+      "label": "性质询问",
+      "pattern": "名詞1はどんな名詞2ですか",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是个古老的城市。”",
+      "answer": "古い町です。",
+      "label": "性质询问",
+      "pattern": "名詞1はどんな名詞2ですか",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“嗯……很忙，但是有意思。”",
+      "answer": "そうですね。忙しいですが、おもしろいです。",
+      "label": "思考表达",
+      "pattern": "そうですね",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“玛丽亚，日本的生活怎么样？”",
+      "answer": "マリアさん、日本の生活はどうですか。",
+      "label": "告辞寒暄",
+      "pattern": "そろそろ失礼します",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“每天都非常愉快。”",
+      "answer": "毎日とても楽しいです。",
+      "label": "告辞寒暄",
+      "pattern": "そろそろ失礼します",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“桑托斯先生，工作怎么样？”",
+      "answer": "サントスさん、お仕事はどうですか。",
+      "label": "告辞寒暄",
+      "pattern": "そろそろ失礼します",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“咖啡，再来一杯怎么样？”",
+      "answer": "コーヒー、もう一杯いかがですか。",
+      "label": "告辞寒暄",
+      "pattern": "そろそろ失礼します",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不用了，够了，谢谢。”",
+      "answer": "いいえ、けっこうです。",
+      "label": "告辞寒暄",
+      "pattern": "そろそろ失礼します",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“啊，已经6点了。该告辞了。”",
+      "answer": "あ、もう6時ですね。そろそろ失礼します。",
+      "label": "告辞寒暄",
+      "pattern": "そろそろ失礼します",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“今天非常感谢。”",
+      "answer": "きょうはどうもありがとうございました。",
+      "label": "告辞寒暄",
+      "pattern": "そろそろ失礼します",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不用谢。请再来。”",
+      "answer": "いいえ。またいらっしゃってください。",
+      "label": "告辞寒暄",
+      "pattern": "そろそろ失礼します",
+      "lesson": "008",
+      "type": "translate_zh_to_ja"
+    }
+  ],
+  "training_candidates": [
+    {
+      "text": "桜はきれいです。",
+      "label": "形容词",
+      "pattern": "名詞はな形容詞です",
+      "explanation": "「きれい」是な形容词，作谓语时不加「な」。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "富士山は高いです。",
+      "label": "形容词",
+      "pattern": "名詞はい形容詞です",
+      "explanation": "「高い」是い形容词。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "桜はきれいな花です。",
+      "label": "形容词",
+      "pattern": "な形容詞な名詞",
+      "explanation": "な形容词修饰名词时保留「な」。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "富士山は高い山です。",
+      "label": "形容词",
+      "pattern": "い形容詞名詞",
+      "explanation": "い形容词直接修饰名词。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ワット先生は親切です。",
+      "label": "形容词谓语",
+      "pattern": "名詞はな形容詞です",
+      "explanation": "な形容词作谓语时不加「な」。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "富士山は高いです。",
+      "label": "形容词谓语",
+      "pattern": "名詞はい形容詞です",
+      "explanation": "い形容词作谓语时用原形。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "大阪はにぎやかですか。",
+      "label": "形容词谓语",
+      "pattern": "名詞はな形容詞ですか",
+      "explanation": "形容词句疑问句在句尾加「か」。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい、にぎやかです。",
+      "label": "形容词谓语",
+      "pattern": "はい、な形容詞です",
+      "explanation": "回答时要用形容词回答。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "北京は寒いですか。",
+      "label": "形容词谓语",
+      "pattern": "名詞はい形容詞ですか",
+      "explanation": "询问某地是否寒冷。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい、とても寒いです。",
+      "label": "形容词谓语",
+      "pattern": "はい、とてもい形容詞です",
+      "explanation": "「とても」修饰形容词，表示程度高。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "さくら大学は有名ですか。",
+      "label": "形容词否定",
+      "pattern": "名詞はな形容詞ですか",
+      "explanation": "询问是否有名。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、有名じゃありません。",
+      "label": "形容词否定",
+      "pattern": "な形容詞じゃありません",
+      "explanation": "な形容词否定用「じゃありません」。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あそこは静かじゃありません。",
+      "label": "形容词否定",
+      "pattern": "な形容詞じゃありません",
+      "explanation": "「静か」是否定判断。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "この映画はおもしろくないです。",
+      "label": "形容词否定",
+      "pattern": "い形容詞くないです",
+      "explanation": "い形容词去掉「い」接「くないです」。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "上海も寒いですか。",
+      "label": "形容词否定",
+      "pattern": "名詞もい形容詞ですか",
+      "explanation": "「も」表示同类追加。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、あまり寒くないです。",
+      "label": "形容词否定",
+      "pattern": "あまりい形容詞くないです",
+      "explanation": "「あまり」与否定形连用。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "桜はきれいな花です。",
+      "label": "形容词修饰名词",
+      "pattern": "な形容詞な名詞",
+      "explanation": "「きれいな」修饰「花」。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "富士山は高い山です。",
+      "label": "形容词修饰名词",
+      "pattern": "い形容詞名詞",
+      "explanation": "「高い」直接修饰「山」。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ワット先生は親切な先生です。",
+      "label": "形容词修饰名词",
+      "pattern": "な形容詞な名詞",
+      "explanation": "「親切な」修饰「先生」。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "これはとても有名な映画です。",
+      "label": "形容词修饰名词",
+      "pattern": "とてもな形容詞な名詞",
+      "explanation": "「とても」表示程度高。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きのうおもしろい映画を見ました。",
+      "label": "形容词修饰名词",
+      "pattern": "い形容詞名詞",
+      "explanation": "「おもしろい」修饰「映画」。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どんなうちですか。",
+      "label": "形容词修饰名词",
+      "pattern": "どんな名詞ですか",
+      "explanation": "「どんな」询问性质或状态。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きれいなうちです。そして、大きいうちです。",
+      "label": "形容词修饰名词",
+      "pattern": "な形容詞な名詞／い形容詞名詞",
+      "explanation": "分别用な形容词和い形容词修饰名词。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "日本の食べ物はおいしいですが、高いです。",
+      "label": "转折表达",
+      "pattern": "形容詞ですが、形容詞です",
+      "explanation": "前后评价形成转折。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "古いですが、便利です。",
+      "label": "转折表达",
+      "pattern": "い形容詞ですが、な形容詞です",
+      "explanation": "前半句负面，后半句正面。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "仕事は忙しいですが、おもしろいです。",
+      "label": "转折表达",
+      "pattern": "形容詞ですが、形容詞です",
+      "explanation": "说明工作又忙又有意思。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "大学の寮はどうですか。",
+      "label": "转折表达",
+      "pattern": "名詞はどうですか",
+      "explanation": "询问对宿舍的印象。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "古いですが、便利です。",
+      "label": "转折表达",
+      "pattern": "形容詞ですが、形容詞です",
+      "explanation": "用转折表达综合评价。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "北京はとても寒いです。",
+      "label": "程度副词",
+      "pattern": "とてもい形容詞です",
+      "explanation": "「とても」用于肯定句，表示非常。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "これはとても有名な映画です。",
+      "label": "程度副词",
+      "pattern": "とてもな形容詞な名詞です",
+      "explanation": "「とても」修饰な形容词。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "上海はあまり寒くないです。",
+      "label": "程度副词",
+      "pattern": "あまりい形容詞くないです",
+      "explanation": "「あまり」与否定形连用。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "さくら大学はあまり有名な大学じゃありません。",
+      "label": "程度副词",
+      "pattern": "あまりな形容詞な名詞じゃありません",
+      "explanation": "表示不是很有名的大学。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "北京は今寒いですか。",
+      "label": "程度副词",
+      "pattern": "名詞はい形容詞ですか",
+      "explanation": "询问北京现在是否寒冷。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい、とても寒いです。",
+      "label": "程度副词",
+      "pattern": "とてもい形容詞です",
+      "explanation": "回答程度很高。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "上海も寒いですか。",
+      "label": "程度副词",
+      "pattern": "名詞もい形容詞ですか",
+      "explanation": "询问上海是否也冷。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、あまり寒くないです。",
+      "label": "程度副词",
+      "pattern": "あまりい形容詞くないです",
+      "explanation": "表示不太冷。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "日本の生活はどうですか。",
+      "label": "印象询问",
+      "pattern": "名詞はどうですか",
+      "explanation": "询问对日本生活的感想。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "とても楽しいです。",
+      "label": "印象询问",
+      "pattern": "とてもい形容詞です",
+      "explanation": "回答印象非常愉快。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "大学の寮はどうですか。",
+      "label": "印象询问",
+      "pattern": "名詞はどうですか",
+      "explanation": "询问对宿舍的印象。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "古いですが、便利です。",
+      "label": "印象询问",
+      "pattern": "形容詞ですが、形容詞です",
+      "explanation": "用转折表达综合感想。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "お仕事はどうですか。",
+      "label": "印象询问",
+      "pattern": "名詞はどうですか",
+      "explanation": "询问对工作的感想。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "忙しいですが、おもしろいです。",
+      "label": "印象询问",
+      "pattern": "形容詞ですが、形容詞です",
+      "explanation": "说明忙但有意思。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "奈良はどんな町ですか。",
+      "label": "性质询问",
+      "pattern": "名詞1はどんな名詞2ですか",
+      "explanation": "「どんな」询问性质。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "古い町です。",
+      "label": "性质询问",
+      "pattern": "い形容詞名詞です",
+      "explanation": "用形容词修饰名词回答。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どんなうちですか。",
+      "label": "性质询问",
+      "pattern": "どんな名詞ですか",
+      "explanation": "询问房子的样子。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きれいなうちです。そして、大きいうちです。",
+      "label": "性质询问",
+      "pattern": "な形容詞な名詞／い形容詞名詞",
+      "explanation": "用多个形容词回答性质。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "お仕事はどうですか。",
+      "label": "思考表达",
+      "pattern": "名詞はどうですか",
+      "explanation": "询问工作的情况。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そうですね。忙しいですが、おもしろいです。",
+      "label": "思考表达",
+      "pattern": "そうですね",
+      "explanation": "「そうですね」表示正在思考后回答。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "日本の生活はどうですか。",
+      "label": "思考表达",
+      "pattern": "名詞はどうですか",
+      "explanation": "询问生活感想。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "とても楽しいです。",
+      "label": "思考表达",
+      "pattern": "とてもい形容詞です",
+      "explanation": "回答自己的感想。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "マリアさん、日本の生活はどうですか。",
+      "label": "告辞寒暄",
+      "pattern": "名詞はどうですか",
+      "explanation": "询问对日本生活的感想。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "毎日とても楽しいです。",
+      "label": "告辞寒暄",
+      "pattern": "とてもい形容詞です",
+      "explanation": "回答生活非常愉快。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "サントスさん、お仕事はどうですか。",
+      "label": "告辞寒暄",
+      "pattern": "お仕事はどうですか",
+      "explanation": "询问工作情况。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そうですね。忙しいですが、おもしろいです。",
+      "label": "告辞寒暄",
+      "pattern": "そうですね",
+      "explanation": "表示思考后回答。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "コーヒー、もう一杯いかがですか。",
+      "label": "告辞寒暄",
+      "pattern": "［〜、］もう一杯いかがですか",
+      "explanation": "主人劝客人再来一杯时使用。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、けっこうです。",
+      "label": "告辞寒暄",
+      "pattern": "いいえ、けっこうです",
+      "explanation": "婉拒时使用。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あ、もう6時ですね。そろそろ失礼します。",
+      "label": "告辞寒暄",
+      "pattern": "そろそろ失礼します",
+      "explanation": "准备告辞时使用。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きょうはどうもありがとうございました。",
+      "label": "告辞寒暄",
+      "pattern": "どうもありがとうございました",
+      "explanation": "表示感谢。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ。またいらっしゃってください。",
+      "label": "告辞寒暄",
+      "pattern": "またいらっしゃってください",
+      "explanation": "请客人再来时使用。",
+      "lesson": "008",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    }
+  ],
+  "notes": [
+    "Incremental import batch: 20260523_211713_885b87db",
+    "Exercises regenerated from structured examples."
+  ]
+}

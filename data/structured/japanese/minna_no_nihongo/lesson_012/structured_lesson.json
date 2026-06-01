@@ -1,0 +1,2082 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "012",
+  "title": "雨でした",
+  "source_files": [
+    "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent-inputs/minna_lesson007/lesson007.md"
+  ],
+  "vocabulary": [
+    {
+      "word": "雨",
+      "reading": "あめ",
+      "meaning": "雨",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "北海道",
+      "reading": "ほっかいどう",
+      "meaning": "北海道",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "〜より",
+      "reading": "〜より",
+      "meaning": "比〜",
+      "part_of_speech": "助词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "夏",
+      "reading": "なつ",
+      "meaning": "夏天",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "一番",
+      "reading": "いちばん",
+      "meaning": "最",
+      "part_of_speech": "副词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "パーティー",
+      "reading": "パーティー",
+      "meaning": "晚会；派对",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ずっと",
+      "reading": "ずっと",
+      "meaning": "〜得多",
+      "part_of_speech": "副词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "空港",
+      "reading": "くうこう",
+      "meaning": "机场",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "どちら",
+      "reading": "どちら",
+      "meaning": "哪一个",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "速い",
+      "reading": "はやい",
+      "meaning": "快；早",
+      "part_of_speech": "い形容词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "遅い",
+      "reading": "おそい",
+      "meaning": "慢",
+      "part_of_speech": "い形容词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "海",
+      "reading": "うみ",
+      "meaning": "海",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "どちらも",
+      "reading": "どちらも",
+      "meaning": "两个都〜",
+      "part_of_speech": "连语",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "てんぷら",
+      "reading": "てんぷら",
+      "meaning": "天妇罗",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "祇園祭",
+      "reading": "ぎおんまつり",
+      "meaning": "祇园祭",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ただいま",
+      "reading": "ただいま",
+      "meaning": "我回来了",
+      "part_of_speech": "感叹词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お帰りなさい",
+      "reading": "おかえりなさい",
+      "meaning": "你回来了",
+      "part_of_speech": "感叹词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お祭り",
+      "reading": "おまつり",
+      "meaning": "庙会；庆典；节日",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "わあ、すごい人ですね",
+      "reading": "わあ、すごいひとですね",
+      "meaning": "哇，人好多啊",
+      "part_of_speech": "寒暄语",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "疲れました",
+      "reading": "つかれました",
+      "meaning": "我累了",
+      "part_of_speech": "句子",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "雪",
+      "reading": "ゆき",
+      "meaning": "雪",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "世界",
+      "reading": "せかい",
+      "meaning": "世界",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "天気",
+      "reading": "てんき",
+      "meaning": "天气",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "涼しい",
+      "reading": "すずしい",
+      "meaning": "凉快",
+      "part_of_speech": "い形容词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "冬",
+      "reading": "ふゆ",
+      "meaning": "冬天",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "暖かい",
+      "reading": "あたたかい",
+      "meaning": "暖和；温暖",
+      "part_of_speech": "い形容词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "多い",
+      "reading": "おおい",
+      "meaning": "多",
+      "part_of_speech": "い形容词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "人が多い",
+      "reading": "ひとがおおい",
+      "meaning": "人多",
+      "part_of_speech": "句子",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "簡単",
+      "reading": "かんたん",
+      "meaning": "简单",
+      "part_of_speech": "な形容词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "曇り",
+      "reading": "くもり",
+      "meaning": "阴天",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "辛い",
+      "reading": "からい",
+      "meaning": "辣",
+      "part_of_speech": "い形容词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ホテル",
+      "reading": "ホテル",
+      "meaning": "饭店；宾馆",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "重い",
+      "reading": "おもい",
+      "meaning": "重",
+      "part_of_speech": "い形容词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "牛肉",
+      "reading": "ぎゅうにく",
+      "meaning": "牛肉",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "鶏肉",
+      "reading": "とりにく",
+      "meaning": "鸡肉",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "豚肉",
+      "reading": "ぶたにく",
+      "meaning": "猪肉",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "香港",
+      "reading": "ホンコン",
+      "meaning": "香港",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "シンガポール",
+      "reading": "シンガポール",
+      "meaning": "新加坡",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "近い",
+      "reading": "ちかい",
+      "meaning": "近",
+      "part_of_speech": "い形容词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "甘い",
+      "reading": "あまい",
+      "meaning": "甜",
+      "part_of_speech": "い形容词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "春",
+      "reading": "はる",
+      "meaning": "春天",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "秋",
+      "reading": "あき",
+      "meaning": "秋天",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "初めて",
+      "reading": "はじめて",
+      "meaning": "初次",
+      "part_of_speech": "副词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お寿司",
+      "reading": "おすし",
+      "meaning": "寿司",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "生花",
+      "reading": "いけばな",
+      "meaning": "插花",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "レモン",
+      "reading": "レモン",
+      "meaning": "柠檬",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "紅葉",
+      "reading": "もみじ",
+      "meaning": "红叶",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "軽い",
+      "reading": "かるい",
+      "meaning": "轻",
+      "part_of_speech": "い形容词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ABCストア",
+      "reading": "ABCストア",
+      "meaning": "ABC超市",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ジャパン",
+      "reading": "ジャパン",
+      "meaning": "日本超市",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "少ない",
+      "reading": "すくない",
+      "meaning": "少",
+      "part_of_speech": "い形容词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "人が少ない",
+      "reading": "ひとがすくない",
+      "meaning": "人少",
+      "part_of_speech": "句子",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "遠い",
+      "reading": "とおい",
+      "meaning": "远",
+      "part_of_speech": "い形容词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "刺身",
+      "reading": "さしみ",
+      "meaning": "生鱼片",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "すき焼き",
+      "reading": "すきやき",
+      "meaning": "寿喜烧",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "季節",
+      "reading": "きせつ",
+      "meaning": "季节",
+      "part_of_speech": "名词",
+      "lesson": "012",
+      "source": "lesson007.md"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "名词形容动词过去",
+      "pattern": "名詞／な形容詞でした",
+      "explanation": "名词句和な形容词句的过去肯定形用「でした」，过去否定形用「じゃありませんでした」或「ではありませんでした」。",
+      "examples": [
+        "きのうは雨でした。",
+        "きのうの試験は簡単じゃありませんでした。",
+        "京都は静かでしたか。",
+        "いいえ、静かじゃありませんでした。",
+        "きのうのパーティーはどうでしたか。",
+        "とてもにぎやかでした。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "012"
+    },
+    {
+      "label": "い形容词过去",
+      "pattern": "い形容詞かったです／い形容詞くなかったです",
+      "explanation": "い形容词句的过去肯定形是把词尾「い」变成「かったです」。过去否定形是把「くないです」变成「くなかったです」。「いいです」的过去否定形是「よくなかったです」。",
+      "examples": [
+        "きのうは寒かったです。",
+        "きのうは暑かったです。",
+        "きのうのパーティーはあまり楽しくなかったです。",
+        "旅行は楽しかったですか。",
+        "はい、楽しかったです。",
+        "天気はよかったですか。",
+        "いいえ、あまりよくなかったです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "012"
+    },
+    {
+      "label": "比较表达",
+      "pattern": "名詞1は名詞2より形容詞です",
+      "explanation": "以名词2为比较对象，来叙述名词1的性质和状态。「より」表示比较的基准，相当于“比”。",
+      "examples": [
+        "北海道は九州より大きいです。",
+        "この車はあの車より大きいです。",
+        "ニューヨークは大阪より寒いですか。",
+        "ええ、ずっと寒いです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "012"
+    },
+    {
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "explanation": "将两者加以比较时，疑问词用「どちら」。回答时用「名詞1／名詞2のほうが形容詞です」。如果两者都一样，可以用「どちらも」。",
+      "examples": [
+        "サッカーと野球とどちらがおもしろいですか。",
+        "サッカーのほうがおもしろいです。",
+        "北海道と大阪とどちらが涼しいですか。",
+        "春と秋とどちらが好きですか。",
+        "空港までバスと電車とどちらが速いですか。",
+        "電車のほうが速いです。",
+        "海と山とどちらが好きですか。",
+        "どちらも好きです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "012"
+    },
+    {
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "explanation": "「で」表示范围。本句型是在名词的范围中，选择形容词所表示的状态、性质程度最高的事物、地点、人物或时间等。要使用与被选事物属性相对应的疑问词。用来询问形容词句主语的疑问词后也用「が」。",
+      "examples": [
+        "わたしは1年で夏がいちばん好きです。",
+        "日本料理の中で何がいちばんおいしいですか。",
+        "てんぷらがいちばんおいしいです。",
+        "ヨーロッパでどこがいちばんよかったですか。",
+        "スイスがいちばんよかったです。",
+        "家族でだれがいちばん背が高いですか。",
+        "弟がいちばん背が高いです。",
+        "1年でいつがいちばん寒いですか。",
+        "2月がいちばん寒いです。",
+        "日本料理の中で何がいちばん好きですか。",
+        "てんぷらがいちばん好きです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "012"
+    },
+    {
+      "label": "形容词名词化",
+      "pattern": "形容詞の",
+      "explanation": "第2课学习了代替名词使用的「の」。本课中，与该用法相同，「形容詞の名詞」也可以省略名词，只保留「形容詞の」，用「の」来代替前句中的名词。",
+      "examples": [
+        "カリナさんのかばんはどれですか。",
+        "あの赤くて、大きいのです。",
+        "このかばんはどれですか。",
+        "小さいのです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "012"
+    },
+    {
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "explanation": "询问已经经历过的活动、旅行或事件的感想时，可以用「〜はどうでしたか」。回家时，进门的人说「ただいま」，在家的人说「お帰りなさい」。",
+      "examples": [
+        "ただいま。",
+        "お帰りなさい。",
+        "これ、京都のお土産です。",
+        "どうもすみません。",
+        "祇園祭はどうでしたか。",
+        "おもしろかったです。",
+        "とてもにぎやかでした。",
+        "祇園祭は京都の祭りでいちばん有名ですからね。",
+        "そうですか。",
+        "写真をたくさん撮りました。これです。",
+        "わあ、すごい人ですね。",
+        "ええ。ちょっと疲れました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "012"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "きのうは雨でした。",
+      "meaning": "昨天下雨了。",
+      "label": "名词形容动词过去",
+      "pattern": "名詞／な形容詞でした",
+      "lesson": "012",
+      "source_section": "名词形容动词过去"
+    },
+    {
+      "sentence": "きのうの試験は簡単じゃありませんでした。",
+      "meaning": "昨天的考试不容易。",
+      "label": "名词形容动词过去",
+      "pattern": "名詞／な形容詞でした",
+      "lesson": "012",
+      "source_section": "名词形容动词过去"
+    },
+    {
+      "sentence": "京都は静かでしたか。",
+      "meaning": "京都安静吗？",
+      "label": "名词形容动词过去",
+      "pattern": "名詞／な形容詞でした",
+      "lesson": "012",
+      "source_section": "名词形容动词过去"
+    },
+    {
+      "sentence": "いいえ、静かじゃありませんでした。",
+      "meaning": "不，不安静。",
+      "label": "名词形容动词过去",
+      "pattern": "名詞／な形容詞でした",
+      "lesson": "012",
+      "source_section": "名词形容动词过去"
+    },
+    {
+      "sentence": "きのうのパーティーはどうでしたか。",
+      "meaning": "昨天的晚会怎么样？",
+      "label": "名词形容动词过去",
+      "pattern": "名詞／な形容詞でした",
+      "lesson": "012",
+      "source_section": "名词形容动词过去"
+    },
+    {
+      "sentence": "とてもにぎやかでした。",
+      "meaning": "非常热闹。",
+      "label": "名词形容动词过去",
+      "pattern": "名詞／な形容詞でした",
+      "lesson": "012",
+      "source_section": "名词形容动词过去"
+    },
+    {
+      "sentence": "きのうは寒かったです。",
+      "meaning": "昨天很冷。",
+      "label": "い形容词过去",
+      "pattern": "い形容詞かったです／い形容詞くなかったです",
+      "lesson": "012",
+      "source_section": "い形容词过去"
+    },
+    {
+      "sentence": "きのうは暑かったです。",
+      "meaning": "昨天很热。",
+      "label": "い形容词过去",
+      "pattern": "い形容詞かったです／い形容詞くなかったです",
+      "lesson": "012",
+      "source_section": "い形容词过去"
+    },
+    {
+      "sentence": "きのうのパーティーはあまり楽しくなかったです。",
+      "meaning": "昨天的晚会不太有意思。",
+      "label": "い形容词过去",
+      "pattern": "い形容詞かったです／い形容詞くなかったです",
+      "lesson": "012",
+      "source_section": "い形容词过去"
+    },
+    {
+      "sentence": "旅行は楽しかったですか。",
+      "meaning": "旅行愉快吗？",
+      "label": "い形容词过去",
+      "pattern": "い形容詞かったです／い形容詞くなかったです",
+      "lesson": "012",
+      "source_section": "い形容词过去"
+    },
+    {
+      "sentence": "はい、楽しかったです。",
+      "meaning": "是的，很愉快。",
+      "label": "い形容词过去",
+      "pattern": "い形容詞かったです／い形容詞くなかったです",
+      "lesson": "012",
+      "source_section": "い形容词过去"
+    },
+    {
+      "sentence": "天気はよかったですか。",
+      "meaning": "天气好吗？",
+      "label": "い形容词过去",
+      "pattern": "い形容詞かったです／い形容詞くなかったです",
+      "lesson": "012",
+      "source_section": "い形容词过去"
+    },
+    {
+      "sentence": "いいえ、あまりよくなかったです。",
+      "meaning": "不，不太好。",
+      "label": "い形容词过去",
+      "pattern": "い形容詞かったです／い形容詞くなかったです",
+      "lesson": "012",
+      "source_section": "い形容词过去"
+    },
+    {
+      "sentence": "北海道は九州より大きいです。",
+      "meaning": "北海道比九州大。",
+      "label": "比较表达",
+      "pattern": "名詞1は名詞2より形容詞です",
+      "lesson": "012",
+      "source_section": "比较表达"
+    },
+    {
+      "sentence": "この車はあの車より大きいです。",
+      "meaning": "这辆车比那辆车大。",
+      "label": "比较表达",
+      "pattern": "名詞1は名詞2より形容詞です",
+      "lesson": "012",
+      "source_section": "比较表达"
+    },
+    {
+      "sentence": "ニューヨークは大阪より寒いですか。",
+      "meaning": "纽约比大阪冷吗？",
+      "label": "比较表达",
+      "pattern": "名詞1は名詞2より形容詞です",
+      "lesson": "012",
+      "source_section": "比较表达"
+    },
+    {
+      "sentence": "ええ、ずっと寒いです。",
+      "meaning": "是的，冷得多。",
+      "label": "比较表达",
+      "pattern": "名詞1は名詞2より形容詞です",
+      "lesson": "012",
+      "source_section": "比较表达"
+    },
+    {
+      "sentence": "サッカーと野球とどちらがおもしろいですか。",
+      "meaning": "足球和棒球哪个有意思？",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "lesson": "012",
+      "source_section": "二者比较"
+    },
+    {
+      "sentence": "サッカーのほうがおもしろいです。",
+      "meaning": "足球有意思。",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "lesson": "012",
+      "source_section": "二者比较"
+    },
+    {
+      "sentence": "北海道と大阪とどちらが涼しいですか。",
+      "meaning": "北海道和大阪哪里凉快？",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "lesson": "012",
+      "source_section": "二者比较"
+    },
+    {
+      "sentence": "春と秋とどちらが好きですか。",
+      "meaning": "春天和秋天喜欢哪个？",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "lesson": "012",
+      "source_section": "二者比较"
+    },
+    {
+      "sentence": "空港までバスと電車とどちらが速いですか。",
+      "meaning": "到机场公共汽车和电车哪个快？",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "lesson": "012",
+      "source_section": "二者比较"
+    },
+    {
+      "sentence": "電車のほうが速いです。",
+      "meaning": "电车更快。",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "lesson": "012",
+      "source_section": "二者比较"
+    },
+    {
+      "sentence": "海と山とどちらが好きですか。",
+      "meaning": "海和山喜欢哪个？",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "lesson": "012",
+      "source_section": "二者比较"
+    },
+    {
+      "sentence": "どちらも好きです。",
+      "meaning": "两个都喜欢。",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "lesson": "012",
+      "source_section": "二者比较"
+    },
+    {
+      "sentence": "わたしは1年で夏がいちばん好きです。",
+      "meaning": "一年里我最喜欢夏天。",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "source_section": "最高级表达"
+    },
+    {
+      "sentence": "日本料理の中で何がいちばんおいしいですか。",
+      "meaning": "日本菜中什么最好吃？",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "source_section": "最高级表达"
+    },
+    {
+      "sentence": "てんぷらがいちばんおいしいです。",
+      "meaning": "天妇罗最好吃。",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "source_section": "最高级表达"
+    },
+    {
+      "sentence": "ヨーロッパでどこがいちばんよかったですか。",
+      "meaning": "欧洲哪里最好？",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "source_section": "最高级表达"
+    },
+    {
+      "sentence": "スイスがいちばんよかったです。",
+      "meaning": "瑞士最好。",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "source_section": "最高级表达"
+    },
+    {
+      "sentence": "家族でだれがいちばん背が高いですか。",
+      "meaning": "家里谁最高？",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "source_section": "最高级表达"
+    },
+    {
+      "sentence": "弟がいちばん背が高いです。",
+      "meaning": "弟弟最高。",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "source_section": "最高级表达"
+    },
+    {
+      "sentence": "1年でいつがいちばん寒いですか。",
+      "meaning": "一年里什么时候最冷？",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "source_section": "最高级表达"
+    },
+    {
+      "sentence": "2月がいちばん寒いです。",
+      "meaning": "2月最冷。",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "source_section": "最高级表达"
+    },
+    {
+      "sentence": "日本料理の中で何がいちばん好きですか。",
+      "meaning": "日本菜中最喜欢什么？",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "source_section": "最高级表达"
+    },
+    {
+      "sentence": "てんぷらがいちばん好きです。",
+      "meaning": "最喜欢天妇罗。",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "source_section": "最高级表达"
+    },
+    {
+      "sentence": "カリナさんのかばんはどれですか。",
+      "meaning": "卡莉娜的包是哪个？",
+      "label": "形容词名词化",
+      "pattern": "形容詞の",
+      "lesson": "012",
+      "source_section": "形容词名词化"
+    },
+    {
+      "sentence": "あの赤くて、大きいのです。",
+      "meaning": "那个红色的大包。",
+      "label": "形容词名词化",
+      "pattern": "形容詞の",
+      "lesson": "012",
+      "source_section": "形容词名词化"
+    },
+    {
+      "sentence": "このかばんはどれですか。",
+      "meaning": "这个包是哪个？",
+      "label": "形容词名词化",
+      "pattern": "形容詞の",
+      "lesson": "012",
+      "source_section": "形容词名词化"
+    },
+    {
+      "sentence": "小さいのです。",
+      "meaning": "是小的那个。",
+      "label": "形容词名词化",
+      "pattern": "形容詞の",
+      "lesson": "012",
+      "source_section": "形容词名词化"
+    },
+    {
+      "sentence": "ただいま。",
+      "meaning": "我回来了。",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "source_section": "旅行感想"
+    },
+    {
+      "sentence": "お帰りなさい。",
+      "meaning": "你回来了。",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "source_section": "旅行感想"
+    },
+    {
+      "sentence": "これ、京都のお土産です。",
+      "meaning": "这是京都的礼物。",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "source_section": "旅行感想"
+    },
+    {
+      "sentence": "どうもすみません。",
+      "meaning": "非常谢谢。",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "source_section": "旅行感想"
+    },
+    {
+      "sentence": "祇園祭はどうでしたか。",
+      "meaning": "祇园祭怎么样？",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "source_section": "旅行感想"
+    },
+    {
+      "sentence": "おもしろかったです。",
+      "meaning": "很有意思。",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "source_section": "旅行感想"
+    },
+    {
+      "sentence": "とてもにぎやかでした。",
+      "meaning": "非常热闹。",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "source_section": "旅行感想"
+    },
+    {
+      "sentence": "祇園祭は京都の祭りでいちばん有名ですからね。",
+      "meaning": "祇园祭是京都的庙会中最有名的。",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "source_section": "旅行感想"
+    },
+    {
+      "sentence": "そうですか。",
+      "meaning": "是吗。",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "source_section": "旅行感想"
+    },
+    {
+      "sentence": "写真をたくさん撮りました。これです。",
+      "meaning": "拍了很多照片。是这个。",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "source_section": "旅行感想"
+    },
+    {
+      "sentence": "わあ、すごい人ですね。",
+      "meaning": "哇，人好多啊！",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "source_section": "旅行感想"
+    },
+    {
+      "sentence": "ええ。ちょっと疲れました。",
+      "meaning": "是啊。有点儿累了。",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "source_section": "旅行感想"
+    }
+  ],
+  "dialogues": [],
+  "exercises": [
+    {
+      "prompt": "请把下面中文翻译成日语：\n“昨天下雨了。”",
+      "answer": "きのうは雨でした。",
+      "label": "名词形容动词过去",
+      "pattern": "名詞／な形容詞でした",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“昨天的考试不容易。”",
+      "answer": "きのうの試験は簡単じゃありませんでした。",
+      "label": "名词形容动词过去",
+      "pattern": "名詞／な形容詞でした",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nきのうの試験は簡単じゃあり（　）。",
+      "answer": "ませんでした",
+      "label": "名词形容动词过去",
+      "pattern": "名詞／な形容詞でした",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“京都安静吗？”",
+      "answer": "京都は静かでしたか。",
+      "label": "名词形容动词过去",
+      "pattern": "名詞／な形容詞でした",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，不安静。”",
+      "answer": "いいえ、静かじゃありませんでした。",
+      "label": "名词形容动词过去",
+      "pattern": "名詞／な形容詞でした",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいいえ、静かじゃあり（　）。",
+      "answer": "ませんでした",
+      "label": "名词形容动词过去",
+      "pattern": "名詞／な形容詞でした",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“昨天的晚会怎么样？”",
+      "answer": "きのうのパーティーはどうでしたか。",
+      "label": "名词形容动词过去",
+      "pattern": "名詞／な形容詞でした",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“非常热闹。”",
+      "answer": "とてもにぎやかでした。",
+      "label": "名词形容动词过去",
+      "pattern": "名詞／な形容詞でした",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nとても（　）ぎやかでした。",
+      "answer": "に",
+      "label": "名词形容动词过去",
+      "pattern": "名詞／な形容詞でした",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“昨天很冷。”",
+      "answer": "きのうは寒かったです。",
+      "label": "い形容词过去",
+      "pattern": "い形容詞かったです／い形容詞くなかったです",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“昨天很热。”",
+      "answer": "きのうは暑かったです。",
+      "label": "い形容词过去",
+      "pattern": "い形容詞かったです／い形容詞くなかったです",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“昨天的晚会不太有意思。”",
+      "answer": "きのうのパーティーはあまり楽しくなかったです。",
+      "label": "い形容词过去",
+      "pattern": "い形容詞かったです／い形容詞くなかったです",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“旅行愉快吗？”",
+      "answer": "旅行は楽しかったですか。",
+      "label": "い形容词过去",
+      "pattern": "い形容詞かったです／い形容詞くなかったです",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是的，很愉快。”",
+      "answer": "はい、楽しかったです。",
+      "label": "い形容词过去",
+      "pattern": "い形容詞かったです／い形容詞くなかったです",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“天气好吗？”",
+      "answer": "天気はよかったですか。",
+      "label": "い形容词过去",
+      "pattern": "い形容詞かったです／い形容詞くなかったです",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，不太好。”",
+      "answer": "いいえ、あまりよくなかったです。",
+      "label": "い形容词过去",
+      "pattern": "い形容詞かったです／い形容詞くなかったです",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“北海道比九州大。”",
+      "answer": "北海道は九州より大きいです。",
+      "label": "比较表达",
+      "pattern": "名詞1は名詞2より形容詞です",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这辆车比那辆车大。”",
+      "answer": "この車はあの車より大きいです。",
+      "label": "比较表达",
+      "pattern": "名詞1は名詞2より形容詞です",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n（　）車はあの車より大きいです。",
+      "answer": "この",
+      "label": "比较表达",
+      "pattern": "名詞1は名詞2より形容詞です",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“纽约比大阪冷吗？”",
+      "answer": "ニューヨークは大阪より寒いですか。",
+      "label": "比较表达",
+      "pattern": "名詞1は名詞2より形容詞です",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是的，冷得多。”",
+      "answer": "ええ、ずっと寒いです。",
+      "label": "比较表达",
+      "pattern": "名詞1は名詞2より形容詞です",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“足球和棒球哪个有意思？”",
+      "answer": "サッカーと野球とどちらがおもしろいですか。",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nサッカーを野球とどちらがおもしろいですか。",
+      "answer": "サッカーと野球とどちらがおもしろいですか。",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "lesson": "012",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nサッカー（　）野球とどちらがおもしろいですか。",
+      "answer": "と",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“足球有意思。”",
+      "answer": "サッカーのほうがおもしろいです。",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“北海道和大阪哪里凉快？”",
+      "answer": "北海道と大阪とどちらが涼しいですか。",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n北海道を大阪とどちらが涼しいですか。",
+      "answer": "北海道と大阪とどちらが涼しいですか。",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "lesson": "012",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n北海道（　）大阪とどちらが涼しいですか。",
+      "answer": "と",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“春天和秋天喜欢哪个？”",
+      "answer": "春と秋とどちらが好きですか。",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n春を秋とどちらが好きですか。",
+      "answer": "春と秋とどちらが好きですか。",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "lesson": "012",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n春（　）秋とどちらが好きですか。",
+      "answer": "と",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“到机场公共汽车和电车哪个快？”",
+      "answer": "空港までバスと電車とどちらが速いですか。",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n空港までバスを電車とどちらが速いですか。",
+      "answer": "空港までバスと電車とどちらが速いですか。",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "lesson": "012",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n空港までバス（　）電車とどちらが速いですか。",
+      "answer": "と",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“电车更快。”",
+      "answer": "電車のほうが速いです。",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“海和山喜欢哪个？”",
+      "answer": "海と山とどちらが好きですか。",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n海を山とどちらが好きですか。",
+      "answer": "海と山とどちらが好きですか。",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "lesson": "012",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n海（　）山とどちらが好きですか。",
+      "answer": "と",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“两个都喜欢。”",
+      "answer": "どちらも好きです。",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n何も好きです。",
+      "answer": "どちらも好きです。",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "lesson": "012",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“一年里我最喜欢夏天。”",
+      "answer": "わたしは1年で夏がいちばん好きです。",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“日本菜中什么最好吃？”",
+      "answer": "日本料理の中で何がいちばんおいしいですか。",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“天妇罗最好吃。”",
+      "answer": "てんぷらがいちばんおいしいです。",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“欧洲哪里最好？”",
+      "answer": "ヨーロッパでどこがいちばんよかったですか。",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“瑞士最好。”",
+      "answer": "スイスがいちばんよかったです。",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“家里谁最高？”",
+      "answer": "家族でだれがいちばん背が高いですか。",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“弟弟最高。”",
+      "answer": "弟がいちばん背が高いです。",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“一年里什么时候最冷？”",
+      "answer": "1年でいつがいちばん寒いですか。",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“2月最冷。”",
+      "answer": "2月がいちばん寒いです。",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“日本菜中最喜欢什么？”",
+      "answer": "日本料理の中で何がいちばん好きですか。",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“最喜欢天妇罗。”",
+      "answer": "てんぷらがいちばん好きです。",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“卡莉娜的包是哪个？”",
+      "answer": "カリナさんのかばんはどれですか。",
+      "label": "形容词名词化",
+      "pattern": "形容詞の",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那个红色的大包。”",
+      "answer": "あの赤くて、大きいのです。",
+      "label": "形容词名词化",
+      "pattern": "形容詞の",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这个包是哪个？”",
+      "answer": "このかばんはどれですか。",
+      "label": "形容词名词化",
+      "pattern": "形容詞の",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n（　）かばんはどれですか。",
+      "answer": "この",
+      "label": "形容词名词化",
+      "pattern": "形容詞の",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是小的那个。”",
+      "answer": "小さいのです。",
+      "label": "形容词名词化",
+      "pattern": "形容詞の",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我回来了。”",
+      "answer": "ただいま。",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“你回来了。”",
+      "answer": "お帰りなさい。",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这是京都的礼物。”",
+      "answer": "これ、京都のお土産です。",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“非常谢谢。”",
+      "answer": "どうもすみません。",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“祇园祭怎么样？”",
+      "answer": "祇園祭はどうでしたか。",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“很有意思。”",
+      "answer": "おもしろかったです。",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“祇园祭是京都的庙会中最有名的。”",
+      "answer": "祇園祭は京都の祭りでいちばん有名ですからね。",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是吗。”",
+      "answer": "そうですか。",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“拍了很多照片。是这个。”",
+      "answer": "写真をたくさん撮りました。これです。",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n写真（　）たくさん撮りました。これです。",
+      "answer": "を",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“哇，人好多啊！”",
+      "answer": "わあ、すごい人ですね。",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわあ、すごい人です（　）。",
+      "answer": "ね",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是啊。有点儿累了。”",
+      "answer": "ええ。ちょっと疲れました。",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "type": "translate_zh_to_ja"
+    }
+  ],
+  "training_candidates": [
+    {
+      "text": "きのうは雨でした。",
+      "label": "名词形容动词过去",
+      "pattern": "名詞でした",
+      "explanation": "「でした」表示名词句的过去肯定。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きのうの試験は簡単じゃありませんでした。",
+      "label": "名词形容动词过去",
+      "pattern": "な形容詞じゃありませんでした",
+      "explanation": "な形容词过去否定用「じゃありませんでした」。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "京都は静かでしたか。",
+      "label": "名词形容动词过去",
+      "pattern": "な形容詞でしたか",
+      "explanation": "过去疑问句在句尾加「か」。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、静かじゃありませんでした。",
+      "label": "名词形容动词过去",
+      "pattern": "いいえ、な形容詞じゃありませんでした",
+      "explanation": "否定回答时用过去否定形。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きのうのパーティーはどうでしたか。",
+      "label": "名词形容动词过去",
+      "pattern": "名詞はどうでしたか",
+      "explanation": "询问过去事情的感想。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "とてもにぎやかでした。",
+      "label": "名词形容动词过去",
+      "pattern": "とてもな形容詞でした",
+      "explanation": "用过去肯定形回答。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きのうは寒かったです。",
+      "label": "い形容词过去",
+      "pattern": "い形容詞かったです",
+      "explanation": "い形容词过去肯定用「かったです」。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きのうは暑かったです。",
+      "label": "い形容词过去",
+      "pattern": "い形容詞かったです",
+      "explanation": "「暑い」变成「暑かったです」。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きのうのパーティーはあまり楽しくなかったです。",
+      "label": "い形容词过去",
+      "pattern": "あまりい形容詞くなかったです",
+      "explanation": "「あまり」与否定形连用。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "旅行は楽しかったですか。",
+      "label": "い形容词过去",
+      "pattern": "い形容詞かったですか",
+      "explanation": "询问过去感受。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい、楽しかったです。",
+      "label": "い形容词过去",
+      "pattern": "はい、い形容詞かったです",
+      "explanation": "用过去肯定形回答。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "天気はよかったですか。",
+      "label": "い形容词过去",
+      "pattern": "よかったですか",
+      "explanation": "「いい」的过去肯定是「よかったです」。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、あまりよくなかったです。",
+      "label": "い形容词过去",
+      "pattern": "よくなかったです",
+      "explanation": "「いい」的过去否定是「よくなかったです」。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "北海道は九州より大きいです。",
+      "label": "比较表达",
+      "pattern": "名詞1は名詞2より形容詞です",
+      "explanation": "「より」表示比较对象。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "この車はあの車より大きいです。",
+      "label": "比较表达",
+      "pattern": "名詞1は名詞2より形容詞です",
+      "explanation": "说明这辆车比那辆车大。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ニューヨークは大阪より寒いですか。",
+      "label": "比较表达",
+      "pattern": "名詞1は名詞2より形容詞ですか",
+      "explanation": "询问两地比较结果。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ええ、ずっと寒いです。",
+      "label": "比较表达",
+      "pattern": "ずっと形容詞です",
+      "explanation": "「ずっと」表示程度差距很大。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "サッカーと野球とどちらがおもしろいですか。",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "explanation": "「どちら」用于两个对象之间比较。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "サッカーのほうがおもしろいです。",
+      "label": "二者比较",
+      "pattern": "名詞のほうが形容詞です",
+      "explanation": "用「のほうが」回答比较结果。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "北海道と大阪とどちらが涼しいですか。",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "explanation": "询问两个地方哪个凉快。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "春と秋とどちらが好きですか。",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが好きですか",
+      "explanation": "询问两者中喜欢哪个。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "空港までバスと電車とどちらが速いですか。",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "explanation": "比较两种交通方式。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "電車のほうが速いです。",
+      "label": "二者比较",
+      "pattern": "名詞のほうが形容詞です",
+      "explanation": "回答电车更快。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "海と山とどちらが好きですか。",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが好きですか",
+      "explanation": "询问喜好比较。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どちらも好きです。",
+      "label": "二者比较",
+      "pattern": "どちらも形容詞です",
+      "explanation": "表示两个都喜欢。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしは1年で夏がいちばん好きです。",
+      "label": "最高级表达",
+      "pattern": "範囲で名詞がいちばん形容詞です",
+      "explanation": "「1年で」表示范围。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "日本料理の中で何がいちばんおいしいですか。",
+      "label": "最高级表达",
+      "pattern": "名詞の中で何がいちばん形容詞ですか",
+      "explanation": "询问范围内最好吃的东西。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "てんぷらがいちばんおいしいです。",
+      "label": "最高级表达",
+      "pattern": "名詞がいちばん形容詞です",
+      "explanation": "用具体名词回答。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ヨーロッパでどこがいちばんよかったですか。",
+      "label": "最高级表达",
+      "pattern": "場所でどこがいちばん形容詞ですか",
+      "explanation": "询问范围内最好的地方。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "スイスがいちばんよかったです。",
+      "label": "最高级表达",
+      "pattern": "名詞がいちばん形容詞です",
+      "explanation": "回答范围内最好的地方。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "家族でだれがいちばん背が高いですか。",
+      "label": "最高级表达",
+      "pattern": "範囲でだれがいちばん形容詞ですか",
+      "explanation": "询问范围内最高的人。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "弟がいちばん背が高いです。",
+      "label": "最高级表达",
+      "pattern": "名詞がいちばん形容詞です",
+      "explanation": "用人物回答。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "1年でいつがいちばん寒いですか。",
+      "label": "最高级表达",
+      "pattern": "範囲でいつがいちばん形容詞ですか",
+      "explanation": "询问范围内最冷的时间。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "2月がいちばん寒いです。",
+      "label": "最高级表达",
+      "pattern": "名詞がいちばん形容詞です",
+      "explanation": "用时间回答。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "日本料理の中で何がいちばん好きですか。",
+      "label": "最高级表达",
+      "pattern": "名詞の中で何がいちばん好きですか",
+      "explanation": "询问最喜欢的日本菜。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "てんぷらがいちばん好きです。",
+      "label": "最高级表达",
+      "pattern": "名詞がいちばん好きです",
+      "explanation": "回答最喜欢的东西。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "カリナさんのかばんはどれですか。",
+      "label": "形容词名词化",
+      "pattern": "名詞はどれですか",
+      "explanation": "询问是哪一个物品。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あの赤くて、大きいのです。",
+      "label": "形容词名词化",
+      "pattern": "形容詞のです",
+      "explanation": "「の」代替前面的「かばん」。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "このかばんはどれですか。",
+      "label": "形容词名词化",
+      "pattern": "名詞はどれですか",
+      "explanation": "询问具体物品。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "小さいのです。",
+      "label": "形容词名词化",
+      "pattern": "形容詞のです",
+      "explanation": "用「の」代替已知名词。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ただいま。",
+      "label": "旅行感想",
+      "pattern": "ただいま",
+      "explanation": "回家时使用。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "お帰りなさい。",
+      "label": "旅行感想",
+      "pattern": "お帰りなさい",
+      "explanation": "迎接回家的人时使用。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "これ、京都のお土産です。",
+      "label": "旅行感想",
+      "pattern": "名詞のお土産です",
+      "explanation": "说明礼物来自京都。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どうもすみません。",
+      "label": "旅行感想",
+      "pattern": "どうもすみません",
+      "explanation": "表示感谢。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "祇園祭はどうでしたか。",
+      "label": "旅行感想",
+      "pattern": "名詞はどうでしたか",
+      "explanation": "询问过去活动的感想。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "おもしろかったです。",
+      "label": "旅行感想",
+      "pattern": "い形容詞かったです",
+      "explanation": "用い形容词过去肯定回答。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "とてもにぎやかでした。",
+      "label": "旅行感想",
+      "pattern": "とてもな形容詞でした",
+      "explanation": "用な形容词过去肯定回答。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "祇園祭は京都の祭りでいちばん有名ですからね。",
+      "label": "旅行感想",
+      "pattern": "範囲でいちばん形容詞です",
+      "explanation": "说明祇园祭在京都祭典中的地位。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そうですか。",
+      "label": "旅行感想",
+      "pattern": "そうですか",
+      "explanation": "听到新信息后表示理解。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "写真をたくさん撮りました。これです。",
+      "label": "旅行感想",
+      "pattern": "名詞をたくさん動詞ました",
+      "explanation": "说明拍了很多照片。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わあ、すごい人ですね。",
+      "label": "旅行感想",
+      "pattern": "すごい名詞ですね",
+      "explanation": "表示惊讶和感叹。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ええ。ちょっと疲れました。",
+      "label": "旅行感想",
+      "pattern": "ちょっと動詞ました",
+      "explanation": "说明有点累了。",
+      "lesson": "012",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    }
+  ],
+  "notes": [
+    "Incremental import batch: 20260523_212404_73f0690a",
+    "Exercises regenerated from structured examples."
+  ]
+}

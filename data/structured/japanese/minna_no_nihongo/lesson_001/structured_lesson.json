@@ -1,0 +1,1665 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "001",
+  "title": "わたしはマイク・ミラーです",
+  "source_files": [
+    "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent-inputs/minna_lesson007/lesson007.md"
+  ],
+  "vocabulary": [
+    {
+      "word": "私",
+      "reading": "わたし",
+      "meaning": "我",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "〜さん",
+      "reading": "〜さん",
+      "meaning": "先生；女士；同志",
+      "part_of_speech": "接尾词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "学生",
+      "reading": "がくせい",
+      "meaning": "学生",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "会社員",
+      "reading": "かいしゃいん",
+      "meaning": "公司职员",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "貴方",
+      "reading": "あなた",
+      "meaning": "你；您",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "はい",
+      "reading": "はい",
+      "meaning": "是；对",
+      "part_of_speech": "感叹词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "いいえ",
+      "reading": "いいえ",
+      "meaning": "不；不是",
+      "part_of_speech": "感叹词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "銀行員",
+      "reading": "ぎんこういん",
+      "meaning": "银行职员",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "医者",
+      "reading": "いしゃ",
+      "meaning": "医生",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "あの方",
+      "reading": "あのかた",
+      "meaning": "他；她；那个人",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "どなた",
+      "reading": "どなた",
+      "meaning": "哪位",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "大学",
+      "reading": "だいがく",
+      "meaning": "大学",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "桜大学",
+      "reading": "さくらだいがく",
+      "meaning": "樱花大学",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "先生",
+      "reading": "せんせい",
+      "meaning": "老师",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "〜ちゃん",
+      "reading": "〜ちゃん",
+      "meaning": "小〜",
+      "part_of_speech": "接尾词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "何歳",
+      "reading": "なんさい",
+      "meaning": "几岁",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "9",
+      "reading": "きゅう",
+      "meaning": "9",
+      "part_of_speech": "数词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "一歳",
+      "reading": "いっさい",
+      "meaning": "一岁",
+      "part_of_speech": "助数词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "初めまして",
+      "reading": "はじめまして",
+      "meaning": "初次见面",
+      "part_of_speech": "寒暄语",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "おはようございます",
+      "reading": "おはようございます",
+      "meaning": "早上好",
+      "part_of_speech": "寒暄语",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "こちらは〜さんです",
+      "reading": "こちらは〜さんです",
+      "meaning": "这位是〜",
+      "part_of_speech": "句型",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "アメリカ",
+      "reading": "アメリカ",
+      "meaning": "美国",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "〜から来ました",
+      "reading": "〜からきました",
+      "meaning": "从〜来",
+      "part_of_speech": "句型",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "アメリカから来ました",
+      "reading": "アメリカからきました",
+      "meaning": "来自美国",
+      "part_of_speech": "句子",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "よろしくお願いします",
+      "reading": "よろしくおねがいします",
+      "meaning": "请多关照",
+      "part_of_speech": "寒暄语",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "中国",
+      "reading": "ちゅうごく",
+      "meaning": "中国",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "〜人",
+      "reading": "〜じん",
+      "meaning": "〜人",
+      "part_of_speech": "接尾词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "中国人",
+      "reading": "ちゅうごくじん",
+      "meaning": "中国人",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "教師",
+      "reading": "きょうし",
+      "meaning": "教师",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "あの人",
+      "reading": "あのひと",
+      "meaning": "他；她；那个人",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "誰",
+      "reading": "だれ",
+      "meaning": "谁",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "IMC",
+      "reading": "アイ・エム・シー",
+      "meaning": "IMC公司",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "社員",
+      "reading": "しゃいん",
+      "meaning": "公司的职员",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "富士大学",
+      "reading": "ふじだいがく",
+      "meaning": "富士大学",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ブラジル",
+      "reading": "ブラジル",
+      "meaning": "巴西",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "8歳",
+      "reading": "はっさい",
+      "meaning": "8岁",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "おいくつ",
+      "reading": "おいくつ",
+      "meaning": "几岁",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "日本",
+      "reading": "にほん",
+      "meaning": "日本",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "イギリス",
+      "reading": "イギリス",
+      "meaning": "英国",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "タイ",
+      "reading": "タイ",
+      "meaning": "泰国",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ドイツ",
+      "reading": "ドイツ",
+      "meaning": "德国",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "AKC",
+      "reading": "エー・ケー・シー",
+      "meaning": "亚洲研究中心",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "研究者",
+      "reading": "けんきゅうしゃ",
+      "meaning": "研究人员",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "神戸",
+      "reading": "こうべ",
+      "meaning": "神户",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "病院",
+      "reading": "びょういん",
+      "meaning": "医院",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "神戸病院",
+      "reading": "こうべびょういん",
+      "meaning": "神户医院",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ブラジルエアー",
+      "reading": "ブラジルエアー",
+      "meaning": "巴西航空",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "インド",
+      "reading": "インド",
+      "meaning": "印度",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "韓国",
+      "reading": "かんこく",
+      "meaning": "韩国",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "インドネシア",
+      "reading": "インドネシア",
+      "meaning": "印度尼西亚",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "失礼ですが",
+      "reading": "しつれいですが",
+      "meaning": "对不起，请问",
+      "part_of_speech": "寒暄语",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お名前は",
+      "reading": "おなまえは",
+      "meaning": "您贵姓；您叫什么名字",
+      "part_of_speech": "寒暄语",
+      "lesson": "001",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "パワー電気",
+      "reading": "パワーでんき",
+      "meaning": "动力电气公司",
+      "part_of_speech": "名词",
+      "lesson": "001",
+      "source": "lesson007.md"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "判断句",
+      "pattern": "名詞1は名詞2です",
+      "explanation": "助词「は」表示其前面的名词是句子的主题。说话人用「は」来提示想说的主题，在「は」的后面加入各种叙述。「です」接在名词后构成谓语，表示判断、断定，同时表示说话人对听话人的礼貌态度。助词「は」读作「わ」。",
+      "examples": [
+        "わたしはマイク・ミラーです。",
+        "わたしは会社員です。",
+        "ミラーさんはIMCの社員です。",
+        "あの方はミラーさんです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "001"
+    },
+    {
+      "label": "否定判断",
+      "pattern": "名詞1は名詞2じゃありません",
+      "explanation": "「じゃありません」是「です」的否定形。在日常会话中经常使用「じゃありません」这一形式。在正式场合演讲以及书面语中使用「ではありません」。「では」的「は」读作「わ」。",
+      "examples": [
+        "サントスさんは学生じゃありません。",
+        "サントスさんは学生ではありません。",
+        "ミラーさんは学生ですか。",
+        "いいえ、学生じゃありません。",
+        "ワンさんは銀行員ですか。",
+        "いいえ、銀行員じゃありません。医者です。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "001"
+    },
+    {
+      "label": "疑问判断",
+      "pattern": "名詞1は名詞2ですか",
+      "explanation": "助词「か」表示说话人不肯定或疑问的语气。「か」放在句尾构成疑问句。疑问句句尾的语调一般用升调。句子的语序不变，在句尾加上助词「か」，可以询问叙述的内容是否正确。肯定回答时先说「はい」，否定回答时先说「いいえ」。",
+      "examples": [
+        "ミラーさんは会社員ですか。",
+        "はい、会社員です。",
+        "ミラーさんはアメリカ人ですか。",
+        "はい、アメリカ人です。",
+        "ミラーさんは先生ですか。",
+        "いいえ、先生じゃありません。",
+        "あの方はどなたですか。",
+        "ワットさんです。さくら大学の先生です。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "001"
+    },
+    {
+      "label": "同类追加",
+      "pattern": "名詞も",
+      "explanation": "「も」用于将相同的事物作为前提加以叙述，表示“也”。",
+      "examples": [
+        "サントスさんも会社員です。",
+        "ミラーさんは会社員です。グプタさんも会社員です。",
+        "グプタさんは会社員ですか。",
+        "はい、会社員です。",
+        "カリナさんも会社員ですか。",
+        "いいえ、学生です。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "001"
+    },
+    {
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "explanation": "当前面的名词修饰后面的名词时，用「の」连接两个名词。本课中，名词1表示名词2的属性或所属。",
+      "examples": [
+        "ミラーさんはIMCの社員です。",
+        "ワットさんはさくら大学の先生です。",
+        "あの方はどなたですか。",
+        "ワットさんです。さくら大学の先生です。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "001"
+    },
+    {
+      "label": "称呼表达",
+      "pattern": "名前さん／名前ちゃん",
+      "explanation": "日语中，听话人和第三者的姓名后要加「さん」。因为「さん」是用来表示敬意的，所以不能加在说话人自己的姓名之后。称呼小孩子时一般用「ちゃん」代替「さん」，表示亲昵的态度。如果知道听话人的姓名，称呼对方时一般是在姓氏后加「さん」，而不用「あなた」。",
+      "examples": [
+        "あの方はミラーさんです。",
+        "テレーザちゃんは何歳ですか。",
+        "9歳です。",
+        "ミラーさんは学生ですか。",
+        "いいえ、会社員です。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "001"
+    },
+    {
+      "label": "自我介绍",
+      "pattern": "初めまして",
+      "explanation": "初次见面进行自我介绍时，可以用「初めまして」开始，用「どうぞよろしく」或「どうぞよろしくお願いします」结束。介绍别人时，可以用「こちらは〜さんです」。",
+      "examples": [
+        "おはようございます。",
+        "佐藤さん、こちらはマイク・ミラーさんです。",
+        "初めまして。",
+        "マイク・ミラーです。",
+        "アメリカから来ました。",
+        "どうぞよろしく。",
+        "佐藤けい子です。",
+        "どうぞよろしく。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "001"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "わたしはマイク・ミラーです。",
+      "meaning": "我是迈克・米勒。",
+      "label": "判断句",
+      "pattern": "名詞1は名詞2です",
+      "lesson": "001",
+      "source_section": "判断句"
+    },
+    {
+      "sentence": "わたしは会社員です。",
+      "meaning": "我是公司职员。",
+      "label": "判断句",
+      "pattern": "名詞1は名詞2です",
+      "lesson": "001",
+      "source_section": "判断句"
+    },
+    {
+      "sentence": "ミラーさんはIMCの社員です。",
+      "meaning": "米勒先生是IMC公司的职员。",
+      "label": "判断句",
+      "pattern": "名詞1は名詞2です",
+      "lesson": "001",
+      "source_section": "判断句"
+    },
+    {
+      "sentence": "あの方はミラーさんです。",
+      "meaning": "那位是米勒先生。",
+      "label": "判断句",
+      "pattern": "名詞1は名詞2です",
+      "lesson": "001",
+      "source_section": "判断句"
+    },
+    {
+      "sentence": "サントスさんは学生じゃありません。",
+      "meaning": "桑托斯先生不是学生。",
+      "label": "否定判断",
+      "pattern": "名詞1は名詞2じゃありません",
+      "lesson": "001",
+      "source_section": "否定判断"
+    },
+    {
+      "sentence": "サントスさんは学生ではありません。",
+      "meaning": "桑托斯先生不是学生。",
+      "label": "否定判断",
+      "pattern": "名詞1は名詞2じゃありません",
+      "lesson": "001",
+      "source_section": "否定判断"
+    },
+    {
+      "sentence": "ミラーさんは学生ですか。",
+      "meaning": "米勒先生是学生吗？",
+      "label": "否定判断",
+      "pattern": "名詞1は名詞2じゃありません",
+      "lesson": "001",
+      "source_section": "否定判断"
+    },
+    {
+      "sentence": "いいえ、学生じゃありません。",
+      "meaning": "不，不是学生。",
+      "label": "否定判断",
+      "pattern": "名詞1は名詞2じゃありません",
+      "lesson": "001",
+      "source_section": "否定判断"
+    },
+    {
+      "sentence": "ワンさんは銀行員ですか。",
+      "meaning": "王先生是银行职员吗？",
+      "label": "否定判断",
+      "pattern": "名詞1は名詞2じゃありません",
+      "lesson": "001",
+      "source_section": "否定判断"
+    },
+    {
+      "sentence": "いいえ、銀行員じゃありません。医者です。",
+      "meaning": "不，不是银行职员。是医生。",
+      "label": "否定判断",
+      "pattern": "名詞1は名詞2じゃありません",
+      "lesson": "001",
+      "source_section": "否定判断"
+    },
+    {
+      "sentence": "ミラーさんは会社員ですか。",
+      "meaning": "米勒先生是公司职员吗？",
+      "label": "疑问判断",
+      "pattern": "名詞1は名詞2ですか",
+      "lesson": "001",
+      "source_section": "疑问判断"
+    },
+    {
+      "sentence": "はい、会社員です。",
+      "meaning": "是的，是公司职员。",
+      "label": "疑问判断",
+      "pattern": "名詞1は名詞2ですか",
+      "lesson": "001",
+      "source_section": "疑问判断"
+    },
+    {
+      "sentence": "ミラーさんはアメリカ人ですか。",
+      "meaning": "米勒先生是美国人吗？",
+      "label": "疑问判断",
+      "pattern": "名詞1は名詞2ですか",
+      "lesson": "001",
+      "source_section": "疑问判断"
+    },
+    {
+      "sentence": "はい、アメリカ人です。",
+      "meaning": "是的，是美国人。",
+      "label": "疑问判断",
+      "pattern": "名詞1は名詞2ですか",
+      "lesson": "001",
+      "source_section": "疑问判断"
+    },
+    {
+      "sentence": "ミラーさんは先生ですか。",
+      "meaning": "米勒先生是老师吗？",
+      "label": "疑问判断",
+      "pattern": "名詞1は名詞2ですか",
+      "lesson": "001",
+      "source_section": "疑问判断"
+    },
+    {
+      "sentence": "いいえ、先生じゃありません。",
+      "meaning": "不，不是老师。",
+      "label": "疑问判断",
+      "pattern": "名詞1は名詞2ですか",
+      "lesson": "001",
+      "source_section": "疑问判断"
+    },
+    {
+      "sentence": "あの方はどなたですか。",
+      "meaning": "那位是哪位？",
+      "label": "疑问判断",
+      "pattern": "名詞1は名詞2ですか",
+      "lesson": "001",
+      "source_section": "疑问判断"
+    },
+    {
+      "sentence": "ワットさんです。さくら大学の先生です。",
+      "meaning": "是瓦特先生。是樱花大学的老师。",
+      "label": "疑问判断",
+      "pattern": "名詞1は名詞2ですか",
+      "lesson": "001",
+      "source_section": "疑问判断"
+    },
+    {
+      "sentence": "サントスさんも会社員です。",
+      "meaning": "桑托斯先生也是公司职员。",
+      "label": "同类追加",
+      "pattern": "名詞も",
+      "lesson": "001",
+      "source_section": "同类追加"
+    },
+    {
+      "sentence": "ミラーさんは会社員です。グプタさんも会社員です。",
+      "meaning": "米勒先生是公司职员。古普塔先生也是公司职员。",
+      "label": "同类追加",
+      "pattern": "名詞も",
+      "lesson": "001",
+      "source_section": "同类追加"
+    },
+    {
+      "sentence": "グプタさんは会社員ですか。",
+      "meaning": "古普塔先生是公司职员吗？",
+      "label": "同类追加",
+      "pattern": "名詞も",
+      "lesson": "001",
+      "source_section": "同类追加"
+    },
+    {
+      "sentence": "はい、会社員です。",
+      "meaning": "是的，是公司职员。",
+      "label": "同类追加",
+      "pattern": "名詞も",
+      "lesson": "001",
+      "source_section": "同类追加"
+    },
+    {
+      "sentence": "カリナさんも会社員ですか。",
+      "meaning": "卡莉娜女士也是公司职员吗？",
+      "label": "同类追加",
+      "pattern": "名詞も",
+      "lesson": "001",
+      "source_section": "同类追加"
+    },
+    {
+      "sentence": "いいえ、学生です。",
+      "meaning": "不，是学生。",
+      "label": "同类追加",
+      "pattern": "名詞も",
+      "lesson": "001",
+      "source_section": "同类追加"
+    },
+    {
+      "sentence": "ミラーさんはIMCの社員です。",
+      "meaning": "米勒先生是IMC公司的职员。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "lesson": "001",
+      "source_section": "名词修饰"
+    },
+    {
+      "sentence": "ワットさんはさくら大学の先生です。",
+      "meaning": "瓦特先生是樱花大学的老师。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "lesson": "001",
+      "source_section": "名词修饰"
+    },
+    {
+      "sentence": "あの方はどなたですか。",
+      "meaning": "那位是哪位？",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "lesson": "001",
+      "source_section": "名词修饰"
+    },
+    {
+      "sentence": "ワットさんです。さくら大学の先生です。",
+      "meaning": "是瓦特先生。是樱花大学的老师。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "lesson": "001",
+      "source_section": "名词修饰"
+    },
+    {
+      "sentence": "あの方はミラーさんです。",
+      "meaning": "那位是米勒先生。",
+      "label": "称呼表达",
+      "pattern": "名前さん／名前ちゃん",
+      "lesson": "001",
+      "source_section": "称呼表达"
+    },
+    {
+      "sentence": "テレーザちゃんは何歳ですか。",
+      "meaning": "特蕾莎几岁？",
+      "label": "称呼表达",
+      "pattern": "名前さん／名前ちゃん",
+      "lesson": "001",
+      "source_section": "称呼表达"
+    },
+    {
+      "sentence": "9歳です。",
+      "meaning": "9岁。",
+      "label": "称呼表达",
+      "pattern": "名前さん／名前ちゃん",
+      "lesson": "001",
+      "source_section": "称呼表达"
+    },
+    {
+      "sentence": "ミラーさんは学生ですか。",
+      "meaning": "米勒先生是学生吗？",
+      "label": "称呼表达",
+      "pattern": "名前さん／名前ちゃん",
+      "lesson": "001",
+      "source_section": "称呼表达"
+    },
+    {
+      "sentence": "いいえ、会社員です。",
+      "meaning": "不，是公司职员。",
+      "label": "称呼表达",
+      "pattern": "名前さん／名前ちゃん",
+      "lesson": "001",
+      "source_section": "称呼表达"
+    },
+    {
+      "sentence": "おはようございます。",
+      "meaning": "早上好。",
+      "label": "自我介绍",
+      "pattern": "初めまして",
+      "lesson": "001",
+      "source_section": "自我介绍"
+    },
+    {
+      "sentence": "佐藤さん、こちらはマイク・ミラーさんです。",
+      "meaning": "佐藤女士，这位是迈克・米勒先生。",
+      "label": "自我介绍",
+      "pattern": "初めまして",
+      "lesson": "001",
+      "source_section": "自我介绍"
+    },
+    {
+      "sentence": "初めまして。",
+      "meaning": "初次见面。",
+      "label": "自我介绍",
+      "pattern": "初めまして",
+      "lesson": "001",
+      "source_section": "自我介绍"
+    },
+    {
+      "sentence": "マイク・ミラーです。",
+      "meaning": "我是迈克・米勒。",
+      "label": "自我介绍",
+      "pattern": "初めまして",
+      "lesson": "001",
+      "source_section": "自我介绍"
+    },
+    {
+      "sentence": "アメリカから来ました。",
+      "meaning": "我从美国来。",
+      "label": "自我介绍",
+      "pattern": "初めまして",
+      "lesson": "001",
+      "source_section": "自我介绍"
+    },
+    {
+      "sentence": "どうぞよろしく。",
+      "meaning": "请多关照。",
+      "label": "自我介绍",
+      "pattern": "初めまして",
+      "lesson": "001",
+      "source_section": "自我介绍"
+    },
+    {
+      "sentence": "佐藤けい子です。",
+      "meaning": "我是佐藤惠子。",
+      "label": "自我介绍",
+      "pattern": "初めまして",
+      "lesson": "001",
+      "source_section": "自我介绍"
+    },
+    {
+      "sentence": "どうぞよろしく。",
+      "meaning": "请多关照。",
+      "label": "自我介绍",
+      "pattern": "初めまして",
+      "lesson": "001",
+      "source_section": "自我介绍"
+    }
+  ],
+  "dialogues": [],
+  "exercises": [
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我是迈克・米勒。”",
+      "answer": "わたしはマイク・ミラーです。",
+      "label": "判断句",
+      "pattern": "名詞1は名詞2です",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我是公司职员。”",
+      "answer": "わたしは会社員です。",
+      "label": "判断句",
+      "pattern": "名詞1は名詞2です",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生是IMC公司的职员。”",
+      "answer": "ミラーさんはIMCの社員です。",
+      "label": "判断句",
+      "pattern": "名詞1は名詞2です",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那位是米勒先生。”",
+      "answer": "あの方はミラーさんです。",
+      "label": "判断句",
+      "pattern": "名詞1は名詞2です",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“桑托斯先生不是学生。”",
+      "answer": "サントスさんは学生じゃありません。",
+      "label": "否定判断",
+      "pattern": "名詞1は名詞2じゃありません",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nサントスさんは学生ありません。",
+      "answer": "サントスさんは学生じゃありません。",
+      "label": "否定判断",
+      "pattern": "名詞1は名詞2じゃありません",
+      "lesson": "001",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nサントスさんは学生（　）。",
+      "answer": "じゃありません",
+      "label": "否定判断",
+      "pattern": "名詞1は名詞2じゃありません",
+      "lesson": "001",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“桑托斯先生不是学生。”",
+      "answer": "サントスさんは学生ではありません。",
+      "label": "否定判断",
+      "pattern": "名詞1は名詞2じゃありません",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nサントスさんは学生ありません。",
+      "answer": "サントスさんは学生ではありません。",
+      "label": "否定判断",
+      "pattern": "名詞1は名詞2じゃありません",
+      "lesson": "001",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生是学生吗？”",
+      "answer": "ミラーさんは学生ですか。",
+      "label": "否定判断",
+      "pattern": "名詞1は名詞2じゃありません",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，不是学生。”",
+      "answer": "いいえ、学生じゃありません。",
+      "label": "否定判断",
+      "pattern": "名詞1は名詞2じゃありません",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nいいえ、学生ありません。",
+      "answer": "いいえ、学生じゃありません。",
+      "label": "否定判断",
+      "pattern": "名詞1は名詞2じゃありません",
+      "lesson": "001",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいいえ、学生（　）。",
+      "answer": "じゃありません",
+      "label": "否定判断",
+      "pattern": "名詞1は名詞2じゃありません",
+      "lesson": "001",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“王先生是银行职员吗？”",
+      "answer": "ワンさんは銀行員ですか。",
+      "label": "否定判断",
+      "pattern": "名詞1は名詞2じゃありません",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，不是银行职员。是医生。”",
+      "answer": "いいえ、銀行員じゃありません。医者です。",
+      "label": "否定判断",
+      "pattern": "名詞1は名詞2じゃありません",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nいいえ、銀行員ありません。医者です。",
+      "answer": "いいえ、銀行員じゃありません。医者です。",
+      "label": "否定判断",
+      "pattern": "名詞1は名詞2じゃありません",
+      "lesson": "001",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいいえ、銀行員（　）。医者です。",
+      "answer": "じゃありません",
+      "label": "否定判断",
+      "pattern": "名詞1は名詞2じゃありません",
+      "lesson": "001",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生是公司职员吗？”",
+      "answer": "ミラーさんは会社員ですか。",
+      "label": "疑问判断",
+      "pattern": "名詞1は名詞2ですか",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是的，是公司职员。”",
+      "answer": "はい、会社員です。",
+      "label": "疑问判断",
+      "pattern": "名詞1は名詞2ですか",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生是美国人吗？”",
+      "answer": "ミラーさんはアメリカ人ですか。",
+      "label": "疑问判断",
+      "pattern": "名詞1は名詞2ですか",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是的，是美国人。”",
+      "answer": "はい、アメリカ人です。",
+      "label": "疑问判断",
+      "pattern": "名詞1は名詞2ですか",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生是老师吗？”",
+      "answer": "ミラーさんは先生ですか。",
+      "label": "疑问判断",
+      "pattern": "名詞1は名詞2ですか",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，不是老师。”",
+      "answer": "いいえ、先生じゃありません。",
+      "label": "疑问判断",
+      "pattern": "名詞1は名詞2ですか",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいいえ、先生（　）。",
+      "answer": "じゃありません",
+      "label": "疑问判断",
+      "pattern": "名詞1は名詞2ですか",
+      "lesson": "001",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那位是哪位？”",
+      "answer": "あの方はどなたですか。",
+      "label": "疑问判断",
+      "pattern": "名詞1は名詞2ですか",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是瓦特先生。是樱花大学的老师。”",
+      "answer": "ワットさんです。さくら大学の先生です。",
+      "label": "疑问判断",
+      "pattern": "名詞1は名詞2ですか",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“桑托斯先生也是公司职员。”",
+      "answer": "サントスさんも会社員です。",
+      "label": "同类追加",
+      "pattern": "名詞も",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生是公司职员。古普塔先生也是公司职员。”",
+      "answer": "ミラーさんは会社員です。グプタさんも会社員です。",
+      "label": "同类追加",
+      "pattern": "名詞も",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“古普塔先生是公司职员吗？”",
+      "answer": "グプタさんは会社員ですか。",
+      "label": "同类追加",
+      "pattern": "名詞も",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“卡莉娜女士也是公司职员吗？”",
+      "answer": "カリナさんも会社員ですか。",
+      "label": "同类追加",
+      "pattern": "名詞も",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，是学生。”",
+      "answer": "いいえ、学生です。",
+      "label": "同类追加",
+      "pattern": "名詞も",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nミラーさんはIMC社員です。",
+      "answer": "ミラーさんはIMCの社員です。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "lesson": "001",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“瓦特先生是樱花大学的老师。”",
+      "answer": "ワットさんはさくら大学の先生です。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nワットさんはさくら大学先生です。",
+      "answer": "ワットさんはさくら大学の先生です。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "lesson": "001",
+      "type": "correction"
+    },
+    {
+      "prompt": "请改正下面句子：\nあ方はどなたですか。",
+      "answer": "あの方はどなたですか。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "lesson": "001",
+      "type": "correction"
+    },
+    {
+      "prompt": "请改正下面句子：\nワットさんです。さくら大学先生です。",
+      "answer": "ワットさんです。さくら大学の先生です。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "lesson": "001",
+      "type": "correction"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“特蕾莎几岁？”",
+      "answer": "テレーザちゃんは何歳ですか。",
+      "label": "称呼表达",
+      "pattern": "名前さん／名前ちゃん",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“9岁。”",
+      "answer": "9歳です。",
+      "label": "称呼表达",
+      "pattern": "名前さん／名前ちゃん",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，是公司职员。”",
+      "answer": "いいえ、会社員です。",
+      "label": "称呼表达",
+      "pattern": "名前さん／名前ちゃん",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“早上好。”",
+      "answer": "おはようございます。",
+      "label": "自我介绍",
+      "pattern": "初めまして",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“佐藤女士，这位是迈克・米勒先生。”",
+      "answer": "佐藤さん、こちらはマイク・ミラーさんです。",
+      "label": "自我介绍",
+      "pattern": "初めまして",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“初次见面。”",
+      "answer": "初めまして。",
+      "label": "自我介绍",
+      "pattern": "初めまして",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我是迈克・米勒。”",
+      "answer": "マイク・ミラーです。",
+      "label": "自我介绍",
+      "pattern": "初めまして",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我从美国来。”",
+      "answer": "アメリカから来ました。",
+      "label": "自我介绍",
+      "pattern": "初めまして",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请多关照。”",
+      "answer": "どうぞよろしく。",
+      "label": "自我介绍",
+      "pattern": "初めまして",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我是佐藤惠子。”",
+      "answer": "佐藤けい子です。",
+      "label": "自我介绍",
+      "pattern": "初めまして",
+      "lesson": "001",
+      "type": "translate_zh_to_ja"
+    }
+  ],
+  "training_candidates": [
+    {
+      "text": "わたしはマイク・ミラーです。",
+      "label": "判断句",
+      "pattern": "名詞1は名詞2です",
+      "explanation": "「は」提示主题，「です」表示判断。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしは会社員です。",
+      "label": "判断句",
+      "pattern": "名詞1は名詞2です",
+      "explanation": "说明自己的身份。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんはIMCの社員です。",
+      "label": "判断句",
+      "pattern": "名詞1は名詞2です",
+      "explanation": "说明米勒先生的所属和身份。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あの方はミラーさんです。",
+      "label": "判断句",
+      "pattern": "名詞1は名詞2です",
+      "explanation": "说明那位是谁。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "サントスさんは学生じゃありません。",
+      "label": "否定判断",
+      "pattern": "名詞1は名詞2じゃありません",
+      "explanation": "「じゃありません」表示否定判断。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "サントスさんは学生ではありません。",
+      "label": "否定判断",
+      "pattern": "名詞1は名詞2ではありません",
+      "explanation": "「ではありません」是较正式的否定形式。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんは学生ですか。",
+      "label": "否定判断",
+      "pattern": "名詞1は名詞2ですか",
+      "explanation": "询问是否为学生。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、学生じゃありません。",
+      "label": "否定判断",
+      "pattern": "いいえ、名詞じゃありません",
+      "explanation": "否定回答时使用。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ワンさんは銀行員ですか。",
+      "label": "否定判断",
+      "pattern": "名詞1は名詞2ですか",
+      "explanation": "询问职业身份。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、銀行員じゃありません。医者です。",
+      "label": "否定判断",
+      "pattern": "いいえ、名詞じゃありません",
+      "explanation": "先否定错误身份，再说明正确身份。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんは会社員ですか。",
+      "label": "疑问判断",
+      "pattern": "名詞1は名詞2ですか",
+      "explanation": "在句尾加「か」构成疑问句。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい、会社員です。",
+      "label": "疑问判断",
+      "pattern": "はい、名詞です",
+      "explanation": "肯定回答时先说「はい」。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんはアメリカ人ですか。",
+      "label": "疑问判断",
+      "pattern": "名詞1は名詞2ですか",
+      "explanation": "询问国籍。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい、アメリカ人です。",
+      "label": "疑问判断",
+      "pattern": "はい、名詞です",
+      "explanation": "回答国籍。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんは先生ですか。",
+      "label": "疑问判断",
+      "pattern": "名詞1は名詞2ですか",
+      "explanation": "询问职业身份。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、先生じゃありません。",
+      "label": "疑问判断",
+      "pattern": "いいえ、名詞じゃありません",
+      "explanation": "否定回答时先说「いいえ」。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あの方はどなたですか。",
+      "label": "疑问判断",
+      "pattern": "疑問詞ですか",
+      "explanation": "用疑问词询问人物。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ワットさんです。さくら大学の先生です。",
+      "label": "疑问判断",
+      "pattern": "名詞です",
+      "explanation": "回答人物姓名和身份。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "サントスさんも会社員です。",
+      "label": "同类追加",
+      "pattern": "名詞も",
+      "explanation": "「も」表示“也”。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんは会社員です。グプタさんも会社員です。",
+      "label": "同类追加",
+      "pattern": "名詞も名詞です",
+      "explanation": "在已有信息基础上追加同类信息。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "グプタさんは会社員ですか。",
+      "label": "同类追加",
+      "pattern": "名詞は名詞ですか",
+      "explanation": "询问古普塔先生的身份。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい、会社員です。",
+      "label": "同类追加",
+      "pattern": "はい、名詞です",
+      "explanation": "肯定回答。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "カリナさんも会社員ですか。",
+      "label": "同类追加",
+      "pattern": "名詞も名詞ですか",
+      "explanation": "询问卡莉娜女士是否也相同。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、学生です。",
+      "label": "同类追加",
+      "pattern": "いいえ、名詞です",
+      "explanation": "否定后说明正确身份。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんはIMCの社員です。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "explanation": "「IMCの」说明职员所属的公司。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ワットさんはさくら大学の先生です。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "explanation": "「さくら大学の」说明老师所属的大学。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あの方はどなたですか。",
+      "label": "名词修饰",
+      "pattern": "どなたですか",
+      "explanation": "询问人物。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ワットさんです。さくら大学の先生です。",
+      "label": "名词修饰",
+      "pattern": "名詞1の名詞2",
+      "explanation": "回答姓名并说明身份属性。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あの方はミラーさんです。",
+      "label": "称呼表达",
+      "pattern": "名前さん",
+      "explanation": "「さん」接在第三者姓名后表示敬意。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "テレーザちゃんは何歳ですか。",
+      "label": "称呼表达",
+      "pattern": "名前ちゃん",
+      "explanation": "「ちゃん」常用于小孩子名字后。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "9歳です。",
+      "label": "称呼表达",
+      "pattern": "年齢です",
+      "explanation": "回答年龄。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんは学生ですか。",
+      "label": "称呼表达",
+      "pattern": "名前さん",
+      "explanation": "知道对方姓名时，一般用「さん」称呼。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、会社員です。",
+      "label": "称呼表达",
+      "pattern": "いいえ、名詞です",
+      "explanation": "回答身份。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "おはようございます。",
+      "label": "自我介绍",
+      "pattern": "おはようございます",
+      "explanation": "早晨见面时的问候。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "佐藤さん、こちらはマイク・ミラーさんです。",
+      "label": "自我介绍",
+      "pattern": "こちらは〜さんです",
+      "explanation": "介绍别人时使用。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "初めまして。",
+      "label": "自我介绍",
+      "pattern": "初めまして",
+      "explanation": "初次见面时使用。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "マイク・ミラーです。",
+      "label": "自我介绍",
+      "pattern": "名前です",
+      "explanation": "说明自己的姓名。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "アメリカから来ました。",
+      "label": "自我介绍",
+      "pattern": "国名から来ました",
+      "explanation": "说明来自哪里。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どうぞよろしく。",
+      "label": "自我介绍",
+      "pattern": "どうぞよろしく",
+      "explanation": "自我介绍结束时使用。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "佐藤けい子です。",
+      "label": "自我介绍",
+      "pattern": "名前です",
+      "explanation": "说明自己的姓名。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どうぞよろしく。",
+      "label": "自我介绍",
+      "pattern": "どうぞよろしく",
+      "explanation": "表示请多关照。",
+      "lesson": "001",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    }
+  ],
+  "notes": [
+    "Incremental import batch: 20260523_210639_12122a38",
+    "Exercises regenerated from structured examples."
+  ]
+}
