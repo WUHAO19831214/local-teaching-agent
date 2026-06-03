@@ -25,6 +25,7 @@ if str(PROJECT_ROOT) not in sys.path:
 os.environ.setdefault("TF_CPP_MIN_LOG_LEVEL", "2")
 
 from app.local_agent import LocalTeachingAgent
+from app.ollama_client import DEFAULT_MODEL, check_ollama_available, is_model_available
 from app.diagnosis_arbitrator import CONFLICT_FIELDS, CONFLICT_PATH
 from app.review_manager import record_error_if_needed
 from app.student_archive import (
@@ -76,6 +77,23 @@ CANDIDATE_FIELDS = [
 ]
 APPROVED_FIELDS = CANDIDATE_FIELDS + ["approved_at"]
 CONFLICT_STATUS_VALUES = {"approved", "ignored", "needs_more_review"}
+
+
+def gemma_fallback_message() -> str:
+    if not check_ollama_available(timeout=1.0):
+        return (
+            "未检测到 Ollama 服务，当前结果来自 ANN + 规则诊断。\n"
+            "请在 Mac mini 上启动 Ollama，或先运行 `ollama list` 确认本地模型服务可用。"
+        )
+    if not is_model_available(DEFAULT_MODEL, timeout=1.0):
+        return (
+            f"Ollama 已启动，但未找到本地模型 {DEFAULT_MODEL}。\n"
+            f"请执行 `ollama pull {DEFAULT_MODEL}` 后再试。"
+        )
+    return (
+        "Ollama 已启动，但 Gemma 本次没有返回内容，当前结果来自 ANN + 规则诊断。\n"
+        "可以稍后重试；如果刚重启过 Mac mini，模型首次加载可能需要更久。"
+    )
 
 NORMALIZATION_RULES = [
     {
@@ -1203,7 +1221,7 @@ def analyze():
                 "target_pattern": target_pattern,
                 "answer_exact_match": exact_match,
             } if exercise_mode else None,
-            "gemma": gemma or ("Gemma 未返回内容，当前结果来自 ANN + 规则诊断。" if use_ollama else ""),
+            "gemma": gemma or (gemma_fallback_message() if use_ollama else ""),
             "student_report": build_student_report(student_id),
         }
     )
