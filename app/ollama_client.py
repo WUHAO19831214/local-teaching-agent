@@ -26,17 +26,6 @@ SYSTEM_PROMPT = """你是一名温和、简洁的日语初级教师。请用中�
 6. 小练习"""
 
 
-def generation_options() -> dict[str, Any]:
-    return {
-        "temperature": 0.2,
-        "num_predict": 700,
-    }
-
-
-def should_use_internal_stream(model: str) -> bool:
-    return model == "gemma4:12b-mlx"
-
-
 def check_ollama_available(timeout: float = 2.0) -> bool:
     """Return True when the local Ollama service responds to /api/tags."""
     try:
@@ -95,17 +84,6 @@ def ask_gemma(
     if not check_ollama_available():
         return None
 
-    if should_use_internal_stream(model):
-        return ask_gemma_stream_text(
-            sentence=sentence,
-            label=label,
-            explanation=explanation,
-            diagnosis=diagnosis,
-            confidence=confidence,
-            model=model,
-            timeout=timeout,
-        )
-
     payload = {
         "model": model,
         "system": SYSTEM_PROMPT,
@@ -117,7 +95,10 @@ def ask_gemma(
             confidence=confidence,
         ),
         "stream": False,
-        "options": generation_options(),
+        "options": {
+            "temperature": 0.3,
+            "num_predict": 700,
+        },
     }
 
     try:
@@ -132,57 +113,6 @@ def ask_gemma(
 
     data: dict[str, Any] = response.json()
     return data.get("response")
-
-
-def ask_gemma_stream_text(
-    sentence: str,
-    label: str,
-    explanation: str,
-    diagnosis: str | None = None,
-    confidence: float | None = None,
-    model: str = DEFAULT_MODEL,
-    timeout: float = 180.0,
-) -> str | None:
-    """Read Ollama stream internally and return the combined text."""
-    payload = {
-        "model": model,
-        "system": SYSTEM_PROMPT,
-        "prompt": build_teaching_prompt(
-            sentence=sentence,
-            label=label,
-            explanation=explanation,
-            diagnosis=diagnosis,
-            confidence=confidence,
-        ),
-        "stream": True,
-        "options": generation_options(),
-    }
-
-    chunks: list[str] = []
-    try:
-        with OLLAMA_SESSION.post(
-            f"{OLLAMA_BASE_URL}/api/generate",
-            json=payload,
-            stream=True,
-            timeout=timeout,
-        ) as response:
-            response.raise_for_status()
-            for line in response.iter_lines():
-                if not line:
-                    continue
-                try:
-                    data: dict[str, Any] = json.loads(line.decode("utf-8"))
-                except json.JSONDecodeError:
-                    continue
-                chunk = data.get("response")
-                if chunk:
-                    chunks.append(str(chunk))
-                if data.get("done") is True:
-                    break
-    except requests.RequestException:
-        return None
-
-    return "".join(chunks) or None
 
 
 def ask_gemma_stream(
@@ -208,7 +138,10 @@ def ask_gemma_stream(
             diagnosis=diagnosis,
         ),
         "stream": True,
-        "options": generation_options(),
+        "options": {
+            "temperature": 0.3,
+            "num_predict": 700,
+        },
     }
 
     try:
