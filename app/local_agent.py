@@ -95,16 +95,10 @@ class LocalTeachingAgent:
 
         return "\n".join(messages) if messages else "未发现明显基础错误。"
 
-    def explain(
-        self,
-        sentence: str,
-        use_ollama: bool = True,
-        teaching_model: str | None = None,
-    ) -> dict[str, Any]:
+    def explain(self, sentence: str, use_ollama: bool = True) -> dict[str, Any]:
         prediction = self.predict(sentence)
         explanation = self.lookup_explanation(prediction.label)
         rule_diagnosis = self.rule_based_diagnosis(sentence, prediction.label)
-        model = teaching_model or self.ollama_model
 
         gemma = None
         if use_ollama:
@@ -114,7 +108,7 @@ class LocalTeachingAgent:
                 explanation=explanation,
                 diagnosis=rule_diagnosis,
                 confidence=prediction.confidence,
-                model=model,
+                model=self.ollama_model,
             )
         arbitration = arbitrate_diagnosis(
             sentence=sentence,
@@ -140,7 +134,6 @@ class LocalTeachingAgent:
             "arbitration_reason": arbitration["reason"],
             "gemma_suggested_label": arbitration["gemma_suggested_label"],
             "gemma": gemma,
-            "teaching_model_used": model if use_ollama else "",
         }
 
     def explain_stream(self, sentence: str, use_ollama: bool = True) -> dict[str, Any]:

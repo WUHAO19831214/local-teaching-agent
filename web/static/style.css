@@ -190,28 +190,6 @@ h3 {
   align-items: center;
 }
 
-.teaching-model-control {
-  display: grid;
-  gap: 3px;
-  min-width: 190px;
-  max-width: 250px;
-  color: var(--muted);
-  font-size: 12px;
-  font-weight: 700;
-}
-
-.teaching-model-control select {
-  min-height: 40px;
-  padding: 7px 9px;
-  font-size: 13px;
-}
-
-.model-used {
-  margin: -2px 0 5px;
-  color: var(--muted);
-  font-size: 13px;
-}
-
 .exercise-mode-tabs {
   display: flex;
   flex-wrap: wrap;

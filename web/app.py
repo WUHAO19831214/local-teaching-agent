@@ -24,9 +24,8 @@ if str(PROJECT_ROOT) not in sys.path:
 
 os.environ.setdefault("TF_CPP_MIN_LOG_LEVEL", "2")
 
-from config import AVAILABLE_TEACHING_MODELS, DEFAULT_TEACHING_MODEL, resolve_teaching_model
 from app.local_agent import LocalTeachingAgent
-from app.ollama_client import check_ollama_available, is_model_available
+from app.ollama_client import DEFAULT_MODEL, check_ollama_available, is_model_available
 from app.diagnosis_arbitrator import CONFLICT_FIELDS, CONFLICT_PATH
 from app.review_manager import record_error_if_needed
 from app.student_archive import (
@@ -80,19 +79,19 @@ APPROVED_FIELDS = CANDIDATE_FIELDS + ["approved_at"]
 CONFLICT_STATUS_VALUES = {"approved", "ignored", "needs_more_review"}
 
 
-def gemma_fallback_message(model: str) -> str:
+def gemma_fallback_message() -> str:
     if not check_ollama_available(timeout=1.0):
         return (
             "未检测到 Ollama 服务，当前结果来自 ANN + 规则诊断。\n"
             "请在 Mac mini 上启动 Ollama，或先运行 `ollama list` 确认本地模型服务可用。"
         )
-    if not is_model_available(model, timeout=1.0):
+    if not is_model_available(DEFAULT_MODEL, timeout=1.0):
         return (
-            f"Ollama 已启动，但未找到本地模型 {model}。\n"
-            f"请执行 `ollama pull {model}` 后再试。"
+            f"Ollama 已启动，但未找到本地模型 {DEFAULT_MODEL}。\n"
+            f"请执行 `ollama pull {DEFAULT_MODEL}` 后再试。"
         )
     return (
-        f"Ollama 已启动，但模型 {model} 本次没有返回内容，当前结果来自 ANN + 规则诊断。\n"
+        "Ollama 已启动，但 Gemma 本次没有返回内容，当前结果来自 ANN + 规则诊断。\n"
         "可以稍后重试；如果刚重启过 Mac mini，模型首次加载可能需要更久。"
     )
 
@@ -1101,16 +1100,6 @@ def index():
     return render_template("index.html")
 
 
-@app.get("/api/teaching_models")
-def teaching_models():
-    return jsonify(
-        {
-            "default_model": resolve_teaching_model(DEFAULT_TEACHING_MODEL),
-            "models": AVAILABLE_TEACHING_MODELS,
-        }
-    )
-
-
 @app.post("/api/analyze")
 def analyze():
     payload = request.get_json(force=True) or {}
@@ -1120,7 +1109,6 @@ def analyze():
     lesson = str(payload.get("lesson") or "006")
     sentence = str(payload.get("sentence") or "").strip()
     use_ollama = bool(payload.get("use_ollama"))
-    teaching_model = resolve_teaching_model(str(payload.get("teaching_model") or ""))
     exercise_mode = str(payload.get("exercise_mode") or "").strip()
     exercise_prompt = str(payload.get("exercise_prompt") or "").strip()
     expected_answer = str(payload.get("expected_answer") or "").strip()
@@ -1147,11 +1135,7 @@ def analyze():
 
     ensure_student_profile(student_id, subject, course, lesson)
     analysis_sentence = reconstructed_student_sentence if exercise_mode == "fill_blank" else sentence
-    result = agent.explain(
-        analysis_sentence,
-        use_ollama=use_ollama,
-        teaching_model=teaching_model,
-    )
+    result = agent.explain(analysis_sentence, use_ollama=use_ollama)
     session_id = str(uuid.uuid4())
     gemma = result.get("gemma") or ""
     final_label = str(result.get("final_label") or result["label"])
@@ -1223,7 +1207,6 @@ def analyze():
             "archive_status": result.get("archive_status", "safe"),
             "arbitration_reason": result.get("arbitration_reason", ""),
             "gemma_suggested_label": result.get("gemma_suggested_label", ""),
-            "teaching_model_used": result.get("teaching_model_used") or (teaching_model if use_ollama else ""),
             "exercise_context": {
                 "exercise_mode": exercise_mode,
                 "exercise_key": exercise_key_value,
@@ -1238,7 +1221,7 @@ def analyze():
                 "target_pattern": target_pattern,
                 "answer_exact_match": exact_match,
             } if exercise_mode else None,
-            "gemma": gemma or (gemma_fallback_message(teaching_model) if use_ollama else ""),
+            "gemma": gemma or (gemma_fallback_message() if use_ollama else ""),
             "student_report": build_student_report(student_id),
         }
     )
