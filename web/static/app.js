@@ -8,6 +8,7 @@ const els = {
   sentence: document.querySelector("#sentence"),
   annBtn: document.querySelector("#annBtn"),
   gemmaBtn: document.querySelector("#gemmaBtn"),
+  teachingModel: document.querySelector("#teachingModel"),
   clearBtn: document.querySelector("#clearBtn"),
   refreshMaterialsBtn: document.querySelector("#refreshMaterialsBtn"),
   generateExerciseBtn: document.querySelector("#generateExerciseBtn"),
@@ -39,6 +40,7 @@ const els = {
   diagnosisIcon: document.querySelector("#diagnosisIcon"),
   diagnosis: document.querySelector("#diagnosis"),
   diagnosisPanel: document.querySelector("#diagnosisPanel"),
+  teachingModelUsed: document.querySelector("#teachingModelUsed"),
   gemma: document.querySelector("#gemma"),
   exerciseCard: document.querySelector("#exerciseCard"),
   exerciseType: document.querySelector("#exerciseType"),
@@ -161,6 +163,9 @@ function formPayload(useOllama) {
     sentence: els.sentence.value.trim(),
     use_ollama: useOllama,
   };
+  if (useOllama && els.teachingModel) {
+    payload.teaching_model = els.teachingModel.value || "gemma4:e4b";
+  }
   if (currentExercise && selectedExerciseMode() !== "free_input") {
     Object.assign(payload, {
       exercise_key: currentExercise.exercise_key || "",
@@ -530,7 +535,32 @@ function setResult(data) {
     renderDiagnosis(data.final_diagnosis || data.diagnosis);
   }
   els.gemma.textContent = data.gemma || "ANN-only 模式未调用 Gemma。";
+  if (els.teachingModelUsed) {
+    els.teachingModelUsed.textContent = `本次教学解释模型：${data.teaching_model_used || "-"}`;
+  }
   scrollGemmaToBottom(true);
+}
+
+async function loadTeachingModels() {
+  if (!els.teachingModel) return;
+  try {
+    const response = await fetch("/api/teaching_models");
+    const data = await response.json();
+    if (!response.ok) {
+      throw new Error(data.error || "模型列表加载失败");
+    }
+    const defaultModel = data.default_model || "gemma4:e4b";
+    els.teachingModel.innerHTML = (data.models || []).map((model) => {
+      const isDefault = model.id === defaultModel ? " selected" : "";
+      return `<option value="${escapeHtml(model.id)}"${isDefault}>${escapeHtml(model.name || model.id)}</option>`;
+    }).join("");
+    if (!els.teachingModel.innerHTML) {
+      els.teachingModel.innerHTML = '<option value="gemma4:e4b">Gemma4 E4B（稳定）</option>';
+    }
+  } catch (error) {
+    els.teachingModel.innerHTML = '<option value="gemma4:e4b">Gemma4 E4B（稳定）</option>';
+    console.warn(error);
+  }
 }
 
 async function analyze(useOllama) {
@@ -1750,6 +1780,9 @@ els.clearBtn.addEventListener("click", () => {
   els.archiveMeta.className = "archive-line";
   els.archiveMeta.innerHTML = "<span>最终标签：-</span><span>归档状态：-</span>";
   els.archiveWarning.hidden = true;
+  if (els.teachingModelUsed) {
+    els.teachingModelUsed.textContent = "本次教学解释模型：-";
+  }
   els.grammarLabel.textContent = "-";
   els.grammarPattern.textContent = "-";
   els.explanation.textContent = "-";
@@ -1842,6 +1875,7 @@ els.gemma.addEventListener("scroll", () => {
 
 loadReport();
 loadStudentArchives();
+loadTeachingModels();
 loadMaterials();
 updateExerciseModeUi();
 els.tabButtons.forEach((button) => button.addEventListener("click", () => activateTab(button.dataset.tab)));

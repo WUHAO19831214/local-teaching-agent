@@ -103,6 +103,12 @@
             <div class="actions">
               <button id="annBtn" type="button">ANN-only 诊断</button>
               <button id="gemmaBtn" type="button">Gemma 完整解释</button>
+              <label class="teaching-model-control">
+                <span>教学解释模型</span>
+                <select id="teachingModel">
+                  <option value="gemma4:e4b">Gemma4 E4B（稳定）</option>
+                </select>
+              </label>
               <button id="clearBtn" type="button" class="secondary">清空</button>
             </div>
 
@@ -259,6 +265,7 @@
               </div>
             </dl>
             <h3>Gemma 教学解释</h3>
+            <p id="teachingModelUsed" class="model-used">本次教学解释模型：-</p>
             <p class="gemma-note">Gemma 是进一步解释。建议先看上方练习反馈和语法基础解释，再看这里的补充说明。</p>
             <pre id="gemma" class="gemma-output">-</pre>
           </section>

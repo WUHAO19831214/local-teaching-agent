@@ -5,12 +5,17 @@ from typing import Any
 
 import requests
 
+from config import DEFAULT_TEACHING_MODEL
+
 
 OLLAMA_BASE_URL = "http://127.0.0.1:11434"
-DEFAULT_MODEL = "gemma4:e4b"
+DEFAULT_MODEL = DEFAULT_TEACHING_MODEL
+OLLAMA_SESSION = requests.Session()
+OLLAMA_SESSION.trust_env = False
 
-SYSTEM_PROMPT = """你是一名日语初级教师。请用中文解释日语句子。面向初学者，只讲 N5-N4 水平。不要长篇大论。必须结合 ANN 识别出的语法标签和规则诊断。
+SYSTEM_PROMPT = """你是一名温和、简洁的日语初级教师。请用中文解释日语句子。面向中国小学生或初级学习者，只讲 N5-N4 水平。不要长篇大论。必须结合 ANN 识别出的语法标签和规则诊断。
 请复核 ANN 识别标签是否合理；如果合理，说明为什么合理；如果不合理，指出更合适的标签和理由，并明确写“ANN识别错误”。
+只输出给学生看的最终答案。禁止输出思考过程、分析过程、推理过程。不要出现“首先、关键点、背景知识、我的任务、草拟、最终决定、用户的问题”等元话语。
 不要输出 LaTeX，不要输出 $\\text{へ}$ 这类格式。日语助词请写成「へ」「に」「を」这样的普通文本格式。输出应适合 Markdown 和 Word。
 输出格式固定为：
 1. 句子意思
@@ -24,7 +29,7 @@ SYSTEM_PROMPT = """你是一名日语初级教师。请用中文解释日语句�
 def check_ollama_available(timeout: float = 2.0) -> bool:
     """Return True when the local Ollama service responds to /api/tags."""
     try:
-        response = requests.get(f"{OLLAMA_BASE_URL}/api/tags", timeout=timeout)
+        response = OLLAMA_SESSION.get(f"{OLLAMA_BASE_URL}/api/tags", timeout=timeout)
         response.raise_for_status()
         return True
     except requests.RequestException:
@@ -34,7 +39,7 @@ def check_ollama_available(timeout: float = 2.0) -> bool:
 def list_ollama_models(timeout: float = 2.0) -> list[str]:
     """Return locally available Ollama model names, or an empty list."""
     try:
-        response = requests.get(f"{OLLAMA_BASE_URL}/api/tags", timeout=timeout)
+        response = OLLAMA_SESSION.get(f"{OLLAMA_BASE_URL}/api/tags", timeout=timeout)
         response.raise_for_status()
     except requests.RequestException:
         return []
@@ -70,7 +75,7 @@ def ask_gemma(
     diagnosis: str | None = None,
     confidence: float | None = None,
     model: str = DEFAULT_MODEL,
-    timeout: float = 60.0,
+    timeout: float = 180.0,
 ) -> str | None:
     """Ask local Ollama for a short teaching explanation.
 
@@ -90,10 +95,14 @@ def ask_gemma(
             confidence=confidence,
         ),
         "stream": False,
+        "options": {
+            "temperature": 0.3,
+            "num_predict": 700,
+        },
     }
 
     try:
-        response = requests.post(
+        response = OLLAMA_SESSION.post(
             f"{OLLAMA_BASE_URL}/api/generate",
             json=payload,
             timeout=timeout,
@@ -129,10 +138,14 @@ def ask_gemma_stream(
             diagnosis=diagnosis,
         ),
         "stream": True,
+        "options": {
+            "temperature": 0.3,
+            "num_predict": 700,
+        },
     }
 
     try:
-        with requests.post(
+        with OLLAMA_SESSION.post(
             f"{OLLAMA_BASE_URL}/api/generate",
             json=payload,
             stream=True,
@@ -163,7 +176,7 @@ def generate_teaching_explanation(
     explanation: str,
     diagnosis: str,
     model: str = DEFAULT_MODEL,
-    timeout: float = 60.0,
+    timeout: float = 180.0,
 ) -> str | None:
     """Backward-compatible non-streaming wrapper."""
     return ask_gemma(

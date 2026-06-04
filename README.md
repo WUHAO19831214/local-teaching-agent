@@ -196,6 +196,18 @@ python scripts/chat_cli.py --no-stream
 未检测到 Ollama，当前使用 ANN-only 模式。
 ```
 
+## 教学解释模型配置与 A/B 测试
+
+默认教学解释模型仍为 `gemma4:e4b`。Web UI 的“教学分析”页可在“教学解释模型”下拉框中临时选择 `gemma4:12b-mlx` 做单次解释对比，不影响 ANN-only 诊断。
+
+A/B 对比脚本：
+
+```bash
+python scripts/compare_teaching_models.py --models gemma4:e4b,gemma4:12b-mlx
+```
+
+脚本会生成少量默认样本和人工评分报告，用于比较两个本地 Ollama 模型的日语初学者教学解释效果。
+
 ## 接入 data/raw_md/ 中的 MD 文件
 
 把新的 `.md` 文件放入：
