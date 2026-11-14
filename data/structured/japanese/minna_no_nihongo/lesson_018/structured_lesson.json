@@ -1,0 +1,2576 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "018",
+  "title": "漢字を読むことができます",
+  "source_files": [
+    "lesson007.md"
+  ],
+  "vocabulary": [
+    {
+      "word": "できます",
+      "reading": "できます",
+      "meaning": "能；会；可以",
+      "part_of_speech": "动词",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "趣味",
+      "reading": "しゅみ",
+      "meaning": "爱好",
+      "part_of_speech": "名词",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "日記",
+      "reading": "にっき",
+      "meaning": "日记",
+      "part_of_speech": "名词",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "運転します",
+      "reading": "うんてんします",
+      "meaning": "驾驶",
+      "part_of_speech": "动词",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "車の運転",
+      "reading": "くるまのうんてん",
+      "meaning": "驾驶汽车",
+      "part_of_speech": "词组",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "現金",
+      "reading": "げんきん",
+      "meaning": "现金",
+      "part_of_speech": "名词",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "集めます",
+      "reading": "あつめます",
+      "meaning": "收集；收藏",
+      "part_of_speech": "动词",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "動物",
+      "reading": "どうぶつ",
+      "meaning": "动物",
+      "part_of_speech": "名词",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "特に",
+      "reading": "とくに",
+      "meaning": "特别",
+      "part_of_speech": "副词",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "馬",
+      "reading": "うま",
+      "meaning": "马",
+      "part_of_speech": "名词",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "へえ",
+      "reading": "へえ",
+      "meaning": "哦；嘿",
+      "part_of_speech": "感叹词",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "それはおもしろいですね",
+      "reading": "それはおもしろいですね",
+      "meaning": "那很有意思啊",
+      "part_of_speech": "寒暄语",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "なかなか",
+      "reading": "なかなか",
+      "meaning": "不容易；很难",
+      "part_of_speech": "副词",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "本当ですか",
+      "reading": "ほんとうですか",
+      "meaning": "真的吗",
+      "part_of_speech": "寒暄语",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ぜひ",
+      "reading": "ぜひ",
+      "meaning": "一定；务必",
+      "part_of_speech": "副词",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ピアノ",
+      "reading": "ピアノ",
+      "meaning": "钢琴",
+      "part_of_speech": "名词",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "弾きます",
+      "reading": "ひきます",
+      "meaning": "弹奏",
+      "part_of_speech": "动词",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ピアノを弾きます",
+      "reading": "ピアノをひきます",
+      "meaning": "弹钢琴",
+      "part_of_speech": "词组",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "予約します",
+      "reading": "よやくします",
+      "meaning": "预约",
+      "part_of_speech": "动词",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ホテルの予約",
+      "reading": "ホテルのよやく",
+      "meaning": "预约酒店",
+      "part_of_speech": "词组",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "換えます",
+      "reading": "かえます",
+      "meaning": "换",
+      "part_of_speech": "动词",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "洗います",
+      "reading": "あらいます",
+      "meaning": "洗",
+      "part_of_speech": "动词",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "〜メートル",
+      "reading": "〜メートル",
+      "meaning": "〜米",
+      "part_of_speech": "助数词",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "歌います",
+      "reading": "うたいます",
+      "meaning": "唱",
+      "part_of_speech": "动词",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "故郷",
+      "reading": "ふるさと",
+      "meaning": "故乡",
+      "part_of_speech": "名词",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "インターネット",
+      "reading": "インターネット",
+      "meaning": "互联网",
+      "part_of_speech": "名词",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "秋葉原",
+      "reading": "あきはばら",
+      "meaning": "秋叶原",
+      "part_of_speech": "名词",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お祈り",
+      "reading": "おいのり",
+      "meaning": "祈愿；祈祷",
+      "part_of_speech": "名词",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ビートルズ",
+      "reading": "ビートルズ",
+      "meaning": "披头士乐队",
+      "part_of_speech": "名词",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "部長",
+      "reading": "ぶちょう",
+      "meaning": "部长",
+      "part_of_speech": "名词",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "課長",
+      "reading": "かちょう",
+      "meaning": "科长",
+      "part_of_speech": "名词",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "社長",
+      "reading": "しゃちょう",
+      "meaning": "社长；总经理",
+      "part_of_speech": "名词",
+      "lesson": "018",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "捨てます",
+      "reading": "すてます",
+      "meaning": "丢弃；扔掉",
+      "part_of_speech": "动词",
+      "lesson": "018",
+      "source": "lesson007.md"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "explanation": "动词的基本形叫做「辞書形」，也是字典中收录动词时使用的形式。从「ます形」变为「辞書形」时，根据动词类型采用不同的变化方式。I类动词把「ます形」最后的い段音变为相应的う段音。II类动词去掉「ます」后接「る」。III类动词中，「します」变为「する」，「来ます」变为「来る」。",
+      "examples": [
+        "書きます。",
+        "書く。",
+        "読みます。",
+        "読む。",
+        "待ちます。",
+        "待つ。",
+        "飲みます。",
+        "飲む。",
+        "帰ります。",
+        "帰る。",
+        "食べます。",
+        "食べる。",
+        "見ます。",
+        "見る。",
+        "来ます。",
+        "来る。",
+        "運転します。",
+        "運転する。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "018"
+    },
+    {
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "explanation": "「できます」表示能力或可能，表示某人有能力做某事，或者在某种情况下可以进行某种行为。「できます」的对象用助词「が」表示。能够进行的事情可以用名词表示，也可以用「動詞辞書形＋こと」把动作名词化后表示。",
+      "examples": [
+        "ミラーさんは日本語ができます。",
+        "雪がたくさん降りましたから、ことしはスキーができます。",
+        "ミラーさんは漢字を読むことができます。",
+        "カードで払うことができます。",
+        "車の運転ができますか。",
+        "はい、できます。",
+        "マリアさんは自転車に乗ることができますか。",
+        "いいえ、できません。",
+        "大阪城は何時まで見学ができますか。",
+        "5時までです。",
+        "カードで払うことができますか。",
+        "すみませんが、現金でお願いします。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "018"
+    },
+    {
+      "label": "爱好表达",
+      "pattern": "わたしの趣味は動詞辞書形ことです",
+      "explanation": "说明爱好时，可以直接用名词，也可以使用「動詞辞書形＋こと」把动作名词化，从而更具体地表达爱好的内容。",
+      "examples": [
+        "わたしの趣味は音楽です。",
+        "わたしの趣味は音楽を聞くことです。",
+        "わたしの趣味は映画を見ることです。",
+        "趣味は何ですか。",
+        "古い時計を集めることです。",
+        "サントスさんの趣味は何ですか。",
+        "写真です。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "018"
+    },
+    {
+      "label": "动作之前",
+      "pattern": "動詞辞書形まえに、動詞",
+      "explanation": "这一句型表示动词2发生在动词1之前。无论整个句子的时态是过去还是非过去，放在「まえに」前面的动词都使用辞书形。",
+      "examples": [
+        "日本へ来るまえに、日本語を勉強しました。",
+        "寝るまえに、本を読みます。",
+        "寝るまえに、日記を書きます。",
+        "日本の子どもは学校に入るまえに、ひらがなを覚えなければなりませんか。",
+        "いいえ、覚えなくてもいいです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "018"
+    },
+    {
+      "label": "名词之前",
+      "pattern": "名詞のまえに、動詞",
+      "explanation": "表示某个动作发生在某件事情之前时，可以使用动作性名词。在名词后加「の」，构成「名詞のまえに」。",
+      "examples": [
+        "食事のまえに、手を洗います。",
+        "食事のまえに、この薬を飲んでください。",
+        "会議のまえに、資料をコピーします。",
+        "寝るまえに、日記を書きます。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "018"
+    },
+    {
+      "label": "时间之前",
+      "pattern": "数量詞（期間）まえに、動詞",
+      "explanation": "表示某动作发生在距离现在或某一时间点之前多久时，使用「数量詞（期間）まえに」。数量词后不加「の」。",
+      "examples": [
+        "田中さんは1時間まえに、出かけました。",
+        "いつ結婚しましたか。",
+        "3年まえに、結婚しました。",
+        "2週間まえに、日本へ来ました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "018"
+    },
+    {
+      "label": "不容易表达",
+      "pattern": "なかなか〜ません",
+      "explanation": "「なかなか」后面接否定形或否定表达，表示不能轻易做到，或者不能像期待的那样实现。",
+      "examples": [
+        "日本ではなかなか馬を見ることができません。",
+        "この漢字はなかなか覚えることができません。",
+        "バスがなかなか来ません。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "018"
+    },
+    {
+      "label": "强烈愿望",
+      "pattern": "ぜひ〜たいです／ぜひ〜てください",
+      "explanation": "「ぜひ」与表示说话人愿望或请求的表达一起使用，起加强语气的作用，表示“一定、务必”。",
+      "examples": [
+        "ぜひ北海道へ行きたいです。",
+        "ぜひ遊びに来てください。",
+        "夏休みにぜひ行きたいです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "018"
+    },
+    {
+      "label": "兴趣交流",
+      "pattern": "趣味は何ですか",
+      "explanation": "询问爱好时，可以说「趣味は何ですか」。说明摄影等爱好的具体对象时，可以用「どんな〜」「特に〜が好きです」。听到有趣的新信息时，可以用「へえ、それはおもしろいですね」。表示强烈愿望时，可以使用「ぜひ」。",
+      "examples": [
+        "サントスさんの趣味は何ですか。",
+        "写真です。",
+        "どんな写真を撮りますか。",
+        "動物の写真です。特に馬が好きです。",
+        "へえ、それはおもしろいですね。",
+        "日本へ来てから、馬の写真を撮りましたか。",
+        "いいえ。日本ではなかなか馬を見ることができません。",
+        "北海道に馬がたくさんいますよ。",
+        "本当ですか。",
+        "じゃ、夏休みにぜひ行きたいです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "018"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "書きます。",
+      "meaning": "写。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "source_section": "字典形变化"
+    },
+    {
+      "sentence": "書く。",
+      "meaning": "写。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "source_section": "字典形变化"
+    },
+    {
+      "sentence": "読みます。",
+      "meaning": "读。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "source_section": "字典形变化"
+    },
+    {
+      "sentence": "読む。",
+      "meaning": "读。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "source_section": "字典形变化"
+    },
+    {
+      "sentence": "待ちます。",
+      "meaning": "等。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "source_section": "字典形变化"
+    },
+    {
+      "sentence": "待つ。",
+      "meaning": "等。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "source_section": "字典形变化"
+    },
+    {
+      "sentence": "飲みます。",
+      "meaning": "喝。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "source_section": "字典形变化"
+    },
+    {
+      "sentence": "飲む。",
+      "meaning": "喝。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "source_section": "字典形变化"
+    },
+    {
+      "sentence": "帰ります。",
+      "meaning": "回去。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "source_section": "字典形变化"
+    },
+    {
+      "sentence": "帰る。",
+      "meaning": "回去。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "source_section": "字典形变化"
+    },
+    {
+      "sentence": "食べます。",
+      "meaning": "吃。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "source_section": "字典形变化"
+    },
+    {
+      "sentence": "食べる。",
+      "meaning": "吃。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "source_section": "字典形变化"
+    },
+    {
+      "sentence": "見ます。",
+      "meaning": "看。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "source_section": "字典形变化"
+    },
+    {
+      "sentence": "見る。",
+      "meaning": "看。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "source_section": "字典形变化"
+    },
+    {
+      "sentence": "来ます。",
+      "meaning": "来。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "source_section": "字典形变化"
+    },
+    {
+      "sentence": "来る。",
+      "meaning": "来。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "source_section": "字典形变化"
+    },
+    {
+      "sentence": "運転します。",
+      "meaning": "驾驶。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "source_section": "字典形变化"
+    },
+    {
+      "sentence": "運転する。",
+      "meaning": "驾驶。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "source_section": "字典形变化"
+    },
+    {
+      "sentence": "ミラーさんは日本語ができます。",
+      "meaning": "米勒先生会日语。",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "source_section": "能力可能"
+    },
+    {
+      "sentence": "雪がたくさん降りましたから、ことしはスキーができます。",
+      "meaning": "下了很多雪，所以今年可以滑雪。",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "source_section": "能力可能"
+    },
+    {
+      "sentence": "ミラーさんは漢字を読むことができます。",
+      "meaning": "米勒先生会读汉字。",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "source_section": "能力可能"
+    },
+    {
+      "sentence": "カードで払うことができます。",
+      "meaning": "可以用卡付款。",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "source_section": "能力可能"
+    },
+    {
+      "sentence": "車の運転ができますか。",
+      "meaning": "会开车吗？",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "source_section": "能力可能"
+    },
+    {
+      "sentence": "はい、できます。",
+      "meaning": "是的，会。",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "source_section": "能力可能"
+    },
+    {
+      "sentence": "マリアさんは自転車に乗ることができますか。",
+      "meaning": "玛丽亚会骑自行车吗？",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "source_section": "能力可能"
+    },
+    {
+      "sentence": "いいえ、できません。",
+      "meaning": "不，不会。",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "source_section": "能力可能"
+    },
+    {
+      "sentence": "大阪城は何時まで見学ができますか。",
+      "meaning": "大阪城可以参观到几点？",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "source_section": "能力可能"
+    },
+    {
+      "sentence": "5時までです。",
+      "meaning": "到5点。",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "source_section": "能力可能"
+    },
+    {
+      "sentence": "カードで払うことができますか。",
+      "meaning": "可以用卡付款吗？",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "source_section": "能力可能"
+    },
+    {
+      "sentence": "すみませんが、現金でお願いします。",
+      "meaning": "不好意思，请付现金。",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "source_section": "能力可能"
+    },
+    {
+      "sentence": "わたしの趣味は音楽です。",
+      "meaning": "我的爱好是音乐。",
+      "label": "爱好表达",
+      "pattern": "わたしの趣味は動詞辞書形ことです",
+      "lesson": "018",
+      "source_section": "爱好表达"
+    },
+    {
+      "sentence": "わたしの趣味は音楽を聞くことです。",
+      "meaning": "我的爱好是听音乐。",
+      "label": "爱好表达",
+      "pattern": "わたしの趣味は動詞辞書形ことです",
+      "lesson": "018",
+      "source_section": "爱好表达"
+    },
+    {
+      "sentence": "わたしの趣味は映画を見ることです。",
+      "meaning": "我的爱好是看电影。",
+      "label": "爱好表达",
+      "pattern": "わたしの趣味は動詞辞書形ことです",
+      "lesson": "018",
+      "source_section": "爱好表达"
+    },
+    {
+      "sentence": "趣味は何ですか。",
+      "meaning": "爱好是什么？",
+      "label": "爱好表达",
+      "pattern": "わたしの趣味は動詞辞書形ことです",
+      "lesson": "018",
+      "source_section": "爱好表达"
+    },
+    {
+      "sentence": "古い時計を集めることです。",
+      "meaning": "是收集旧钟表。",
+      "label": "爱好表达",
+      "pattern": "わたしの趣味は動詞辞書形ことです",
+      "lesson": "018",
+      "source_section": "爱好表达"
+    },
+    {
+      "sentence": "サントスさんの趣味は何ですか。",
+      "meaning": "桑托斯先生的爱好是什么？",
+      "label": "爱好表达",
+      "pattern": "わたしの趣味は動詞辞書形ことです",
+      "lesson": "018",
+      "source_section": "爱好表达"
+    },
+    {
+      "sentence": "写真です。",
+      "meaning": "是摄影。",
+      "label": "爱好表达",
+      "pattern": "わたしの趣味は動詞辞書形ことです",
+      "lesson": "018",
+      "source_section": "爱好表达"
+    },
+    {
+      "sentence": "日本へ来るまえに、日本語を勉強しました。",
+      "meaning": "来日本之前学习了日语。",
+      "label": "动作之前",
+      "pattern": "動詞辞書形まえに、動詞",
+      "lesson": "018",
+      "source_section": "动作之前"
+    },
+    {
+      "sentence": "寝るまえに、本を読みます。",
+      "meaning": "睡觉前看书。",
+      "label": "动作之前",
+      "pattern": "動詞辞書形まえに、動詞",
+      "lesson": "018",
+      "source_section": "动作之前"
+    },
+    {
+      "sentence": "寝るまえに、日記を書きます。",
+      "meaning": "睡觉前写日记。",
+      "label": "动作之前",
+      "pattern": "動詞辞書形まえに、動詞",
+      "lesson": "018",
+      "source_section": "动作之前"
+    },
+    {
+      "sentence": "日本の子どもは学校に入るまえに、ひらがなを覚えなければなりませんか。",
+      "meaning": "日本的孩子入学前必须记住平假名吗？",
+      "label": "动作之前",
+      "pattern": "動詞辞書形まえに、動詞",
+      "lesson": "018",
+      "source_section": "动作之前"
+    },
+    {
+      "sentence": "いいえ、覚えなくてもいいです。",
+      "meaning": "不，不记也可以。",
+      "label": "动作之前",
+      "pattern": "動詞辞書形まえに、動詞",
+      "lesson": "018",
+      "source_section": "动作之前"
+    },
+    {
+      "sentence": "食事のまえに、手を洗います。",
+      "meaning": "吃饭前洗手。",
+      "label": "名词之前",
+      "pattern": "名詞のまえに、動詞",
+      "lesson": "018",
+      "source_section": "名词之前"
+    },
+    {
+      "sentence": "食事のまえに、この薬を飲んでください。",
+      "meaning": "请在饭前吃这个药。",
+      "label": "名词之前",
+      "pattern": "名詞のまえに、動詞",
+      "lesson": "018",
+      "source_section": "名词之前"
+    },
+    {
+      "sentence": "会議のまえに、資料をコピーします。",
+      "meaning": "开会前复印资料。",
+      "label": "名词之前",
+      "pattern": "名詞のまえに、動詞",
+      "lesson": "018",
+      "source_section": "名词之前"
+    },
+    {
+      "sentence": "寝るまえに、日記を書きます。",
+      "meaning": "睡觉前写日记。",
+      "label": "名词之前",
+      "pattern": "名詞のまえに、動詞",
+      "lesson": "018",
+      "source_section": "名词之前"
+    },
+    {
+      "sentence": "田中さんは1時間まえに、出かけました。",
+      "meaning": "田中先生一小时前出门了。",
+      "label": "时间之前",
+      "pattern": "数量詞（期間）まえに、動詞",
+      "lesson": "018",
+      "source_section": "时间之前"
+    },
+    {
+      "sentence": "いつ結婚しましたか。",
+      "meaning": "什么时候结婚的？",
+      "label": "时间之前",
+      "pattern": "数量詞（期間）まえに、動詞",
+      "lesson": "018",
+      "source_section": "时间之前"
+    },
+    {
+      "sentence": "3年まえに、結婚しました。",
+      "meaning": "3年前结婚的。",
+      "label": "时间之前",
+      "pattern": "数量詞（期間）まえに、動詞",
+      "lesson": "018",
+      "source_section": "时间之前"
+    },
+    {
+      "sentence": "2週間まえに、日本へ来ました。",
+      "meaning": "两周前来日本的。",
+      "label": "时间之前",
+      "pattern": "数量詞（期間）まえに、動詞",
+      "lesson": "018",
+      "source_section": "时间之前"
+    },
+    {
+      "sentence": "日本ではなかなか馬を見ることができません。",
+      "meaning": "在日本不容易看到马。",
+      "label": "不容易表达",
+      "pattern": "なかなか〜ません",
+      "lesson": "018",
+      "source_section": "不容易表达"
+    },
+    {
+      "sentence": "この漢字はなかなか覚えることができません。",
+      "meaning": "这个汉字很难记住。",
+      "label": "不容易表达",
+      "pattern": "なかなか〜ません",
+      "lesson": "018",
+      "source_section": "不容易表达"
+    },
+    {
+      "sentence": "バスがなかなか来ません。",
+      "meaning": "公共汽车迟迟不来。",
+      "label": "不容易表达",
+      "pattern": "なかなか〜ません",
+      "lesson": "018",
+      "source_section": "不容易表达"
+    },
+    {
+      "sentence": "ぜひ北海道へ行きたいです。",
+      "meaning": "一定想去北海道。",
+      "label": "强烈愿望",
+      "pattern": "ぜひ〜たいです／ぜひ〜てください",
+      "lesson": "018",
+      "source_section": "强烈愿望"
+    },
+    {
+      "sentence": "ぜひ遊びに来てください。",
+      "meaning": "请一定来玩。",
+      "label": "强烈愿望",
+      "pattern": "ぜひ〜たいです／ぜひ〜てください",
+      "lesson": "018",
+      "source_section": "强烈愿望"
+    },
+    {
+      "sentence": "夏休みにぜひ行きたいです。",
+      "meaning": "暑假一定想去。",
+      "label": "强烈愿望",
+      "pattern": "ぜひ〜たいです／ぜひ〜てください",
+      "lesson": "018",
+      "source_section": "强烈愿望"
+    },
+    {
+      "sentence": "サントスさんの趣味は何ですか。",
+      "meaning": "桑托斯先生的爱好是什么？",
+      "label": "兴趣交流",
+      "pattern": "趣味は何ですか",
+      "lesson": "018",
+      "source_section": "兴趣交流"
+    },
+    {
+      "sentence": "写真です。",
+      "meaning": "是摄影。",
+      "label": "兴趣交流",
+      "pattern": "趣味は何ですか",
+      "lesson": "018",
+      "source_section": "兴趣交流"
+    },
+    {
+      "sentence": "どんな写真を撮りますか。",
+      "meaning": "拍什么样的照片？",
+      "label": "兴趣交流",
+      "pattern": "趣味は何ですか",
+      "lesson": "018",
+      "source_section": "兴趣交流"
+    },
+    {
+      "sentence": "動物の写真です。特に馬が好きです。",
+      "meaning": "是动物的照片。特别喜欢马。",
+      "label": "兴趣交流",
+      "pattern": "趣味は何ですか",
+      "lesson": "018",
+      "source_section": "兴趣交流"
+    },
+    {
+      "sentence": "へえ、それはおもしろいですね。",
+      "meaning": "哦，那很有意思啊。",
+      "label": "兴趣交流",
+      "pattern": "趣味は何ですか",
+      "lesson": "018",
+      "source_section": "兴趣交流"
+    },
+    {
+      "sentence": "日本へ来てから、馬の写真を撮りましたか。",
+      "meaning": "来日本以后拍过马的照片吗？",
+      "label": "兴趣交流",
+      "pattern": "趣味は何ですか",
+      "lesson": "018",
+      "source_section": "兴趣交流"
+    },
+    {
+      "sentence": "いいえ。日本ではなかなか馬を見ることができません。",
+      "meaning": "没有。在日本不容易看到马。",
+      "label": "兴趣交流",
+      "pattern": "趣味は何ですか",
+      "lesson": "018",
+      "source_section": "兴趣交流"
+    },
+    {
+      "sentence": "北海道に馬がたくさんいますよ。",
+      "meaning": "北海道有很多马哦。",
+      "label": "兴趣交流",
+      "pattern": "趣味は何ですか",
+      "lesson": "018",
+      "source_section": "兴趣交流"
+    },
+    {
+      "sentence": "本当ですか。",
+      "meaning": "真的吗？",
+      "label": "兴趣交流",
+      "pattern": "趣味は何ですか",
+      "lesson": "018",
+      "source_section": "兴趣交流"
+    },
+    {
+      "sentence": "じゃ、夏休みにぜひ行きたいです。",
+      "meaning": "那么，暑假一定想去。",
+      "label": "兴趣交流",
+      "pattern": "趣味は何ですか",
+      "lesson": "018",
+      "source_section": "兴趣交流"
+    }
+  ],
+  "dialogues": [],
+  "exercises": [
+    {
+      "prompt": "请把下面中文翻译成日语：\n“写。”",
+      "answer": "書きます。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n書き（　）。",
+      "answer": "ます",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“写。”",
+      "answer": "書く。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“读。”",
+      "answer": "読みます。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n読み（　）。",
+      "answer": "ます",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“读。”",
+      "answer": "読む。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“等。”",
+      "answer": "待ちます。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n待ち（　）。",
+      "answer": "ます",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“等。”",
+      "answer": "待つ。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“喝。”",
+      "answer": "飲みます。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n飲み（　）。",
+      "answer": "ます",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“喝。”",
+      "answer": "飲む。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“回去。”",
+      "answer": "帰ります。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n帰り（　）。",
+      "answer": "ます",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“回去。”",
+      "answer": "帰る。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“吃。”",
+      "answer": "食べます。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n食べ（　）。",
+      "answer": "ます",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“吃。”",
+      "answer": "食べる。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“看。”",
+      "answer": "見ます。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n見（　）。",
+      "answer": "ます",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“看。”",
+      "answer": "見る。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“来。”",
+      "answer": "来ます。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n来（　）。",
+      "answer": "ます",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“来。”",
+      "answer": "来る。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“驾驶。”",
+      "answer": "運転します。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n運転し（　）。",
+      "answer": "ます",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“驾驶。”",
+      "answer": "運転する。",
+      "label": "字典形变化",
+      "pattern": "動詞辞書形",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生会日语。”",
+      "answer": "ミラーさんは日本語ができます。",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nミラーさんは日本語ができ（　）。",
+      "answer": "ます",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“下了很多雪，所以今年可以滑雪。”",
+      "answer": "雪がたくさん降りましたから、ことしはスキーができます。",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n雪がたくさん降りましたから、ことしはスキーができ（　）。",
+      "answer": "ます",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生会读汉字。”",
+      "answer": "ミラーさんは漢字を読むことができます。",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nミラーさんは漢字を読むことができ（　）。",
+      "answer": "ます",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“可以用卡付款。”",
+      "answer": "カードで払うことができます。",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nカードで払うことができ（　）。",
+      "answer": "ます",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“会开车吗？”",
+      "answer": "車の運転ができますか。",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n車の運転ができ（　）か。",
+      "answer": "ます",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是的，会。”",
+      "answer": "はい、できます。",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nはい、でき（　）。",
+      "answer": "ます",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“玛丽亚会骑自行车吗？”",
+      "answer": "マリアさんは自転車に乗ることができますか。",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nマリアさんは自転車に乗ることができ（　）か。",
+      "answer": "ます",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，不会。”",
+      "answer": "いいえ、できません。",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいいえ、でき（　）。",
+      "answer": "ません",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“大阪城可以参观到几点？”",
+      "answer": "大阪城は何時まで見学ができますか。",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n大阪城は何時まで見学ができ（　）か。",
+      "answer": "ます",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“到5点。”",
+      "answer": "5時までです。",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n5時まで（　）。",
+      "answer": "です",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“可以用卡付款吗？”",
+      "answer": "カードで払うことができますか。",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nカードで払うことができ（　）か。",
+      "answer": "ます",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不好意思，请付现金。”",
+      "answer": "すみませんが、現金でお願いします。",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nすみませんが、現金でお願いし（　）。",
+      "answer": "ます",
+      "label": "能力可能",
+      "pattern": "名詞ができます／動詞辞書形ことができます",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我的爱好是音乐。”",
+      "answer": "わたしの趣味は音楽です。",
+      "label": "爱好表达",
+      "pattern": "わたしの趣味は動詞辞書形ことです",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしの趣味は音楽（　）。",
+      "answer": "です",
+      "label": "爱好表达",
+      "pattern": "わたしの趣味は動詞辞書形ことです",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我的爱好是听音乐。”",
+      "answer": "わたしの趣味は音楽を聞くことです。",
+      "label": "爱好表达",
+      "pattern": "わたしの趣味は動詞辞書形ことです",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしの趣味は音楽を聞くこと（　）。",
+      "answer": "です",
+      "label": "爱好表达",
+      "pattern": "わたしの趣味は動詞辞書形ことです",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我的爱好是看电影。”",
+      "answer": "わたしの趣味は映画を見ることです。",
+      "label": "爱好表达",
+      "pattern": "わたしの趣味は動詞辞書形ことです",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしの趣味は映画を見ること（　）。",
+      "answer": "です",
+      "label": "爱好表达",
+      "pattern": "わたしの趣味は動詞辞書形ことです",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“爱好是什么？”",
+      "answer": "趣味は何ですか。",
+      "label": "爱好表达",
+      "pattern": "わたしの趣味は動詞辞書形ことです",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n趣味は何（　）か。",
+      "answer": "です",
+      "label": "爱好表达",
+      "pattern": "わたしの趣味は動詞辞書形ことです",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是收集旧钟表。”",
+      "answer": "古い時計を集めることです。",
+      "label": "爱好表达",
+      "pattern": "わたしの趣味は動詞辞書形ことです",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n古い時計を集めること（　）。",
+      "answer": "です",
+      "label": "爱好表达",
+      "pattern": "わたしの趣味は動詞辞書形ことです",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“桑托斯先生的爱好是什么？”",
+      "answer": "サントスさんの趣味は何ですか。",
+      "label": "爱好表达",
+      "pattern": "わたしの趣味は動詞辞書形ことです",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nサントスさんの趣味は何（　）か。",
+      "answer": "です",
+      "label": "爱好表达",
+      "pattern": "わたしの趣味は動詞辞書形ことです",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是摄影。”",
+      "answer": "写真です。",
+      "label": "爱好表达",
+      "pattern": "わたしの趣味は動詞辞書形ことです",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n写真（　）。",
+      "answer": "です",
+      "label": "爱好表达",
+      "pattern": "わたしの趣味は動詞辞書形ことです",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“来日本之前学习了日语。”",
+      "answer": "日本へ来るまえに、日本語を勉強しました。",
+      "label": "动作之前",
+      "pattern": "動詞辞書形まえに、動詞",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“睡觉前看书。”",
+      "answer": "寝るまえに、本を読みます。",
+      "label": "动作之前",
+      "pattern": "動詞辞書形まえに、動詞",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n寝るまえに、本を読み（　）。",
+      "answer": "ます",
+      "label": "动作之前",
+      "pattern": "動詞辞書形まえに、動詞",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“睡觉前写日记。”",
+      "answer": "寝るまえに、日記を書きます。",
+      "label": "动作之前",
+      "pattern": "動詞辞書形まえに、動詞",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n寝るまえに、日記を書き（　）。",
+      "answer": "ます",
+      "label": "动作之前",
+      "pattern": "動詞辞書形まえに、動詞",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“日本的孩子入学前必须记住平假名吗？”",
+      "answer": "日本の子どもは学校に入るまえに、ひらがなを覚えなければなりませんか。",
+      "label": "动作之前",
+      "pattern": "動詞辞書形まえに、動詞",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n日本の子どもは学校に入るまえに、ひらがなを覚えないければなりませんか。",
+      "answer": "日本の子どもは学校に入るまえに、ひらがなを覚えなければなりませんか。",
+      "label": "动作之前",
+      "pattern": "動詞辞書形まえに、動詞",
+      "lesson": "018",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n日本の子どもは学校に入るまえに、ひらがなを覚え（　）か。",
+      "answer": "なければなりません",
+      "label": "动作之前",
+      "pattern": "動詞辞書形まえに、動詞",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，不记也可以。”",
+      "answer": "いいえ、覚えなくてもいいです。",
+      "label": "动作之前",
+      "pattern": "動詞辞書形まえに、動詞",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nいいえ、覚えなくますもいいです。",
+      "answer": "いいえ、覚えなくてもいいです。",
+      "label": "动作之前",
+      "pattern": "動詞辞書形まえに、動詞",
+      "lesson": "018",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいいえ、覚えなく（　）。",
+      "answer": "てもいいです",
+      "label": "动作之前",
+      "pattern": "動詞辞書形まえに、動詞",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“吃饭前洗手。”",
+      "answer": "食事のまえに、手を洗います。",
+      "label": "名词之前",
+      "pattern": "名詞のまえに、動詞",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n食事のまえに、手を洗い（　）。",
+      "answer": "ます",
+      "label": "名词之前",
+      "pattern": "名詞のまえに、動詞",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请在饭前吃这个药。”",
+      "answer": "食事のまえに、この薬を飲んでください。",
+      "label": "名词之前",
+      "pattern": "名詞のまえに、動詞",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“开会前复印资料。”",
+      "answer": "会議のまえに、資料をコピーします。",
+      "label": "名词之前",
+      "pattern": "名詞のまえに、動詞",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n会議のまえに、資料をコピーし（　）。",
+      "answer": "ます",
+      "label": "名词之前",
+      "pattern": "名詞のまえに、動詞",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“田中先生一小时前出门了。”",
+      "answer": "田中さんは1時間まえに、出かけました。",
+      "label": "时间之前",
+      "pattern": "数量詞（期間）まえに、動詞",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“什么时候结婚的？”",
+      "answer": "いつ結婚しましたか。",
+      "label": "时间之前",
+      "pattern": "数量詞（期間）まえに、動詞",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“3年前结婚的。”",
+      "answer": "3年まえに、結婚しました。",
+      "label": "时间之前",
+      "pattern": "数量詞（期間）まえに、動詞",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“两周前来日本的。”",
+      "answer": "2週間まえに、日本へ来ました。",
+      "label": "时间之前",
+      "pattern": "数量詞（期間）まえに、動詞",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n2週間まえに、日本を来ました。",
+      "answer": "2週間まえに、日本へ来ました。",
+      "label": "时间之前",
+      "pattern": "数量詞（期間）まえに、動詞",
+      "lesson": "018",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n2週間まえに、日本（　）来ました。",
+      "answer": "へ",
+      "label": "时间之前",
+      "pattern": "数量詞（期間）まえに、動詞",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在日本不容易看到马。”",
+      "answer": "日本ではなかなか馬を見ることができません。",
+      "label": "不容易表达",
+      "pattern": "なかなか〜ません",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n日本ではなかなか馬を見ることができ（　）。",
+      "answer": "ません",
+      "label": "不容易表达",
+      "pattern": "なかなか〜ません",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这个汉字很难记住。”",
+      "answer": "この漢字はなかなか覚えることができません。",
+      "label": "不容易表达",
+      "pattern": "なかなか〜ません",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nこの漢字はなかなか覚えることができ（　）。",
+      "answer": "ません",
+      "label": "不容易表达",
+      "pattern": "なかなか〜ません",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“公共汽车迟迟不来。”",
+      "answer": "バスがなかなか来ません。",
+      "label": "不容易表达",
+      "pattern": "なかなか〜ません",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nバスがなかなか来（　）。",
+      "answer": "ません",
+      "label": "不容易表达",
+      "pattern": "なかなか〜ません",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“一定想去北海道。”",
+      "answer": "ぜひ北海道へ行きたいです。",
+      "label": "强烈愿望",
+      "pattern": "ぜひ〜たいです／ぜひ〜てください",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nぜひ北海道へ行きますたいです。",
+      "answer": "ぜひ北海道へ行きたいです。",
+      "label": "强烈愿望",
+      "pattern": "ぜひ〜たいです／ぜひ〜てください",
+      "lesson": "018",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nぜひ北海道へ行き（　）。",
+      "answer": "たいです",
+      "label": "强烈愿望",
+      "pattern": "ぜひ〜たいです／ぜひ〜てください",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请一定来玩。”",
+      "answer": "ぜひ遊びに来てください。",
+      "label": "强烈愿望",
+      "pattern": "ぜひ〜たいです／ぜひ〜てください",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nぜひ遊びに来ますください。",
+      "answer": "ぜひ遊びに来てください。",
+      "label": "强烈愿望",
+      "pattern": "ぜひ〜たいです／ぜひ〜てください",
+      "lesson": "018",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nぜひ遊びに来（　）。",
+      "answer": "てください",
+      "label": "强烈愿望",
+      "pattern": "ぜひ〜たいです／ぜひ〜てください",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“暑假一定想去。”",
+      "answer": "夏休みにぜひ行きたいです。",
+      "label": "强烈愿望",
+      "pattern": "ぜひ〜たいです／ぜひ〜てください",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n夏休みにぜひ行きますたいです。",
+      "answer": "夏休みにぜひ行きたいです。",
+      "label": "强烈愿望",
+      "pattern": "ぜひ〜たいです／ぜひ〜てください",
+      "lesson": "018",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n夏休みにぜひ行き（　）。",
+      "answer": "たいです",
+      "label": "强烈愿望",
+      "pattern": "ぜひ〜たいです／ぜひ〜てください",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“拍什么样的照片？”",
+      "answer": "どんな写真を撮りますか。",
+      "label": "兴趣交流",
+      "pattern": "趣味は何ですか",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nどんな写真を撮り（　）か。",
+      "answer": "ます",
+      "label": "兴趣交流",
+      "pattern": "趣味は何ですか",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是动物的照片。特别喜欢马。”",
+      "answer": "動物の写真です。特に馬が好きです。",
+      "label": "兴趣交流",
+      "pattern": "趣味は何ですか",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n動物の写真です。特に馬が好き（　）。",
+      "answer": "です",
+      "label": "兴趣交流",
+      "pattern": "趣味は何ですか",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“哦，那很有意思啊。”",
+      "answer": "へえ、それはおもしろいですね。",
+      "label": "兴趣交流",
+      "pattern": "趣味は何ですか",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nへえ、それはおもしろい（　）ね。",
+      "answer": "です",
+      "label": "兴趣交流",
+      "pattern": "趣味は何ですか",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“来日本以后拍过马的照片吗？”",
+      "answer": "日本へ来てから、馬の写真を撮りましたか。",
+      "label": "兴趣交流",
+      "pattern": "趣味は何ですか",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“没有。在日本不容易看到马。”",
+      "answer": "いいえ。日本ではなかなか馬を見ることができません。",
+      "label": "兴趣交流",
+      "pattern": "趣味は何ですか",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいいえ。日本ではなかなか馬を見ることができ（　）。",
+      "answer": "ません",
+      "label": "兴趣交流",
+      "pattern": "趣味は何ですか",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“北海道有很多马哦。”",
+      "answer": "北海道に馬がたくさんいますよ。",
+      "label": "兴趣交流",
+      "pattern": "趣味は何ですか",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n北海道に馬がたくさんい（　）よ。",
+      "answer": "ます",
+      "label": "兴趣交流",
+      "pattern": "趣味は何ですか",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“真的吗？”",
+      "answer": "本当ですか。",
+      "label": "兴趣交流",
+      "pattern": "趣味は何ですか",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n本当（　）か。",
+      "answer": "です",
+      "label": "兴趣交流",
+      "pattern": "趣味は何ですか",
+      "lesson": "018",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那么，暑假一定想去。”",
+      "answer": "じゃ、夏休みにぜひ行きたいです。",
+      "label": "兴趣交流",
+      "pattern": "趣味は何ですか",
+      "lesson": "018",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nじゃ、夏休みにぜひ行きますたいです。",
+      "answer": "じゃ、夏休みにぜひ行きたいです。",
+      "label": "兴趣交流",
+      "pattern": "趣味は何ですか",
+      "lesson": "018",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nじゃ、夏休みにぜひ行き（　）。",
+      "answer": "たいです",
+      "label": "兴趣交流",
+      "pattern": "趣味は何ですか",
+      "lesson": "018",
+      "type": "fill_blank"
+    }
+  ],
+  "training_candidates": [
+    {
+      "text": "書きます。",
+      "label": "字典形变化",
+      "pattern": "I類動詞",
+      "explanation": "「き」变为「く」。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "書く。",
+      "label": "字典形变化",
+      "pattern": "書く",
+      "explanation": "「書きます」的字典形。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "読みます。",
+      "label": "字典形变化",
+      "pattern": "I類動詞",
+      "explanation": "「み」变为「む」。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "読む。",
+      "label": "字典形变化",
+      "pattern": "読む",
+      "explanation": "「読みます」的字典形。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "待ちます。",
+      "label": "字典形变化",
+      "pattern": "I類動詞",
+      "explanation": "「ち」变为「つ」。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "待つ。",
+      "label": "字典形变化",
+      "pattern": "待つ",
+      "explanation": "「待ちます」的字典形。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "飲みます。",
+      "label": "字典形变化",
+      "pattern": "I類動詞",
+      "explanation": "「み」变为「む」。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "飲む。",
+      "label": "字典形变化",
+      "pattern": "飲む",
+      "explanation": "「飲みます」的字典形。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "帰ります。",
+      "label": "字典形变化",
+      "pattern": "I類動詞",
+      "explanation": "「り」变为「る」。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "帰る。",
+      "label": "字典形变化",
+      "pattern": "帰る",
+      "explanation": "「帰ります」的字典形。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "食べます。",
+      "label": "字典形变化",
+      "pattern": "II類動詞",
+      "explanation": "II类动词去掉「ます」后接「る」。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "食べる。",
+      "label": "字典形变化",
+      "pattern": "食べる",
+      "explanation": "「食べます」的字典形。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "見ます。",
+      "label": "字典形变化",
+      "pattern": "II類動詞",
+      "explanation": "II类动词去掉「ます」后接「る」。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "見る。",
+      "label": "字典形变化",
+      "pattern": "見る",
+      "explanation": "「見ます」的字典形。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "来ます。",
+      "label": "字典形变化",
+      "pattern": "III類動詞",
+      "explanation": "「来ます」的字典形是「来る」。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "来る。",
+      "label": "字典形变化",
+      "pattern": "来る",
+      "explanation": "「来ます」的字典形。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "運転します。",
+      "label": "字典形变化",
+      "pattern": "III類動詞",
+      "explanation": "「します」变为「する」。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "運転する。",
+      "label": "字典形变化",
+      "pattern": "運転する",
+      "explanation": "「運転します」的字典形。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんは日本語ができます。",
+      "label": "能力可能",
+      "pattern": "名詞ができます",
+      "explanation": "用技能名词表示能力。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "雪がたくさん降りましたから、ことしはスキーができます。",
+      "label": "能力可能",
+      "pattern": "名詞ができます",
+      "explanation": "表示在某种条件下可以做某事。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんは漢字を読むことができます。",
+      "label": "能力可能",
+      "pattern": "動詞辞書形ことができます",
+      "explanation": "「読むこと」把动作名词化。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "カードで払うことができます。",
+      "label": "能力可能",
+      "pattern": "動詞辞書形ことができます",
+      "explanation": "表示可以用卡付款。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "車の運転ができますか。",
+      "label": "能力可能",
+      "pattern": "名詞ができますか",
+      "explanation": "询问是否会开车。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい、できます。",
+      "label": "能力可能",
+      "pattern": "はい、できます",
+      "explanation": "肯定回答。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "マリアさんは自転車に乗ることができますか。",
+      "label": "能力可能",
+      "pattern": "動詞辞書形ことができますか",
+      "explanation": "询问是否会骑自行车。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、できません。",
+      "label": "能力可能",
+      "pattern": "いいえ、できません",
+      "explanation": "否定回答。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "大阪城は何時まで見学ができますか。",
+      "label": "能力可能",
+      "pattern": "名詞ができますか",
+      "explanation": "询问可以参观到几点。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "5時までです。",
+      "label": "能力可能",
+      "pattern": "時間までです",
+      "explanation": "回答时间期限。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "カードで払うことができますか。",
+      "label": "能力可能",
+      "pattern": "動詞辞書形ことができますか",
+      "explanation": "询问是否可以用卡付款。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "すみませんが、現金でお願いします。",
+      "label": "能力可能",
+      "pattern": "名詞でお願いします",
+      "explanation": "说明需要用现金付款。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしの趣味は音楽です。",
+      "label": "爱好表达",
+      "pattern": "趣味は名詞です",
+      "explanation": "直接用名词说明爱好。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしの趣味は音楽を聞くことです。",
+      "label": "爱好表达",
+      "pattern": "趣味は動詞辞書形ことです",
+      "explanation": "用具体动作说明爱好。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしの趣味は映画を見ることです。",
+      "label": "爱好表达",
+      "pattern": "趣味は動詞辞書形ことです",
+      "explanation": "「見ること」表示看电影这件事。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "趣味は何ですか。",
+      "label": "爱好表达",
+      "pattern": "趣味は何ですか",
+      "explanation": "询问爱好。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "古い時計を集めることです。",
+      "label": "爱好表达",
+      "pattern": "動詞辞書形ことです",
+      "explanation": "回答爱好的具体内容。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "サントスさんの趣味は何ですか。",
+      "label": "爱好表达",
+      "pattern": "趣味は何ですか",
+      "explanation": "询问桑托斯先生的爱好。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "写真です。",
+      "label": "爱好表达",
+      "pattern": "趣味は名詞です",
+      "explanation": "用名词回答爱好。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "日本へ来るまえに、日本語を勉強しました。",
+      "label": "动作之前",
+      "pattern": "動詞辞書形まえに、動詞ました",
+      "explanation": "即使后句是过去时，前面的动词仍用辞书形。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "寝るまえに、本を読みます。",
+      "label": "动作之前",
+      "pattern": "動詞辞書形まえに、動詞ます",
+      "explanation": "表示睡觉前进行的动作。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "寝るまえに、日記を書きます。",
+      "label": "动作之前",
+      "pattern": "動詞辞書形まえに、動詞ます",
+      "explanation": "表示写日记发生在睡觉之前。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "日本の子どもは学校に入るまえに、ひらがなを覚えなければなりませんか。",
+      "label": "动作之前",
+      "pattern": "動詞辞書形まえに、動詞ない形なければなりませんか",
+      "explanation": "询问入学前是否必须记住平假名。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、覚えなくてもいいです。",
+      "label": "动作之前",
+      "pattern": "動詞ない形なくてもいいです",
+      "explanation": "表示没有必要记住。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "食事のまえに、手を洗います。",
+      "label": "名词之前",
+      "pattern": "名詞のまえに、動詞",
+      "explanation": "名词后接「のまえに」。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "食事のまえに、この薬を飲んでください。",
+      "label": "名词之前",
+      "pattern": "名詞のまえに、動詞て形ください",
+      "explanation": "说明吃药的时间。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "会議のまえに、資料をコピーします。",
+      "label": "名词之前",
+      "pattern": "名詞のまえに、動詞",
+      "explanation": "表示会议之前进行的动作。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "寝るまえに、日記を書きます。",
+      "label": "名词之前",
+      "pattern": "動詞辞書形まえに、動詞",
+      "explanation": "动词前不用「の」。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "田中さんは1時間まえに、出かけました。",
+      "label": "时间之前",
+      "pattern": "数量詞まえに、動詞ました",
+      "explanation": "数量词后不加「の」。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いつ結婚しましたか。",
+      "label": "时间之前",
+      "pattern": "いつ動詞ましたか",
+      "explanation": "询问过去发生的时间。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "3年まえに、結婚しました。",
+      "label": "时间之前",
+      "pattern": "数量詞まえに、動詞ました",
+      "explanation": "表示3年前结婚。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "2週間まえに、日本へ来ました。",
+      "label": "时间之前",
+      "pattern": "数量詞まえに、動詞ました",
+      "explanation": "表示两周前发生的动作。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "日本ではなかなか馬を見ることができません。",
+      "label": "不容易表达",
+      "pattern": "なかなか動詞辞書形ことができません",
+      "explanation": "表示在日本不容易看到马。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "この漢字はなかなか覚えることができません。",
+      "label": "不容易表达",
+      "pattern": "なかなか動詞辞書形ことができません",
+      "explanation": "表示很难记住。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "バスがなかなか来ません。",
+      "label": "不容易表达",
+      "pattern": "なかなか動詞ません",
+      "explanation": "表示事情没有像期待的那样发生。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ぜひ北海道へ行きたいです。",
+      "label": "强烈愿望",
+      "pattern": "ぜひ動詞ます形たいです",
+      "explanation": "加强想去北海道的愿望。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ぜひ遊びに来てください。",
+      "label": "强烈愿望",
+      "pattern": "ぜひ動詞て形ください",
+      "explanation": "加强邀请或请求的语气。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "夏休みにぜひ行きたいです。",
+      "label": "强烈愿望",
+      "pattern": "ぜひ動詞ます形たいです",
+      "explanation": "表示暑假一定想去。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "サントスさんの趣味は何ですか。",
+      "label": "兴趣交流",
+      "pattern": "趣味は何ですか",
+      "explanation": "询问对方的爱好。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "写真です。",
+      "label": "兴趣交流",
+      "pattern": "趣味は名詞です",
+      "explanation": "用名词回答爱好。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どんな写真を撮りますか。",
+      "label": "兴趣交流",
+      "pattern": "どんな名詞を動詞ますか",
+      "explanation": "询问拍什么样的照片。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "動物の写真です。特に馬が好きです。",
+      "label": "兴趣交流",
+      "pattern": "特に名詞が好きです",
+      "explanation": "说明特别喜欢的对象。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "へえ、それはおもしろいですね。",
+      "label": "兴趣交流",
+      "pattern": "それはおもしろいですね",
+      "explanation": "对新信息表示兴趣。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "日本へ来てから、馬の写真を撮りましたか。",
+      "label": "兴趣交流",
+      "pattern": "動詞て形から、動詞ましたか",
+      "explanation": "询问来日本以后是否拍过马的照片。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ。日本ではなかなか馬を見ることができません。",
+      "label": "兴趣交流",
+      "pattern": "なかなか動詞辞書形ことができません",
+      "explanation": "表示不容易看到马。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "北海道に馬がたくさんいますよ。",
+      "label": "兴趣交流",
+      "pattern": "場所に名詞がいます",
+      "explanation": "告知北海道有很多马。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "本当ですか。",
+      "label": "兴趣交流",
+      "pattern": "本当ですか",
+      "explanation": "对意外信息进行确认。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "じゃ、夏休みにぜひ行きたいです。",
+      "label": "兴趣交流",
+      "pattern": "ぜひ動詞ます形たいです",
+      "explanation": "表示强烈愿望。",
+      "lesson": "018",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    }
+  ],
+  "notes": [
+    "Incremental import batch: 20260802_120747_88a6aff6",
+    "Exercises regenerated from structured examples."
+  ]
+}

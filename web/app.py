@@ -350,7 +350,12 @@ def answer_exact_match(sentence: str, expected_answer: str, source_sentence: str
     answer = normalize_answer(sentence)
     expected = normalize_answer(expected_answer)
     source = normalize_answer(source_sentence)
-    return bool(answer and (answer == expected or (source and answer == source)))
+    from textbook_parser.grounded_exercises import answer_variants, grammar_target
+    variants = {normalize_answer(v) for v in answer_variants(source_sentence or expected_answer)}
+    target = grammar_target(source_sentence) if source_sentence else None
+    if target and expected_answer in target.answers and sentence.strip() in target.answers:
+        return True
+    return bool(answer and (answer == expected or answer in variants))
 
 
 def fill_blank_prompt_sentence(exercise_prompt: str) -> str:

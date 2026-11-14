@@ -4,7 +4,7 @@
   "lesson": "002",
   "title": "これは辞書です",
   "source_files": [
-    "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent-inputs/minna_lesson007/lesson007.md"
+    "lesson007.md"
   ],
   "vocabulary": [
     {
@@ -973,12 +973,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nこのは辞書です。",
-      "answer": "これは辞書です。",
+      "prompt": "请填写括号中的关键语法：\nこれは辞書（　）。",
+      "answer": "です",
       "label": "指示代词",
       "pattern": "これ／それ／あれ",
       "lesson": "002",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“那是我的伞。”",
@@ -989,16 +989,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nそのはわたしの傘です。",
-      "answer": "それはわたしの傘です。",
-      "label": "指示代词",
-      "pattern": "これ／それ／あれ",
-      "lesson": "002",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n（　）はわたしの傘です。",
-      "answer": "それ",
+      "prompt": "请填写括号中的关键语法：\nそれはわたしの傘（　）。",
+      "answer": "です",
       "label": "指示代词",
       "pattern": "これ／それ／あれ",
       "lesson": "002",
@@ -1013,16 +1005,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nそのは辞書ですか。",
-      "answer": "それは辞書ですか。",
-      "label": "指示代词",
-      "pattern": "これ／それ／あれ",
-      "lesson": "002",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n（　）は辞書ですか。",
-      "answer": "それ",
+      "prompt": "请填写括号中的关键语法：\nそれは辞書（　）か。",
+      "answer": "です",
       "label": "指示代词",
       "pattern": "これ／それ／あれ",
       "lesson": "002",
@@ -1037,12 +1021,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nこのはだれの傘ですか。",
-      "answer": "これはだれの傘ですか。",
+      "prompt": "请填写括号中的关键语法：\nこれはだれの傘（　）か。",
+      "answer": "です",
       "label": "指示代词",
       "pattern": "これ／それ／あれ",
       "lesson": "002",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“那是什么？”",
@@ -1053,16 +1037,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nそのは何ですか。",
-      "answer": "それは何ですか。",
-      "label": "指示代词",
-      "pattern": "これ／それ／あれ",
-      "lesson": "002",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n（　）は何ですか。",
-      "answer": "それ",
+      "prompt": "请填写括号中的关键语法：\nそれは何（　）か。",
+      "answer": "です",
       "label": "指示代词",
       "pattern": "これ／それ／あれ",
       "lesson": "002",
@@ -1077,6 +1053,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n名刺（　）。",
+      "answer": "です",
+      "label": "指示代词",
+      "pattern": "これ／それ／あれ",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“这本书是我的。”",
       "answer": "この本はわたしのです。",
       "label": "连体指示词",
@@ -1085,16 +1069,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nこれ本はわたしのです。",
-      "answer": "この本はわたしのです。",
-      "label": "连体指示词",
-      "pattern": "この名詞／その名詞／あの名詞",
-      "lesson": "002",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n（　）本はわたしのです。",
-      "answer": "この",
+      "prompt": "请填写括号中的关键语法：\nこの本はわたしの（　）。",
+      "answer": "です",
       "label": "连体指示词",
       "pattern": "この名詞／その名詞／あの名詞",
       "lesson": "002",
@@ -1109,12 +1085,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nあれ方はどなたですか。",
-      "answer": "あの方はどなたですか。",
+      "prompt": "请填写括号中的关键语法：\nあの方はどなた（　）か。",
+      "answer": "です",
       "label": "连体指示词",
       "pattern": "この名詞／その名詞／あの名詞",
       "lesson": "002",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“这把钥匙是谁的？”",
@@ -1125,16 +1101,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nこれかぎはだれのですか。",
-      "answer": "このかぎはだれのですか。",
-      "label": "连体指示词",
-      "pattern": "この名詞／その名詞／あの名詞",
-      "lesson": "002",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n（　）かぎはだれのですか。",
-      "answer": "この",
+      "prompt": "请填写括号中的关键语法：\nこのかぎはだれの（　）か。",
+      "answer": "です",
       "label": "连体指示词",
       "pattern": "この名詞／その名詞／あの名詞",
       "lesson": "002",
@@ -1149,6 +1117,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nわたしの（　）。",
+      "answer": "です",
+      "label": "连体指示词",
+      "pattern": "この名詞／その名詞／あの名詞",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“那本杂志是电脑杂志。”",
       "answer": "その雑誌はコンピューターの雑誌です。",
       "label": "连体指示词",
@@ -1157,12 +1133,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nそれ雑誌はコンピューターの雑誌です。",
-      "answer": "その雑誌はコンピューターの雑誌です。",
+      "prompt": "请填写括号中的关键语法：\nその雑誌はコンピューターの雑誌（　）。",
+      "answer": "です",
       "label": "连体指示词",
       "pattern": "この名詞／その名詞／あの名詞",
       "lesson": "002",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“这是圆珠笔吗？”",
@@ -1173,12 +1149,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nこれはボールペン（　）か。",
+      "answer": "です",
+      "label": "判断回答",
+      "pattern": "そうです",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“是的，是。”",
       "answer": "はい、そうです。",
       "label": "判断回答",
       "pattern": "そうです",
       "lesson": "002",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nはい、そう（　）。",
+      "answer": "です",
+      "label": "判断回答",
+      "pattern": "そうです",
+      "lesson": "002",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“那是笔记本吗？”",
@@ -1189,8 +1181,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n（　）はノートですか。",
-      "answer": "それ",
+      "prompt": "请填写括号中的关键语法：\nそれはノート（　）か。",
+      "answer": "です",
       "label": "判断回答",
       "pattern": "そうです",
       "lesson": "002",
@@ -1205,6 +1197,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nいいえ、手帳（　）。",
+      "answer": "です",
+      "label": "判断回答",
+      "pattern": "そうです",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“那是米勒先生的吗？”",
       "answer": "それはミラーさんのですか。",
       "label": "判断回答",
@@ -1213,8 +1213,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n（　）はミラーさんのですか。",
-      "answer": "それ",
+      "prompt": "请填写括号中的关键语法：\nそれはミラーさんの（　）か。",
+      "answer": "です",
       "label": "判断回答",
       "pattern": "そうです",
       "lesson": "002",
@@ -1229,6 +1229,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nいいえ、違い（　）。",
+      "answer": "ます",
+      "label": "判断回答",
+      "pattern": "そうです",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“那是自动铅笔吗？”",
       "answer": "それはシャープペンシルですか。",
       "label": "判断回答",
@@ -1237,8 +1245,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n（　）はシャープペンシルですか。",
-      "answer": "それ",
+      "prompt": "请填写括号中的关键语法：\nそれはシャープペンシル（　）か。",
+      "answer": "です",
       "label": "判断回答",
       "pattern": "そうです",
       "lesson": "002",
@@ -1253,12 +1261,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nいいえ、ボールペン（　）。",
+      "answer": "です",
+      "label": "判断回答",
+      "pattern": "そうです",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“这是“9”，还是“7”？”",
       "answer": "これは「9」ですか、「7」ですか。",
       "label": "选择疑问",
       "pattern": "〜か、〜か",
       "lesson": "002",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nこれは「9」ですか、「7」（　）か。",
+      "answer": "です",
+      "label": "选择疑问",
+      "pattern": "〜か、〜か",
+      "lesson": "002",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“是“9”。”",
@@ -1269,12 +1293,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n「9」（　）。",
+      "answer": "です",
+      "label": "选择疑问",
+      "pattern": "〜か、〜か",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“这是圆珠笔，还是自动铅笔？”",
       "answer": "これはボールペンですか、シャープペンシルですか。",
       "label": "选择疑问",
       "pattern": "〜か、〜か",
       "lesson": "002",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nこれはボールペンですか、シャープペンシル（　）か。",
+      "answer": "です",
+      "label": "选择疑问",
+      "pattern": "〜か、〜か",
+      "lesson": "002",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“是圆珠笔。”",
@@ -1285,6 +1325,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nボールペン（　）。",
+      "answer": "です",
+      "label": "选择疑问",
+      "pattern": "〜か、〜か",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“那是什么杂志？”",
       "answer": "それは何の雑誌ですか。",
       "label": "名词修饰",
@@ -1293,16 +1341,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nそれは何雑誌ですか。",
-      "answer": "それは何の雑誌ですか。",
-      "label": "名词修饰",
-      "pattern": "名詞1の名詞2",
-      "lesson": "002",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n（　）は何の雑誌ですか。",
-      "answer": "それ",
+      "prompt": "请填写括号中的关键语法：\nそれは何の雑誌（　）か。",
+      "answer": "です",
       "label": "名词修饰",
       "pattern": "名詞1の名詞2",
       "lesson": "002",
@@ -1317,12 +1357,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nコンピューター雑誌です。",
-      "answer": "コンピューターの雑誌です。",
+      "prompt": "请填写括号中的关键语法：\nコンピューターの雑誌（　）。",
+      "answer": "です",
       "label": "名词修饰",
       "pattern": "名詞1の名詞2",
       "lesson": "002",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“这是电脑方面的书。”",
@@ -1333,12 +1373,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nこれはコンピューター本です。",
-      "answer": "これはコンピューターの本です。",
+      "prompt": "请填写括号中的关键语法：\nこれはコンピューターの本（　）。",
+      "answer": "です",
       "label": "名词修饰",
       "pattern": "名詞1の名詞2",
       "lesson": "002",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“这是我的书。”",
@@ -1349,12 +1389,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nこれはわたし本です。",
-      "answer": "これはわたしの本です。",
+      "prompt": "请填写括号中的关键语法：\nこれはわたしの本（　）。",
+      "answer": "です",
       "label": "名词修饰",
       "pattern": "名詞1の名詞2",
       "lesson": "002",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“那是谁的包？”",
@@ -1365,12 +1405,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nあれはだれかばんですか。",
-      "answer": "あれはだれのかばんですか。",
+      "prompt": "请填写括号中的关键语法：\nあれはだれのかばん（　）か。",
+      "answer": "です",
       "label": "名词修饰",
       "pattern": "名詞1の名詞2",
       "lesson": "002",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“是佐藤先生的包。”",
@@ -1381,12 +1421,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n佐藤さんかばんです。",
-      "answer": "佐藤さんのかばんです。",
+      "prompt": "请填写括号中的关键语法：\n佐藤さんのかばん（　）。",
+      "answer": "です",
       "label": "名词修饰",
       "pattern": "名詞1の名詞2",
       "lesson": "002",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“是佐藤先生的。”",
@@ -1397,6 +1437,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n佐藤さんの（　）。",
+      "answer": "です",
+      "label": "名词省略",
+      "pattern": "名詞のです",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“这个包是你的吗？”",
       "answer": "このかばんはあなたのですか。",
       "label": "名词省略",
@@ -1405,8 +1453,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n（　）かばんはあなたのですか。",
-      "answer": "この",
+      "prompt": "请填写括号中的关键语法：\nこのかばんはあなたの（　）か。",
+      "answer": "です",
       "label": "名词省略",
       "pattern": "名詞のです",
       "lesson": "002",
@@ -1437,12 +1485,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nミラーさんはIMCの社員（　）か。",
+      "answer": "です",
+      "label": "名词省略",
+      "pattern": "名詞のです",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“是的，是IMC公司的职员。”",
       "answer": "はい、IMCの社員です。",
       "label": "名词省略",
       "pattern": "名詞のです",
       "lesson": "002",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nはい、IMCの社員（　）。",
+      "answer": "です",
+      "label": "名词省略",
+      "pattern": "名詞のです",
+      "lesson": "002",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“是礼物。”",
@@ -1453,12 +1517,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nお土産（　）。",
+      "answer": "です",
+      "label": "礼貌表达",
+      "pattern": "お〜",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“是酒。”",
       "answer": "お酒です。",
       "label": "礼貌表达",
       "pattern": "お〜",
       "lesson": "002",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nお酒（　）。",
+      "answer": "です",
+      "label": "礼貌表达",
+      "pattern": "お〜",
+      "lesson": "002",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“这是礼物。”",
@@ -1469,6 +1549,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nこれ、お土産（　）。",
+      "answer": "です",
+      "label": "礼貌表达",
+      "pattern": "お〜",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“这把钥匙是你的吗？”",
       "answer": "この鍵はあなたのですか。",
       "label": "理解确认",
@@ -1477,8 +1565,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n（　）鍵はあなたのですか。",
-      "answer": "この",
+      "prompt": "请填写括号中的关键语法：\nこの鍵はあなたの（　）か。",
+      "answer": "です",
       "label": "理解确认",
       "pattern": "そうですか",
       "lesson": "002",
@@ -1493,12 +1581,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nいいえ、違います。シュミットさんの（　）。",
+      "answer": "です",
+      "label": "理解确认",
+      "pattern": "そうですか",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“是吗。”",
       "answer": "そうですか。",
       "label": "理解确认",
       "pattern": "そうですか",
       "lesson": "002",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nそう（　）か。",
+      "answer": "です",
+      "label": "理解确认",
+      "pattern": "そうですか",
+      "lesson": "002",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“这是米勒先生的吗？”",
@@ -1509,12 +1613,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nこれはミラーさんの（　）か。",
+      "answer": "です",
+      "label": "理解确认",
+      "pattern": "そうですか",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“是的。是哪位？”",
       "answer": "はい。どなたですか。",
       "label": "初次拜访",
       "pattern": "これからお世話になります",
       "lesson": "002",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nはい。どなた（　）か。",
+      "answer": "です",
+      "label": "初次拜访",
+      "pattern": "これからお世話になります",
+      "lesson": "002",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“我是408的桑托斯。”",
@@ -1525,6 +1645,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n408のサントス（　）。",
+      "answer": "です",
+      "label": "初次拜访",
+      "pattern": "これからお世話になります",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“你好。我是桑托斯。”",
       "answer": "こんにちは。サントスです。",
       "label": "初次拜访",
@@ -1533,8 +1661,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nこん（　）ちは。サントスです。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\nこんにちは。サントス（　）。",
+      "answer": "です",
       "label": "初次拜访",
       "pattern": "これからお世話になります",
       "lesson": "002",
@@ -1549,8 +1677,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nこれからお世話（　）なります。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\nこれからお世話になり（　）。",
+      "answer": "ます",
       "label": "初次拜访",
       "pattern": "これからお世話になります",
       "lesson": "002",
@@ -1565,12 +1693,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nどうぞよろしくお願いし（　）。",
+      "answer": "ます",
+      "label": "初次拜访",
+      "pattern": "これからお世話になります",
+      "lesson": "002",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“哪里，也请您多多关照。”",
       "answer": "こちらこそよろしくお願いします。",
       "label": "初次拜访",
       "pattern": "これからお世話になります",
       "lesson": "002",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nこちらこそよろしくお願いし（　）。",
+      "answer": "ます",
+      "label": "初次拜访",
+      "pattern": "これからお世話になります",
+      "lesson": "002",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“那个，这是咖啡。请收下。”",
@@ -1587,6 +1731,14 @@
       "pattern": "これからお世話になります",
       "lesson": "002",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nどうもありがとうござい（　）。",
+      "answer": "ます",
+      "label": "初次拜访",
+      "pattern": "これからお世話になります",
+      "lesson": "002",
+      "type": "fill_blank"
     }
   ],
   "training_candidates": [

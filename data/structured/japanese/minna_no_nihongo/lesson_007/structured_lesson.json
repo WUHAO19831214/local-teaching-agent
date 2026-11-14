@@ -4,7 +4,7 @@
   "lesson": "007",
   "title": "パソコンで映画を見ます",
   "source_files": [
-    "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent-inputs/minna_lesson007/lesson007.md"
+    "lesson007.md"
   ],
   "vocabulary": [
     {
@@ -925,14 +925,6 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nわたしはパソコンに映画を見ます。",
-      "answer": "わたしはパソコンで映画を見ます。",
-      "label": "工具手段",
-      "pattern": "名詞（工具／手段）で動詞",
-      "lesson": "007",
-      "type": "correction"
-    },
-    {
       "prompt": "请填写括号中的关键语法：\nわたしはパソコンで映画を見（　）。",
       "answer": "ます",
       "label": "工具手段",
@@ -947,14 +939,6 @@
       "pattern": "名詞（工具／手段）で動詞",
       "lesson": "007",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请改正下面句子：\nはしに食べます。",
-      "answer": "はしで食べます。",
-      "label": "工具手段",
-      "pattern": "名詞（工具／手段）で動詞",
-      "lesson": "007",
-      "type": "correction"
     },
     {
       "prompt": "请填写括号中的关键语法：\nはしで食べ（　）。",
@@ -973,14 +957,6 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n日本語にレポートを書きます。",
-      "answer": "日本語でレポートを書きます。",
-      "label": "工具手段",
-      "pattern": "名詞（工具／手段）で動詞",
-      "lesson": "007",
-      "type": "correction"
-    },
-    {
       "prompt": "请填写括号中的关键语法：\n日本語でレポートを書き（　）。",
       "answer": "ます",
       "label": "工具手段",
@@ -997,44 +973,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nテレビに日本語を勉強しましたか。",
-      "answer": "テレビで日本語を勉強しましたか。",
-      "label": "工具手段",
-      "pattern": "名詞（工具／手段）で動詞",
-      "lesson": "007",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nテレビで日本語（　）勉強しましたか。",
-      "answer": "を",
-      "label": "工具手段",
-      "pattern": "名詞（工具／手段）で動詞",
-      "lesson": "007",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“不，用收音机学习了。”",
       "answer": "いいえ、ラジオで勉強しました。",
       "label": "工具手段",
       "pattern": "名詞（工具／手段）で動詞",
       "lesson": "007",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请改正下面句子：\nいいえ、ラジオに勉強しました。",
-      "answer": "いいえ、ラジオで勉強しました。",
-      "label": "工具手段",
-      "pattern": "名詞（工具／手段）で動詞",
-      "lesson": "007",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nいいえ、ラジオで勉強し（　）。",
-      "answer": "ました",
-      "label": "工具手段",
-      "pattern": "名詞（工具／手段）で動詞",
-      "lesson": "007",
-      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n““Goodbye”用日语怎么说？”",
@@ -1045,12 +989,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n「Goodbye」は日本語で何（　）か。",
+      "answer": "です",
+      "label": "语言表达",
+      "pattern": "語／文は〜語で何ですか",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“是「さようなら」。”",
       "answer": "「さようなら」です。",
       "label": "语言表达",
       "pattern": "語／文は〜語で何ですか",
       "lesson": "007",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n「さようなら」（　）。",
+      "answer": "です",
+      "label": "语言表达",
+      "pattern": "語／文は〜語で何ですか",
+      "lesson": "007",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“「ありがとう」用英语怎么说？”",
@@ -1061,12 +1021,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n「ありがとう」は英語で何（　）か。",
+      "answer": "です",
+      "label": "语言表达",
+      "pattern": "語／文は〜語で何ですか",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“是“Thank you”。”",
       "answer": "「Thank you」です。",
       "label": "语言表达",
       "pattern": "語／文は〜語で何ですか",
       "lesson": "007",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n「Thank you」（　）。",
+      "answer": "です",
+      "label": "语言表达",
+      "pattern": "語／文は〜語で何ですか",
+      "lesson": "007",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n““Thank you”用日语怎么说？”",
@@ -1077,12 +1053,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n「Thank you」は日本語で何（　）か。",
+      "answer": "です",
+      "label": "语言表达",
+      "pattern": "語／文は〜語で何ですか",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“是「ありがとう」。”",
       "answer": "「ありがとう」です。",
       "label": "语言表达",
       "pattern": "語／文は〜語で何ですか",
       "lesson": "007",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n「ありがとう」（　）。",
+      "answer": "です",
+      "label": "语言表达",
+      "pattern": "語／文は〜語で何ですか",
+      "lesson": "007",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“我给木村先生花。”",
@@ -1093,16 +1085,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nわたしは木村さんを花をあげます。",
-      "answer": "わたしは木村さんに花をあげます。",
-      "label": "授受表达",
-      "pattern": "名詞1（人）に名詞2をあげます",
-      "lesson": "007",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nわたしは木村さん（　）花をあげます。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\nわたしは木村さんに花をあげ（　）。",
+      "answer": "ます",
       "label": "授受表达",
       "pattern": "名詞1（人）に名詞2をあげます",
       "lesson": "007",
@@ -1117,44 +1101,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nわたしは木村さんを花をあげました。",
-      "answer": "わたしは木村さんに花をあげました。",
-      "label": "授受表达",
-      "pattern": "名詞1（人）に名詞2をあげます",
-      "lesson": "007",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nわたしは木村さん（　）花をあげました。",
-      "answer": "に",
-      "label": "授受表达",
-      "pattern": "名詞1（人）に名詞2をあげます",
-      "lesson": "007",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“我把书借给小李了。”",
       "answer": "わたしはイーさんに本を貸しました。",
       "label": "授受表达",
       "pattern": "名詞1（人）に名詞2をあげます",
       "lesson": "007",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请改正下面句子：\nわたしはイーさんを本を貸しました。",
-      "answer": "わたしはイーさんに本を貸しました。",
-      "label": "授受表达",
-      "pattern": "名詞1（人）に名詞2をあげます",
-      "lesson": "007",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nわたしはイーさん（　）本を貸しました。",
-      "answer": "に",
-      "label": "授受表达",
-      "pattern": "名詞1（人）に名詞2をあげます",
-      "lesson": "007",
-      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“我教山田先生英语。”",
@@ -1165,16 +1117,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nわたしは山田さんを英語を教えます。",
-      "answer": "わたしは山田さんに英語を教えます。",
-      "label": "授受表达",
-      "pattern": "名詞1（人）に名詞2をあげます",
-      "lesson": "007",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nわたしは山田さん（　）英語を教えます。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\nわたしは山田さんに英語を教え（　）。",
+      "answer": "ます",
       "label": "授受表达",
       "pattern": "名詞1（人）に名詞2をあげます",
       "lesson": "007",
@@ -1189,16 +1133,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nだれを年賀状を書きますか。",
-      "answer": "だれに年賀状を書きますか。",
-      "label": "授受表达",
-      "pattern": "名詞1（人）に名詞2をあげます",
-      "lesson": "007",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nだれ（　）年賀状を書きますか。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\nだれに年賀状を書き（　）か。",
+      "answer": "ます",
       "label": "授受表达",
       "pattern": "名詞1（人）に名詞2をあげます",
       "lesson": "007",
@@ -1213,16 +1149,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n先生と友達を書きます。",
-      "answer": "先生と友達に書きます。",
-      "label": "授受表达",
-      "pattern": "名詞1（人）に名詞2をあげます",
-      "lesson": "007",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n先生と友達（　）書きます。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\n先生と友達に書き（　）。",
+      "answer": "ます",
       "label": "授受表达",
       "pattern": "名詞1（人）に名詞2をあげます",
       "lesson": "007",
@@ -1235,22 +1163,6 @@
       "pattern": "名詞1（人）に名詞2をもらいます",
       "lesson": "007",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请改正下面句子：\nわたしはカリナさんをチョコレートをもらいました。",
-      "answer": "わたしはカリナさんにチョコレートをもらいました。",
-      "label": "授受表达",
-      "pattern": "名詞1（人）に名詞2をもらいます",
-      "lesson": "007",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nわたしはカリナさん（　）チョコレートをもらいました。",
-      "answer": "に",
-      "label": "授受表达",
-      "pattern": "名詞1（人）に名詞2をもらいます",
-      "lesson": "007",
-      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“我从卡莉娜那里收到了巧克力。”",
@@ -1261,36 +1173,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nわたしはカリナさんからチョコレート（　）もらいました。",
-      "answer": "を",
-      "label": "授受表达",
-      "pattern": "名詞1（人）に名詞2をもらいます",
-      "lesson": "007",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“我收到了山田先生送的花。”",
       "answer": "わたしは山田さんに花をもらいました。",
       "label": "授受表达",
       "pattern": "名詞1（人）に名詞2をもらいます",
       "lesson": "007",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请改正下面句子：\nわたしは山田さんを花をもらいました。",
-      "answer": "わたしは山田さんに花をもらいました。",
-      "label": "授受表达",
-      "pattern": "名詞1（人）に名詞2をもらいます",
-      "lesson": "007",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nわたしは山田さん（　）花をもらいました。",
-      "answer": "に",
-      "label": "授受表达",
-      "pattern": "名詞1（人）に名詞2をもらいます",
-      "lesson": "007",
-      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“我从卡莉娜那里借了CD。”",
@@ -1301,22 +1189,6 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nわたしはカリナさんをCDを借りました。",
-      "answer": "わたしはカリナさんにCDを借りました。",
-      "label": "授受表达",
-      "pattern": "名詞1（人）に名詞2をもらいます",
-      "lesson": "007",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nわたしはカリナさん（　）CDを借りました。",
-      "answer": "に",
-      "label": "授受表达",
-      "pattern": "名詞1（人）に名詞2をもらいます",
-      "lesson": "007",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“我跟小王学习中文。”",
       "answer": "わたしはワンさんに中国語を習います。",
       "label": "授受表达",
@@ -1325,16 +1197,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nわたしはワンさんを中国語を習います。",
-      "answer": "わたしはワンさんに中国語を習います。",
-      "label": "授受表达",
-      "pattern": "名詞1（人）に名詞2をもらいます",
-      "lesson": "007",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nわたしはワンさん（　）中国語を習います。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\nわたしはワンさんに中国語を習い（　）。",
+      "answer": "ます",
       "label": "授受表达",
       "pattern": "名詞1（人）に名詞2をもらいます",
       "lesson": "007",
@@ -1349,14 +1213,6 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n銀行からお金（　）借りました。",
-      "answer": "を",
-      "label": "授受表达",
-      "pattern": "名詞1（人）に名詞2をもらいます",
-      "lesson": "007",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“那是什么？”",
       "answer": "それは何ですか。",
       "label": "授受表达",
@@ -1365,8 +1221,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n（　）は何ですか。",
-      "answer": "それ",
+      "prompt": "请填写括号中的关键语法：\nそれは何（　）か。",
+      "answer": "です",
       "label": "授受表达",
       "pattern": "名詞1（人）に名詞2をもらいます",
       "lesson": "007",
@@ -1381,36 +1237,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n手帳です。山田さんをもらいました。",
-      "answer": "手帳です。山田さんにもらいました。",
-      "label": "授受表达",
-      "pattern": "名詞1（人）に名詞2をもらいます",
-      "lesson": "007",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n手帳です。山田さん（　）もらいました。",
-      "answer": "に",
-      "label": "授受表达",
-      "pattern": "名詞1（人）に名詞2をもらいます",
-      "lesson": "007",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“我已经发了邮件。”",
       "answer": "わたしはもうメールを送りました。",
       "label": "完成表达",
       "pattern": "もう動詞ました",
       "lesson": "007",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nわたしはもうメールを送り（　）。",
-      "answer": "ました",
-      "label": "完成表达",
-      "pattern": "もう動詞ました",
-      "lesson": "007",
-      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“已经买新干线的车票了吗？”",
@@ -1421,14 +1253,6 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nもう新幹線の切符（　）買いましたか。",
-      "answer": "を",
-      "label": "完成表达",
-      "pattern": "もう動詞ました",
-      "lesson": "007",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“是的，已经买了。”",
       "answer": "はい、もう買いました。",
       "label": "完成表达",
@@ -1437,28 +1261,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nはい、もう買い（　）。",
-      "answer": "ました",
-      "label": "完成表达",
-      "pattern": "もう動詞ました",
-      "lesson": "007",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“已经吃午饭了吗？”",
       "answer": "もう昼ごはんを食べましたか。",
       "label": "完成表达",
       "pattern": "もう動詞ました",
       "lesson": "007",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nもう昼ごはん（　）食べましたか。",
-      "answer": "を",
-      "label": "完成表达",
-      "pattern": "もう動詞ました",
-      "lesson": "007",
-      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“不，还没有。现在吃。”",
@@ -1485,28 +1293,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nもう荷物（　）送りましたか。",
-      "answer": "を",
-      "label": "完成表达",
-      "pattern": "もう動詞ました",
-      "lesson": "007",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“是的，已经寄走了。”",
       "answer": "はい、もう送りました。",
       "label": "完成表达",
       "pattern": "もう動詞ました",
       "lesson": "007",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nはい、もう送り（　）。",
-      "answer": "ました",
-      "label": "完成表达",
-      "pattern": "もう動詞ました",
-      "lesson": "007",
-      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“不，还没寄。”",
@@ -1533,6 +1325,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nいいえ、まだ（　）。",
+      "answer": "です",
+      "label": "完成表达",
+      "pattern": "もう動詞ました",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“这个勺子真漂亮啊！”",
       "answer": "このスプーン、すてきですね。",
       "label": "助词省略",
@@ -1541,8 +1341,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nこのスプーン、すてきです（　）。",
-      "answer": "ね",
+      "prompt": "请填写括号中的关键语法：\nこのスプーン、すてき（　）ね。",
+      "answer": "です",
       "label": "助词省略",
       "pattern": "助詞の省略",
       "lesson": "007",
@@ -1557,8 +1357,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nこのスプーンは、すてきです（　）。",
-      "answer": "ね",
+      "prompt": "请填写括号中的关键语法：\nこのスプーンは、すてき（　）ね。",
+      "answer": "です",
       "label": "助词省略",
       "pattern": "助詞の省略",
       "lesson": "007",
@@ -1573,6 +1373,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nコーヒー、もういかが（　）か。",
+      "answer": "です",
+      "label": "助词省略",
+      "pattern": "助詞の省略",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“再来一杯咖啡怎么样？”",
       "answer": "コーヒーを、もういかがですか。",
       "label": "助词省略",
@@ -1581,8 +1389,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nコーヒー（　）、もういかがですか。",
-      "answer": "を",
+      "prompt": "请填写括号中的关键语法：\nコーヒーを、もういかが（　）か。",
+      "answer": "です",
       "label": "助词省略",
       "pattern": "助詞の省略",
       "lesson": "007",
@@ -1613,6 +1421,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n失礼し（　）。",
+      "answer": "ます",
+      "label": "做客寒暄",
+      "pattern": "いらっしゃい",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“咖啡怎么样？”",
       "answer": "コーヒーはいかがですか。",
       "label": "做客寒暄",
@@ -1621,12 +1437,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nコーヒーはいかが（　）か。",
+      "answer": "です",
+      "label": "做客寒暄",
+      "pattern": "いらっしゃい",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“谢谢。”",
       "answer": "ありがとうございます。",
       "label": "做客寒暄",
       "pattern": "いらっしゃい",
       "lesson": "007",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nありがとうござい（　）。",
+      "answer": "ます",
+      "label": "做客寒暄",
+      "pattern": "いらっしゃい",
+      "lesson": "007",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“请。”",
@@ -1645,6 +1477,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nいただき（　）。",
+      "answer": "ます",
+      "label": "做客寒暄",
+      "pattern": "いらっしゃい",
+      "lesson": "007",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“这个勺子真漂亮啊。”",
       "answer": "このスプーン、すてきですね。",
       "label": "做客寒暄",
@@ -1661,20 +1501,20 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nええ。会社の人（　）もらいました。",
-      "answer": "に",
-      "label": "做客寒暄",
-      "pattern": "いらっしゃい",
-      "lesson": "007",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“是墨西哥的特产。”",
       "answer": "メキシコのお土産です。",
       "label": "做客寒暄",
       "pattern": "いらっしゃい",
       "lesson": "007",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nメキシコのお土産（　）。",
+      "answer": "です",
+      "label": "做客寒暄",
+      "pattern": "いらっしゃい",
+      "lesson": "007",
+      "type": "fill_blank"
     }
   ],
   "training_candidates": [

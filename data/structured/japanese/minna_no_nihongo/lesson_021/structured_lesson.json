@@ -1,0 +1,2456 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "021",
+  "title": "あした雨が降ると思います",
+  "source_files": [
+    "lesson007.md"
+  ],
+  "vocabulary": [
+    {
+      "word": "思います",
+      "reading": "おもいます",
+      "meaning": "想；认为；觉得",
+      "part_of_speech": "动词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "留学します",
+      "reading": "りゅうがくします",
+      "meaning": "留学",
+      "part_of_speech": "动词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "言います",
+      "reading": "いいます",
+      "meaning": "说；讲",
+      "part_of_speech": "动词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "多分",
+      "reading": "たぶん",
+      "meaning": "大概；也许",
+      "part_of_speech": "副词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ニュース",
+      "reading": "ニュース",
+      "meaning": "新闻",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "〜について",
+      "reading": "〜について",
+      "meaning": "关于〜",
+      "part_of_speech": "复合助词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "物価",
+      "reading": "ぶっか",
+      "meaning": "物价",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "かぐや姫",
+      "reading": "かぐやひめ",
+      "meaning": "辉夜姬",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "月",
+      "reading": "つき",
+      "meaning": "月亮",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "意見",
+      "reading": "いけん",
+      "meaning": "意见",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "無駄",
+      "reading": "むだ",
+      "meaning": "浪费；无用",
+      "part_of_speech": "な形容词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お祭りがあります",
+      "reading": "おまつりがあります",
+      "meaning": "举行庆典活动",
+      "part_of_speech": "句子",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "久しぶりですね",
+      "reading": "ひさしぶりですね",
+      "meaning": "好久不见",
+      "part_of_speech": "寒暄语",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "〜でも飲みませんか",
+      "reading": "〜でものみませんか",
+      "meaning": "喝点〜什么的好吗",
+      "part_of_speech": "句型",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ビールでも",
+      "reading": "ビールでも",
+      "meaning": "啤酒什么的",
+      "part_of_speech": "词组",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "試合",
+      "reading": "しあい",
+      "meaning": "比赛",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "勝ちます",
+      "reading": "かちます",
+      "meaning": "赢；获胜",
+      "part_of_speech": "动词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "負けます",
+      "reading": "まけます",
+      "meaning": "输；失败",
+      "part_of_speech": "动词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "もちろん",
+      "reading": "もちろん",
+      "meaning": "当然",
+      "part_of_speech": "副词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "最近",
+      "reading": "さいきん",
+      "meaning": "最近",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "もう帰らないと",
+      "reading": "もうかえらないと",
+      "meaning": "该回去了",
+      "part_of_speech": "句子",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "漫画",
+      "reading": "マンガ",
+      "meaning": "漫画",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "本当",
+      "reading": "ほんとう",
+      "meaning": "真的；真实",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "嘘",
+      "reading": "うそ",
+      "meaning": "谎话；假话",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "辞めます",
+      "reading": "やめます",
+      "meaning": "辞职；退休；戒除",
+      "part_of_speech": "动词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "会社を辞めます",
+      "reading": "かいしゃをやめます",
+      "meaning": "从公司辞职",
+      "part_of_speech": "词组",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ヨーネン",
+      "reading": "ヨーネン",
+      "meaning": "有年公司",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "きっと",
+      "reading": "きっと",
+      "meaning": "一定；必定",
+      "part_of_speech": "副词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "デザイン",
+      "reading": "デザイン",
+      "meaning": "设计",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "役に立ちます",
+      "reading": "やくにたちます",
+      "meaning": "有用；起作用",
+      "part_of_speech": "动词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "自動車",
+      "reading": "じどうしゃ",
+      "meaning": "汽车",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "アニメ",
+      "reading": "アニメ",
+      "meaning": "动画",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "交通",
+      "reading": "こうつう",
+      "meaning": "交通",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "夢",
+      "reading": "ゆめ",
+      "meaning": "梦；梦想",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "キング牧師",
+      "reading": "キングぼくし",
+      "meaning": "马丁・路德・金",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "地球",
+      "reading": "ちきゅう",
+      "meaning": "地球",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "動きます",
+      "reading": "うごきます",
+      "meaning": "转动；移动",
+      "part_of_speech": "动词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ガリレオ",
+      "reading": "ガリレオ",
+      "meaning": "伽利略",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "天才",
+      "reading": "てんさい",
+      "meaning": "天才",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "アインシュタイン",
+      "reading": "アインシュタイン",
+      "meaning": "爱因斯坦",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "フランクリン",
+      "reading": "フランクリン",
+      "meaning": "本杰明・富兰克林",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ガガーリン",
+      "reading": "ガガーリン",
+      "meaning": "加加林",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "話",
+      "reading": "はなし",
+      "meaning": "话；谈话",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "そんなに",
+      "reading": "そんなに",
+      "meaning": "那么；那么地",
+      "part_of_speech": "副词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "すごい",
+      "reading": "すごい",
+      "meaning": "厉害；了不起",
+      "part_of_speech": "い形容词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "本当に",
+      "reading": "ほんとうに",
+      "meaning": "真的",
+      "part_of_speech": "副词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "気をつけます",
+      "reading": "きをつけます",
+      "meaning": "小心；注意",
+      "part_of_speech": "动词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "不便",
+      "reading": "ふべん",
+      "meaning": "不方便",
+      "part_of_speech": "な形容词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "放送",
+      "reading": "ほうそう",
+      "meaning": "广播",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "遊園地",
+      "reading": "ゆうえんち",
+      "meaning": "游乐园",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "天神祭り",
+      "reading": "てんじんまつり",
+      "meaning": "天神祭",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "吉野山",
+      "reading": "よしのやま",
+      "meaning": "吉野山",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "カンガルー",
+      "reading": "カンガルー",
+      "meaning": "袋鼠",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "キャプテン・クック",
+      "reading": "キャプテン・クック",
+      "meaning": "库克船长",
+      "part_of_speech": "名词",
+      "lesson": "021",
+      "source": "lesson007.md"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "推测判断",
+      "pattern": "普通形と思います",
+      "explanation": "思考、推测或判断的内容用助词「と」表示。「と」前面的句子使用普通形。表示否定的推测时，把「と」前面的句子变成否定普通形。な形容词和名词接「と思います」时，使用「だ」的普通形。",
+      "examples": [
+        "わたしはあした雨が降ると思います。",
+        "テレーザちゃんはもう寝たと思います。",
+        "ミラーさんはどこですか。",
+        "たぶんもう帰ったと思います。",
+        "ミラーさんはこのニュースを知っていますか。",
+        "いいえ、知らないと思います。",
+        "仕事と家族とどちらが大切ですか。",
+        "どちらも大切だと思います。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "021"
+    },
+    {
+      "label": "意见询问",
+      "pattern": "名詞についてどう思いますか",
+      "explanation": "询问对方对某件事物的意见或看法时，使用「名詞についてどう思いますか」。「について」表示“关于……”。「どう」后面不加助词「と」。",
+      "examples": [
+        "日本についてどう思いますか。",
+        "物価が高いと思います。",
+        "新しい空港についてどう思いますか。",
+        "きれいですが、ちょっと交通が不便だと思います。",
+        "ケータイは便利ですね。",
+        "わたしもそう思います。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "021"
+    },
+    {
+      "label": "直接引用",
+      "pattern": "「文」と言います",
+      "explanation": "直接引用别人说的话时，把引用内容原封不动地放在「」中，后面接助词「と」和动词「言います」。引用内容的时态不受主句时态影响。",
+      "examples": [
+        "食事のまえに、「いただきます」と言います。",
+        "寝るまえに、「お休みなさい」と言います。",
+        "ミラーさんは「来週東京へ出張します」と言いました。",
+        "かぐや姫は「月へ帰らなければなりません」と言いました。",
+        "そして、月へ帰りました。",
+        "終わり。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "021"
+    },
+    {
+      "label": "间接引用",
+      "pattern": "普通形と言います",
+      "explanation": "把别人说的话概括后再转述时，在「と」前面使用普通形。说话的对象用助词「に」表示。引用部分的时态不受主句时态影响。",
+      "examples": [
+        "ミラーさんは東京へ出張すると言いました。",
+        "わたしは父に留学したいと言いました。",
+        "会議で何か意見を言いましたか。",
+        "はい。むだなコピーが多いと言いました。",
+        "母に月へ行きたいと言いました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "021"
+    },
+    {
+      "label": "确认同意",
+      "pattern": "普通形でしょう",
+      "explanation": "希望得到听话人的同意或确认时，使用「でしょう」。「でしょう」前面使用普通形。但是，接な形容词和名词时，要去掉普通形中的「だ」。",
+      "examples": [
+        "疲れたでしょう？",
+        "あしたパーティーに行くでしょう？",
+        "ええ、行きます。",
+        "北海道は寒かったでしょう？",
+        "いいえ、そんなに寒くなかったです。",
+        "7月に京都でお祭りがあるでしょう？",
+        "ええ、あります。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "021"
+    },
+    {
+      "label": "活动发生",
+      "pattern": "名詞（場所）で名詞があります",
+      "explanation": "当后面的名词是晚会、音乐会、庆典、比赛、事件、灾害、事故等时，「あります」表示举行或发生。活动或事件发生的场所用助词「で」表示。",
+      "examples": [
+        "東京で日本とブラジルのサッカーの試合があります。",
+        "7月に京都でお祭りがあります。",
+        "公園でコンサートがあります。",
+        "遊園地でイベントがあります。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "021"
+    },
+    {
+      "label": "场面表达",
+      "pattern": "名詞（场面）で",
+      "explanation": "事情或言语行为发生的场面、会议、活动等，用助词「で」表示。",
+      "examples": [
+        "会議で何か意見を言いましたか。",
+        "はい。むだなコピーが多いと言いました。",
+        "試合で日本が勝ちました。",
+        "放送でニュースを聞きました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "021"
+    },
+    {
+      "label": "示例邀请",
+      "pattern": "名詞でも動詞ませんか",
+      "explanation": "劝诱或建议对方做某事时，可以用助词「でも」提出一个示例，但并不限定只有这一项。相当于“……什么的”。",
+      "examples": [
+        "ちょっとビールでも飲みませんか。",
+        "コーヒーでも飲みませんか。",
+        "映画でも見ませんか。",
+        "週末、テニスでもしませんか。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "021"
+    },
+    {
+      "label": "必须省略表达",
+      "pattern": "動詞ない形ないと",
+      "explanation": "「動詞ない形ないと」是「動詞ない形ないといけません」省略「いけません」后的形式。「ないといけません」与「なければなりません」意思大致相同，表示必须做某事。句子说到「ないと……」时，常带有“再不……就……”或“必须……”的语气。",
+      "examples": [
+        "もう帰らないと……。",
+        "もう行かないと……。",
+        "明日早いですから、寝ないと……。",
+        "宿題をしないと……。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "021"
+    },
+    {
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "explanation": "与久未见面的人打招呼时，可以说「久しぶりですね」。邀请对方喝点东西时，可以使用「〜でも飲みませんか」。询问对方的预测或判断时，可以说「どちらが勝つと思いますか」。同意对方的看法时，可以说「わたしもそう思います」。",
+      "examples": [
+        "あ、サントスさん、久しぶりですね。",
+        "あ、松本さん、お元気ですか。",
+        "ええ。ちょっとビールでも飲みませんか。",
+        "いいですね。",
+        "今晩10時から日本とブラジルのサッカーの試合がありますね。",
+        "ああ、そうですね。",
+        "サントスさんはどちらが勝つと思いますか。",
+        "もちろんブラジルですよ。",
+        "そうですね。でも、最近日本も強くなりましたよ。",
+        "ええ、わたしもそう思いますが……。",
+        "あ、もう帰らないと……。",
+        "ええ、帰りましょう。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "021"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "わたしはあした雨が降ると思います。",
+      "meaning": "我想明天会下雨。",
+      "label": "推测判断",
+      "pattern": "普通形と思います",
+      "lesson": "021",
+      "source_section": "推测判断"
+    },
+    {
+      "sentence": "テレーザちゃんはもう寝たと思います。",
+      "meaning": "我想特蕾莎已经睡了。",
+      "label": "推测判断",
+      "pattern": "普通形と思います",
+      "lesson": "021",
+      "source_section": "推测判断"
+    },
+    {
+      "sentence": "ミラーさんはどこですか。",
+      "meaning": "米勒先生在哪里？",
+      "label": "推测判断",
+      "pattern": "普通形と思います",
+      "lesson": "021",
+      "source_section": "推测判断"
+    },
+    {
+      "sentence": "たぶんもう帰ったと思います。",
+      "meaning": "我想大概已经回去了。",
+      "label": "推测判断",
+      "pattern": "普通形と思います",
+      "lesson": "021",
+      "source_section": "推测判断"
+    },
+    {
+      "sentence": "ミラーさんはこのニュースを知っていますか。",
+      "meaning": "米勒先生知道这个新闻吗？",
+      "label": "推测判断",
+      "pattern": "普通形と思います",
+      "lesson": "021",
+      "source_section": "推测判断"
+    },
+    {
+      "sentence": "いいえ、知らないと思います。",
+      "meaning": "不，我想他不知道。",
+      "label": "推测判断",
+      "pattern": "普通形と思います",
+      "lesson": "021",
+      "source_section": "推测判断"
+    },
+    {
+      "sentence": "仕事と家族とどちらが大切ですか。",
+      "meaning": "工作和家庭哪个重要？",
+      "label": "推测判断",
+      "pattern": "普通形と思います",
+      "lesson": "021",
+      "source_section": "推测判断"
+    },
+    {
+      "sentence": "どちらも大切だと思います。",
+      "meaning": "我认为两个都重要。",
+      "label": "推测判断",
+      "pattern": "普通形と思います",
+      "lesson": "021",
+      "source_section": "推测判断"
+    },
+    {
+      "sentence": "日本についてどう思いますか。",
+      "meaning": "你觉得日本怎么样？",
+      "label": "意见询问",
+      "pattern": "名詞についてどう思いますか",
+      "lesson": "021",
+      "source_section": "意见询问"
+    },
+    {
+      "sentence": "物価が高いと思います。",
+      "meaning": "我觉得物价很高。",
+      "label": "意见询问",
+      "pattern": "名詞についてどう思いますか",
+      "lesson": "021",
+      "source_section": "意见询问"
+    },
+    {
+      "sentence": "新しい空港についてどう思いますか。",
+      "meaning": "你觉得新机场怎么样？",
+      "label": "意见询问",
+      "pattern": "名詞についてどう思いますか",
+      "lesson": "021",
+      "source_section": "意见询问"
+    },
+    {
+      "sentence": "きれいですが、ちょっと交通が不便だと思います。",
+      "meaning": "很漂亮，但是我觉得交通有点儿不方便。",
+      "label": "意见询问",
+      "pattern": "名詞についてどう思いますか",
+      "lesson": "021",
+      "source_section": "意见询问"
+    },
+    {
+      "sentence": "ケータイは便利ですね。",
+      "meaning": "手机很方便啊。",
+      "label": "意见询问",
+      "pattern": "名詞についてどう思いますか",
+      "lesson": "021",
+      "source_section": "意见询问"
+    },
+    {
+      "sentence": "わたしもそう思います。",
+      "meaning": "我也这样认为。",
+      "label": "意见询问",
+      "pattern": "名詞についてどう思いますか",
+      "lesson": "021",
+      "source_section": "意见询问"
+    },
+    {
+      "sentence": "食事のまえに、「いただきます」と言います。",
+      "meaning": "吃饭前说“我开动了”。",
+      "label": "直接引用",
+      "pattern": "「文」と言います",
+      "lesson": "021",
+      "source_section": "直接引用"
+    },
+    {
+      "sentence": "寝るまえに、「お休みなさい」と言います。",
+      "meaning": "睡觉前说“晚安”。",
+      "label": "直接引用",
+      "pattern": "「文」と言います",
+      "lesson": "021",
+      "source_section": "直接引用"
+    },
+    {
+      "sentence": "ミラーさんは「来週東京へ出張します」と言いました。",
+      "meaning": "米勒先生说：“下周去东京出差。”",
+      "label": "直接引用",
+      "pattern": "「文」と言います",
+      "lesson": "021",
+      "source_section": "直接引用"
+    },
+    {
+      "sentence": "かぐや姫は「月へ帰らなければなりません」と言いました。",
+      "meaning": "辉夜姬说：“我必须回月亮上去。”",
+      "label": "直接引用",
+      "pattern": "「文」と言います",
+      "lesson": "021",
+      "source_section": "直接引用"
+    },
+    {
+      "sentence": "そして、月へ帰りました。",
+      "meaning": "然后回到了月亮。",
+      "label": "直接引用",
+      "pattern": "「文」と言います",
+      "lesson": "021",
+      "source_section": "直接引用"
+    },
+    {
+      "sentence": "終わり。",
+      "meaning": "结束。",
+      "label": "直接引用",
+      "pattern": "「文」と言います",
+      "lesson": "021",
+      "source_section": "直接引用"
+    },
+    {
+      "sentence": "ミラーさんは東京へ出張すると言いました。",
+      "meaning": "米勒先生说他要去东京出差。",
+      "label": "间接引用",
+      "pattern": "普通形と言います",
+      "lesson": "021",
+      "source_section": "间接引用"
+    },
+    {
+      "sentence": "わたしは父に留学したいと言いました。",
+      "meaning": "我对父亲说我想去留学。",
+      "label": "间接引用",
+      "pattern": "普通形と言います",
+      "lesson": "021",
+      "source_section": "间接引用"
+    },
+    {
+      "sentence": "会議で何か意見を言いましたか。",
+      "meaning": "在会议上提了什么意见吗？",
+      "label": "间接引用",
+      "pattern": "普通形と言います",
+      "lesson": "021",
+      "source_section": "间接引用"
+    },
+    {
+      "sentence": "はい。むだなコピーが多いと言いました。",
+      "meaning": "提了。我说无用的复印件太多。",
+      "label": "间接引用",
+      "pattern": "普通形と言います",
+      "lesson": "021",
+      "source_section": "间接引用"
+    },
+    {
+      "sentence": "母に月へ行きたいと言いました。",
+      "meaning": "我对母亲说我也想去月亮。",
+      "label": "间接引用",
+      "pattern": "普通形と言います",
+      "lesson": "021",
+      "source_section": "间接引用"
+    },
+    {
+      "sentence": "疲れたでしょう？",
+      "meaning": "累了吧？",
+      "label": "确认同意",
+      "pattern": "普通形でしょう",
+      "lesson": "021",
+      "source_section": "确认同意"
+    },
+    {
+      "sentence": "あしたパーティーに行くでしょう？",
+      "meaning": "明天去参加聚会吧？",
+      "label": "确认同意",
+      "pattern": "普通形でしょう",
+      "lesson": "021",
+      "source_section": "确认同意"
+    },
+    {
+      "sentence": "ええ、行きます。",
+      "meaning": "是的，去。",
+      "label": "确认同意",
+      "pattern": "普通形でしょう",
+      "lesson": "021",
+      "source_section": "确认同意"
+    },
+    {
+      "sentence": "北海道は寒かったでしょう？",
+      "meaning": "北海道很冷吧？",
+      "label": "确认同意",
+      "pattern": "普通形でしょう",
+      "lesson": "021",
+      "source_section": "确认同意"
+    },
+    {
+      "sentence": "いいえ、そんなに寒くなかったです。",
+      "meaning": "不，没有那么冷。",
+      "label": "确认同意",
+      "pattern": "普通形でしょう",
+      "lesson": "021",
+      "source_section": "确认同意"
+    },
+    {
+      "sentence": "7月に京都でお祭りがあるでしょう？",
+      "meaning": "7月京都有祭典吧？",
+      "label": "确认同意",
+      "pattern": "普通形でしょう",
+      "lesson": "021",
+      "source_section": "确认同意"
+    },
+    {
+      "sentence": "ええ、あります。",
+      "meaning": "是的，有。",
+      "label": "确认同意",
+      "pattern": "普通形でしょう",
+      "lesson": "021",
+      "source_section": "确认同意"
+    },
+    {
+      "sentence": "東京で日本とブラジルのサッカーの試合があります。",
+      "meaning": "在东京举行日本和巴西的足球比赛。",
+      "label": "活动发生",
+      "pattern": "名詞（場所）で名詞があります",
+      "lesson": "021",
+      "source_section": "活动发生"
+    },
+    {
+      "sentence": "7月に京都でお祭りがあります。",
+      "meaning": "7月在京都有祭典。",
+      "label": "活动发生",
+      "pattern": "名詞（場所）で名詞があります",
+      "lesson": "021",
+      "source_section": "活动发生"
+    },
+    {
+      "sentence": "公園でコンサートがあります。",
+      "meaning": "公园里有音乐会。",
+      "label": "活动发生",
+      "pattern": "名詞（場所）で名詞があります",
+      "lesson": "021",
+      "source_section": "活动发生"
+    },
+    {
+      "sentence": "遊園地でイベントがあります。",
+      "meaning": "游乐园里有活动。",
+      "label": "活动发生",
+      "pattern": "名詞（場所）で名詞があります",
+      "lesson": "021",
+      "source_section": "活动发生"
+    },
+    {
+      "sentence": "会議で何か意見を言いましたか。",
+      "meaning": "在会议上提了什么意见吗？",
+      "label": "场面表达",
+      "pattern": "名詞（场面）で",
+      "lesson": "021",
+      "source_section": "场面表达"
+    },
+    {
+      "sentence": "はい。むだなコピーが多いと言いました。",
+      "meaning": "提了。我说无用的复印件太多。",
+      "label": "场面表达",
+      "pattern": "名詞（场面）で",
+      "lesson": "021",
+      "source_section": "场面表达"
+    },
+    {
+      "sentence": "試合で日本が勝ちました。",
+      "meaning": "日本在比赛中获胜了。",
+      "label": "场面表达",
+      "pattern": "名詞（场面）で",
+      "lesson": "021",
+      "source_section": "场面表达"
+    },
+    {
+      "sentence": "放送でニュースを聞きました。",
+      "meaning": "通过广播听到了新闻。",
+      "label": "场面表达",
+      "pattern": "名詞（场面）で",
+      "lesson": "021",
+      "source_section": "场面表达"
+    },
+    {
+      "sentence": "ちょっとビールでも飲みませんか。",
+      "meaning": "喝点啤酒什么的好吗？",
+      "label": "示例邀请",
+      "pattern": "名詞でも動詞ませんか",
+      "lesson": "021",
+      "source_section": "示例邀请"
+    },
+    {
+      "sentence": "コーヒーでも飲みませんか。",
+      "meaning": "喝点咖啡什么的好吗？",
+      "label": "示例邀请",
+      "pattern": "名詞でも動詞ませんか",
+      "lesson": "021",
+      "source_section": "示例邀请"
+    },
+    {
+      "sentence": "映画でも見ませんか。",
+      "meaning": "看看电影什么的好吗？",
+      "label": "示例邀请",
+      "pattern": "名詞でも動詞ませんか",
+      "lesson": "021",
+      "source_section": "示例邀请"
+    },
+    {
+      "sentence": "週末、テニスでもしませんか。",
+      "meaning": "周末打打网球什么的好吗？",
+      "label": "示例邀请",
+      "pattern": "名詞でも動詞ませんか",
+      "lesson": "021",
+      "source_section": "示例邀请"
+    },
+    {
+      "sentence": "もう帰らないと……。",
+      "meaning": "该回去了……",
+      "label": "必须省略表达",
+      "pattern": "動詞ない形ないと",
+      "lesson": "021",
+      "source_section": "必须省略表达"
+    },
+    {
+      "sentence": "もう行かないと……。",
+      "meaning": "该走了……",
+      "label": "必须省略表达",
+      "pattern": "動詞ない形ないと",
+      "lesson": "021",
+      "source_section": "必须省略表达"
+    },
+    {
+      "sentence": "明日早いですから、寝ないと……。",
+      "meaning": "因为明天要早起，所以该睡了……",
+      "label": "必须省略表达",
+      "pattern": "動詞ない形ないと",
+      "lesson": "021",
+      "source_section": "必须省略表达"
+    },
+    {
+      "sentence": "宿題をしないと……。",
+      "meaning": "必须做作业了……",
+      "label": "必须省略表达",
+      "pattern": "動詞ない形ないと",
+      "lesson": "021",
+      "source_section": "必须省略表达"
+    },
+    {
+      "sentence": "あ、サントスさん、久しぶりですね。",
+      "meaning": "啊，桑托斯先生，好久不见。",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "source_section": "讨论比赛"
+    },
+    {
+      "sentence": "あ、松本さん、お元気ですか。",
+      "meaning": "啊，松本先生，您好吗？",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "source_section": "讨论比赛"
+    },
+    {
+      "sentence": "ええ。ちょっとビールでも飲みませんか。",
+      "meaning": "很好。一起喝点啤酒什么的好吗？",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "source_section": "讨论比赛"
+    },
+    {
+      "sentence": "いいですね。",
+      "meaning": "好啊。",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "source_section": "讨论比赛"
+    },
+    {
+      "sentence": "今晩10時から日本とブラジルのサッカーの試合がありますね。",
+      "meaning": "今晚10点开始有日本和巴西的足球比赛啊。",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "source_section": "讨论比赛"
+    },
+    {
+      "sentence": "ああ、そうですね。",
+      "meaning": "啊，是啊。",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "source_section": "讨论比赛"
+    },
+    {
+      "sentence": "サントスさんはどちらが勝つと思いますか。",
+      "meaning": "桑托斯先生认为哪一方会赢？",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "source_section": "讨论比赛"
+    },
+    {
+      "sentence": "もちろんブラジルですよ。",
+      "meaning": "当然是巴西。",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "source_section": "讨论比赛"
+    },
+    {
+      "sentence": "そうですね。でも、最近日本も強くなりましたよ。",
+      "meaning": "是啊。不过最近日本也变强了。",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "source_section": "讨论比赛"
+    },
+    {
+      "sentence": "ええ、わたしもそう思いますが……。",
+      "meaning": "是的，我也这样认为，不过……",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "source_section": "讨论比赛"
+    },
+    {
+      "sentence": "あ、もう帰らないと……。",
+      "meaning": "啊，该回去了……",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "source_section": "讨论比赛"
+    },
+    {
+      "sentence": "ええ、帰りましょう。",
+      "meaning": "好，回去吧。",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "source_section": "讨论比赛"
+    }
+  ],
+  "dialogues": [],
+  "exercises": [
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我想明天会下雨。”",
+      "answer": "わたしはあした雨が降ると思います。",
+      "label": "推测判断",
+      "pattern": "普通形と思います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしはあした雨が降ると思い（　）。",
+      "answer": "ます",
+      "label": "推测判断",
+      "pattern": "普通形と思います",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我想特蕾莎已经睡了。”",
+      "answer": "テレーザちゃんはもう寝たと思います。",
+      "label": "推测判断",
+      "pattern": "普通形と思います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nテレーザちゃんはもう寝たと思い（　）。",
+      "answer": "ます",
+      "label": "推测判断",
+      "pattern": "普通形と思います",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生在哪里？”",
+      "answer": "ミラーさんはどこですか。",
+      "label": "推测判断",
+      "pattern": "普通形と思います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nミラーさんはどこ（　）か。",
+      "answer": "です",
+      "label": "推测判断",
+      "pattern": "普通形と思います",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我想大概已经回去了。”",
+      "answer": "たぶんもう帰ったと思います。",
+      "label": "推测判断",
+      "pattern": "普通形と思います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nたぶんもう帰ったと思い（　）。",
+      "answer": "ます",
+      "label": "推测判断",
+      "pattern": "普通形と思います",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生知道这个新闻吗？”",
+      "answer": "ミラーさんはこのニュースを知っていますか。",
+      "label": "推测判断",
+      "pattern": "普通形と思います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nミラーさんはこのニュースを知ってい（　）か。",
+      "answer": "ます",
+      "label": "推测判断",
+      "pattern": "普通形と思います",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，我想他不知道。”",
+      "answer": "いいえ、知らないと思います。",
+      "label": "推测判断",
+      "pattern": "普通形と思います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいいえ、知らないと思い（　）。",
+      "answer": "ます",
+      "label": "推测判断",
+      "pattern": "普通形と思います",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“工作和家庭哪个重要？”",
+      "answer": "仕事と家族とどちらが大切ですか。",
+      "label": "推测判断",
+      "pattern": "普通形と思います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n仕事と家族とどちらが大切（　）か。",
+      "answer": "です",
+      "label": "推测判断",
+      "pattern": "普通形と思います",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我认为两个都重要。”",
+      "answer": "どちらも大切だと思います。",
+      "label": "推测判断",
+      "pattern": "普通形と思います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nどちらも大切だと思い（　）。",
+      "answer": "ます",
+      "label": "推测判断",
+      "pattern": "普通形と思います",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“你觉得日本怎么样？”",
+      "answer": "日本についてどう思いますか。",
+      "label": "意见询问",
+      "pattern": "名詞についてどう思いますか",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n日本についてどう思い（　）か。",
+      "answer": "ます",
+      "label": "意见询问",
+      "pattern": "名詞についてどう思いますか",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我觉得物价很高。”",
+      "answer": "物価が高いと思います。",
+      "label": "意见询问",
+      "pattern": "名詞についてどう思いますか",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n物価が高いと思い（　）。",
+      "answer": "ます",
+      "label": "意见询问",
+      "pattern": "名詞についてどう思いますか",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“你觉得新机场怎么样？”",
+      "answer": "新しい空港についてどう思いますか。",
+      "label": "意见询问",
+      "pattern": "名詞についてどう思いますか",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n新しい空港についてどう思い（　）か。",
+      "answer": "ます",
+      "label": "意见询问",
+      "pattern": "名詞についてどう思いますか",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“很漂亮，但是我觉得交通有点儿不方便。”",
+      "answer": "きれいですが、ちょっと交通が不便だと思います。",
+      "label": "意见询问",
+      "pattern": "名詞についてどう思いますか",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nきれいですが、ちょっと交通が不便だと思い（　）。",
+      "answer": "ます",
+      "label": "意见询问",
+      "pattern": "名詞についてどう思いますか",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“手机很方便啊。”",
+      "answer": "ケータイは便利ですね。",
+      "label": "意见询问",
+      "pattern": "名詞についてどう思いますか",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nケータイは便利（　）ね。",
+      "answer": "です",
+      "label": "意见询问",
+      "pattern": "名詞についてどう思いますか",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我也这样认为。”",
+      "answer": "わたしもそう思います。",
+      "label": "意见询问",
+      "pattern": "名詞についてどう思いますか",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしもそう思い（　）。",
+      "answer": "ます",
+      "label": "意见询问",
+      "pattern": "名詞についてどう思いますか",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“吃饭前说“我开动了”。”",
+      "answer": "食事のまえに、「いただきます」と言います。",
+      "label": "直接引用",
+      "pattern": "「文」と言います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n食事のまえに、「いただきます」と言い（　）。",
+      "answer": "ます",
+      "label": "直接引用",
+      "pattern": "「文」と言います",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“睡觉前说“晚安”。”",
+      "answer": "寝るまえに、「お休みなさい」と言います。",
+      "label": "直接引用",
+      "pattern": "「文」と言います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n寝るまえに、「お休みなさい」と言い（　）。",
+      "answer": "ます",
+      "label": "直接引用",
+      "pattern": "「文」と言います",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生说：“下周去东京出差。””",
+      "answer": "ミラーさんは「来週東京へ出張します」と言いました。",
+      "label": "直接引用",
+      "pattern": "「文」と言います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“辉夜姬说：“我必须回月亮上去。””",
+      "answer": "かぐや姫は「月へ帰らなければなりません」と言いました。",
+      "label": "直接引用",
+      "pattern": "「文」と言います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nかぐや姫は「月へ帰らないければなりません」と言いました。",
+      "answer": "かぐや姫は「月へ帰らなければなりません」と言いました。",
+      "label": "直接引用",
+      "pattern": "「文」と言います",
+      "lesson": "021",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nかぐや姫は「月へ帰ら（　）」と言いました。",
+      "answer": "なければなりません",
+      "label": "直接引用",
+      "pattern": "「文」と言います",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“然后回到了月亮。”",
+      "answer": "そして、月へ帰りました。",
+      "label": "直接引用",
+      "pattern": "「文」と言います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“结束。”",
+      "answer": "終わり。",
+      "label": "直接引用",
+      "pattern": "「文」と言います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生说他要去东京出差。”",
+      "answer": "ミラーさんは東京へ出張すると言いました。",
+      "label": "间接引用",
+      "pattern": "普通形と言います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我对父亲说我想去留学。”",
+      "answer": "わたしは父に留学したいと言いました。",
+      "label": "间接引用",
+      "pattern": "普通形と言います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在会议上提了什么意见吗？”",
+      "answer": "会議で何か意見を言いましたか。",
+      "label": "间接引用",
+      "pattern": "普通形と言います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“提了。我说无用的复印件太多。”",
+      "answer": "はい。むだなコピーが多いと言いました。",
+      "label": "间接引用",
+      "pattern": "普通形と言います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我对母亲说我也想去月亮。”",
+      "answer": "母に月へ行きたいと言いました。",
+      "label": "间接引用",
+      "pattern": "普通形と言います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“累了吧？”",
+      "answer": "疲れたでしょう？",
+      "label": "确认同意",
+      "pattern": "普通形でしょう",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“明天去参加聚会吧？”",
+      "answer": "あしたパーティーに行くでしょう？",
+      "label": "确认同意",
+      "pattern": "普通形でしょう",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是的，去。”",
+      "answer": "ええ、行きます。",
+      "label": "确认同意",
+      "pattern": "普通形でしょう",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nええ、行き（　）。",
+      "answer": "ます",
+      "label": "确认同意",
+      "pattern": "普通形でしょう",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“北海道很冷吧？”",
+      "answer": "北海道は寒かったでしょう？",
+      "label": "确认同意",
+      "pattern": "普通形でしょう",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，没有那么冷。”",
+      "answer": "いいえ、そんなに寒くなかったです。",
+      "label": "确认同意",
+      "pattern": "普通形でしょう",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいいえ、そんなに寒くなかった（　）。",
+      "answer": "です",
+      "label": "确认同意",
+      "pattern": "普通形でしょう",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“7月京都有祭典吧？”",
+      "answer": "7月に京都でお祭りがあるでしょう？",
+      "label": "确认同意",
+      "pattern": "普通形でしょう",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是的，有。”",
+      "answer": "ええ、あります。",
+      "label": "确认同意",
+      "pattern": "普通形でしょう",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nええ、あり（　）。",
+      "answer": "ます",
+      "label": "确认同意",
+      "pattern": "普通形でしょう",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在东京举行日本和巴西的足球比赛。”",
+      "answer": "東京で日本とブラジルのサッカーの試合があります。",
+      "label": "活动发生",
+      "pattern": "名詞（場所）で名詞があります",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n東京で日本とブラジルのサッカーの試合があり（　）。",
+      "answer": "ます",
+      "label": "活动发生",
+      "pattern": "名詞（場所）で名詞があります",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“7月在京都有祭典。”",
+      "answer": "7月に京都でお祭りがあります。",
+      "label": "活动发生",
+      "pattern": "名詞（場所）で名詞があります",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n7月に京都でお祭りがあり（　）。",
+      "answer": "ます",
+      "label": "活动发生",
+      "pattern": "名詞（場所）で名詞があります",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“公园里有音乐会。”",
+      "answer": "公園でコンサートがあります。",
+      "label": "活动发生",
+      "pattern": "名詞（場所）で名詞があります",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n公園でコンサートがあり（　）。",
+      "answer": "ます",
+      "label": "活动发生",
+      "pattern": "名詞（場所）で名詞があります",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“游乐园里有活动。”",
+      "answer": "遊園地でイベントがあります。",
+      "label": "活动发生",
+      "pattern": "名詞（場所）で名詞があります",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n遊園地でイベントがあり（　）。",
+      "answer": "ます",
+      "label": "活动发生",
+      "pattern": "名詞（場所）で名詞があります",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“日本在比赛中获胜了。”",
+      "answer": "試合で日本が勝ちました。",
+      "label": "场面表达",
+      "pattern": "名詞（场面）で",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“通过广播听到了新闻。”",
+      "answer": "放送でニュースを聞きました。",
+      "label": "场面表达",
+      "pattern": "名詞（场面）で",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“喝点啤酒什么的好吗？”",
+      "answer": "ちょっとビールでも飲みませんか。",
+      "label": "示例邀请",
+      "pattern": "名詞でも動詞ませんか",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nちょっとビールでも飲み（　）か。",
+      "answer": "ません",
+      "label": "示例邀请",
+      "pattern": "名詞でも動詞ませんか",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“喝点咖啡什么的好吗？”",
+      "answer": "コーヒーでも飲みませんか。",
+      "label": "示例邀请",
+      "pattern": "名詞でも動詞ませんか",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nコーヒーでも飲み（　）か。",
+      "answer": "ません",
+      "label": "示例邀请",
+      "pattern": "名詞でも動詞ませんか",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“看看电影什么的好吗？”",
+      "answer": "映画でも見ませんか。",
+      "label": "示例邀请",
+      "pattern": "名詞でも動詞ませんか",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n映画でも見（　）か。",
+      "answer": "ません",
+      "label": "示例邀请",
+      "pattern": "名詞でも動詞ませんか",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“周末打打网球什么的好吗？”",
+      "answer": "週末、テニスでもしませんか。",
+      "label": "示例邀请",
+      "pattern": "名詞でも動詞ませんか",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n週末、テニスでもし（　）か。",
+      "answer": "ません",
+      "label": "示例邀请",
+      "pattern": "名詞でも動詞ませんか",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“该回去了……”",
+      "answer": "もう帰らないと……。",
+      "label": "必须省略表达",
+      "pattern": "動詞ない形ないと",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“该走了……”",
+      "answer": "もう行かないと……。",
+      "label": "必须省略表达",
+      "pattern": "動詞ない形ないと",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“因为明天要早起，所以该睡了……”",
+      "answer": "明日早いですから、寝ないと……。",
+      "label": "必须省略表达",
+      "pattern": "動詞ない形ないと",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“必须做作业了……”",
+      "answer": "宿題をしないと……。",
+      "label": "必须省略表达",
+      "pattern": "動詞ない形ないと",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“啊，桑托斯先生，好久不见。”",
+      "answer": "あ、サントスさん、久しぶりですね。",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあ、サントスさん、久しぶり（　）ね。",
+      "answer": "です",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“啊，松本先生，您好吗？”",
+      "answer": "あ、松本さん、お元気ですか。",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあ、松本さん、お元気（　）か。",
+      "answer": "です",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“很好。一起喝点啤酒什么的好吗？”",
+      "answer": "ええ。ちょっとビールでも飲みませんか。",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nええ。ちょっとビールでも飲み（　）か。",
+      "answer": "ません",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“好啊。”",
+      "answer": "いいですね。",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいい（　）ね。",
+      "answer": "です",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“今晚10点开始有日本和巴西的足球比赛啊。”",
+      "answer": "今晩10時から日本とブラジルのサッカーの試合がありますね。",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n今晩10時から日本とブラジルのサッカーの試合があり（　）ね。",
+      "answer": "ます",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“啊，是啊。”",
+      "answer": "ああ、そうですね。",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nああ、そう（　）ね。",
+      "answer": "です",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“桑托斯先生认为哪一方会赢？”",
+      "answer": "サントスさんはどちらが勝つと思いますか。",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nサントスさんはどちらが勝つと思い（　）か。",
+      "answer": "ます",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“当然是巴西。”",
+      "answer": "もちろんブラジルですよ。",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nもちろんブラジル（　）よ。",
+      "answer": "です",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是啊。不过最近日本也变强了。”",
+      "answer": "そうですね。でも、最近日本も強くなりましたよ。",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是的，我也这样认为，不过……”",
+      "answer": "ええ、わたしもそう思いますが……。",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“啊，该回去了……”",
+      "answer": "あ、もう帰らないと……。",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“好，回去吧。”",
+      "answer": "ええ、帰りましょう。",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "lesson": "021",
+      "type": "translate_zh_to_ja"
+    }
+  ],
+  "training_candidates": [
+    {
+      "text": "わたしはあした雨が降ると思います。",
+      "label": "推测判断",
+      "pattern": "普通形と思います",
+      "explanation": "「雨が降る」是推测的内容。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "テレーザちゃんはもう寝たと思います。",
+      "label": "推测判断",
+      "pattern": "動詞た形と思います",
+      "explanation": "对已经发生的事情进行推测。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんはどこですか。",
+      "label": "推测判断",
+      "pattern": "名詞はどこですか",
+      "explanation": "询问人物所在。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "たぶんもう帰ったと思います。",
+      "label": "推测判断",
+      "pattern": "たぶん普通形と思います",
+      "explanation": "「たぶん」表示大概、也许。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんはこのニュースを知っていますか。",
+      "label": "推测判断",
+      "pattern": "動詞ていますか",
+      "explanation": "询问是否知道某事。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、知らないと思います。",
+      "label": "推测判断",
+      "pattern": "動詞ない形と思います",
+      "explanation": "否定的推测在「と」前用否定普通形。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "仕事と家族とどちらが大切ですか。",
+      "label": "推测判断",
+      "pattern": "名詞と名詞とどちらがな形容詞ですか",
+      "explanation": "询问两者哪个更重要。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どちらも大切だと思います。",
+      "label": "推测判断",
+      "pattern": "な形容詞だと思います",
+      "explanation": "な形容词接「と思います」时使用「だ」。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "日本についてどう思いますか。",
+      "label": "意见询问",
+      "pattern": "名詞についてどう思いますか",
+      "explanation": "询问对日本的看法。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "物価が高いと思います。",
+      "label": "意见询问",
+      "pattern": "普通形と思います",
+      "explanation": "说明自己认为物价高。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "新しい空港についてどう思いますか。",
+      "label": "意见询问",
+      "pattern": "名詞についてどう思いますか",
+      "explanation": "询问对新机场的意见。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きれいですが、ちょっと交通が不便だと思います。",
+      "label": "意见询问",
+      "pattern": "な形容詞だと思います",
+      "explanation": "表达对新机场的具体评价。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ケータイは便利ですね。",
+      "label": "意见询问",
+      "pattern": "な形容詞ですね",
+      "explanation": "提出自己的看法并寻求共鸣。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしもそう思います。",
+      "label": "意见询问",
+      "pattern": "わたしもそう思います",
+      "explanation": "表示同意对方的意见。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "食事のまえに、「いただきます」と言います。",
+      "label": "直接引用",
+      "pattern": "「文」と言います",
+      "explanation": "直接引用吃饭前说的话。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "寝るまえに、「お休みなさい」と言います。",
+      "label": "直接引用",
+      "pattern": "「文」と言います",
+      "explanation": "引用睡觉前的固定表达。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんは「来週東京へ出張します」と言いました。",
+      "label": "直接引用",
+      "pattern": "「文」と言いました",
+      "explanation": "直接引用米勒先生说的话。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "かぐや姫は「月へ帰らなければなりません」と言いました。",
+      "label": "直接引用",
+      "pattern": "「文」と言いました",
+      "explanation": "引用辉夜姬的话。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そして、月へ帰りました。",
+      "label": "直接引用",
+      "pattern": "動詞ました",
+      "explanation": "说明引用之后发生的事情。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "終わり。",
+      "label": "直接引用",
+      "pattern": "名詞",
+      "explanation": "表示故事结束。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんは東京へ出張すると言いました。",
+      "label": "间接引用",
+      "pattern": "普通形と言いました",
+      "explanation": "概括并转述米勒先生说的话。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしは父に留学したいと言いました。",
+      "label": "间接引用",
+      "pattern": "人に普通形と言いました",
+      "explanation": "「父に」表示说话的对象。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "会議で何か意見を言いましたか。",
+      "label": "间接引用",
+      "pattern": "場所で意見を言いましたか",
+      "explanation": "询问在会议上说了什么。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい。むだなコピーが多いと言いました。",
+      "label": "间接引用",
+      "pattern": "普通形と言いました",
+      "explanation": "转述自己在会议上的意见。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "母に月へ行きたいと言いました。",
+      "label": "间接引用",
+      "pattern": "人に普通形と言いました",
+      "explanation": "说明向母亲表达自己的愿望。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "疲れたでしょう？",
+      "label": "确认同意",
+      "pattern": "動詞た形でしょう",
+      "explanation": "确认对方已经累了。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あしたパーティーに行くでしょう？",
+      "label": "确认同意",
+      "pattern": "動詞辞書形でしょう",
+      "explanation": "确认对方明天的计划。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ええ、行きます。",
+      "label": "确认同意",
+      "pattern": "ええ、動詞ます",
+      "explanation": "肯定回答。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "北海道は寒かったでしょう？",
+      "label": "确认同意",
+      "pattern": "い形容詞かったでしょう",
+      "explanation": "确认对方过去的感受。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、そんなに寒くなかったです。",
+      "label": "确认同意",
+      "pattern": "そんなにい形容詞くなかったです",
+      "explanation": "否定对方的推测。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "7月に京都でお祭りがあるでしょう？",
+      "label": "确认同意",
+      "pattern": "名詞があるでしょう",
+      "explanation": "确认某项活动是否举行。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ええ、あります。",
+      "label": "确认同意",
+      "pattern": "ええ、あります",
+      "explanation": "肯定回答。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "東京で日本とブラジルのサッカーの試合があります。",
+      "label": "活动发生",
+      "pattern": "場所で名詞があります",
+      "explanation": "「東京で」表示比赛举行的场所。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "7月に京都でお祭りがあります。",
+      "label": "活动发生",
+      "pattern": "時間に場所で名詞があります",
+      "explanation": "说明祭典的时间和地点。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "公園でコンサートがあります。",
+      "label": "活动发生",
+      "pattern": "場所で名詞があります",
+      "explanation": "表示音乐会在公园举行。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "遊園地でイベントがあります。",
+      "label": "活动发生",
+      "pattern": "場所で名詞があります",
+      "explanation": "表示活动在游乐园举行。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "会議で何か意見を言いましたか。",
+      "label": "场面表达",
+      "pattern": "名詞で動詞ましたか",
+      "explanation": "「会議で」表示发表意见的场面。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい。むだなコピーが多いと言いました。",
+      "label": "场面表达",
+      "pattern": "普通形と言いました",
+      "explanation": "说明在会议上发表的意见。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "試合で日本が勝ちました。",
+      "label": "场面表达",
+      "pattern": "名詞で動詞ました",
+      "explanation": "表示比赛这一场面。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "放送でニュースを聞きました。",
+      "label": "场面表达",
+      "pattern": "名詞で動詞ました",
+      "explanation": "「で」表示获取信息的方式或场面。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ちょっとビールでも飲みませんか。",
+      "label": "示例邀请",
+      "pattern": "名詞でも動詞ませんか",
+      "explanation": "以啤酒为例提出邀请。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "コーヒーでも飲みませんか。",
+      "label": "示例邀请",
+      "pattern": "名詞でも動詞ませんか",
+      "explanation": "提出喝点东西的建议。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "映画でも見ませんか。",
+      "label": "示例邀请",
+      "pattern": "名詞でも動詞ませんか",
+      "explanation": "提出看电影等活动的建议。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "週末、テニスでもしませんか。",
+      "label": "示例邀请",
+      "pattern": "名詞でもしませんか",
+      "explanation": "提出周末活动建议。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "もう帰らないと……。",
+      "label": "必须省略表达",
+      "pattern": "動詞ない形ないと",
+      "explanation": "省略「いけません」，表示必须回去。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "もう行かないと……。",
+      "label": "必须省略表达",
+      "pattern": "動詞ない形ないと",
+      "explanation": "表示该走了。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "明日早いですから、寝ないと……。",
+      "label": "必须省略表达",
+      "pattern": "動詞ない形ないと",
+      "explanation": "根据原因说明必须睡觉。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "宿題をしないと……。",
+      "label": "必须省略表达",
+      "pattern": "動詞ない形ないと",
+      "explanation": "表示必须做作业。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あ、サントスさん、久しぶりですね。",
+      "label": "讨论比赛",
+      "pattern": "久しぶりですね",
+      "explanation": "久未见面时的问候。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あ、松本さん、お元気ですか。",
+      "label": "讨论比赛",
+      "pattern": "お元気ですか",
+      "explanation": "询问对方近况。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ええ。ちょっとビールでも飲みませんか。",
+      "label": "讨论比赛",
+      "pattern": "名詞でも動詞ませんか",
+      "explanation": "邀请对方喝点东西。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいですね。",
+      "label": "讨论比赛",
+      "pattern": "いいですね",
+      "explanation": "接受邀请。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "今晩10時から日本とブラジルのサッカーの試合がありますね。",
+      "label": "讨论比赛",
+      "pattern": "場所で名詞があります",
+      "explanation": "说明比赛的时间和对阵双方。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ああ、そうですね。",
+      "label": "讨论比赛",
+      "pattern": "そうですね",
+      "explanation": "表示想起并同意。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "サントスさんはどちらが勝つと思いますか。",
+      "label": "讨论比赛",
+      "pattern": "疑問詞が普通形と思いますか",
+      "explanation": "询问对方对比赛结果的预测。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "もちろんブラジルですよ。",
+      "label": "讨论比赛",
+      "pattern": "もちろん名詞です",
+      "explanation": "强调自己的判断。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そうですね。でも、最近日本も強くなりましたよ。",
+      "label": "讨论比赛",
+      "pattern": "い形容詞くなりました",
+      "explanation": "说明日本队最近变强。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ええ、わたしもそう思いますが……。",
+      "label": "讨论比赛",
+      "pattern": "わたしもそう思います",
+      "explanation": "表示同意，同时保留不同看法。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あ、もう帰らないと……。",
+      "label": "讨论比赛",
+      "pattern": "動詞ない形ないと",
+      "explanation": "表示必须回去。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ええ、帰りましょう。",
+      "label": "讨论比赛",
+      "pattern": "動詞ましょう",
+      "explanation": "提议一起回去。",
+      "lesson": "021",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    }
+  ],
+  "notes": [
+    "Incremental import batch: 20260802_121825_774a88c6",
+    "Exercises regenerated from structured examples."
+  ]
+}

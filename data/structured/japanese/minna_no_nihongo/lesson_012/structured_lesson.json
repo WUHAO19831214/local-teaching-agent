@@ -4,7 +4,7 @@
   "lesson": "012",
   "title": "雨でした",
   "source_files": [
-    "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent-inputs/minna_lesson007/lesson007.md"
+    "lesson007.md"
   ],
   "vocabulary": [
     {
@@ -1009,6 +1009,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nきのうは雨（　）。",
+      "answer": "でした",
+      "label": "名词形容动词过去",
+      "pattern": "名詞／な形容詞でした",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“昨天的考试不容易。”",
       "answer": "きのうの試験は簡単じゃありませんでした。",
       "label": "名词形容动词过去",
@@ -1031,6 +1039,14 @@
       "pattern": "名詞／な形容詞でした",
       "lesson": "012",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n京都は静か（　）か。",
+      "answer": "でした",
+      "label": "名词形容动词过去",
+      "pattern": "名詞／な形容詞でした",
+      "lesson": "012",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“不，不安静。”",
@@ -1057,6 +1073,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nきのうのパーティーはどう（　）か。",
+      "answer": "でした",
+      "label": "名词形容动词过去",
+      "pattern": "名詞／な形容詞でした",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“非常热闹。”",
       "answer": "とてもにぎやかでした。",
       "label": "名词形容动词过去",
@@ -1065,8 +1089,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nとても（　）ぎやかでした。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\nとてもにぎやか（　）。",
+      "answer": "でした",
       "label": "名词形容动词过去",
       "pattern": "名詞／な形容詞でした",
       "lesson": "012",
@@ -1081,12 +1105,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nきのうは寒かった（　）。",
+      "answer": "です",
+      "label": "い形容词过去",
+      "pattern": "い形容詞かったです／い形容詞くなかったです",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“昨天很热。”",
       "answer": "きのうは暑かったです。",
       "label": "い形容词过去",
       "pattern": "い形容詞かったです／い形容詞くなかったです",
       "lesson": "012",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nきのうは暑かった（　）。",
+      "answer": "です",
+      "label": "い形容词过去",
+      "pattern": "い形容詞かったです／い形容詞くなかったです",
+      "lesson": "012",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“昨天的晚会不太有意思。”",
@@ -1097,12 +1137,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nきのうのパーティーはあまり楽しくなかった（　）。",
+      "answer": "です",
+      "label": "い形容词过去",
+      "pattern": "い形容詞かったです／い形容詞くなかったです",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“旅行愉快吗？”",
       "answer": "旅行は楽しかったですか。",
       "label": "い形容词过去",
       "pattern": "い形容詞かったです／い形容詞くなかったです",
       "lesson": "012",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n旅行は楽しかった（　）か。",
+      "answer": "です",
+      "label": "い形容词过去",
+      "pattern": "い形容詞かったです／い形容詞くなかったです",
+      "lesson": "012",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“是的，很愉快。”",
@@ -1113,12 +1169,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nはい、楽しかった（　）。",
+      "answer": "です",
+      "label": "い形容词过去",
+      "pattern": "い形容詞かったです／い形容詞くなかったです",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“天气好吗？”",
       "answer": "天気はよかったですか。",
       "label": "い形容词过去",
       "pattern": "い形容詞かったです／い形容詞くなかったです",
       "lesson": "012",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n天気はよかった（　）か。",
+      "answer": "です",
+      "label": "い形容词过去",
+      "pattern": "い形容詞かったです／い形容詞くなかったです",
+      "lesson": "012",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“不，不太好。”",
@@ -1129,12 +1201,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nいいえ、あまりよくなかった（　）。",
+      "answer": "です",
+      "label": "い形容词过去",
+      "pattern": "い形容詞かったです／い形容詞くなかったです",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“北海道比九州大。”",
       "answer": "北海道は九州より大きいです。",
       "label": "比较表达",
       "pattern": "名詞1は名詞2より形容詞です",
       "lesson": "012",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n北海道は九州より大きい（　）。",
+      "answer": "です",
+      "label": "比较表达",
+      "pattern": "名詞1は名詞2より形容詞です",
+      "lesson": "012",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“这辆车比那辆车大。”",
@@ -1145,8 +1233,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n（　）車はあの車より大きいです。",
-      "answer": "この",
+      "prompt": "请填写括号中的关键语法：\nこの車はあの車より大きい（　）。",
+      "answer": "です",
       "label": "比较表达",
       "pattern": "名詞1は名詞2より形容詞です",
       "lesson": "012",
@@ -1161,12 +1249,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nニューヨークは大阪より寒い（　）か。",
+      "answer": "です",
+      "label": "比较表达",
+      "pattern": "名詞1は名詞2より形容詞です",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“是的，冷得多。”",
       "answer": "ええ、ずっと寒いです。",
       "label": "比较表达",
       "pattern": "名詞1は名詞2より形容詞です",
       "lesson": "012",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nええ、ずっと寒い（　）。",
+      "answer": "です",
+      "label": "比较表达",
+      "pattern": "名詞1は名詞2より形容詞です",
+      "lesson": "012",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“足球和棒球哪个有意思？”",
@@ -1177,16 +1281,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nサッカーを野球とどちらがおもしろいですか。",
-      "answer": "サッカーと野球とどちらがおもしろいですか。",
-      "label": "二者比较",
-      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
-      "lesson": "012",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nサッカー（　）野球とどちらがおもしろいですか。",
-      "answer": "と",
+      "prompt": "请填写括号中的关键语法：\nサッカーと野球とどちらがおもしろい（　）か。",
+      "answer": "です",
       "label": "二者比较",
       "pattern": "名詞1と名詞2とどちらが形容詞ですか",
       "lesson": "012",
@@ -1201,6 +1297,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nサッカーのほうがおもしろい（　）。",
+      "answer": "です",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“北海道和大阪哪里凉快？”",
       "answer": "北海道と大阪とどちらが涼しいですか。",
       "label": "二者比较",
@@ -1209,16 +1313,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n北海道を大阪とどちらが涼しいですか。",
-      "answer": "北海道と大阪とどちらが涼しいですか。",
-      "label": "二者比较",
-      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
-      "lesson": "012",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n北海道（　）大阪とどちらが涼しいですか。",
-      "answer": "と",
+      "prompt": "请填写括号中的关键语法：\n北海道と大阪とどちらが涼しい（　）か。",
+      "answer": "です",
       "label": "二者比较",
       "pattern": "名詞1と名詞2とどちらが形容詞ですか",
       "lesson": "012",
@@ -1233,16 +1329,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n春を秋とどちらが好きですか。",
-      "answer": "春と秋とどちらが好きですか。",
-      "label": "二者比较",
-      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
-      "lesson": "012",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n春（　）秋とどちらが好きですか。",
-      "answer": "と",
+      "prompt": "请填写括号中的关键语法：\n春と秋とどちらが好き（　）か。",
+      "answer": "です",
       "label": "二者比较",
       "pattern": "名詞1と名詞2とどちらが形容詞ですか",
       "lesson": "012",
@@ -1257,16 +1345,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n空港までバスを電車とどちらが速いですか。",
-      "answer": "空港までバスと電車とどちらが速いですか。",
-      "label": "二者比较",
-      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
-      "lesson": "012",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n空港までバス（　）電車とどちらが速いですか。",
-      "answer": "と",
+      "prompt": "请填写括号中的关键语法：\n空港までバスと電車とどちらが速い（　）か。",
+      "answer": "です",
       "label": "二者比较",
       "pattern": "名詞1と名詞2とどちらが形容詞ですか",
       "lesson": "012",
@@ -1281,6 +1361,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n電車のほうが速い（　）。",
+      "answer": "です",
+      "label": "二者比较",
+      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“海和山喜欢哪个？”",
       "answer": "海と山とどちらが好きですか。",
       "label": "二者比较",
@@ -1289,16 +1377,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n海を山とどちらが好きですか。",
-      "answer": "海と山とどちらが好きですか。",
-      "label": "二者比较",
-      "pattern": "名詞1と名詞2とどちらが形容詞ですか",
-      "lesson": "012",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n海（　）山とどちらが好きですか。",
-      "answer": "と",
+      "prompt": "请填写括号中的关键语法：\n海と山とどちらが好き（　）か。",
+      "answer": "です",
       "label": "二者比较",
       "pattern": "名詞1と名詞2とどちらが形容詞ですか",
       "lesson": "012",
@@ -1313,12 +1393,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n何も好きです。",
-      "answer": "どちらも好きです。",
+      "prompt": "请填写括号中的关键语法：\nどちらも好き（　）。",
+      "answer": "です",
       "label": "二者比较",
       "pattern": "名詞1と名詞2とどちらが形容詞ですか",
       "lesson": "012",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“一年里我最喜欢夏天。”",
@@ -1329,12 +1409,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nわたしは1年で夏がいちばん好き（　）。",
+      "answer": "です",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“日本菜中什么最好吃？”",
       "answer": "日本料理の中で何がいちばんおいしいですか。",
       "label": "最高级表达",
       "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
       "lesson": "012",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n日本料理の中で何がいちばんおいしい（　）か。",
+      "answer": "です",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“天妇罗最好吃。”",
@@ -1345,12 +1441,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nてんぷらがいちばんおいしい（　）。",
+      "answer": "です",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“欧洲哪里最好？”",
       "answer": "ヨーロッパでどこがいちばんよかったですか。",
       "label": "最高级表达",
       "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
       "lesson": "012",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nヨーロッパでどこがいちばんよかった（　）か。",
+      "answer": "です",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“瑞士最好。”",
@@ -1361,12 +1473,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nスイスがいちばんよかった（　）。",
+      "answer": "です",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“家里谁最高？”",
       "answer": "家族でだれがいちばん背が高いですか。",
       "label": "最高级表达",
       "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
       "lesson": "012",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n家族でだれがいちばん背が高い（　）か。",
+      "answer": "です",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“弟弟最高。”",
@@ -1377,12 +1505,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n弟がいちばん背が高い（　）。",
+      "answer": "です",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“一年里什么时候最冷？”",
       "answer": "1年でいつがいちばん寒いですか。",
       "label": "最高级表达",
       "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
       "lesson": "012",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n1年でいつがいちばん寒い（　）か。",
+      "answer": "です",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“2月最冷。”",
@@ -1393,12 +1537,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n2月がいちばん寒い（　）。",
+      "answer": "です",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“日本菜中最喜欢什么？”",
       "answer": "日本料理の中で何がいちばん好きですか。",
       "label": "最高级表达",
       "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
       "lesson": "012",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n日本料理の中で何がいちばん好き（　）か。",
+      "answer": "です",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“最喜欢天妇罗。”",
@@ -1409,12 +1569,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nてんぷらがいちばん好き（　）。",
+      "answer": "です",
+      "label": "最高级表达",
+      "pattern": "名詞の中で疑問詞がいちばん形容詞ですか",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“卡莉娜的包是哪个？”",
       "answer": "カリナさんのかばんはどれですか。",
       "label": "形容词名词化",
       "pattern": "形容詞の",
       "lesson": "012",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nカリナさんのかばんはどれ（　）か。",
+      "answer": "です",
+      "label": "形容词名词化",
+      "pattern": "形容詞の",
+      "lesson": "012",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“那个红色的大包。”",
@@ -1425,6 +1601,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nあの赤くて、大きいの（　）。",
+      "answer": "です",
+      "label": "形容词名词化",
+      "pattern": "形容詞の",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“这个包是哪个？”",
       "answer": "このかばんはどれですか。",
       "label": "形容词名词化",
@@ -1433,8 +1617,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n（　）かばんはどれですか。",
-      "answer": "この",
+      "prompt": "请填写括号中的关键语法：\nこのかばんはどれ（　）か。",
+      "answer": "です",
       "label": "形容词名词化",
       "pattern": "形容詞の",
       "lesson": "012",
@@ -1447,6 +1631,14 @@
       "pattern": "形容詞の",
       "lesson": "012",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n小さいの（　）。",
+      "answer": "です",
+      "label": "形容词名词化",
+      "pattern": "形容詞の",
+      "lesson": "012",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“我回来了。”",
@@ -1473,12 +1665,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nこれ、京都のお土産（　）。",
+      "answer": "です",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“非常谢谢。”",
       "answer": "どうもすみません。",
       "label": "旅行感想",
       "pattern": "祇園祭はどうでしたか",
       "lesson": "012",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nどうもすみ（　）。",
+      "answer": "ません",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“祇园祭怎么样？”",
@@ -1489,12 +1697,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n祇園祭はどう（　）か。",
+      "answer": "でした",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“很有意思。”",
       "answer": "おもしろかったです。",
       "label": "旅行感想",
       "pattern": "祇園祭はどうでしたか",
       "lesson": "012",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nおもしろかった（　）。",
+      "answer": "です",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“祇园祭是京都的庙会中最有名的。”",
@@ -1513,6 +1737,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nそう（　）か。",
+      "answer": "です",
+      "label": "旅行感想",
+      "pattern": "祇園祭はどうでしたか",
+      "lesson": "012",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“拍了很多照片。是这个。”",
       "answer": "写真をたくさん撮りました。これです。",
       "label": "旅行感想",
@@ -1521,8 +1753,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n写真（　）たくさん撮りました。これです。",
-      "answer": "を",
+      "prompt": "请填写括号中的关键语法：\n写真をたくさん撮りました。これ（　）。",
+      "answer": "です",
       "label": "旅行感想",
       "pattern": "祇園祭はどうでしたか",
       "lesson": "012",
@@ -1537,8 +1769,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nわあ、すごい人です（　）。",
-      "answer": "ね",
+      "prompt": "请填写括号中的关键语法：\nわあ、すごい人（　）ね。",
+      "answer": "です",
       "label": "旅行感想",
       "pattern": "祇園祭はどうでしたか",
       "lesson": "012",

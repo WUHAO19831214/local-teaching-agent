@@ -4,7 +4,7 @@
   "lesson": "001",
   "title": "わたしはマイク・ミラーです",
   "source_files": [
-    "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent-inputs/minna_lesson007/lesson007.md"
+    "lesson007.md"
   ],
   "vocabulary": [
     {
@@ -886,12 +886,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nわたしはマイク・ミラー（　）。",
+      "answer": "です",
+      "label": "判断句",
+      "pattern": "名詞1は名詞2です",
+      "lesson": "001",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“我是公司职员。”",
       "answer": "わたしは会社員です。",
       "label": "判断句",
       "pattern": "名詞1は名詞2です",
       "lesson": "001",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしは会社員（　）。",
+      "answer": "です",
+      "label": "判断句",
+      "pattern": "名詞1は名詞2です",
+      "lesson": "001",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“米勒先生是IMC公司的职员。”",
@@ -902,6 +918,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nミラーさんはIMCの社員（　）。",
+      "answer": "です",
+      "label": "判断句",
+      "pattern": "名詞1は名詞2です",
+      "lesson": "001",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“那位是米勒先生。”",
       "answer": "あの方はミラーさんです。",
       "label": "判断句",
@@ -910,20 +934,20 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nあの方はミラーさん（　）。",
+      "answer": "です",
+      "label": "判断句",
+      "pattern": "名詞1は名詞2です",
+      "lesson": "001",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“桑托斯先生不是学生。”",
       "answer": "サントスさんは学生じゃありません。",
       "label": "否定判断",
       "pattern": "名詞1は名詞2じゃありません",
       "lesson": "001",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请改正下面句子：\nサントスさんは学生ありません。",
-      "answer": "サントスさんは学生じゃありません。",
-      "label": "否定判断",
-      "pattern": "名詞1は名詞2じゃありません",
-      "lesson": "001",
-      "type": "correction"
     },
     {
       "prompt": "请填写括号中的关键语法：\nサントスさんは学生（　）。",
@@ -942,12 +966,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nサントスさんは学生ありません。",
-      "answer": "サントスさんは学生ではありません。",
+      "prompt": "请填写括号中的关键语法：\nサントスさんは学生（　）。",
+      "answer": "ではありません",
       "label": "否定判断",
       "pattern": "名詞1は名詞2じゃありません",
       "lesson": "001",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“米勒先生是学生吗？”",
@@ -958,20 +982,20 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nミラーさんは学生（　）か。",
+      "answer": "です",
+      "label": "否定判断",
+      "pattern": "名詞1は名詞2じゃありません",
+      "lesson": "001",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“不，不是学生。”",
       "answer": "いいえ、学生じゃありません。",
       "label": "否定判断",
       "pattern": "名詞1は名詞2じゃありません",
       "lesson": "001",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请改正下面句子：\nいいえ、学生ありません。",
-      "answer": "いいえ、学生じゃありません。",
-      "label": "否定判断",
-      "pattern": "名詞1は名詞2じゃありません",
-      "lesson": "001",
-      "type": "correction"
     },
     {
       "prompt": "请填写括号中的关键语法：\nいいえ、学生（　）。",
@@ -990,6 +1014,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nワンさんは銀行員（　）か。",
+      "answer": "です",
+      "label": "否定判断",
+      "pattern": "名詞1は名詞2じゃありません",
+      "lesson": "001",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“不，不是银行职员。是医生。”",
       "answer": "いいえ、銀行員じゃありません。医者です。",
       "label": "否定判断",
@@ -998,16 +1030,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nいいえ、銀行員ありません。医者です。",
-      "answer": "いいえ、銀行員じゃありません。医者です。",
-      "label": "否定判断",
-      "pattern": "名詞1は名詞2じゃありません",
-      "lesson": "001",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nいいえ、銀行員（　）。医者です。",
-      "answer": "じゃありません",
+      "prompt": "请填写括号中的关键语法：\nいいえ、銀行員じゃありません。医者（　）。",
+      "answer": "です",
       "label": "否定判断",
       "pattern": "名詞1は名詞2じゃありません",
       "lesson": "001",
@@ -1022,12 +1046,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nミラーさんは会社員（　）か。",
+      "answer": "です",
+      "label": "疑问判断",
+      "pattern": "名詞1は名詞2ですか",
+      "lesson": "001",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“是的，是公司职员。”",
       "answer": "はい、会社員です。",
       "label": "疑问判断",
       "pattern": "名詞1は名詞2ですか",
       "lesson": "001",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nはい、会社員（　）。",
+      "answer": "です",
+      "label": "疑问判断",
+      "pattern": "名詞1は名詞2ですか",
+      "lesson": "001",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“米勒先生是美国人吗？”",
@@ -1038,6 +1078,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nミラーさんはアメリカ人（　）か。",
+      "answer": "です",
+      "label": "疑问判断",
+      "pattern": "名詞1は名詞2ですか",
+      "lesson": "001",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“是的，是美国人。”",
       "answer": "はい、アメリカ人です。",
       "label": "疑问判断",
@@ -1046,12 +1094,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nはい、アメリカ人（　）。",
+      "answer": "です",
+      "label": "疑问判断",
+      "pattern": "名詞1は名詞2ですか",
+      "lesson": "001",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“米勒先生是老师吗？”",
       "answer": "ミラーさんは先生ですか。",
       "label": "疑问判断",
       "pattern": "名詞1は名詞2ですか",
       "lesson": "001",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nミラーさんは先生（　）か。",
+      "answer": "です",
+      "label": "疑问判断",
+      "pattern": "名詞1は名詞2ですか",
+      "lesson": "001",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“不，不是老师。”",
@@ -1078,12 +1142,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nあの方はどなた（　）か。",
+      "answer": "です",
+      "label": "疑问判断",
+      "pattern": "名詞1は名詞2ですか",
+      "lesson": "001",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“是瓦特先生。是樱花大学的老师。”",
       "answer": "ワットさんです。さくら大学の先生です。",
       "label": "疑问判断",
       "pattern": "名詞1は名詞2ですか",
       "lesson": "001",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nワットさんです。さくら大学の先生（　）。",
+      "answer": "です",
+      "label": "疑问判断",
+      "pattern": "名詞1は名詞2ですか",
+      "lesson": "001",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“桑托斯先生也是公司职员。”",
@@ -1094,12 +1174,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nサントスさんも会社員（　）。",
+      "answer": "です",
+      "label": "同类追加",
+      "pattern": "名詞も",
+      "lesson": "001",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“米勒先生是公司职员。古普塔先生也是公司职员。”",
       "answer": "ミラーさんは会社員です。グプタさんも会社員です。",
       "label": "同类追加",
       "pattern": "名詞も",
       "lesson": "001",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nミラーさんは会社員です。グプタさんも会社員（　）。",
+      "answer": "です",
+      "label": "同类追加",
+      "pattern": "名詞も",
+      "lesson": "001",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“古普塔先生是公司职员吗？”",
@@ -1110,12 +1206,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nグプタさんは会社員（　）か。",
+      "answer": "です",
+      "label": "同类追加",
+      "pattern": "名詞も",
+      "lesson": "001",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“卡莉娜女士也是公司职员吗？”",
       "answer": "カリナさんも会社員ですか。",
       "label": "同类追加",
       "pattern": "名詞も",
       "lesson": "001",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nカリナさんも会社員（　）か。",
+      "answer": "です",
+      "label": "同类追加",
+      "pattern": "名詞も",
+      "lesson": "001",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“不，是学生。”",
@@ -1126,12 +1238,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nミラーさんはIMC社員です。",
-      "answer": "ミラーさんはIMCの社員です。",
-      "label": "名词修饰",
-      "pattern": "名詞1の名詞2",
+      "prompt": "请填写括号中的关键语法：\nいいえ、学生（　）。",
+      "answer": "です",
+      "label": "同类追加",
+      "pattern": "名詞も",
       "lesson": "001",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“瓦特先生是樱花大学的老师。”",
@@ -1142,28 +1254,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nワットさんはさくら大学先生です。",
-      "answer": "ワットさんはさくら大学の先生です。",
+      "prompt": "请填写括号中的关键语法：\nワットさんはさくら大学の先生（　）。",
+      "answer": "です",
       "label": "名词修饰",
       "pattern": "名詞1の名詞2",
       "lesson": "001",
-      "type": "correction"
-    },
-    {
-      "prompt": "请改正下面句子：\nあ方はどなたですか。",
-      "answer": "あの方はどなたですか。",
-      "label": "名词修饰",
-      "pattern": "名詞1の名詞2",
-      "lesson": "001",
-      "type": "correction"
-    },
-    {
-      "prompt": "请改正下面句子：\nワットさんです。さくら大学先生です。",
-      "answer": "ワットさんです。さくら大学の先生です。",
-      "label": "名词修饰",
-      "pattern": "名詞1の名詞2",
-      "lesson": "001",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“特蕾莎几岁？”",
@@ -1174,12 +1270,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nテレーザちゃんは何歳（　）か。",
+      "answer": "です",
+      "label": "称呼表达",
+      "pattern": "名前さん／名前ちゃん",
+      "lesson": "001",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“9岁。”",
       "answer": "9歳です。",
       "label": "称呼表达",
       "pattern": "名前さん／名前ちゃん",
       "lesson": "001",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n9歳（　）。",
+      "answer": "です",
+      "label": "称呼表达",
+      "pattern": "名前さん／名前ちゃん",
+      "lesson": "001",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“不，是公司职员。”",
@@ -1190,6 +1302,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nいいえ、会社員（　）。",
+      "answer": "です",
+      "label": "称呼表达",
+      "pattern": "名前さん／名前ちゃん",
+      "lesson": "001",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“早上好。”",
       "answer": "おはようございます。",
       "label": "自我介绍",
@@ -1198,12 +1318,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nおはようござい（　）。",
+      "answer": "ます",
+      "label": "自我介绍",
+      "pattern": "初めまして",
+      "lesson": "001",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“佐藤女士，这位是迈克・米勒先生。”",
       "answer": "佐藤さん、こちらはマイク・ミラーさんです。",
       "label": "自我介绍",
       "pattern": "初めまして",
       "lesson": "001",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n佐藤さん、こちらはマイク・ミラーさん（　）。",
+      "answer": "です",
+      "label": "自我介绍",
+      "pattern": "初めまして",
+      "lesson": "001",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“初次见面。”",
@@ -1220,6 +1356,14 @@
       "pattern": "初めまして",
       "lesson": "001",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nマイク・ミラー（　）。",
+      "answer": "です",
+      "label": "自我介绍",
+      "pattern": "初めまして",
+      "lesson": "001",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“我从美国来。”",
@@ -1244,6 +1388,14 @@
       "pattern": "初めまして",
       "lesson": "001",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n佐藤けい子（　）。",
+      "answer": "です",
+      "label": "自我介绍",
+      "pattern": "初めまして",
+      "lesson": "001",
+      "type": "fill_blank"
     }
   ],
   "training_candidates": [

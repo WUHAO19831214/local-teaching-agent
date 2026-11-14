@@ -47,6 +47,9 @@ def record_error_if_needed(
     final_label: str | None = None,
     final_diagnosis: str | None = None,
     archive_status: str = "safe",
+    correct_sentence: str = "",
+    source_sentence: str = "",
+    question_id: str = "",
 ) -> dict[str, Any] | None:
     label_value = final_label or predicted_label
     diagnosis_value = final_diagnosis if final_diagnosis is not None else diagnosis
@@ -84,7 +87,9 @@ def record_error_if_needed(
     review_item = {
         "error_id": error_id,
         "sentence": sentence,
-        "correct_sentence": suggest_correct_sentence(sentence, diagnosis_value),
+        "correct_sentence": correct_sentence or suggest_correct_sentence(sentence, diagnosis_value),
+        "source_sentence": source_sentence,
+        "question_id": question_id,
         "label": label_value,
         "ann_label": ann_label or predicted_label,
         "diagnosis": diagnosis_value,

@@ -217,6 +217,8 @@ def build_learning_graph(student_id: str = "default_student") -> dict[str, Any]:
 
     error_counts: dict[tuple[str, str, str], int] = defaultdict(int)
     for row in read_csv(student_path / "error_log.csv"):
+        if row.get("status") in {"needs_review", "quarantined", "ignored"}:
+            continue
         label = row.get("final_label") or row.get("predicted_label", "")
         diagnosis = row.get("final_diagnosis") or row.get("diagnosis", "")
         error_type = row.get("error_type", "grammar")

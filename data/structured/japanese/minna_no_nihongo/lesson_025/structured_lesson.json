@@ -1,0 +1,2937 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "025",
+  "title": "雨が降ったら、出かけません",
+  "source_files": [
+    "lesson007.md"
+  ],
+  "vocabulary": [
+    {
+      "word": "もし",
+      "reading": "もし",
+      "meaning": "如果；假如",
+      "part_of_speech": "副词",
+      "lesson": "025",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "〜たら",
+      "reading": "〜たら",
+      "meaning": "如果〜；〜以后",
+      "part_of_speech": "接续形式",
+      "lesson": "025",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "億",
+      "reading": "おく",
+      "meaning": "亿",
+      "part_of_speech": "名词",
+      "lesson": "025",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "考えます",
+      "reading": "かんがえます",
+      "meaning": "考虑；想",
+      "part_of_speech": "动词",
+      "lesson": "025",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "意味",
+      "reading": "いみ",
+      "meaning": "意思；含义",
+      "part_of_speech": "名词",
+      "lesson": "025",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "転勤",
+      "reading": "てんきん",
+      "meaning": "调职",
+      "part_of_speech": "名词",
+      "lesson": "025",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "こと",
+      "reading": "こと",
+      "meaning": "事情",
+      "part_of_speech": "名词",
+      "lesson": "025",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "〜のこと",
+      "reading": "〜のこと",
+      "meaning": "关于〜的事情",
+      "part_of_speech": "词组",
+      "lesson": "025",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "暇",
+      "reading": "ひま",
+      "meaning": "空闲；有空",
+      "part_of_speech": "名词",
+      "lesson": "025",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "いろいろお世話になりました",
+      "reading": "いろいろおせわになりました",
+      "meaning": "承蒙多方关照",
+      "part_of_speech": "寒暄语",
+      "lesson": "025",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "頑張ります",
+      "reading": "がんばります",
+      "meaning": "努力；加油",
+      "part_of_speech": "动词",
+      "lesson": "025",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "どうぞお元気で",
+      "reading": "どうぞおげんきで",
+      "meaning": "请多保重；祝您健康",
+      "part_of_speech": "寒暄语",
+      "lesson": "025",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "田舎",
+      "reading": "いなか",
+      "meaning": "乡下；老家",
+      "part_of_speech": "名词",
+      "lesson": "025",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "着きます",
+      "reading": "つきます",
+      "meaning": "到达",
+      "part_of_speech": "动词",
+      "lesson": "025",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "足ります",
+      "reading": "たります",
+      "meaning": "足够",
+      "part_of_speech": "动词",
+      "lesson": "025",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "チャンス",
+      "reading": "チャンス",
+      "meaning": "机会",
+      "part_of_speech": "名词",
+      "lesson": "025",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "取ります",
+      "reading": "とります",
+      "meaning": "增加；取得",
+      "part_of_speech": "动词",
+      "lesson": "025",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "年を取ります",
+      "reading": "としをとります",
+      "meaning": "上年纪",
+      "part_of_speech": "词组",
+      "lesson": "025",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "もしもし",
+      "reading": "もしもし",
+      "meaning": "喂",
+      "part_of_speech": "感叹词",
+      "lesson": "025",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ベトナム",
+      "reading": "ベトナム",
+      "meaning": "越南",
+      "part_of_speech": "名词",
+      "lesson": "025",
+      "source": "lesson007.md"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "explanation": "动词、い形容词、な形容词和名词的普通形过去式后接「ら」，表示假定条件。后面的主句表示在这一假定条件成立时所进行的动作、产生的状态或作出的决定。主句可以使用表示说话人意志、愿望、劝诱、委托和请求等的表达。",
+      "examples": [
+        "雨が降ったら、出かけません。",
+        "お金があったら、旅行します。",
+        "時間がなかったら、テレビを見ません。",
+        "安かったら、パソコンを買いたいです。",
+        "暇だったら、手伝ってください。",
+        "いい天気だったら、散歩しませんか。",
+        "電車やバスが動かなかったら、どうしますか。",
+        "歩いて帰ります。",
+        "あの新しい靴屋はいい靴がたくさんありますよ。",
+        "そうですか。安かったら、買いたいです。",
+        "あしたも来なければなりませんか。",
+        "無理だったら、来週来てください。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "025"
+    },
+    {
+      "label": "动作完成以后",
+      "pattern": "動詞た形ら、〜",
+      "explanation": "在已经知道某种情况将来一定会发生时，使用「動詞た形ら、〜」表示前面的动作或情况完成以后，后面的动作、状态或事情随之成立。相当于“……以后，就……”。",
+      "examples": [
+        "10時になったら、出かけましょう。",
+        "うちへ帰ったら、すぐシャワーを浴びます。",
+        "大学を出たら、すぐ働きますか。",
+        "いいえ、1年ぐらいいろいろな国を旅行したいです。",
+        "ミラーさんが来たら、出かけましょう。",
+        "夏休みになったら、田舎へ帰りたいです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "025"
+    },
+    {
+      "label": "逆接条件",
+      "pattern": "動詞て形も、〜",
+      "explanation": "「動詞て形も」表示逆接的假定条件。即使前面的动作或情况发生，后面的结果也不会按照通常的预期发生，或者会出现与通常预期相反的结果。",
+      "examples": [
+        "雨が降っても、出かけます。",
+        "雨が降っても、洗濯します。",
+        "辞書を見ても、わかりません。",
+        "考えても、わかりません。",
+        "毎日勉強しても、日本語が上手になりません。",
+        "ミラーさんが東京へ行っても、大阪のことを忘れないでください。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "025"
+    },
+    {
+      "label": "否定逆接",
+      "pattern": "動詞ない形なくても、〜",
+      "explanation": "动词ない形去掉「ない」，后接「なくても」，表示即使不做某事，后面的结果也成立。",
+      "examples": [
+        "電車やバスが動かなくても、歩いて帰ります。",
+        "薬を飲まなくても、よくなりました。",
+        "毎日勉強しなくても、試験に合格しました。",
+        "予約しなくても、入ることができます。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "025"
+    },
+    {
+      "label": "い形容词逆接",
+      "pattern": "い形容詞くても、〜",
+      "explanation": "い形容词去掉词尾「い」，后接「くても」，表示即使具有某种性质或状态，后面的结果仍然成立。",
+      "examples": [
+        "暑くても、エアコンをつけません。",
+        "安くても、わたしはグループ旅行が嫌いです。",
+        "高くても、このうちを買いたいです。",
+        "忙しくても、毎日日本語を勉強します。",
+        "寒くても、窓を開けます。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "025"
+    },
+    {
+      "label": "な形容词逆接",
+      "pattern": "な形容詞でも、〜",
+      "explanation": "な形容词去掉「な」，后接「でも」，表示即使处于某种状态，后面的结果仍然成立。",
+      "examples": [
+        "便利でも、パソコンを使いません。",
+        "暇でも、遊びに行きません。",
+        "無理でも、頑張ります。",
+        "元気でも、健康診断を受けます。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "025"
+    },
+    {
+      "label": "名词逆接",
+      "pattern": "名詞でも、〜",
+      "explanation": "名词后接「でも」，表示即使是某一身份、时间或情况，后面的动作或状态也成立。",
+      "examples": [
+        "日曜日でも、働きます。",
+        "休みの日でも、早く起きます。",
+        "子どもでも、わかります。",
+        "雨でも、試合があります。",
+        "病気でも、会社へ行きます。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "025"
+    },
+    {
+      "label": "强调假设",
+      "pattern": "もし普通形過去形＋ら、〜",
+      "explanation": "「もし」与「〜たら」一起使用，用来加强说话人的假设语气，相当于“如果、假如、要是”。",
+      "examples": [
+        "もし1億円あったら、何をしたいですか。",
+        "学校を作りたいです。",
+        "もし時間があったら、いろいろな国を旅行したいです。",
+        "もし雨が降ったら、試合はありません。",
+        "もしわからなかったら、先生に聞いてください。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "025"
+    },
+    {
+      "label": "条件分类",
+      "pattern": "名詞だったら、〜",
+      "explanation": "「名詞だったら」可以表示“如果是……的话”。常用于根据人物、事物的类别或情况分别作出选择、判断或决定。",
+      "examples": [
+        "もう子どもの名前を考えましたか。",
+        "ええ、男の子だったら、「ひかる」です。",
+        "女の子だったら、「あや」です。",
+        "日本料理だったら、すしが好きです。",
+        "日曜日だったら、時間があります。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "025"
+    },
+    {
+      "label": "条件句区别",
+      "pattern": "〜たら／〜と",
+      "explanation": "「〜たら」后面的主句可以使用表示说话人意志、愿望、劝诱、委托和请求等表达。「〜と」表示自然发生或必然产生的结果，后面的主句一般不能使用表示意志、愿望、劝诱、委托或请求的表达。",
+      "examples": [
+        "お金があったら、旅行したいです。",
+        "10時になったら、出かけましょう。",
+        "暇だったら、手伝ってください。",
+        "このボタンを押すと、お釣りが出ます。",
+        "春になると、暖かくなります。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "025"
+    },
+    {
+      "label": "条件句主语",
+      "pattern": "名詞が〜たら／〜ても",
+      "explanation": "与「〜てから」「〜とき」「〜と」「〜まえに」等从属句相同，在「〜たら」「〜ても」构成的从属句中，主语通常用助词「が」表示。",
+      "examples": [
+        "友達が来るまえに、部屋を掃除します。",
+        "妻が病気のとき、会社を休みます。",
+        "友達が約束の時間に来なかったら、どうしますか。",
+        "ミラーさんが来たら、出かけましょう。",
+        "雨が降っても、洗濯します。",
+        "時間がなくても、朝ごはんを食べます。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "025"
+    },
+    {
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "explanation": "调职、离职或长期分别时，可以用「いろいろお世話になりました」感谢对方一直以来的关照。祝贺对方调职时，可以说「転勤、おめでとうございます」。分别时可以使用「頑張ってください」「お体に気をつけて」「どうぞお元気で」等表达。",
+      "examples": [
+        "転勤、おめでとうございます。",
+        "ありがとうございます。",
+        "ミラーさんが東京へ行ったら、寂しくなりますね。",
+        "そうですね。",
+        "東京へ行っても、大阪のことを忘れないでくださいね。",
+        "もちろん。皆さん、暇があったら、ぜひ東京へ遊びに来てください。",
+        "ミラーさんも大阪へ来たら、電話をください。",
+        "いっしょに飲みましょう。",
+        "ええ、ぜひ。",
+        "皆さん、ほんとうにいろいろお世話になりました。",
+        "頑張ってください。お体に気をつけて。",
+        "皆さんもどうぞお元気で。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "025"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "雨が降ったら、出かけません。",
+      "meaning": "如果下雨，就不出门。",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "source_section": "假定条件"
+    },
+    {
+      "sentence": "お金があったら、旅行します。",
+      "meaning": "如果有钱，就去旅行。",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "source_section": "假定条件"
+    },
+    {
+      "sentence": "時間がなかったら、テレビを見ません。",
+      "meaning": "如果没有时间，就不看电视。",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "source_section": "假定条件"
+    },
+    {
+      "sentence": "安かったら、パソコンを買いたいです。",
+      "meaning": "如果便宜，想买电脑。",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "source_section": "假定条件"
+    },
+    {
+      "sentence": "暇だったら、手伝ってください。",
+      "meaning": "如果有空，请帮帮我。",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "source_section": "假定条件"
+    },
+    {
+      "sentence": "いい天気だったら、散歩しませんか。",
+      "meaning": "如果天气好，一起去散步好吗？",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "source_section": "假定条件"
+    },
+    {
+      "sentence": "電車やバスが動かなかったら、どうしますか。",
+      "meaning": "如果电车和公共汽车都不运行，怎么办？",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "source_section": "假定条件"
+    },
+    {
+      "sentence": "歩いて帰ります。",
+      "meaning": "走路回去。",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "source_section": "假定条件"
+    },
+    {
+      "sentence": "あの新しい靴屋はいい靴がたくさんありますよ。",
+      "meaning": "那家新鞋店有很多好鞋。",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "source_section": "假定条件"
+    },
+    {
+      "sentence": "そうですか。安かったら、買いたいです。",
+      "meaning": "是吗？如果便宜，我想买。",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "source_section": "假定条件"
+    },
+    {
+      "sentence": "あしたも来なければなりませんか。",
+      "meaning": "明天也必须来吗？",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "source_section": "假定条件"
+    },
+    {
+      "sentence": "無理だったら、来週来てください。",
+      "meaning": "如果不方便，请下周来。",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "source_section": "假定条件"
+    },
+    {
+      "sentence": "10時になったら、出かけましょう。",
+      "meaning": "到了10点就出门吧。",
+      "label": "动作完成以后",
+      "pattern": "動詞た形ら、〜",
+      "lesson": "025",
+      "source_section": "动作完成以后"
+    },
+    {
+      "sentence": "うちへ帰ったら、すぐシャワーを浴びます。",
+      "meaning": "回到家以后，马上洗澡。",
+      "label": "动作完成以后",
+      "pattern": "動詞た形ら、〜",
+      "lesson": "025",
+      "source_section": "动作完成以后"
+    },
+    {
+      "sentence": "大学を出たら、すぐ働きますか。",
+      "meaning": "大学毕业以后，马上工作吗？",
+      "label": "动作完成以后",
+      "pattern": "動詞た形ら、〜",
+      "lesson": "025",
+      "source_section": "动作完成以后"
+    },
+    {
+      "sentence": "いいえ、1年ぐらいいろいろな国を旅行したいです。",
+      "meaning": "不，想用大约一年时间去很多国家旅行。",
+      "label": "动作完成以后",
+      "pattern": "動詞た形ら、〜",
+      "lesson": "025",
+      "source_section": "动作完成以后"
+    },
+    {
+      "sentence": "ミラーさんが来たら、出かけましょう。",
+      "meaning": "米勒先生来了以后，我们就出门吧。",
+      "label": "动作完成以后",
+      "pattern": "動詞た形ら、〜",
+      "lesson": "025",
+      "source_section": "动作完成以后"
+    },
+    {
+      "sentence": "夏休みになったら、田舎へ帰りたいです。",
+      "meaning": "到了暑假，想回老家。",
+      "label": "动作完成以后",
+      "pattern": "動詞た形ら、〜",
+      "lesson": "025",
+      "source_section": "动作完成以后"
+    },
+    {
+      "sentence": "雨が降っても、出かけます。",
+      "meaning": "即使下雨，也出门。",
+      "label": "逆接条件",
+      "pattern": "動詞て形も、〜",
+      "lesson": "025",
+      "source_section": "逆接条件"
+    },
+    {
+      "sentence": "雨が降っても、洗濯します。",
+      "meaning": "即使下雨，也洗衣服。",
+      "label": "逆接条件",
+      "pattern": "動詞て形も、〜",
+      "lesson": "025",
+      "source_section": "逆接条件"
+    },
+    {
+      "sentence": "辞書を見ても、わかりません。",
+      "meaning": "即使查字典，也不明白。",
+      "label": "逆接条件",
+      "pattern": "動詞て形も、〜",
+      "lesson": "025",
+      "source_section": "逆接条件"
+    },
+    {
+      "sentence": "考えても、わかりません。",
+      "meaning": "即使思考，也不明白。",
+      "label": "逆接条件",
+      "pattern": "動詞て形も、〜",
+      "lesson": "025",
+      "source_section": "逆接条件"
+    },
+    {
+      "sentence": "毎日勉強しても、日本語が上手になりません。",
+      "meaning": "即使每天学习，日语也没有变熟练。",
+      "label": "逆接条件",
+      "pattern": "動詞て形も、〜",
+      "lesson": "025",
+      "source_section": "逆接条件"
+    },
+    {
+      "sentence": "ミラーさんが東京へ行っても、大阪のことを忘れないでください。",
+      "meaning": "即使米勒先生去了东京，也请不要忘记大阪。",
+      "label": "逆接条件",
+      "pattern": "動詞て形も、〜",
+      "lesson": "025",
+      "source_section": "逆接条件"
+    },
+    {
+      "sentence": "電車やバスが動かなくても、歩いて帰ります。",
+      "meaning": "即使电车和公共汽车不运行，也走路回去。",
+      "label": "否定逆接",
+      "pattern": "動詞ない形なくても、〜",
+      "lesson": "025",
+      "source_section": "否定逆接"
+    },
+    {
+      "sentence": "薬を飲まなくても、よくなりました。",
+      "meaning": "即使没吃药，也好起来了。",
+      "label": "否定逆接",
+      "pattern": "動詞ない形なくても、〜",
+      "lesson": "025",
+      "source_section": "否定逆接"
+    },
+    {
+      "sentence": "毎日勉強しなくても、試験に合格しました。",
+      "meaning": "即使没有每天学习，也通过了考试。",
+      "label": "否定逆接",
+      "pattern": "動詞ない形なくても、〜",
+      "lesson": "025",
+      "source_section": "否定逆接"
+    },
+    {
+      "sentence": "予約しなくても、入ることができます。",
+      "meaning": "即使不预约，也可以进去。",
+      "label": "否定逆接",
+      "pattern": "動詞ない形なくても、〜",
+      "lesson": "025",
+      "source_section": "否定逆接"
+    },
+    {
+      "sentence": "暑くても、エアコンをつけません。",
+      "meaning": "即使很热，也不开空调。",
+      "label": "い形容词逆接",
+      "pattern": "い形容詞くても、〜",
+      "lesson": "025",
+      "source_section": "い形容词逆接"
+    },
+    {
+      "sentence": "安くても、わたしはグループ旅行が嫌いです。",
+      "meaning": "即使便宜，我也不喜欢团体旅行。",
+      "label": "い形容词逆接",
+      "pattern": "い形容詞くても、〜",
+      "lesson": "025",
+      "source_section": "い形容词逆接"
+    },
+    {
+      "sentence": "高くても、このうちを買いたいです。",
+      "meaning": "即使贵，也想买这栋房子。",
+      "label": "い形容词逆接",
+      "pattern": "い形容詞くても、〜",
+      "lesson": "025",
+      "source_section": "い形容词逆接"
+    },
+    {
+      "sentence": "忙しくても、毎日日本語を勉強します。",
+      "meaning": "即使忙，也每天学习日语。",
+      "label": "い形容词逆接",
+      "pattern": "い形容詞くても、〜",
+      "lesson": "025",
+      "source_section": "い形容词逆接"
+    },
+    {
+      "sentence": "寒くても、窓を開けます。",
+      "meaning": "即使冷，也开窗。",
+      "label": "い形容词逆接",
+      "pattern": "い形容詞くても、〜",
+      "lesson": "025",
+      "source_section": "い形容词逆接"
+    },
+    {
+      "sentence": "便利でも、パソコンを使いません。",
+      "meaning": "即使方便，也不用电脑。",
+      "label": "な形容词逆接",
+      "pattern": "な形容詞でも、〜",
+      "lesson": "025",
+      "source_section": "な形容词逆接"
+    },
+    {
+      "sentence": "暇でも、遊びに行きません。",
+      "meaning": "即使有空，也不出去玩。",
+      "label": "な形容词逆接",
+      "pattern": "な形容詞でも、〜",
+      "lesson": "025",
+      "source_section": "な形容词逆接"
+    },
+    {
+      "sentence": "無理でも、頑張ります。",
+      "meaning": "即使困难，也会努力。",
+      "label": "な形容词逆接",
+      "pattern": "な形容詞でも、〜",
+      "lesson": "025",
+      "source_section": "な形容词逆接"
+    },
+    {
+      "sentence": "元気でも、健康診断を受けます。",
+      "meaning": "即使身体健康，也接受体检。",
+      "label": "な形容词逆接",
+      "pattern": "な形容詞でも、〜",
+      "lesson": "025",
+      "source_section": "な形容词逆接"
+    },
+    {
+      "sentence": "日曜日でも、働きます。",
+      "meaning": "即使是星期天，也工作。",
+      "label": "名词逆接",
+      "pattern": "名詞でも、〜",
+      "lesson": "025",
+      "source_section": "名词逆接"
+    },
+    {
+      "sentence": "休みの日でも、早く起きます。",
+      "meaning": "即使是休息日，也早起。",
+      "label": "名词逆接",
+      "pattern": "名詞でも、〜",
+      "lesson": "025",
+      "source_section": "名词逆接"
+    },
+    {
+      "sentence": "子どもでも、わかります。",
+      "meaning": "即使是孩子，也能明白。",
+      "label": "名词逆接",
+      "pattern": "名詞でも、〜",
+      "lesson": "025",
+      "source_section": "名词逆接"
+    },
+    {
+      "sentence": "雨でも、試合があります。",
+      "meaning": "即使下雨，也有比赛。",
+      "label": "名词逆接",
+      "pattern": "名詞でも、〜",
+      "lesson": "025",
+      "source_section": "名词逆接"
+    },
+    {
+      "sentence": "病気でも、会社へ行きます。",
+      "meaning": "即使生病，也去公司。",
+      "label": "名词逆接",
+      "pattern": "名詞でも、〜",
+      "lesson": "025",
+      "source_section": "名词逆接"
+    },
+    {
+      "sentence": "もし1億円あったら、何をしたいですか。",
+      "meaning": "如果有1亿日元，想做什么？",
+      "label": "强调假设",
+      "pattern": "もし普通形過去形＋ら、〜",
+      "lesson": "025",
+      "source_section": "强调假设"
+    },
+    {
+      "sentence": "学校を作りたいです。",
+      "meaning": "想建一所学校。",
+      "label": "强调假设",
+      "pattern": "もし普通形過去形＋ら、〜",
+      "lesson": "025",
+      "source_section": "强调假设"
+    },
+    {
+      "sentence": "もし時間があったら、いろいろな国を旅行したいです。",
+      "meaning": "如果有时间，想去很多国家旅行。",
+      "label": "强调假设",
+      "pattern": "もし普通形過去形＋ら、〜",
+      "lesson": "025",
+      "source_section": "强调假设"
+    },
+    {
+      "sentence": "もし雨が降ったら、試合はありません。",
+      "meaning": "如果下雨，比赛就取消。",
+      "label": "强调假设",
+      "pattern": "もし普通形過去形＋ら、〜",
+      "lesson": "025",
+      "source_section": "强调假设"
+    },
+    {
+      "sentence": "もしわからなかったら、先生に聞いてください。",
+      "meaning": "如果不明白，请问老师。",
+      "label": "强调假设",
+      "pattern": "もし普通形過去形＋ら、〜",
+      "lesson": "025",
+      "source_section": "强调假设"
+    },
+    {
+      "sentence": "もう子どもの名前を考えましたか。",
+      "meaning": "已经想好孩子的名字了吗？",
+      "label": "条件分类",
+      "pattern": "名詞だったら、〜",
+      "lesson": "025",
+      "source_section": "条件分类"
+    },
+    {
+      "sentence": "ええ、男の子だったら、「ひかる」です。",
+      "meaning": "想好了。如果是男孩，就叫“光”。",
+      "label": "条件分类",
+      "pattern": "名詞だったら、〜",
+      "lesson": "025",
+      "source_section": "条件分类"
+    },
+    {
+      "sentence": "女の子だったら、「あや」です。",
+      "meaning": "如果是女孩，就叫“绫”。",
+      "label": "条件分类",
+      "pattern": "名詞だったら、〜",
+      "lesson": "025",
+      "source_section": "条件分类"
+    },
+    {
+      "sentence": "日本料理だったら、すしが好きです。",
+      "meaning": "如果是日本料理，我喜欢寿司。",
+      "label": "条件分类",
+      "pattern": "名詞だったら、〜",
+      "lesson": "025",
+      "source_section": "条件分类"
+    },
+    {
+      "sentence": "日曜日だったら、時間があります。",
+      "meaning": "如果是星期天，我有时间。",
+      "label": "条件分类",
+      "pattern": "名詞だったら、〜",
+      "lesson": "025",
+      "source_section": "条件分类"
+    },
+    {
+      "sentence": "お金があったら、旅行したいです。",
+      "meaning": "如果有钱，想去旅行。",
+      "label": "条件句区别",
+      "pattern": "〜たら／〜と",
+      "lesson": "025",
+      "source_section": "条件句区别"
+    },
+    {
+      "sentence": "10時になったら、出かけましょう。",
+      "meaning": "到了10点就出门吧。",
+      "label": "条件句区别",
+      "pattern": "〜たら／〜と",
+      "lesson": "025",
+      "source_section": "条件句区别"
+    },
+    {
+      "sentence": "暇だったら、手伝ってください。",
+      "meaning": "如果有空，请帮忙。",
+      "label": "条件句区别",
+      "pattern": "〜たら／〜と",
+      "lesson": "025",
+      "source_section": "条件句区别"
+    },
+    {
+      "sentence": "このボタンを押すと、お釣りが出ます。",
+      "meaning": "一按这个按钮，零钱就会出来。",
+      "label": "条件句区别",
+      "pattern": "〜たら／〜と",
+      "lesson": "025",
+      "source_section": "条件句区别"
+    },
+    {
+      "sentence": "春になると、暖かくなります。",
+      "meaning": "一到春天，天气就会变暖。",
+      "label": "条件句区别",
+      "pattern": "〜たら／〜と",
+      "lesson": "025",
+      "source_section": "条件句区别"
+    },
+    {
+      "sentence": "友達が来るまえに、部屋を掃除します。",
+      "meaning": "朋友来之前，打扫房间。",
+      "label": "条件句主语",
+      "pattern": "名詞が〜たら／〜ても",
+      "lesson": "025",
+      "source_section": "条件句主语"
+    },
+    {
+      "sentence": "妻が病気のとき、会社を休みます。",
+      "meaning": "妻子生病时，向公司请假。",
+      "label": "条件句主语",
+      "pattern": "名詞が〜たら／〜ても",
+      "lesson": "025",
+      "source_section": "条件句主语"
+    },
+    {
+      "sentence": "友達が約束の時間に来なかったら、どうしますか。",
+      "meaning": "如果朋友没有在约定时间来，怎么办？",
+      "label": "条件句主语",
+      "pattern": "名詞が〜たら／〜ても",
+      "lesson": "025",
+      "source_section": "条件句主语"
+    },
+    {
+      "sentence": "ミラーさんが来たら、出かけましょう。",
+      "meaning": "米勒先生来了以后，我们就出门吧。",
+      "label": "条件句主语",
+      "pattern": "名詞が〜たら／〜ても",
+      "lesson": "025",
+      "source_section": "条件句主语"
+    },
+    {
+      "sentence": "雨が降っても、洗濯します。",
+      "meaning": "即使下雨，也洗衣服。",
+      "label": "条件句主语",
+      "pattern": "名詞が〜たら／〜ても",
+      "lesson": "025",
+      "source_section": "条件句主语"
+    },
+    {
+      "sentence": "時間がなくても、朝ごはんを食べます。",
+      "meaning": "即使没有时间，也吃早饭。",
+      "label": "条件句主语",
+      "pattern": "名詞が〜たら／〜ても",
+      "lesson": "025",
+      "source_section": "条件句主语"
+    },
+    {
+      "sentence": "転勤、おめでとうございます。",
+      "meaning": "祝贺您调职。",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "source_section": "调职告别"
+    },
+    {
+      "sentence": "ありがとうございます。",
+      "meaning": "谢谢。",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "source_section": "调职告别"
+    },
+    {
+      "sentence": "ミラーさんが東京へ行ったら、寂しくなりますね。",
+      "meaning": "米勒先生去了东京以后，我们会感到寂寞啊。",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "source_section": "调职告别"
+    },
+    {
+      "sentence": "そうですね。",
+      "meaning": "是啊。",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "source_section": "调职告别"
+    },
+    {
+      "sentence": "東京へ行っても、大阪のことを忘れないでくださいね。",
+      "meaning": "即使去了东京，也请不要忘记大阪。",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "source_section": "调职告别"
+    },
+    {
+      "sentence": "もちろん。皆さん、暇があったら、ぜひ東京へ遊びに来てください。",
+      "meaning": "当然。大家有空的话，请一定来东京玩。",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "source_section": "调职告别"
+    },
+    {
+      "sentence": "ミラーさんも大阪へ来たら、電話をください。",
+      "meaning": "米勒先生来大阪时，也请给我们打电话。",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "source_section": "调职告别"
+    },
+    {
+      "sentence": "いっしょに飲みましょう。",
+      "meaning": "一起喝酒吧。",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "source_section": "调职告别"
+    },
+    {
+      "sentence": "ええ、ぜひ。",
+      "meaning": "好的，一定。",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "source_section": "调职告别"
+    },
+    {
+      "sentence": "皆さん、ほんとうにいろいろお世話になりました。",
+      "meaning": "各位，真的承蒙大家多方关照。",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "source_section": "调职告别"
+    },
+    {
+      "sentence": "頑張ってください。お体に気をつけて。",
+      "meaning": "请加油。请保重身体。",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "source_section": "调职告别"
+    },
+    {
+      "sentence": "皆さんもどうぞお元気で。",
+      "meaning": "也祝大家身体健康。",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "source_section": "调职告别"
+    }
+  ],
+  "dialogues": [],
+  "exercises": [
+    {
+      "prompt": "请把下面中文翻译成日语：\n“如果下雨，就不出门。”",
+      "answer": "雨が降ったら、出かけません。",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n雨が降ったら、出かけ（　）。",
+      "answer": "ません",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“如果有钱，就去旅行。”",
+      "answer": "お金があったら、旅行します。",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nお金があったら、旅行し（　）。",
+      "answer": "ます",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“如果没有时间，就不看电视。”",
+      "answer": "時間がなかったら、テレビを見ません。",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n時間がなかったら、テレビを見（　）。",
+      "answer": "ません",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“如果便宜，想买电脑。”",
+      "answer": "安かったら、パソコンを買いたいです。",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n安かったら、パソコンを買いますたいです。",
+      "answer": "安かったら、パソコンを買いたいです。",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n安かったら、パソコンを買い（　）。",
+      "answer": "たいです",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“如果有空，请帮帮我。”",
+      "answer": "暇だったら、手伝ってください。",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n暇だったら、手伝っますください。",
+      "answer": "暇だったら、手伝ってください。",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n暇だったら、手伝っ（　）。",
+      "answer": "てください",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“如果天气好，一起去散步好吗？”",
+      "answer": "いい天気だったら、散歩しませんか。",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいい天気だったら、散歩し（　）か。",
+      "answer": "ません",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“如果电车和公共汽车都不运行，怎么办？”",
+      "answer": "電車やバスが動かなかったら、どうしますか。",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n電車やバスが動かなかったら、どうし（　）か。",
+      "answer": "ます",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“走路回去。”",
+      "answer": "歩いて帰ります。",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n歩いて帰り（　）。",
+      "answer": "ます",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那家新鞋店有很多好鞋。”",
+      "answer": "あの新しい靴屋はいい靴がたくさんありますよ。",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあの新しい靴屋はいい靴がたくさんあり（　）よ。",
+      "answer": "ます",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是吗？如果便宜，我想买。”",
+      "answer": "そうですか。安かったら、買いたいです。",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nそうですか。安かったら、買いますたいです。",
+      "answer": "そうですか。安かったら、買いたいです。",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nそうですか。安かったら、買い（　）。",
+      "answer": "たいです",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“明天也必须来吗？”",
+      "answer": "あしたも来なければなりませんか。",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nあしたも来ないければなりませんか。",
+      "answer": "あしたも来なければなりませんか。",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあしたも来（　）か。",
+      "answer": "なければなりません",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“如果不方便，请下周来。”",
+      "answer": "無理だったら、来週来てください。",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n無理だったら、来週来ますください。",
+      "answer": "無理だったら、来週来てください。",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n無理だったら、来週来（　）。",
+      "answer": "てください",
+      "label": "假定条件",
+      "pattern": "普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“到了10点就出门吧。”",
+      "answer": "10時になったら、出かけましょう。",
+      "label": "动作完成以后",
+      "pattern": "動詞た形ら、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“回到家以后，马上洗澡。”",
+      "answer": "うちへ帰ったら、すぐシャワーを浴びます。",
+      "label": "动作完成以后",
+      "pattern": "動詞た形ら、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nうちへ帰ったら、すぐシャワーを浴び（　）。",
+      "answer": "ます",
+      "label": "动作完成以后",
+      "pattern": "動詞た形ら、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“大学毕业以后，马上工作吗？”",
+      "answer": "大学を出たら、すぐ働きますか。",
+      "label": "动作完成以后",
+      "pattern": "動詞た形ら、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n大学を出たら、すぐ働き（　）か。",
+      "answer": "ます",
+      "label": "动作完成以后",
+      "pattern": "動詞た形ら、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，想用大约一年时间去很多国家旅行。”",
+      "answer": "いいえ、1年ぐらいいろいろな国を旅行したいです。",
+      "label": "动作完成以后",
+      "pattern": "動詞た形ら、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nいいえ、1年ぐらいいろいろな国を旅行しますたいです。",
+      "answer": "いいえ、1年ぐらいいろいろな国を旅行したいです。",
+      "label": "动作完成以后",
+      "pattern": "動詞た形ら、〜",
+      "lesson": "025",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいいえ、1年ぐらいいろいろな国を旅行し（　）。",
+      "answer": "たいです",
+      "label": "动作完成以后",
+      "pattern": "動詞た形ら、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生来了以后，我们就出门吧。”",
+      "answer": "ミラーさんが来たら、出かけましょう。",
+      "label": "动作完成以后",
+      "pattern": "動詞た形ら、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“到了暑假，想回老家。”",
+      "answer": "夏休みになったら、田舎へ帰りたいです。",
+      "label": "动作完成以后",
+      "pattern": "動詞た形ら、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n夏休みになったら、田舎へ帰りますたいです。",
+      "answer": "夏休みになったら、田舎へ帰りたいです。",
+      "label": "动作完成以后",
+      "pattern": "動詞た形ら、〜",
+      "lesson": "025",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n夏休みになったら、田舎へ帰り（　）。",
+      "answer": "たいです",
+      "label": "动作完成以后",
+      "pattern": "動詞た形ら、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“即使下雨，也出门。”",
+      "answer": "雨が降っても、出かけます。",
+      "label": "逆接条件",
+      "pattern": "動詞て形も、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n雨が降っても、出かけ（　）。",
+      "answer": "ます",
+      "label": "逆接条件",
+      "pattern": "動詞て形も、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“即使下雨，也洗衣服。”",
+      "answer": "雨が降っても、洗濯します。",
+      "label": "逆接条件",
+      "pattern": "動詞て形も、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n雨が降っても、洗濯し（　）。",
+      "answer": "ます",
+      "label": "逆接条件",
+      "pattern": "動詞て形も、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“即使查字典，也不明白。”",
+      "answer": "辞書を見ても、わかりません。",
+      "label": "逆接条件",
+      "pattern": "動詞て形も、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n辞書を見ても、わかり（　）。",
+      "answer": "ません",
+      "label": "逆接条件",
+      "pattern": "動詞て形も、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“即使思考，也不明白。”",
+      "answer": "考えても、わかりません。",
+      "label": "逆接条件",
+      "pattern": "動詞て形も、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n考えても、わかり（　）。",
+      "answer": "ません",
+      "label": "逆接条件",
+      "pattern": "動詞て形も、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“即使每天学习，日语也没有变熟练。”",
+      "answer": "毎日勉強しても、日本語が上手になりません。",
+      "label": "逆接条件",
+      "pattern": "動詞て形も、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n毎日勉強しても、日本語が上手になり（　）。",
+      "answer": "ません",
+      "label": "逆接条件",
+      "pattern": "動詞て形も、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“即使米勒先生去了东京，也请不要忘记大阪。”",
+      "answer": "ミラーさんが東京へ行っても、大阪のことを忘れないでください。",
+      "label": "逆接条件",
+      "pattern": "動詞て形も、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nミラーさんが東京へ行っても、大阪のことを忘れないてください。",
+      "answer": "ミラーさんが東京へ行っても、大阪のことを忘れないでください。",
+      "label": "逆接条件",
+      "pattern": "動詞て形も、〜",
+      "lesson": "025",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nミラーさんが東京へ行っても、大阪のことを忘れ（　）。",
+      "answer": "ないでください",
+      "label": "逆接条件",
+      "pattern": "動詞て形も、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“即使电车和公共汽车不运行，也走路回去。”",
+      "answer": "電車やバスが動かなくても、歩いて帰ります。",
+      "label": "否定逆接",
+      "pattern": "動詞ない形なくても、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n電車やバスが動かなくても、歩いて帰り（　）。",
+      "answer": "ます",
+      "label": "否定逆接",
+      "pattern": "動詞ない形なくても、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“即使没吃药，也好起来了。”",
+      "answer": "薬を飲まなくても、よくなりました。",
+      "label": "否定逆接",
+      "pattern": "動詞ない形なくても、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“即使没有每天学习，也通过了考试。”",
+      "answer": "毎日勉強しなくても、試験に合格しました。",
+      "label": "否定逆接",
+      "pattern": "動詞ない形なくても、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“即使不预约，也可以进去。”",
+      "answer": "予約しなくても、入ることができます。",
+      "label": "否定逆接",
+      "pattern": "動詞ない形なくても、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n予約しなくても、入ることができ（　）。",
+      "answer": "ます",
+      "label": "否定逆接",
+      "pattern": "動詞ない形なくても、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“即使很热，也不开空调。”",
+      "answer": "暑くても、エアコンをつけません。",
+      "label": "い形容词逆接",
+      "pattern": "い形容詞くても、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n暑くても、エアコンをつけ（　）。",
+      "answer": "ません",
+      "label": "い形容词逆接",
+      "pattern": "い形容詞くても、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“即使便宜，我也不喜欢团体旅行。”",
+      "answer": "安くても、わたしはグループ旅行が嫌いです。",
+      "label": "い形容词逆接",
+      "pattern": "い形容詞くても、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n安くても、わたしはグループ旅行が嫌い（　）。",
+      "answer": "です",
+      "label": "い形容词逆接",
+      "pattern": "い形容詞くても、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“即使贵，也想买这栋房子。”",
+      "answer": "高くても、このうちを買いたいです。",
+      "label": "い形容词逆接",
+      "pattern": "い形容詞くても、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n高くても、このうちを買いますたいです。",
+      "answer": "高くても、このうちを買いたいです。",
+      "label": "い形容词逆接",
+      "pattern": "い形容詞くても、〜",
+      "lesson": "025",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n高くても、このうちを買い（　）。",
+      "answer": "たいです",
+      "label": "い形容词逆接",
+      "pattern": "い形容詞くても、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“即使忙，也每天学习日语。”",
+      "answer": "忙しくても、毎日日本語を勉強します。",
+      "label": "い形容词逆接",
+      "pattern": "い形容詞くても、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n忙しくても、毎日日本語を勉強し（　）。",
+      "answer": "ます",
+      "label": "い形容词逆接",
+      "pattern": "い形容詞くても、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“即使冷，也开窗。”",
+      "answer": "寒くても、窓を開けます。",
+      "label": "い形容词逆接",
+      "pattern": "い形容詞くても、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n寒くても、窓を開け（　）。",
+      "answer": "ます",
+      "label": "い形容词逆接",
+      "pattern": "い形容詞くても、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“即使方便，也不用电脑。”",
+      "answer": "便利でも、パソコンを使いません。",
+      "label": "な形容词逆接",
+      "pattern": "な形容詞でも、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n便利でも、パソコンを使い（　）。",
+      "answer": "ません",
+      "label": "な形容词逆接",
+      "pattern": "な形容詞でも、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“即使有空，也不出去玩。”",
+      "answer": "暇でも、遊びに行きません。",
+      "label": "な形容词逆接",
+      "pattern": "な形容詞でも、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n暇でも、遊びに行き（　）。",
+      "answer": "ません",
+      "label": "な形容词逆接",
+      "pattern": "な形容詞でも、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“即使困难，也会努力。”",
+      "answer": "無理でも、頑張ります。",
+      "label": "な形容词逆接",
+      "pattern": "な形容詞でも、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n無理でも、頑張り（　）。",
+      "answer": "ます",
+      "label": "な形容词逆接",
+      "pattern": "な形容詞でも、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“即使身体健康，也接受体检。”",
+      "answer": "元気でも、健康診断を受けます。",
+      "label": "な形容词逆接",
+      "pattern": "な形容詞でも、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n元気でも、健康診断を受け（　）。",
+      "answer": "ます",
+      "label": "な形容词逆接",
+      "pattern": "な形容詞でも、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“即使是星期天，也工作。”",
+      "answer": "日曜日でも、働きます。",
+      "label": "名词逆接",
+      "pattern": "名詞でも、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n日曜日でも、働き（　）。",
+      "answer": "ます",
+      "label": "名词逆接",
+      "pattern": "名詞でも、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“即使是休息日，也早起。”",
+      "answer": "休みの日でも、早く起きます。",
+      "label": "名词逆接",
+      "pattern": "名詞でも、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n休みの日でも、早く起き（　）。",
+      "answer": "ます",
+      "label": "名词逆接",
+      "pattern": "名詞でも、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“即使是孩子，也能明白。”",
+      "answer": "子どもでも、わかります。",
+      "label": "名词逆接",
+      "pattern": "名詞でも、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n子どもでも、わかり（　）。",
+      "answer": "ます",
+      "label": "名词逆接",
+      "pattern": "名詞でも、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“即使下雨，也有比赛。”",
+      "answer": "雨でも、試合があります。",
+      "label": "名词逆接",
+      "pattern": "名詞でも、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n雨でも、試合があり（　）。",
+      "answer": "ます",
+      "label": "名词逆接",
+      "pattern": "名詞でも、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“即使生病，也去公司。”",
+      "answer": "病気でも、会社へ行きます。",
+      "label": "名词逆接",
+      "pattern": "名詞でも、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n病気でも、会社を行きます。",
+      "answer": "病気でも、会社へ行きます。",
+      "label": "名词逆接",
+      "pattern": "名詞でも、〜",
+      "lesson": "025",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n病気でも、会社（　）行きます。",
+      "answer": "へ",
+      "label": "名词逆接",
+      "pattern": "名詞でも、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“如果有1亿日元，想做什么？”",
+      "answer": "もし1億円あったら、何をしたいですか。",
+      "label": "强调假设",
+      "pattern": "もし普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nもし1億円あったら、何をしますたいですか。",
+      "answer": "もし1億円あったら、何をしたいですか。",
+      "label": "强调假设",
+      "pattern": "もし普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nもし1億円あったら、何をし（　）か。",
+      "answer": "たいです",
+      "label": "强调假设",
+      "pattern": "もし普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“想建一所学校。”",
+      "answer": "学校を作りたいです。",
+      "label": "强调假设",
+      "pattern": "もし普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n学校を作りますたいです。",
+      "answer": "学校を作りたいです。",
+      "label": "强调假设",
+      "pattern": "もし普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n学校を作り（　）。",
+      "answer": "たいです",
+      "label": "强调假设",
+      "pattern": "もし普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“如果有时间，想去很多国家旅行。”",
+      "answer": "もし時間があったら、いろいろな国を旅行したいです。",
+      "label": "强调假设",
+      "pattern": "もし普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nもし時間があったら、いろいろな国を旅行しますたいです。",
+      "answer": "もし時間があったら、いろいろな国を旅行したいです。",
+      "label": "强调假设",
+      "pattern": "もし普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nもし時間があったら、いろいろな国を旅行し（　）。",
+      "answer": "たいです",
+      "label": "强调假设",
+      "pattern": "もし普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“如果下雨，比赛就取消。”",
+      "answer": "もし雨が降ったら、試合はありません。",
+      "label": "强调假设",
+      "pattern": "もし普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nもし雨が降ったら、試合はあり（　）。",
+      "answer": "ません",
+      "label": "强调假设",
+      "pattern": "もし普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“如果不明白，请问老师。”",
+      "answer": "もしわからなかったら、先生に聞いてください。",
+      "label": "强调假设",
+      "pattern": "もし普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nもしわからなかったら、先生に聞いますください。",
+      "answer": "もしわからなかったら、先生に聞いてください。",
+      "label": "强调假设",
+      "pattern": "もし普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nもしわからなかったら、先生に聞い（　）。",
+      "answer": "てください",
+      "label": "强调假设",
+      "pattern": "もし普通形過去形＋ら、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“已经想好孩子的名字了吗？”",
+      "answer": "もう子どもの名前を考えましたか。",
+      "label": "条件分类",
+      "pattern": "名詞だったら、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“想好了。如果是男孩，就叫“光”。”",
+      "answer": "ええ、男の子だったら、「ひかる」です。",
+      "label": "条件分类",
+      "pattern": "名詞だったら、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nええ、男の子だったら、「ひかる」（　）。",
+      "answer": "です",
+      "label": "条件分类",
+      "pattern": "名詞だったら、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“如果是女孩，就叫“绫”。”",
+      "answer": "女の子だったら、「あや」です。",
+      "label": "条件分类",
+      "pattern": "名詞だったら、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n女の子だったら、「あや」（　）。",
+      "answer": "です",
+      "label": "条件分类",
+      "pattern": "名詞だったら、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“如果是日本料理，我喜欢寿司。”",
+      "answer": "日本料理だったら、すしが好きです。",
+      "label": "条件分类",
+      "pattern": "名詞だったら、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n日本料理だったら、すしが好き（　）。",
+      "answer": "です",
+      "label": "条件分类",
+      "pattern": "名詞だったら、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“如果是星期天，我有时间。”",
+      "answer": "日曜日だったら、時間があります。",
+      "label": "条件分类",
+      "pattern": "名詞だったら、〜",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n日曜日だったら、時間があり（　）。",
+      "answer": "ます",
+      "label": "条件分类",
+      "pattern": "名詞だったら、〜",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“如果有钱，想去旅行。”",
+      "answer": "お金があったら、旅行したいです。",
+      "label": "条件句区别",
+      "pattern": "〜たら／〜と",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nお金があったら、旅行しますたいです。",
+      "answer": "お金があったら、旅行したいです。",
+      "label": "条件句区别",
+      "pattern": "〜たら／〜と",
+      "lesson": "025",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nお金があったら、旅行し（　）。",
+      "answer": "たいです",
+      "label": "条件句区别",
+      "pattern": "〜たら／〜と",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“如果有空，请帮忙。”",
+      "answer": "暇だったら、手伝ってください。",
+      "label": "条件句区别",
+      "pattern": "〜たら／〜と",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“一按这个按钮，零钱就会出来。”",
+      "answer": "このボタンを押すと、お釣りが出ます。",
+      "label": "条件句区别",
+      "pattern": "〜たら／〜と",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nこのボタンを押すと、お釣りが出（　）。",
+      "answer": "ます",
+      "label": "条件句区别",
+      "pattern": "〜たら／〜と",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“一到春天，天气就会变暖。”",
+      "answer": "春になると、暖かくなります。",
+      "label": "条件句区别",
+      "pattern": "〜たら／〜と",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n春になると、暖かくなり（　）。",
+      "answer": "ます",
+      "label": "条件句区别",
+      "pattern": "〜たら／〜と",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“朋友来之前，打扫房间。”",
+      "answer": "友達が来るまえに、部屋を掃除します。",
+      "label": "条件句主语",
+      "pattern": "名詞が〜たら／〜ても",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n友達が来るまえに、部屋を掃除し（　）。",
+      "answer": "ます",
+      "label": "条件句主语",
+      "pattern": "名詞が〜たら／〜ても",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“妻子生病时，向公司请假。”",
+      "answer": "妻が病気のとき、会社を休みます。",
+      "label": "条件句主语",
+      "pattern": "名詞が〜たら／〜ても",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n妻が病気のとき、会社を休み（　）。",
+      "answer": "ます",
+      "label": "条件句主语",
+      "pattern": "名詞が〜たら／〜ても",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“如果朋友没有在约定时间来，怎么办？”",
+      "answer": "友達が約束の時間に来なかったら、どうしますか。",
+      "label": "条件句主语",
+      "pattern": "名詞が〜たら／〜ても",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n友達が約束の時間に来なかったら、どうし（　）か。",
+      "answer": "ます",
+      "label": "条件句主语",
+      "pattern": "名詞が〜たら／〜ても",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“即使没有时间，也吃早饭。”",
+      "answer": "時間がなくても、朝ごはんを食べます。",
+      "label": "条件句主语",
+      "pattern": "名詞が〜たら／〜ても",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n時間がなくても、朝ごはんを食べ（　）。",
+      "answer": "ます",
+      "label": "条件句主语",
+      "pattern": "名詞が〜たら／〜ても",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“祝贺您调职。”",
+      "answer": "転勤、おめでとうございます。",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n転勤、おめでとうござい（　）。",
+      "answer": "ます",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“谢谢。”",
+      "answer": "ありがとうございます。",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nありがとうござい（　）。",
+      "answer": "ます",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生去了东京以后，我们会感到寂寞啊。”",
+      "answer": "ミラーさんが東京へ行ったら、寂しくなりますね。",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nミラーさんが東京へ行ったら、寂しくなり（　）ね。",
+      "answer": "ます",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是啊。”",
+      "answer": "そうですね。",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nそう（　）ね。",
+      "answer": "です",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“即使去了东京，也请不要忘记大阪。”",
+      "answer": "東京へ行っても、大阪のことを忘れないでくださいね。",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n東京へ行っても、大阪のことを忘れないてくださいね。",
+      "answer": "東京へ行っても、大阪のことを忘れないでくださいね。",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n東京へ行っても、大阪のことを忘れ（　）ね。",
+      "answer": "ないでください",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“当然。大家有空的话，请一定来东京玩。”",
+      "answer": "もちろん。皆さん、暇があったら、ぜひ東京へ遊びに来てください。",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nもちろん。皆さん、暇があったら、ぜひ東京へ遊びに来ますください。",
+      "answer": "もちろん。皆さん、暇があったら、ぜひ東京へ遊びに来てください。",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nもちろん。皆さん、暇があったら、ぜひ東京へ遊びに来（　）。",
+      "answer": "てください",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生来大阪时，也请给我们打电话。”",
+      "answer": "ミラーさんも大阪へ来たら、電話をください。",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“一起喝酒吧。”",
+      "answer": "いっしょに飲みましょう。",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“好的，一定。”",
+      "answer": "ええ、ぜひ。",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“各位，真的承蒙大家多方关照。”",
+      "answer": "皆さん、ほんとうにいろいろお世話になりました。",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请加油。请保重身体。”",
+      "answer": "頑張ってください。お体に気をつけて。",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n頑張っますください。お体に気をつけて。",
+      "answer": "頑張ってください。お体に気をつけて。",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n頑張っ（　）。お体に気をつけて。",
+      "answer": "てください",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“也祝大家身体健康。”",
+      "answer": "皆さんもどうぞお元気で。",
+      "label": "调职告别",
+      "pattern": "いろいろお世話になりました",
+      "lesson": "025",
+      "type": "translate_zh_to_ja"
+    }
+  ],
+  "training_candidates": [
+    {
+      "text": "雨が降ったら、出かけません。",
+      "label": "假定条件",
+      "pattern": "動詞た形ら、〜",
+      "explanation": "表示如果下雨，就不出门。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "お金があったら、旅行します。",
+      "label": "假定条件",
+      "pattern": "動詞た形ら、〜",
+      "explanation": "「あります」变为「あったら」。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "時間がなかったら、テレビを見ません。",
+      "label": "假定条件",
+      "pattern": "動詞なかった形ら、〜",
+      "explanation": "表示没有时间这一否定条件。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "安かったら、パソコンを買いたいです。",
+      "label": "假定条件",
+      "pattern": "い形容詞かったら、〜",
+      "explanation": "い形容词使用过去形后接「ら」。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "暇だったら、手伝ってください。",
+      "label": "假定条件",
+      "pattern": "な形容詞だったら、〜",
+      "explanation": "な形容词使用「だったら」。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いい天気だったら、散歩しませんか。",
+      "label": "假定条件",
+      "pattern": "名詞だったら、〜",
+      "explanation": "名词使用「だったら」。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "電車やバスが動かなかったら、どうしますか。",
+      "label": "假定条件",
+      "pattern": "動詞なかった形ら、どうしますか",
+      "explanation": "询问交通工具不运行时怎么办。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "歩いて帰ります。",
+      "label": "假定条件",
+      "pattern": "動詞て形動詞ます",
+      "explanation": "回答走路回去。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あの新しい靴屋はいい靴がたくさんありますよ。",
+      "label": "假定条件",
+      "pattern": "名詞がありますよ",
+      "explanation": "向对方提供鞋店的信息。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そうですか。安かったら、買いたいです。",
+      "label": "假定条件",
+      "pattern": "い形容詞かったら、動詞たいです",
+      "explanation": "说明如果便宜就想买。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あしたも来なければなりませんか。",
+      "label": "假定条件",
+      "pattern": "動詞ない形なければなりませんか",
+      "explanation": "询问是否必须来。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "無理だったら、来週来てください。",
+      "label": "假定条件",
+      "pattern": "な形容詞だったら、動詞て形ください",
+      "explanation": "表示如果不方便，请下周来。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "10時になったら、出かけましょう。",
+      "label": "动作完成以后",
+      "pattern": "動詞た形ら、動詞ましょう",
+      "explanation": "表示到10点以后再出门。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "うちへ帰ったら、すぐシャワーを浴びます。",
+      "label": "动作完成以后",
+      "pattern": "動詞た形ら、すぐ動詞ます",
+      "explanation": "回家动作完成后马上洗澡。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "大学を出たら、すぐ働きますか。",
+      "label": "动作完成以后",
+      "pattern": "動詞た形ら、動詞ますか",
+      "explanation": "询问大学毕业后的计划。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、1年ぐらいいろいろな国を旅行したいです。",
+      "label": "动作完成以后",
+      "pattern": "期間ぐらい動詞たいです",
+      "explanation": "说明毕业后想旅行。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんが来たら、出かけましょう。",
+      "label": "动作完成以后",
+      "pattern": "名詞が動詞た形ら、動詞ましょう",
+      "explanation": "从属句主语用「が」表示。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "夏休みになったら、田舎へ帰りたいです。",
+      "label": "动作完成以后",
+      "pattern": "名詞になったら、動詞たいです",
+      "explanation": "表示暑假到来后的愿望。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "雨が降っても、出かけます。",
+      "label": "逆接条件",
+      "pattern": "動詞て形も、〜",
+      "explanation": "表示即使下雨也出门。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "雨が降っても、洗濯します。",
+      "label": "逆接条件",
+      "pattern": "動詞て形も、動詞ます",
+      "explanation": "结果与通常预期相反。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "辞書を見ても、わかりません。",
+      "label": "逆接条件",
+      "pattern": "動詞て形も、動詞ません",
+      "explanation": "表示即使查字典也不懂。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "考えても、わかりません。",
+      "label": "逆接条件",
+      "pattern": "動詞て形も、〜",
+      "explanation": "表示尽管思考仍不明白。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "毎日勉強しても、日本語が上手になりません。",
+      "label": "逆接条件",
+      "pattern": "動詞て形も、な形容詞になりません",
+      "explanation": "说明努力后结果仍未达到预期。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんが東京へ行っても、大阪のことを忘れないでください。",
+      "label": "逆接条件",
+      "pattern": "名詞が動詞て形も、動詞ない形ないでください",
+      "explanation": "从属句主语用「が」表示。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "電車やバスが動かなくても、歩いて帰ります。",
+      "label": "否定逆接",
+      "pattern": "動詞ない形なくても、〜",
+      "explanation": "表示即使交通工具不运行也步行回去。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "薬を飲まなくても、よくなりました。",
+      "label": "否定逆接",
+      "pattern": "動詞ない形なくても、〜",
+      "explanation": "表示没吃药也恢复了。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "毎日勉強しなくても、試験に合格しました。",
+      "label": "否定逆接",
+      "pattern": "動詞ない形なくても、〜",
+      "explanation": "结果与通常预期不同。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "予約しなくても、入ることができます。",
+      "label": "否定逆接",
+      "pattern": "動詞ない形なくても、可能表現",
+      "explanation": "说明不预约也可以进入。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "暑くても、エアコンをつけません。",
+      "label": "い形容词逆接",
+      "pattern": "い形容詞くても、〜",
+      "explanation": "表示即使热也不开空调。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "安くても、わたしはグループ旅行が嫌いです。",
+      "label": "い形容词逆接",
+      "pattern": "い形容詞くても、〜",
+      "explanation": "即使便宜也不喜欢。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "高くても、このうちを買いたいです。",
+      "label": "い形容词逆接",
+      "pattern": "い形容詞くても、動詞たいです",
+      "explanation": "说明价格高也想购买。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "忙しくても、毎日日本語を勉強します。",
+      "label": "い形容词逆接",
+      "pattern": "い形容詞くても、動詞ます",
+      "explanation": "表示忙碌不影响学习。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "寒くても、窓を開けます。",
+      "label": "い形容词逆接",
+      "pattern": "い形容詞くても、〜",
+      "explanation": "表示即使寒冷也开窗。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "便利でも、パソコンを使いません。",
+      "label": "な形容词逆接",
+      "pattern": "な形容詞でも、〜",
+      "explanation": "即使方便也不用电脑。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "暇でも、遊びに行きません。",
+      "label": "な形容词逆接",
+      "pattern": "な形容詞でも、〜",
+      "explanation": "即使有空也不出去。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "無理でも、頑張ります。",
+      "label": "な形容词逆接",
+      "pattern": "な形容詞でも、〜",
+      "explanation": "表示即使困难也努力。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "元気でも、健康診断を受けます。",
+      "label": "な形容词逆接",
+      "pattern": "な形容詞でも、〜",
+      "explanation": "表示身体好也会检查。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "日曜日でも、働きます。",
+      "label": "名词逆接",
+      "pattern": "名詞でも、〜",
+      "explanation": "即使是星期天也工作。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "休みの日でも、早く起きます。",
+      "label": "名词逆接",
+      "pattern": "名詞でも、〜",
+      "explanation": "表示休息日也早起。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "子どもでも、わかります。",
+      "label": "名词逆接",
+      "pattern": "名詞でも、動詞ます",
+      "explanation": "即使是孩子也理解。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "雨でも、試合があります。",
+      "label": "名词逆接",
+      "pattern": "名詞でも、名詞があります",
+      "explanation": "表示下雨也举行比赛。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "病気でも、会社へ行きます。",
+      "label": "名词逆接",
+      "pattern": "名詞でも、場所へ行きます",
+      "explanation": "表示生病也上班。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "もし1億円あったら、何をしたいですか。",
+      "label": "强调假设",
+      "pattern": "もし動詞た形ら、〜",
+      "explanation": "「もし」加强假设语气。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "学校を作りたいです。",
+      "label": "强调假设",
+      "pattern": "名詞を動詞たいです",
+      "explanation": "回答假设条件下的愿望。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "もし時間があったら、いろいろな国を旅行したいです。",
+      "label": "强调假设",
+      "pattern": "もし動詞た形ら、動詞たいです",
+      "explanation": "表示假设条件下的愿望。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "もし雨が降ったら、試合はありません。",
+      "label": "强调假设",
+      "pattern": "もし動詞た形ら、名詞はありません",
+      "explanation": "说明下雨时的结果。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "もしわからなかったら、先生に聞いてください。",
+      "label": "强调假设",
+      "pattern": "もし動詞なかった形ら、動詞て形ください",
+      "explanation": "表示不明白时的处理方式。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "もう子どもの名前を考えましたか。",
+      "label": "条件分类",
+      "pattern": "名詞を考えましたか",
+      "explanation": "询问是否想好孩子的名字。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ええ、男の子だったら、「ひかる」です。",
+      "label": "条件分类",
+      "pattern": "名詞だったら、名詞です",
+      "explanation": "根据孩子性别决定名字。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "女の子だったら、「あや」です。",
+      "label": "条件分类",
+      "pattern": "名詞だったら、名詞です",
+      "explanation": "说明女孩的名字。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "日本料理だったら、すしが好きです。",
+      "label": "条件分类",
+      "pattern": "名詞だったら、名詞が好きです",
+      "explanation": "限定话题范围后表达喜好。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "日曜日だったら、時間があります。",
+      "label": "条件分类",
+      "pattern": "名詞だったら、名詞があります",
+      "explanation": "表示星期天这一条件下有时间。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "お金があったら、旅行したいです。",
+      "label": "条件句区别",
+      "pattern": "〜たら、動詞たいです",
+      "explanation": "「たら」后可以使用愿望表达。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "10時になったら、出かけましょう。",
+      "label": "条件句区别",
+      "pattern": "〜たら、動詞ましょう",
+      "explanation": "「たら」后可以使用劝诱表达。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "暇だったら、手伝ってください。",
+      "label": "条件句区别",
+      "pattern": "〜たら、動詞て形ください",
+      "explanation": "「たら」后可以使用请求表达。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "このボタンを押すと、お釣りが出ます。",
+      "label": "条件句区别",
+      "pattern": "〜と、客観的結果",
+      "explanation": "「と」表示必然结果。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "春になると、暖かくなります。",
+      "label": "条件句区别",
+      "pattern": "〜と、自然現象",
+      "explanation": "「と」表示自然规律。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "友達が来るまえに、部屋を掃除します。",
+      "label": "条件句主语",
+      "pattern": "名詞が動詞辞書形まえに",
+      "explanation": "从属句主语用「が」。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "妻が病気のとき、会社を休みます。",
+      "label": "条件句主语",
+      "pattern": "名詞が名詞のとき",
+      "explanation": "「妻が」是从属句主语。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "友達が約束の時間に来なかったら、どうしますか。",
+      "label": "条件句主语",
+      "pattern": "名詞が動詞なかった形ら",
+      "explanation": "假定条件句中的主语用「が」。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんが来たら、出かけましょう。",
+      "label": "条件句主语",
+      "pattern": "名詞が動詞た形ら",
+      "explanation": "条件句主语用「が」。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "雨が降っても、洗濯します。",
+      "label": "条件句主语",
+      "pattern": "名詞が動詞て形も",
+      "explanation": "逆接条件句中的主语用「が」。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "時間がなくても、朝ごはんを食べます。",
+      "label": "条件句主语",
+      "pattern": "名詞がなくても",
+      "explanation": "表示即使没有时间。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "転勤、おめでとうございます。",
+      "label": "调职告别",
+      "pattern": "名詞、おめでとうございます",
+      "explanation": "祝贺对方调职。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ありがとうございます。",
+      "label": "调职告别",
+      "pattern": "ありがとうございます",
+      "explanation": "表示感谢。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんが東京へ行ったら、寂しくなりますね。",
+      "label": "调职告别",
+      "pattern": "名詞が動詞た形ら、い形容詞くなります",
+      "explanation": "说明米勒离开后的感受。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そうですね。",
+      "label": "调职告别",
+      "pattern": "そうですね",
+      "explanation": "表示同意。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "東京へ行っても、大阪のことを忘れないでくださいね。",
+      "label": "调职告别",
+      "pattern": "動詞て形も、動詞ない形ないでください",
+      "explanation": "即使去了东京也不要忘记大阪。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "もちろん。皆さん、暇があったら、ぜひ東京へ遊びに来てください。",
+      "label": "调职告别",
+      "pattern": "名詞があったら、ぜひ動詞て形ください",
+      "explanation": "邀请大家有空时来东京。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんも大阪へ来たら、電話をください。",
+      "label": "调职告别",
+      "pattern": "動詞た形ら、名詞をください",
+      "explanation": "请求对方来大阪时打电话。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いっしょに飲みましょう。",
+      "label": "调职告别",
+      "pattern": "動詞ましょう",
+      "explanation": "提议一起喝酒。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ええ、ぜひ。",
+      "label": "调职告别",
+      "pattern": "ぜひ",
+      "explanation": "表示一定接受邀请。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "皆さん、ほんとうにいろいろお世話になりました。",
+      "label": "调职告别",
+      "pattern": "お世話になりました",
+      "explanation": "感谢长期以来的关照。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "頑張ってください。お体に気をつけて。",
+      "label": "调职告别",
+      "pattern": "動詞て形ください",
+      "explanation": "鼓励并叮嘱对方保重。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "皆さんもどうぞお元気で。",
+      "label": "调职告别",
+      "pattern": "どうぞお元気で",
+      "explanation": "长时间分别时祝对方健康。",
+      "lesson": "025",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    }
+  ],
+  "notes": [
+    "Incremental import batch: 20260802_123005_32aad5a6",
+    "Exercises regenerated from structured examples."
+  ]
+}

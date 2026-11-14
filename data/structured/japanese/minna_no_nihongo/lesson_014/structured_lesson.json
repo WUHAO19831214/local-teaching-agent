@@ -4,7 +4,7 @@
   "lesson": "014",
   "title": "ちょっと待ってください",
   "source_files": [
-    "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent-inputs/minna_lesson007/lesson007.md"
+    "lesson007.md"
   ],
   "vocabulary": [
     {
@@ -1579,6 +1579,14 @@
       "type": "correction"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nちょっと待っ（　）。",
+      "answer": "てください",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“不好意思，请告诉我这个汉字的读法。”",
       "answer": "すみませんが、この漢字の読み方を教えてください。",
       "label": "请求指示",
@@ -1595,8 +1603,8 @@
       "type": "correction"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nすみませんが、（　）漢字の読み方を教えてください。",
-      "answer": "この",
+      "prompt": "请填写括号中的关键语法：\nすみませんが、この漢字の読み方を教え（　）。",
+      "answer": "てください",
       "label": "请求指示",
       "pattern": "動詞て形ください",
       "lesson": "014",
@@ -1619,8 +1627,8 @@
       "type": "correction"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nボールペンで名前（　）書いてください。",
-      "answer": "を",
+      "prompt": "请填写括号中的关键语法：\nボールペンで名前を書い（　）。",
+      "answer": "てください",
       "label": "请求指示",
       "pattern": "動詞て形ください",
       "lesson": "014",
@@ -1643,6 +1651,14 @@
       "type": "correction"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nどうぞたくさん食べ（　）。",
+      "answer": "てください",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“请在那个信号灯处向右转。”",
       "answer": "あの信号を右へ曲がってください。",
       "label": "请求指示",
@@ -1659,8 +1675,8 @@
       "type": "correction"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nあの信号を右（　）曲がってください。",
-      "answer": "へ",
+      "prompt": "请填写括号中的关键语法：\nあの信号を右へ曲がっ（　）。",
+      "answer": "てください",
       "label": "请求指示",
       "pattern": "動詞て形ください",
       "lesson": "014",
@@ -1683,6 +1699,14 @@
       "type": "correction"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nまっすぐ行っ（　）。",
+      "answer": "てください",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“请在那家花店前停车。”",
       "answer": "あの花屋の前で止めてください。",
       "label": "请求指示",
@@ -1697,6 +1721,14 @@
       "pattern": "動詞て形ください",
       "lesson": "014",
       "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあの花屋の前で止め（　）。",
+      "answer": "てください",
+      "label": "请求指示",
+      "pattern": "動詞て形ください",
+      "lesson": "014",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“米勒先生现在正在打电话。”",
@@ -1723,6 +1755,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n佐藤さんはどこ（　）か。",
+      "answer": "です",
+      "label": "正在进行",
+      "pattern": "動詞て形います",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“现在正在会议室和松本先生说话。”",
       "answer": "今会議室で松本さんと話しています。",
       "label": "正在进行",
@@ -1745,6 +1785,14 @@
       "pattern": "動詞て形います",
       "lesson": "014",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n雨が降ってい（　）か。",
+      "answer": "ます",
+      "label": "正在进行",
+      "pattern": "動詞て形います",
+      "lesson": "014",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“是的，正在下。”",
@@ -1787,44 +1835,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n荷物を持ちますか。",
-      "answer": "荷物を持ちましょうか。",
-      "label": "主动提议",
-      "pattern": "動詞ます形ましょうか",
-      "lesson": "014",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n荷物を持ち（　）か。",
-      "answer": "ましょう",
-      "label": "主动提议",
-      "pattern": "動詞ます形ましょうか",
-      "lesson": "014",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“我来开窗吧。”",
       "answer": "窓を開けましょうか。",
       "label": "主动提议",
       "pattern": "動詞ます形ましょうか",
       "lesson": "014",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请改正下面句子：\n窓を開けますか。",
-      "answer": "窓を開けましょうか。",
-      "label": "主动提议",
-      "pattern": "動詞ます形ましょうか",
-      "lesson": "014",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n窓を開け（　）か。",
-      "answer": "ましょう",
-      "label": "主动提议",
-      "pattern": "動詞ます形ましょうか",
-      "lesson": "014",
-      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“谢谢，那就拜托了。”",
@@ -1851,28 +1867,20 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n駅まで迎えに行きますか。",
-      "answer": "駅まで迎えに行きましょうか。",
-      "label": "主动提议",
-      "pattern": "動詞ます形ましょうか",
-      "lesson": "014",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n駅まで迎えに行き（　）か。",
-      "answer": "ましょう",
-      "label": "主动提议",
-      "pattern": "動詞ます形ましょうか",
-      "lesson": "014",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“我坐出租车去，不用了。”",
       "answer": "タクシーで行きますから、けっこうです。",
       "label": "主动提议",
       "pattern": "動詞ます形ましょうか",
       "lesson": "014",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nタクシーで行きますから、けっこう（　）。",
+      "answer": "です",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“明天我也来吧。”",
@@ -1883,22 +1891,6 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nあしたも来ますか。",
-      "answer": "あしたも来ましょうか。",
-      "label": "主动提议",
-      "pattern": "動詞ます形ましょうか",
-      "lesson": "014",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nあしたも来（　）か。",
-      "answer": "ましょう",
-      "label": "主动提议",
-      "pattern": "動詞ます形ましょうか",
-      "lesson": "014",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“好，请10点来。”",
       "answer": "ええ、10時に来てください。",
       "label": "主动提议",
@@ -1907,8 +1899,16 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nええ、10時（　）来てください。",
-      "answer": "に",
+      "prompt": "请改正下面句子：\nええ、10時に来ますください。",
+      "answer": "ええ、10時に来てください。",
+      "label": "主动提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "014",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nええ、10時に来（　）。",
+      "answer": "てください",
       "label": "主动提议",
       "pattern": "動詞ます形ましょうか",
       "lesson": "014",
@@ -1921,22 +1921,6 @@
       "pattern": "動詞ます形ましょうか",
       "lesson": "014",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请改正下面句子：\n傘を貸しますか。",
-      "answer": "傘を貸しましょうか。",
-      "label": "主动提议",
-      "pattern": "動詞ます形ましょうか",
-      "lesson": "014",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n傘を貸し（　）か。",
-      "answer": "ましょう",
-      "label": "主动提议",
-      "pattern": "動詞ます形ましょうか",
-      "lesson": "014",
-      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“正在下雨。”",
@@ -1963,6 +1947,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nミラーさんがい（　）ね。",
+      "answer": "ません",
+      "label": "现象主语",
+      "pattern": "名詞が動詞ています",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“不好意思，请拿点盐来。”",
       "answer": "すみませんが、塩を取ってください。",
       "label": "开场表达",
@@ -1971,8 +1963,16 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nすみませんが、塩（　）取ってください。",
-      "answer": "を",
+      "prompt": "请改正下面句子：\nすみませんが、塩を取っますください。",
+      "answer": "すみませんが、塩を取ってください。",
+      "label": "开场表达",
+      "pattern": "すみませんが",
+      "lesson": "014",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nすみませんが、塩を取っ（　）。",
+      "answer": "てください",
       "label": "开场表达",
       "pattern": "すみませんが",
       "lesson": "014",
@@ -1995,6 +1995,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nみどり町までお願いし（　）。",
+      "answer": "ます",
+      "label": "出租车表达",
+      "pattern": "みどり町までお願いします",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“不好意思，请在那个信号灯处向右转。”",
       "answer": "すみません。あの信号を右へ曲がってください。",
       "label": "出租车表达",
@@ -2003,8 +2011,16 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nすみません。あの信号を右（　）曲がってください。",
-      "answer": "へ",
+      "prompt": "请改正下面句子：\nすみません。あの信号を右へ曲がっますください。",
+      "answer": "すみません。あの信号を右へ曲がってください。",
+      "label": "出租车表达",
+      "pattern": "みどり町までお願いします",
+      "lesson": "014",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nすみません。あの信号を右へ曲がっ（　）。",
+      "answer": "てください",
       "label": "出租车表达",
       "pattern": "みどり町までお願いします",
       "lesson": "014",
@@ -2019,8 +2035,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n右です（　）。",
-      "answer": "ね",
+      "prompt": "请填写括号中的关键语法：\n右（　）ね。",
+      "answer": "です",
       "label": "出租车表达",
       "pattern": "みどり町までお願いします",
       "lesson": "014",
@@ -2035,12 +2051,36 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nまっすぐ（　）か。",
+      "answer": "です",
+      "label": "出租车表达",
+      "pattern": "みどり町までお願いします",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“是的，请直走。”",
       "answer": "ええ、まっすぐ行ってください。",
       "label": "出租车表达",
       "pattern": "みどり町までお願いします",
       "lesson": "014",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nええ、まっすぐ行っますください。",
+      "answer": "ええ、まっすぐ行ってください。",
+      "label": "出租车表达",
+      "pattern": "みどり町までお願いします",
+      "lesson": "014",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nええ、まっすぐ行っ（　）。",
+      "answer": "てください",
+      "label": "出租车表达",
+      "pattern": "みどり町までお願いします",
+      "lesson": "014",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“1,800日元。”",
@@ -2051,12 +2091,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n1,800円（　）。",
+      "answer": "です",
+      "label": "出租车表达",
+      "pattern": "みどり町までお願いします",
+      "lesson": "014",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“给您。”",
       "answer": "これでお願いします。",
       "label": "出租车表达",
       "pattern": "みどり町までお願いします",
       "lesson": "014",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nこれでお願いし（　）。",
+      "answer": "ます",
+      "label": "出租车表达",
+      "pattern": "みどり町までお願いします",
+      "lesson": "014",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“找您3,200日元。谢谢。”",

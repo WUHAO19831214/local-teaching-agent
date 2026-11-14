@@ -1,0 +1,2406 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "020",
+  "title": "サントスさんはパーティーに来なかった",
+  "source_files": [
+    "lesson007.md"
+  ],
+  "vocabulary": [
+    {
+      "word": "僕",
+      "reading": "ぼく",
+      "meaning": "我",
+      "part_of_speech": "名词",
+      "lesson": "020",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "君",
+      "reading": "きみ",
+      "meaning": "你",
+      "part_of_speech": "名词",
+      "lesson": "020",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "うん",
+      "reading": "うん",
+      "meaning": "嗯；是",
+      "part_of_speech": "感叹词",
+      "lesson": "020",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ううん",
+      "reading": "ううん",
+      "meaning": "不；不是",
+      "part_of_speech": "感叹词",
+      "lesson": "020",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "みんなで",
+      "reading": "みんなで",
+      "meaning": "大家一起",
+      "part_of_speech": "连语",
+      "lesson": "020",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "おなかがいっぱいです",
+      "reading": "おなかがいっぱいです",
+      "meaning": "肚子饱了",
+      "part_of_speech": "句子",
+      "lesson": "020",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "〜けど",
+      "reading": "〜けど",
+      "meaning": "〜，但是",
+      "part_of_speech": "接续词",
+      "lesson": "020",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "〜君",
+      "reading": "〜くん",
+      "meaning": "〜君",
+      "part_of_speech": "接尾词",
+      "lesson": "020",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "よかったら",
+      "reading": "よかったら",
+      "meaning": "方便的话；如果可以的话",
+      "part_of_speech": "连语",
+      "lesson": "020",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "初め",
+      "reading": "はじめ",
+      "meaning": "开始",
+      "part_of_speech": "名词",
+      "lesson": "020",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "初め頃",
+      "reading": "はじめごろ",
+      "meaning": "开始的时候",
+      "part_of_speech": "名词",
+      "lesson": "020",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "色々",
+      "reading": "いろいろ",
+      "meaning": "各种各样",
+      "part_of_speech": "副词",
+      "lesson": "020",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "調べます",
+      "reading": "しらべます",
+      "meaning": "查；调查",
+      "part_of_speech": "动词",
+      "lesson": "020",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "着物",
+      "reading": "きもの",
+      "meaning": "和服",
+      "part_of_speech": "名词",
+      "lesson": "020",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "そっち",
+      "reading": "そっち",
+      "meaning": "那边",
+      "part_of_speech": "名词",
+      "lesson": "020",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "こっち",
+      "reading": "こっち",
+      "meaning": "这边",
+      "part_of_speech": "名词",
+      "lesson": "020",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "あっち",
+      "reading": "あっち",
+      "meaning": "那边",
+      "part_of_speech": "名词",
+      "lesson": "020",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ビザ",
+      "reading": "ビザ",
+      "meaning": "签证",
+      "part_of_speech": "名词",
+      "lesson": "020",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "要ります",
+      "reading": "いります",
+      "meaning": "需要",
+      "part_of_speech": "动词",
+      "lesson": "020",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ビザが要ります",
+      "reading": "ビザがいります",
+      "meaning": "需要签证",
+      "part_of_speech": "句子",
+      "lesson": "020",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "終わり",
+      "reading": "おわり",
+      "meaning": "结束",
+      "part_of_speech": "名词",
+      "lesson": "020",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "終わり頃",
+      "reading": "おわりごろ",
+      "meaning": "结束的时候",
+      "part_of_speech": "名词",
+      "lesson": "020",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "どっち",
+      "reading": "どっち",
+      "meaning": "哪一个；哪边",
+      "part_of_speech": "名词",
+      "lesson": "020",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "修理します",
+      "reading": "しゅうりします",
+      "meaning": "修理",
+      "part_of_speech": "动词",
+      "lesson": "020",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "言葉",
+      "reading": "ことば",
+      "meaning": "词语；语言",
+      "part_of_speech": "名词",
+      "lesson": "020",
+      "source": "lesson007.md"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "敬体与简体",
+      "pattern": "丁寧体／普通体",
+      "explanation": "日语分为敬体和简体两种。敬体句中带有「です」「ます」的谓语叫做礼貌形，简体句中的谓语叫做普通形。对初次见面的人、上司或不太熟悉的人使用敬体；对关系亲密的朋友、同事以及家人使用简体。书信一般多使用敬体，论文、报告、日记等常使用简体。",
+      "examples": [
+        "あした東京へ行きます。",
+        "あした東京へ行く。",
+        "毎日忙しいです。",
+        "毎日忙しい。",
+        "相撲が好きです。",
+        "相撲が好きだ。",
+        "富士山に登りたいです。",
+        "富士山に登りたい。",
+        "ドイツへ行ったことがありません。",
+        "ドイツへ行ったことがない。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "020"
+    },
+    {
+      "label": "动词普通形",
+      "pattern": "動詞普通形",
+      "explanation": "动词的普通形根据时态和肯定、否定发生变化。非过去肯定使用辞书形，非过去否定使用ない形，过去肯定使用た形，过去否定使用「ない形」变成的「なかった」形式。「あります」的普通形否定是「ない」。",
+      "examples": [
+        "サントスさんはパーティーに来なかった。",
+        "来週東京へ行く。",
+        "きょうは行かない。",
+        "きのう東京へ行った。",
+        "きのう東京へ行かなかった。",
+        "そこにはさみがある？",
+        "ううん、ない。",
+        "きのう木村さんに会った？",
+        "ううん、会わなかった。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "020"
+    },
+    {
+      "label": "い形容词普通形",
+      "pattern": "い形容詞普通形",
+      "explanation": "い形容词的普通形不接「です」。非过去肯定使用原形，非过去否定使用「くない」，过去肯定使用「かった」，过去否定使用「くなかった」。",
+      "examples": [
+        "東京は人が多い。",
+        "そのカレーはおいしい？",
+        "うん、辛いけど、おいしい。",
+        "この部屋は大きくない。",
+        "きのうは寒かった。",
+        "きのうは寒くなかった。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "020"
+    },
+    {
+      "label": "な形容词名词普通形",
+      "pattern": "な形容詞／名詞＋だ",
+      "explanation": "な形容词和名词的普通形，非过去肯定后接「だ」，非过去否定后接「じゃない」或「ではない」，过去肯定后接「だった」，过去否定后接「じゃなかった」或「ではなかった」。在普通形疑问句和较柔和的肯定回答中，「だ」经常省略。",
+      "examples": [
+        "沖縄の海はきれいだった。",
+        "きょうは僕の誕生日だ。",
+        "今、暇？",
+        "うん、暇。何？",
+        "ううん、暇じゃない。",
+        "きのうは雨だった。",
+        "きのうは雨じゃなかった。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "020"
+    },
+    {
+      "label": "简体疑问句",
+      "pattern": "普通形？",
+      "explanation": "简体疑问句一般不在句尾加「か」，而是用升调表示疑问。回答时常用「うん」代替「はい」，用「ううん」代替「いいえ」。",
+      "examples": [
+        "アイスクリーム食べる？",
+        "うん、食べる。",
+        "そこにはさみある？",
+        "ううん、ない。",
+        "きのう木村さんに会った？",
+        "ううん、会わなかった。",
+        "そのカレー、おいしい？",
+        "うん、辛いけど、おいしい。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "020"
+    },
+    {
+      "label": "助词省略",
+      "pattern": "名詞［助詞］普通形",
+      "explanation": "简体会话中，如果根据上下文可以明白句意，「は」「が」「を」「へ」等助词经常省略。但是「で」「に」「から」「まで」「と」等助词省略后容易造成句意不清，一般不能省略。",
+      "examples": [
+        "ごはんを食べる？",
+        "ごはん食べる？",
+        "あした京都へ行かない？",
+        "あした京都行かない？",
+        "このりんごはおいしいね。",
+        "このりんご、おいしいね。",
+        "そこにはさみがある？",
+        "そこにはさみある？"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "020"
+    },
+    {
+      "label": "ている省略",
+      "pattern": "動詞て形［い］る",
+      "explanation": "简体会话中，「動詞て形いる」中的「い」经常省略。「持っている」可以说成「持ってる」，「待っている」可以说成「待ってる」。",
+      "examples": [
+        "辞書、持っている？",
+        "辞書、持ってる？",
+        "うん、持っている。",
+        "うん、持ってる。",
+        "ううん、持っていない。",
+        "ううん、持ってない。",
+        "待っているよ。",
+        "待ってるよ。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "020"
+    },
+    {
+      "label": "口语转折",
+      "pattern": "普通形けど、〜",
+      "explanation": "「けど」与「が」有相同的功能，表示转折或连接话题。在日常会话中经常使用，比「が」更随意。",
+      "examples": [
+        "そのカレーはおいしい？",
+        "うん、辛いけど、おいしい。",
+        "相撲のチケットがあるけど、いっしょに行かない？",
+        "いいね。",
+        "国へ帰りたいけど……。",
+        "帰りたいけど、ビザが要る。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "020"
+    },
+    {
+      "label": "简体邀请",
+      "pattern": "動詞ない？",
+      "explanation": "在简体会话中，可以使用动词ない形加升调邀请对方一起做某事，相当于敬体中的「動詞ませんか」。",
+      "examples": [
+        "あしたみんなで京都へ行かない？",
+        "うん、いいね。",
+        "いっしょに行かない？",
+        "よかったら、いっしょに行かない？",
+        "相撲のチケットがあるけど、いっしょに行かない？"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "020"
+    },
+    {
+      "label": "朋友间邀请",
+      "pattern": "いっしょに行かない？",
+      "explanation": "关系亲近的朋友之间，可以使用普通形进行交谈。询问计划时可以说「〜する？」；询问经历时可以省略「ことが」，说成「〜たことある？」；提出邀请时可以说「いっしょに行かない？」。",
+      "examples": [
+        "夏休みは国へ帰る？",
+        "ううん。帰りたいけど……。",
+        "そう。",
+        "タワポン君、富士山に登ったことある？",
+        "ううん、ない。",
+        "じゃ、よかったら、いっしょに行かない？",
+        "うん。いつごろ？",
+        "8月の初めごろはどう？",
+        "いいよ。",
+        "じゃ、いろいろ調べて、また電話するよ。",
+        "ありがとう。待ってるよ。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "020"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "あした東京へ行きます。",
+      "meaning": "明天去东京。",
+      "label": "敬体与简体",
+      "pattern": "丁寧体／普通体",
+      "lesson": "020",
+      "source_section": "敬体与简体"
+    },
+    {
+      "sentence": "あした東京へ行く。",
+      "meaning": "明天去东京。",
+      "label": "敬体与简体",
+      "pattern": "丁寧体／普通体",
+      "lesson": "020",
+      "source_section": "敬体与简体"
+    },
+    {
+      "sentence": "毎日忙しいです。",
+      "meaning": "每天都很忙。",
+      "label": "敬体与简体",
+      "pattern": "丁寧体／普通体",
+      "lesson": "020",
+      "source_section": "敬体与简体"
+    },
+    {
+      "sentence": "毎日忙しい。",
+      "meaning": "每天都很忙。",
+      "label": "敬体与简体",
+      "pattern": "丁寧体／普通体",
+      "lesson": "020",
+      "source_section": "敬体与简体"
+    },
+    {
+      "sentence": "相撲が好きです。",
+      "meaning": "喜欢相扑。",
+      "label": "敬体与简体",
+      "pattern": "丁寧体／普通体",
+      "lesson": "020",
+      "source_section": "敬体与简体"
+    },
+    {
+      "sentence": "相撲が好きだ。",
+      "meaning": "喜欢相扑。",
+      "label": "敬体与简体",
+      "pattern": "丁寧体／普通体",
+      "lesson": "020",
+      "source_section": "敬体与简体"
+    },
+    {
+      "sentence": "富士山に登りたいです。",
+      "meaning": "想登富士山。",
+      "label": "敬体与简体",
+      "pattern": "丁寧体／普通体",
+      "lesson": "020",
+      "source_section": "敬体与简体"
+    },
+    {
+      "sentence": "富士山に登りたい。",
+      "meaning": "想登富士山。",
+      "label": "敬体与简体",
+      "pattern": "丁寧体／普通体",
+      "lesson": "020",
+      "source_section": "敬体与简体"
+    },
+    {
+      "sentence": "ドイツへ行ったことがありません。",
+      "meaning": "没去过德国。",
+      "label": "敬体与简体",
+      "pattern": "丁寧体／普通体",
+      "lesson": "020",
+      "source_section": "敬体与简体"
+    },
+    {
+      "sentence": "ドイツへ行ったことがない。",
+      "meaning": "没去过德国。",
+      "label": "敬体与简体",
+      "pattern": "丁寧体／普通体",
+      "lesson": "020",
+      "source_section": "敬体与简体"
+    },
+    {
+      "sentence": "サントスさんはパーティーに来なかった。",
+      "meaning": "桑托斯先生没有来参加聚会。",
+      "label": "动词普通形",
+      "pattern": "動詞普通形",
+      "lesson": "020",
+      "source_section": "动词普通形"
+    },
+    {
+      "sentence": "来週東京へ行く。",
+      "meaning": "下周去东京。",
+      "label": "动词普通形",
+      "pattern": "動詞普通形",
+      "lesson": "020",
+      "source_section": "动词普通形"
+    },
+    {
+      "sentence": "きょうは行かない。",
+      "meaning": "今天不去。",
+      "label": "动词普通形",
+      "pattern": "動詞普通形",
+      "lesson": "020",
+      "source_section": "动词普通形"
+    },
+    {
+      "sentence": "きのう東京へ行った。",
+      "meaning": "昨天去了东京。",
+      "label": "动词普通形",
+      "pattern": "動詞普通形",
+      "lesson": "020",
+      "source_section": "动词普通形"
+    },
+    {
+      "sentence": "きのう東京へ行かなかった。",
+      "meaning": "昨天没去东京。",
+      "label": "动词普通形",
+      "pattern": "動詞普通形",
+      "lesson": "020",
+      "source_section": "动词普通形"
+    },
+    {
+      "sentence": "そこにはさみがある？",
+      "meaning": "那里有剪刀吗？",
+      "label": "动词普通形",
+      "pattern": "動詞普通形",
+      "lesson": "020",
+      "source_section": "动词普通形"
+    },
+    {
+      "sentence": "ううん、ない。",
+      "meaning": "没有。",
+      "label": "动词普通形",
+      "pattern": "動詞普通形",
+      "lesson": "020",
+      "source_section": "动词普通形"
+    },
+    {
+      "sentence": "きのう木村さんに会った？",
+      "meaning": "昨天见到木村先生了吗？",
+      "label": "动词普通形",
+      "pattern": "動詞普通形",
+      "lesson": "020",
+      "source_section": "动词普通形"
+    },
+    {
+      "sentence": "ううん、会わなかった。",
+      "meaning": "没有，没见到。",
+      "label": "动词普通形",
+      "pattern": "動詞普通形",
+      "lesson": "020",
+      "source_section": "动词普通形"
+    },
+    {
+      "sentence": "東京は人が多い。",
+      "meaning": "东京人多。",
+      "label": "い形容词普通形",
+      "pattern": "い形容詞普通形",
+      "lesson": "020",
+      "source_section": "い形容词普通形"
+    },
+    {
+      "sentence": "そのカレーはおいしい？",
+      "meaning": "那个咖喱好吃吗？",
+      "label": "い形容词普通形",
+      "pattern": "い形容詞普通形",
+      "lesson": "020",
+      "source_section": "い形容词普通形"
+    },
+    {
+      "sentence": "うん、辛いけど、おいしい。",
+      "meaning": "嗯，虽然辣，但是好吃。",
+      "label": "い形容词普通形",
+      "pattern": "い形容詞普通形",
+      "lesson": "020",
+      "source_section": "い形容词普通形"
+    },
+    {
+      "sentence": "この部屋は大きくない。",
+      "meaning": "这个房间不大。",
+      "label": "い形容词普通形",
+      "pattern": "い形容詞普通形",
+      "lesson": "020",
+      "source_section": "い形容词普通形"
+    },
+    {
+      "sentence": "きのうは寒かった。",
+      "meaning": "昨天很冷。",
+      "label": "い形容词普通形",
+      "pattern": "い形容詞普通形",
+      "lesson": "020",
+      "source_section": "い形容词普通形"
+    },
+    {
+      "sentence": "きのうは寒くなかった。",
+      "meaning": "昨天不冷。",
+      "label": "い形容词普通形",
+      "pattern": "い形容詞普通形",
+      "lesson": "020",
+      "source_section": "い形容词普通形"
+    },
+    {
+      "sentence": "沖縄の海はきれいだった。",
+      "meaning": "冲绳的海很漂亮。",
+      "label": "な形容词名词普通形",
+      "pattern": "な形容詞／名詞＋だ",
+      "lesson": "020",
+      "source_section": "な形容词名词普通形"
+    },
+    {
+      "sentence": "きょうは僕の誕生日だ。",
+      "meaning": "今天是我的生日。",
+      "label": "な形容词名词普通形",
+      "pattern": "な形容詞／名詞＋だ",
+      "lesson": "020",
+      "source_section": "な形容词名词普通形"
+    },
+    {
+      "sentence": "今、暇？",
+      "meaning": "现在有空吗？",
+      "label": "な形容词名词普通形",
+      "pattern": "な形容詞／名詞＋だ",
+      "lesson": "020",
+      "source_section": "な形容词名词普通形"
+    },
+    {
+      "sentence": "うん、暇。何？",
+      "meaning": "嗯，有空。什么事？",
+      "label": "な形容词名词普通形",
+      "pattern": "な形容詞／名詞＋だ",
+      "lesson": "020",
+      "source_section": "な形容词名词普通形"
+    },
+    {
+      "sentence": "ううん、暇じゃない。",
+      "meaning": "不，没空。",
+      "label": "な形容词名词普通形",
+      "pattern": "な形容詞／名詞＋だ",
+      "lesson": "020",
+      "source_section": "な形容词名词普通形"
+    },
+    {
+      "sentence": "きのうは雨だった。",
+      "meaning": "昨天下雨了。",
+      "label": "な形容词名词普通形",
+      "pattern": "な形容詞／名詞＋だ",
+      "lesson": "020",
+      "source_section": "な形容词名词普通形"
+    },
+    {
+      "sentence": "きのうは雨じゃなかった。",
+      "meaning": "昨天没有下雨。",
+      "label": "な形容词名词普通形",
+      "pattern": "な形容詞／名詞＋だ",
+      "lesson": "020",
+      "source_section": "な形容词名词普通形"
+    },
+    {
+      "sentence": "アイスクリーム食べる？",
+      "meaning": "吃冰激凌吗？",
+      "label": "简体疑问句",
+      "pattern": "普通形？",
+      "lesson": "020",
+      "source_section": "简体疑问句"
+    },
+    {
+      "sentence": "うん、食べる。",
+      "meaning": "嗯，吃。",
+      "label": "简体疑问句",
+      "pattern": "普通形？",
+      "lesson": "020",
+      "source_section": "简体疑问句"
+    },
+    {
+      "sentence": "そこにはさみある？",
+      "meaning": "那里有剪刀吗？",
+      "label": "简体疑问句",
+      "pattern": "普通形？",
+      "lesson": "020",
+      "source_section": "简体疑问句"
+    },
+    {
+      "sentence": "ううん、ない。",
+      "meaning": "没有。",
+      "label": "简体疑问句",
+      "pattern": "普通形？",
+      "lesson": "020",
+      "source_section": "简体疑问句"
+    },
+    {
+      "sentence": "きのう木村さんに会った？",
+      "meaning": "昨天见到木村先生了吗？",
+      "label": "简体疑问句",
+      "pattern": "普通形？",
+      "lesson": "020",
+      "source_section": "简体疑问句"
+    },
+    {
+      "sentence": "ううん、会わなかった。",
+      "meaning": "没有，没见到。",
+      "label": "简体疑问句",
+      "pattern": "普通形？",
+      "lesson": "020",
+      "source_section": "简体疑问句"
+    },
+    {
+      "sentence": "そのカレー、おいしい？",
+      "meaning": "那个咖喱好吃吗？",
+      "label": "简体疑问句",
+      "pattern": "普通形？",
+      "lesson": "020",
+      "source_section": "简体疑问句"
+    },
+    {
+      "sentence": "うん、辛いけど、おいしい。",
+      "meaning": "嗯，虽然辣，但是好吃。",
+      "label": "简体疑问句",
+      "pattern": "普通形？",
+      "lesson": "020",
+      "source_section": "简体疑问句"
+    },
+    {
+      "sentence": "ごはんを食べる？",
+      "meaning": "吃饭吗？",
+      "label": "助词省略",
+      "pattern": "名詞［助詞］普通形",
+      "lesson": "020",
+      "source_section": "助词省略"
+    },
+    {
+      "sentence": "ごはん食べる？",
+      "meaning": "吃饭吗？",
+      "label": "助词省略",
+      "pattern": "名詞［助詞］普通形",
+      "lesson": "020",
+      "source_section": "助词省略"
+    },
+    {
+      "sentence": "あした京都へ行かない？",
+      "meaning": "明天去京都好吗？",
+      "label": "助词省略",
+      "pattern": "名詞［助詞］普通形",
+      "lesson": "020",
+      "source_section": "助词省略"
+    },
+    {
+      "sentence": "あした京都行かない？",
+      "meaning": "明天去京都好吗？",
+      "label": "助词省略",
+      "pattern": "名詞［助詞］普通形",
+      "lesson": "020",
+      "source_section": "助词省略"
+    },
+    {
+      "sentence": "このりんごはおいしいね。",
+      "meaning": "这个苹果很好吃啊。",
+      "label": "助词省略",
+      "pattern": "名詞［助詞］普通形",
+      "lesson": "020",
+      "source_section": "助词省略"
+    },
+    {
+      "sentence": "このりんご、おいしいね。",
+      "meaning": "这个苹果很好吃啊。",
+      "label": "助词省略",
+      "pattern": "名詞［助詞］普通形",
+      "lesson": "020",
+      "source_section": "助词省略"
+    },
+    {
+      "sentence": "そこにはさみがある？",
+      "meaning": "那里有剪刀吗？",
+      "label": "助词省略",
+      "pattern": "名詞［助詞］普通形",
+      "lesson": "020",
+      "source_section": "助词省略"
+    },
+    {
+      "sentence": "そこにはさみある？",
+      "meaning": "那里有剪刀吗？",
+      "label": "助词省略",
+      "pattern": "名詞［助詞］普通形",
+      "lesson": "020",
+      "source_section": "助词省略"
+    },
+    {
+      "sentence": "辞書、持っている？",
+      "meaning": "带着字典吗？",
+      "label": "ている省略",
+      "pattern": "動詞て形［い］る",
+      "lesson": "020",
+      "source_section": "ている省略"
+    },
+    {
+      "sentence": "辞書、持ってる？",
+      "meaning": "带着字典吗？",
+      "label": "ている省略",
+      "pattern": "動詞て形［い］る",
+      "lesson": "020",
+      "source_section": "ている省略"
+    },
+    {
+      "sentence": "うん、持っている。",
+      "meaning": "嗯，带着。",
+      "label": "ている省略",
+      "pattern": "動詞て形［い］る",
+      "lesson": "020",
+      "source_section": "ている省略"
+    },
+    {
+      "sentence": "うん、持ってる。",
+      "meaning": "嗯，带着。",
+      "label": "ている省略",
+      "pattern": "動詞て形［い］る",
+      "lesson": "020",
+      "source_section": "ている省略"
+    },
+    {
+      "sentence": "ううん、持っていない。",
+      "meaning": "没有，没带。",
+      "label": "ている省略",
+      "pattern": "動詞て形［い］る",
+      "lesson": "020",
+      "source_section": "ている省略"
+    },
+    {
+      "sentence": "ううん、持ってない。",
+      "meaning": "没有，没带。",
+      "label": "ている省略",
+      "pattern": "動詞て形［い］る",
+      "lesson": "020",
+      "source_section": "ている省略"
+    },
+    {
+      "sentence": "待っているよ。",
+      "meaning": "等着你哦。",
+      "label": "ている省略",
+      "pattern": "動詞て形［い］る",
+      "lesson": "020",
+      "source_section": "ている省略"
+    },
+    {
+      "sentence": "待ってるよ。",
+      "meaning": "等着你哦。",
+      "label": "ている省略",
+      "pattern": "動詞て形［い］る",
+      "lesson": "020",
+      "source_section": "ている省略"
+    },
+    {
+      "sentence": "そのカレーはおいしい？",
+      "meaning": "那个咖喱好吃吗？",
+      "label": "口语转折",
+      "pattern": "普通形けど、〜",
+      "lesson": "020",
+      "source_section": "口语转折"
+    },
+    {
+      "sentence": "うん、辛いけど、おいしい。",
+      "meaning": "嗯，虽然辣，但是好吃。",
+      "label": "口语转折",
+      "pattern": "普通形けど、〜",
+      "lesson": "020",
+      "source_section": "口语转折"
+    },
+    {
+      "sentence": "相撲のチケットがあるけど、いっしょに行かない？",
+      "meaning": "我有相扑比赛的票，一起去好吗？",
+      "label": "口语转折",
+      "pattern": "普通形けど、〜",
+      "lesson": "020",
+      "source_section": "口语转折"
+    },
+    {
+      "sentence": "いいね。",
+      "meaning": "好啊。",
+      "label": "口语转折",
+      "pattern": "普通形けど、〜",
+      "lesson": "020",
+      "source_section": "口语转折"
+    },
+    {
+      "sentence": "国へ帰りたいけど……。",
+      "meaning": "想回国，但是……",
+      "label": "口语转折",
+      "pattern": "普通形けど、〜",
+      "lesson": "020",
+      "source_section": "口语转折"
+    },
+    {
+      "sentence": "帰りたいけど、ビザが要る。",
+      "meaning": "想回国，但是需要签证。",
+      "label": "口语转折",
+      "pattern": "普通形けど、〜",
+      "lesson": "020",
+      "source_section": "口语转折"
+    },
+    {
+      "sentence": "あしたみんなで京都へ行かない？",
+      "meaning": "明天大家一起去京都好吗？",
+      "label": "简体邀请",
+      "pattern": "動詞ない？",
+      "lesson": "020",
+      "source_section": "简体邀请"
+    },
+    {
+      "sentence": "うん、いいね。",
+      "meaning": "嗯，好啊。",
+      "label": "简体邀请",
+      "pattern": "動詞ない？",
+      "lesson": "020",
+      "source_section": "简体邀请"
+    },
+    {
+      "sentence": "いっしょに行かない？",
+      "meaning": "一起去好吗？",
+      "label": "简体邀请",
+      "pattern": "動詞ない？",
+      "lesson": "020",
+      "source_section": "简体邀请"
+    },
+    {
+      "sentence": "よかったら、いっしょに行かない？",
+      "meaning": "方便的话，一起去好吗？",
+      "label": "简体邀请",
+      "pattern": "動詞ない？",
+      "lesson": "020",
+      "source_section": "简体邀请"
+    },
+    {
+      "sentence": "相撲のチケットがあるけど、いっしょに行かない？",
+      "meaning": "我有相扑比赛的票，一起去好吗？",
+      "label": "简体邀请",
+      "pattern": "動詞ない？",
+      "lesson": "020",
+      "source_section": "简体邀请"
+    },
+    {
+      "sentence": "夏休みは国へ帰る？",
+      "meaning": "暑假回国吗？",
+      "label": "朋友间邀请",
+      "pattern": "いっしょに行かない？",
+      "lesson": "020",
+      "source_section": "朋友间邀请"
+    },
+    {
+      "sentence": "ううん。帰りたいけど……。",
+      "meaning": "不。想回去，但是……",
+      "label": "朋友间邀请",
+      "pattern": "いっしょに行かない？",
+      "lesson": "020",
+      "source_section": "朋友间邀请"
+    },
+    {
+      "sentence": "そう。",
+      "meaning": "是吗。",
+      "label": "朋友间邀请",
+      "pattern": "いっしょに行かない？",
+      "lesson": "020",
+      "source_section": "朋友间邀请"
+    },
+    {
+      "sentence": "タワポン君、富士山に登ったことある？",
+      "meaning": "塔瓦朋，你爬过富士山吗？",
+      "label": "朋友间邀请",
+      "pattern": "いっしょに行かない？",
+      "lesson": "020",
+      "source_section": "朋友间邀请"
+    },
+    {
+      "sentence": "ううん、ない。",
+      "meaning": "没有。",
+      "label": "朋友间邀请",
+      "pattern": "いっしょに行かない？",
+      "lesson": "020",
+      "source_section": "朋友间邀请"
+    },
+    {
+      "sentence": "じゃ、よかったら、いっしょに行かない？",
+      "meaning": "那么，方便的话，一起去好吗？",
+      "label": "朋友间邀请",
+      "pattern": "いっしょに行かない？",
+      "lesson": "020",
+      "source_section": "朋友间邀请"
+    },
+    {
+      "sentence": "うん。いつごろ？",
+      "meaning": "好。大约什么时候？",
+      "label": "朋友间邀请",
+      "pattern": "いっしょに行かない？",
+      "lesson": "020",
+      "source_section": "朋友间邀请"
+    },
+    {
+      "sentence": "8月の初めごろはどう？",
+      "meaning": "8月初怎么样？",
+      "label": "朋友间邀请",
+      "pattern": "いっしょに行かない？",
+      "lesson": "020",
+      "source_section": "朋友间邀请"
+    },
+    {
+      "sentence": "いいよ。",
+      "meaning": "可以啊。",
+      "label": "朋友间邀请",
+      "pattern": "いっしょに行かない？",
+      "lesson": "020",
+      "source_section": "朋友间邀请"
+    },
+    {
+      "sentence": "じゃ、いろいろ調べて、また電話するよ。",
+      "meaning": "那么，我查一查，再给你打电话。",
+      "label": "朋友间邀请",
+      "pattern": "いっしょに行かない？",
+      "lesson": "020",
+      "source_section": "朋友间邀请"
+    },
+    {
+      "sentence": "ありがとう。待ってるよ。",
+      "meaning": "谢谢。我等你的电话。",
+      "label": "朋友间邀请",
+      "pattern": "いっしょに行かない？",
+      "lesson": "020",
+      "source_section": "朋友间邀请"
+    }
+  ],
+  "dialogues": [],
+  "exercises": [
+    {
+      "prompt": "请把下面中文翻译成日语：\n“明天去东京。”",
+      "answer": "あした東京へ行きます。",
+      "label": "敬体与简体",
+      "pattern": "丁寧体／普通体",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nあした東京を行きます。",
+      "answer": "あした東京へ行きます。",
+      "label": "敬体与简体",
+      "pattern": "丁寧体／普通体",
+      "lesson": "020",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあした東京（　）行きます。",
+      "answer": "へ",
+      "label": "敬体与简体",
+      "pattern": "丁寧体／普通体",
+      "lesson": "020",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“明天去东京。”",
+      "answer": "あした東京へ行く。",
+      "label": "敬体与简体",
+      "pattern": "丁寧体／普通体",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“每天都很忙。”",
+      "answer": "毎日忙しいです。",
+      "label": "敬体与简体",
+      "pattern": "丁寧体／普通体",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n毎日忙しい（　）。",
+      "answer": "です",
+      "label": "敬体与简体",
+      "pattern": "丁寧体／普通体",
+      "lesson": "020",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“每天都很忙。”",
+      "answer": "毎日忙しい。",
+      "label": "敬体与简体",
+      "pattern": "丁寧体／普通体",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“喜欢相扑。”",
+      "answer": "相撲が好きです。",
+      "label": "敬体与简体",
+      "pattern": "丁寧体／普通体",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n相撲が好き（　）。",
+      "answer": "です",
+      "label": "敬体与简体",
+      "pattern": "丁寧体／普通体",
+      "lesson": "020",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“喜欢相扑。”",
+      "answer": "相撲が好きだ。",
+      "label": "敬体与简体",
+      "pattern": "丁寧体／普通体",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“想登富士山。”",
+      "answer": "富士山に登りたいです。",
+      "label": "敬体与简体",
+      "pattern": "丁寧体／普通体",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n富士山に登りますたいです。",
+      "answer": "富士山に登りたいです。",
+      "label": "敬体与简体",
+      "pattern": "丁寧体／普通体",
+      "lesson": "020",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n富士山に登り（　）。",
+      "answer": "たいです",
+      "label": "敬体与简体",
+      "pattern": "丁寧体／普通体",
+      "lesson": "020",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“想登富士山。”",
+      "answer": "富士山に登りたい。",
+      "label": "敬体与简体",
+      "pattern": "丁寧体／普通体",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“没去过德国。”",
+      "answer": "ドイツへ行ったことがありません。",
+      "label": "敬体与简体",
+      "pattern": "丁寧体／普通体",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nドイツへ行ったことがあり（　）。",
+      "answer": "ません",
+      "label": "敬体与简体",
+      "pattern": "丁寧体／普通体",
+      "lesson": "020",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“没去过德国。”",
+      "answer": "ドイツへ行ったことがない。",
+      "label": "敬体与简体",
+      "pattern": "丁寧体／普通体",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“桑托斯先生没有来参加聚会。”",
+      "answer": "サントスさんはパーティーに来なかった。",
+      "label": "动词普通形",
+      "pattern": "動詞普通形",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“下周去东京。”",
+      "answer": "来週東京へ行く。",
+      "label": "动词普通形",
+      "pattern": "動詞普通形",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“今天不去。”",
+      "answer": "きょうは行かない。",
+      "label": "动词普通形",
+      "pattern": "動詞普通形",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“昨天去了东京。”",
+      "answer": "きのう東京へ行った。",
+      "label": "动词普通形",
+      "pattern": "動詞普通形",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“昨天没去东京。”",
+      "answer": "きのう東京へ行かなかった。",
+      "label": "动词普通形",
+      "pattern": "動詞普通形",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那里有剪刀吗？”",
+      "answer": "そこにはさみがある？",
+      "label": "动词普通形",
+      "pattern": "動詞普通形",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“没有。”",
+      "answer": "ううん、ない。",
+      "label": "动词普通形",
+      "pattern": "動詞普通形",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“昨天见到木村先生了吗？”",
+      "answer": "きのう木村さんに会った？",
+      "label": "动词普通形",
+      "pattern": "動詞普通形",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“没有，没见到。”",
+      "answer": "ううん、会わなかった。",
+      "label": "动词普通形",
+      "pattern": "動詞普通形",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“东京人多。”",
+      "answer": "東京は人が多い。",
+      "label": "い形容词普通形",
+      "pattern": "い形容詞普通形",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那个咖喱好吃吗？”",
+      "answer": "そのカレーはおいしい？",
+      "label": "い形容词普通形",
+      "pattern": "い形容詞普通形",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“嗯，虽然辣，但是好吃。”",
+      "answer": "うん、辛いけど、おいしい。",
+      "label": "い形容词普通形",
+      "pattern": "い形容詞普通形",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这个房间不大。”",
+      "answer": "この部屋は大きくない。",
+      "label": "い形容词普通形",
+      "pattern": "い形容詞普通形",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“昨天很冷。”",
+      "answer": "きのうは寒かった。",
+      "label": "い形容词普通形",
+      "pattern": "い形容詞普通形",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“昨天不冷。”",
+      "answer": "きのうは寒くなかった。",
+      "label": "い形容词普通形",
+      "pattern": "い形容詞普通形",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“冲绳的海很漂亮。”",
+      "answer": "沖縄の海はきれいだった。",
+      "label": "な形容词名词普通形",
+      "pattern": "な形容詞／名詞＋だ",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“今天是我的生日。”",
+      "answer": "きょうは僕の誕生日だ。",
+      "label": "な形容词名词普通形",
+      "pattern": "な形容詞／名詞＋だ",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“现在有空吗？”",
+      "answer": "今、暇？",
+      "label": "な形容词名词普通形",
+      "pattern": "な形容詞／名詞＋だ",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“嗯，有空。什么事？”",
+      "answer": "うん、暇。何？",
+      "label": "な形容词名词普通形",
+      "pattern": "な形容詞／名詞＋だ",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，没空。”",
+      "answer": "ううん、暇じゃない。",
+      "label": "な形容词名词普通形",
+      "pattern": "な形容詞／名詞＋だ",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“昨天下雨了。”",
+      "answer": "きのうは雨だった。",
+      "label": "な形容词名词普通形",
+      "pattern": "な形容詞／名詞＋だ",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“昨天没有下雨。”",
+      "answer": "きのうは雨じゃなかった。",
+      "label": "な形容词名词普通形",
+      "pattern": "な形容詞／名詞＋だ",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“吃冰激凌吗？”",
+      "answer": "アイスクリーム食べる？",
+      "label": "简体疑问句",
+      "pattern": "普通形？",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“嗯，吃。”",
+      "answer": "うん、食べる。",
+      "label": "简体疑问句",
+      "pattern": "普通形？",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那里有剪刀吗？”",
+      "answer": "そこにはさみある？",
+      "label": "简体疑问句",
+      "pattern": "普通形？",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那个咖喱好吃吗？”",
+      "answer": "そのカレー、おいしい？",
+      "label": "简体疑问句",
+      "pattern": "普通形？",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“吃饭吗？”",
+      "answer": "ごはんを食べる？",
+      "label": "助词省略",
+      "pattern": "名詞［助詞］普通形",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“吃饭吗？”",
+      "answer": "ごはん食べる？",
+      "label": "助词省略",
+      "pattern": "名詞［助詞］普通形",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“明天去京都好吗？”",
+      "answer": "あした京都へ行かない？",
+      "label": "助词省略",
+      "pattern": "名詞［助詞］普通形",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“明天去京都好吗？”",
+      "answer": "あした京都行かない？",
+      "label": "助词省略",
+      "pattern": "名詞［助詞］普通形",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这个苹果很好吃啊。”",
+      "answer": "このりんごはおいしいね。",
+      "label": "助词省略",
+      "pattern": "名詞［助詞］普通形",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这个苹果很好吃啊。”",
+      "answer": "このりんご、おいしいね。",
+      "label": "助词省略",
+      "pattern": "名詞［助詞］普通形",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“带着字典吗？”",
+      "answer": "辞書、持っている？",
+      "label": "ている省略",
+      "pattern": "動詞て形［い］る",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“带着字典吗？”",
+      "answer": "辞書、持ってる？",
+      "label": "ている省略",
+      "pattern": "動詞て形［い］る",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“嗯，带着。”",
+      "answer": "うん、持っている。",
+      "label": "ている省略",
+      "pattern": "動詞て形［い］る",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“嗯，带着。”",
+      "answer": "うん、持ってる。",
+      "label": "ている省略",
+      "pattern": "動詞て形［い］る",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“没有，没带。”",
+      "answer": "ううん、持っていない。",
+      "label": "ている省略",
+      "pattern": "動詞て形［い］る",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“没有，没带。”",
+      "answer": "ううん、持ってない。",
+      "label": "ている省略",
+      "pattern": "動詞て形［い］る",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“等着你哦。”",
+      "answer": "待っているよ。",
+      "label": "ている省略",
+      "pattern": "動詞て形［い］る",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“等着你哦。”",
+      "answer": "待ってるよ。",
+      "label": "ている省略",
+      "pattern": "動詞て形［い］る",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我有相扑比赛的票，一起去好吗？”",
+      "answer": "相撲のチケットがあるけど、いっしょに行かない？",
+      "label": "口语转折",
+      "pattern": "普通形けど、〜",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“好啊。”",
+      "answer": "いいね。",
+      "label": "口语转折",
+      "pattern": "普通形けど、〜",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“想回国，但是……”",
+      "answer": "国へ帰りたいけど……。",
+      "label": "口语转折",
+      "pattern": "普通形けど、〜",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“想回国，但是需要签证。”",
+      "answer": "帰りたいけど、ビザが要る。",
+      "label": "口语转折",
+      "pattern": "普通形けど、〜",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“明天大家一起去京都好吗？”",
+      "answer": "あしたみんなで京都へ行かない？",
+      "label": "简体邀请",
+      "pattern": "動詞ない？",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“嗯，好啊。”",
+      "answer": "うん、いいね。",
+      "label": "简体邀请",
+      "pattern": "動詞ない？",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“一起去好吗？”",
+      "answer": "いっしょに行かない？",
+      "label": "简体邀请",
+      "pattern": "動詞ない？",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“方便的话，一起去好吗？”",
+      "answer": "よかったら、いっしょに行かない？",
+      "label": "简体邀请",
+      "pattern": "動詞ない？",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“暑假回国吗？”",
+      "answer": "夏休みは国へ帰る？",
+      "label": "朋友间邀请",
+      "pattern": "いっしょに行かない？",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不。想回去，但是……”",
+      "answer": "ううん。帰りたいけど……。",
+      "label": "朋友间邀请",
+      "pattern": "いっしょに行かない？",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是吗。”",
+      "answer": "そう。",
+      "label": "朋友间邀请",
+      "pattern": "いっしょに行かない？",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“塔瓦朋，你爬过富士山吗？”",
+      "answer": "タワポン君、富士山に登ったことある？",
+      "label": "朋友间邀请",
+      "pattern": "いっしょに行かない？",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那么，方便的话，一起去好吗？”",
+      "answer": "じゃ、よかったら、いっしょに行かない？",
+      "label": "朋友间邀请",
+      "pattern": "いっしょに行かない？",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“好。大约什么时候？”",
+      "answer": "うん。いつごろ？",
+      "label": "朋友间邀请",
+      "pattern": "いっしょに行かない？",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“8月初怎么样？”",
+      "answer": "8月の初めごろはどう？",
+      "label": "朋友间邀请",
+      "pattern": "いっしょに行かない？",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“可以啊。”",
+      "answer": "いいよ。",
+      "label": "朋友间邀请",
+      "pattern": "いっしょに行かない？",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那么，我查一查，再给你打电话。”",
+      "answer": "じゃ、いろいろ調べて、また電話するよ。",
+      "label": "朋友间邀请",
+      "pattern": "いっしょに行かない？",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“谢谢。我等你的电话。”",
+      "answer": "ありがとう。待ってるよ。",
+      "label": "朋友间邀请",
+      "pattern": "いっしょに行かない？",
+      "lesson": "020",
+      "type": "translate_zh_to_ja"
+    }
+  ],
+  "training_candidates": [
+    {
+      "text": "あした東京へ行きます。",
+      "label": "敬体与简体",
+      "pattern": "動詞ます",
+      "explanation": "动词敬体非过去肯定形。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あした東京へ行く。",
+      "label": "敬体与简体",
+      "pattern": "動詞普通形",
+      "explanation": "动词简体非过去肯定形。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "毎日忙しいです。",
+      "label": "敬体与简体",
+      "pattern": "い形容詞です",
+      "explanation": "い形容词敬体形式。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "毎日忙しい。",
+      "label": "敬体与简体",
+      "pattern": "い形容詞普通形",
+      "explanation": "い形容词简体形式。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "相撲が好きです。",
+      "label": "敬体与简体",
+      "pattern": "な形容詞です",
+      "explanation": "な形容词敬体形式。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "相撲が好きだ。",
+      "label": "敬体与简体",
+      "pattern": "な形容詞だ",
+      "explanation": "な形容词简体形式。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "富士山に登りたいです。",
+      "label": "敬体与简体",
+      "pattern": "動詞ます形たいです",
+      "explanation": "愿望表达的敬体形式。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "富士山に登りたい。",
+      "label": "敬体与简体",
+      "pattern": "動詞ます形たい",
+      "explanation": "愿望表达的简体形式。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ドイツへ行ったことがありません。",
+      "label": "敬体与简体",
+      "pattern": "動詞た形ことがありません",
+      "explanation": "经历表达的敬体否定形式。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ドイツへ行ったことがない。",
+      "label": "敬体与简体",
+      "pattern": "動詞た形ことがない",
+      "explanation": "经历表达的简体否定形式。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "サントスさんはパーティーに来なかった。",
+      "label": "动词普通形",
+      "pattern": "動詞なかった",
+      "explanation": "「来なかった」是「来ませんでした」的普通形。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "来週東京へ行く。",
+      "label": "动词普通形",
+      "pattern": "動詞辞書形",
+      "explanation": "普通形非过去肯定使用辞书形。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きょうは行かない。",
+      "label": "动词普通形",
+      "pattern": "動詞ない形",
+      "explanation": "普通形非过去否定使用ない形。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きのう東京へ行った。",
+      "label": "动词普通形",
+      "pattern": "動詞た形",
+      "explanation": "普通形过去肯定使用た形。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きのう東京へ行かなかった。",
+      "label": "动词普通形",
+      "pattern": "動詞なかった",
+      "explanation": "普通形过去否定使用「なかった」。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そこにはさみがある？",
+      "label": "动词普通形",
+      "pattern": "ある？",
+      "explanation": "「ありますか」的普通形疑问。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ううん、ない。",
+      "label": "动词普通形",
+      "pattern": "ない",
+      "explanation": "「ありません」的普通形是「ない」。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きのう木村さんに会った？",
+      "label": "动词普通形",
+      "pattern": "動詞た形？",
+      "explanation": "用升调构成普通形疑问句。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ううん、会わなかった。",
+      "label": "动词普通形",
+      "pattern": "動詞なかった",
+      "explanation": "用过去否定普通形回答。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "東京は人が多い。",
+      "label": "い形容词普通形",
+      "pattern": "い形容詞",
+      "explanation": "普通形非过去肯定不接「です」。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そのカレーはおいしい？",
+      "label": "い形容词普通形",
+      "pattern": "い形容詞？",
+      "explanation": "用升调构成疑问句。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "うん、辛いけど、おいしい。",
+      "label": "い形容词普通形",
+      "pattern": "い形容詞けど、い形容詞",
+      "explanation": "用普通形表达转折。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "この部屋は大きくない。",
+      "label": "い形容词普通形",
+      "pattern": "い形容詞くない",
+      "explanation": "普通形非过去否定。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きのうは寒かった。",
+      "label": "い形容词普通形",
+      "pattern": "い形容詞かった",
+      "explanation": "普通形过去肯定。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きのうは寒くなかった。",
+      "label": "い形容词普通形",
+      "pattern": "い形容詞くなかった",
+      "explanation": "普通形过去否定。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "沖縄の海はきれいだった。",
+      "label": "な形容词名词普通形",
+      "pattern": "な形容詞だった",
+      "explanation": "な形容词普通形过去肯定。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きょうは僕の誕生日だ。",
+      "label": "な形容词名词普通形",
+      "pattern": "名詞だ",
+      "explanation": "名词普通形非过去肯定。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "今、暇？",
+      "label": "な形容词名词普通形",
+      "pattern": "な形容詞？",
+      "explanation": "疑问句中常省略「だ」。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "うん、暇。何？",
+      "label": "な形容词名词普通形",
+      "pattern": "な形容詞",
+      "explanation": "柔和回答中可以省略「だ」。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ううん、暇じゃない。",
+      "label": "な形容词名词普通形",
+      "pattern": "な形容詞じゃない",
+      "explanation": "な形容词普通形非过去否定。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きのうは雨だった。",
+      "label": "な形容词名词普通形",
+      "pattern": "名詞だった",
+      "explanation": "名词普通形过去肯定。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きのうは雨じゃなかった。",
+      "label": "な形容词名词普通形",
+      "pattern": "名詞じゃなかった",
+      "explanation": "名词普通形过去否定。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "アイスクリーム食べる？",
+      "label": "简体疑问句",
+      "pattern": "動詞辞書形？",
+      "explanation": "用升调询问是否吃。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "うん、食べる。",
+      "label": "简体疑问句",
+      "pattern": "うん、動詞普通形",
+      "explanation": "用「うん」作肯定回答。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そこにはさみある？",
+      "label": "简体疑问句",
+      "pattern": "ある？",
+      "explanation": "询问是否有某物。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ううん、ない。",
+      "label": "简体疑问句",
+      "pattern": "ううん、ない",
+      "explanation": "用「ううん」作否定回答。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きのう木村さんに会った？",
+      "label": "简体疑问句",
+      "pattern": "動詞た形？",
+      "explanation": "询问过去是否做过某事。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ううん、会わなかった。",
+      "label": "简体疑问句",
+      "pattern": "動詞なかった",
+      "explanation": "用过去否定普通形回答。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そのカレー、おいしい？",
+      "label": "简体疑问句",
+      "pattern": "い形容詞？",
+      "explanation": "形容词普通形直接用升调提问。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "うん、辛いけど、おいしい。",
+      "label": "简体疑问句",
+      "pattern": "い形容詞けど、い形容詞",
+      "explanation": "用普通形回答感想。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ごはんを食べる？",
+      "label": "助词省略",
+      "pattern": "名詞を動詞？",
+      "explanation": "完整形式中使用「を」。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ごはん食べる？",
+      "label": "助词省略",
+      "pattern": "名詞動詞？",
+      "explanation": "简体会话中省略「を」。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あした京都へ行かない？",
+      "label": "助词省略",
+      "pattern": "場所へ動詞ない？",
+      "explanation": "完整形式中使用「へ」。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あした京都行かない？",
+      "label": "助词省略",
+      "pattern": "場所動詞ない？",
+      "explanation": "会话中可以省略「へ」。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "このりんごはおいしいね。",
+      "label": "助词省略",
+      "pattern": "名詞はい形容詞ね",
+      "explanation": "完整形式中使用「は」。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "このりんご、おいしいね。",
+      "label": "助词省略",
+      "pattern": "名詞、い形容詞ね",
+      "explanation": "会话中可以省略「は」。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そこにはさみがある？",
+      "label": "助词省略",
+      "pattern": "名詞がある？",
+      "explanation": "完整形式中使用「が」。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そこにはさみある？",
+      "label": "助词省略",
+      "pattern": "名詞ある？",
+      "explanation": "会话中可以省略「が」。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "辞書、持っている？",
+      "label": "ている省略",
+      "pattern": "動詞て形いる？",
+      "explanation": "完整的普通形表达。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "辞書、持ってる？",
+      "label": "ている省略",
+      "pattern": "動詞て形る？",
+      "explanation": "省略「い」后的口语形式。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "うん、持っている。",
+      "label": "ている省略",
+      "pattern": "動詞て形いる",
+      "explanation": "肯定回答的完整形式。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "うん、持ってる。",
+      "label": "ている省略",
+      "pattern": "動詞て形る",
+      "explanation": "肯定回答的口语形式。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ううん、持っていない。",
+      "label": "ている省略",
+      "pattern": "動詞て形いない",
+      "explanation": "否定回答的完整形式。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ううん、持ってない。",
+      "label": "ている省略",
+      "pattern": "動詞て形ない",
+      "explanation": "否定回答的口语形式。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "待っているよ。",
+      "label": "ている省略",
+      "pattern": "動詞て形いるよ",
+      "explanation": "表示正在等待。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "待ってるよ。",
+      "label": "ている省略",
+      "pattern": "動詞て形るよ",
+      "explanation": "省略「い」的口语表达。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そのカレーはおいしい？",
+      "label": "口语转折",
+      "pattern": "い形容詞？",
+      "explanation": "询问食物味道。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "うん、辛いけど、おいしい。",
+      "label": "口语转折",
+      "pattern": "普通形けど、普通形",
+      "explanation": "「けど」表示转折。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "相撲のチケットがあるけど、いっしょに行かない？",
+      "label": "口语转折",
+      "pattern": "普通形けど、動詞ない？",
+      "explanation": "先说明情况，再提出邀请。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいね。",
+      "label": "口语转折",
+      "pattern": "いいね",
+      "explanation": "接受邀请时使用。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "国へ帰りたいけど……。",
+      "label": "口语转折",
+      "pattern": "動詞ます形たいけど",
+      "explanation": "话说到一半，委婉表示有困难。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "帰りたいけど、ビザが要る。",
+      "label": "口语转折",
+      "pattern": "普通形けど、普通形",
+      "explanation": "连接两个相反或补充的内容。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あしたみんなで京都へ行かない？",
+      "label": "简体邀请",
+      "pattern": "動詞ない？",
+      "explanation": "用否定普通形提出邀请。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "うん、いいね。",
+      "label": "简体邀请",
+      "pattern": "うん、いいね",
+      "explanation": "接受邀请。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いっしょに行かない？",
+      "label": "简体邀请",
+      "pattern": "動詞ない？",
+      "explanation": "邀请对方一起去。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "よかったら、いっしょに行かない？",
+      "label": "简体邀请",
+      "pattern": "よかったら、動詞ない？",
+      "explanation": "用「よかったら」使邀请更委婉。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "相撲のチケットがあるけど、いっしょに行かない？",
+      "label": "简体邀请",
+      "pattern": "普通形けど、動詞ない？",
+      "explanation": "说明情况后提出邀请。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "夏休みは国へ帰る？",
+      "label": "朋友间邀请",
+      "pattern": "動詞辞書形？",
+      "explanation": "用普通形询问暑假计划。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ううん。帰りたいけど……。",
+      "label": "朋友间邀请",
+      "pattern": "ううん、動詞ます形たいけど",
+      "explanation": "否定回答后委婉说明情况。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そう。",
+      "label": "朋友间邀请",
+      "pattern": "そう",
+      "explanation": "简体会话中表示理解。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "タワポン君、富士山に登ったことある？",
+      "label": "朋友间邀请",
+      "pattern": "動詞た形ことある？",
+      "explanation": "口语中省略「が」。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ううん、ない。",
+      "label": "朋友间邀请",
+      "pattern": "ううん、ない",
+      "explanation": "表示没有这种经历。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "じゃ、よかったら、いっしょに行かない？",
+      "label": "朋友间邀请",
+      "pattern": "よかったら、動詞ない？",
+      "explanation": "委婉邀请对方一起去。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "うん。いつごろ？",
+      "label": "朋友间邀请",
+      "pattern": "いつごろ？",
+      "explanation": "询问大约时间。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "8月の初めごろはどう？",
+      "label": "朋友间邀请",
+      "pattern": "時間はどう？",
+      "explanation": "提出时间建议。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいよ。",
+      "label": "朋友间邀请",
+      "pattern": "いいよ",
+      "explanation": "表示同意。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "じゃ、いろいろ調べて、また電話するよ。",
+      "label": "朋友间邀请",
+      "pattern": "動詞て形、普通形よ",
+      "explanation": "说明接下来要做的事情。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ありがとう。待ってるよ。",
+      "label": "朋友间邀请",
+      "pattern": "動詞て形るよ",
+      "explanation": "「待っている」省略为「待ってる」。",
+      "lesson": "020",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    }
+  ],
+  "notes": [
+    "Incremental import batch: 20260802_121549_cda62da9",
+    "Exercises regenerated from structured examples."
+  ]
+}

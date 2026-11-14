@@ -4,7 +4,7 @@
   "lesson": "006",
   "title": "本を読みます",
   "source_files": [
-    "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent-inputs/minna_lesson007/lesson007.md"
+    "lesson007.md"
   ],
   "vocabulary": [
     {
@@ -1108,14 +1108,6 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nわたしは本読みます。",
-      "answer": "わたしは本を読みます。",
-      "label": "动作对象",
-      "pattern": "名詞を動詞",
-      "lesson": "006",
-      "type": "correction"
-    },
-    {
       "prompt": "请填写括号中的关键语法：\nわたしは本を読み（　）。",
       "answer": "ます",
       "label": "动作对象",
@@ -1130,14 +1122,6 @@
       "pattern": "名詞を動詞",
       "lesson": "006",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请改正下面句子：\nジュース飲みます。",
-      "answer": "ジュースを飲みます。",
-      "label": "动作对象",
-      "pattern": "名詞を動詞",
-      "lesson": "006",
-      "type": "correction"
     },
     {
       "prompt": "请填写括号中的关键语法：\nジュースを飲み（　）。",
@@ -1156,16 +1140,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nお酒飲みますか。",
-      "answer": "お酒を飲みますか。",
-      "label": "动作对象",
-      "pattern": "名詞を動詞",
-      "lesson": "006",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nお酒（　）飲みますか。",
-      "answer": "を",
+      "prompt": "请填写括号中的关键语法：\nお酒を飲み（　）か。",
+      "answer": "ます",
       "label": "动作对象",
       "pattern": "名詞を動詞",
       "lesson": "006",
@@ -1196,16 +1172,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n毎朝何食べますか。",
-      "answer": "毎朝何を食べますか。",
-      "label": "动作对象",
-      "pattern": "名詞を動詞",
-      "lesson": "006",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n毎朝何（　）食べますか。",
-      "answer": "を",
+      "prompt": "请填写括号中的关键语法：\n毎朝何を食べ（　）か。",
+      "answer": "ます",
       "label": "动作对象",
       "pattern": "名詞を動詞",
       "lesson": "006",
@@ -1218,14 +1186,6 @@
       "pattern": "名詞を動詞",
       "lesson": "006",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请改正下面句子：\nパンと卵食べます。",
-      "answer": "パンと卵を食べます。",
-      "label": "动作对象",
-      "pattern": "名詞を動詞",
-      "lesson": "006",
-      "type": "correction"
     },
     {
       "prompt": "请填写括号中的关键语法：\nパンと卵を食べ（　）。",
@@ -1242,22 +1202,6 @@
       "pattern": "名詞を動詞",
       "lesson": "006",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请改正下面句子：\nけさ何食べましたか。",
-      "answer": "けさ何を食べましたか。",
-      "label": "动作对象",
-      "pattern": "名詞を動詞",
-      "lesson": "006",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nけさ何（　）食べましたか。",
-      "answer": "を",
-      "label": "动作对象",
-      "pattern": "名詞を動詞",
-      "lesson": "006",
-      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“什么也没吃。”",
@@ -1284,8 +1228,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nサッカー（　）します。",
-      "answer": "を",
+      "prompt": "请填写括号中的关键语法：\nサッカーをし（　）。",
+      "answer": "ます",
       "label": "动作名词",
       "pattern": "名詞をします",
       "lesson": "006",
@@ -1300,8 +1244,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nトランプ（　）します。",
-      "answer": "を",
+      "prompt": "请填写括号中的关键语法：\nトランプをし（　）。",
+      "answer": "ます",
       "label": "动作名词",
       "pattern": "名詞をします",
       "lesson": "006",
@@ -1316,8 +1260,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nパーティー（　）します。",
-      "answer": "を",
+      "prompt": "请填写括号中的关键语法：\nパーティーをし（　）。",
+      "answer": "ます",
       "label": "动作名词",
       "pattern": "名詞をします",
       "lesson": "006",
@@ -1332,8 +1276,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n会議（　）します。",
-      "answer": "を",
+      "prompt": "请填写括号中的关键语法：\n会議をし（　）。",
+      "answer": "ます",
       "label": "动作名词",
       "pattern": "名詞をします",
       "lesson": "006",
@@ -1348,8 +1292,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n宿題（　）します。",
-      "answer": "を",
+      "prompt": "请填写括号中的关键语法：\n宿題をし（　）。",
+      "answer": "ます",
       "label": "动作名词",
       "pattern": "名詞をします",
       "lesson": "006",
@@ -1364,8 +1308,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n電話（　）します。",
-      "answer": "を",
+      "prompt": "请填写括号中的关键语法：\n電話をし（　）。",
+      "answer": "ます",
       "label": "动作名词",
       "pattern": "名詞をします",
       "lesson": "006",
@@ -1380,8 +1324,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n仕事（　）します。",
-      "answer": "を",
+      "prompt": "请填写括号中的关键语法：\n仕事をし（　）。",
+      "answer": "ます",
       "label": "动作名词",
       "pattern": "名詞をします",
       "lesson": "006",
@@ -1396,28 +1340,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n土曜日何（　）しましたか。",
-      "answer": "を",
-      "label": "动作名词",
-      "pattern": "名詞をします",
-      "lesson": "006",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“学习了日语。然后和朋友看了电影。”",
       "answer": "日本語を勉強しました。それから友達と映画を見ました。",
       "label": "动作名词",
       "pattern": "名詞をします",
       "lesson": "006",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n日本語を勉強しました。（　）から友達と映画を見ました。",
-      "answer": "それ",
-      "label": "动作名词",
-      "pattern": "名詞をします",
-      "lesson": "006",
-      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“星期一做什么？”",
@@ -1428,8 +1356,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n月曜日何（　）しますか。",
-      "answer": "を",
+      "prompt": "请填写括号中的关键语法：\n月曜日何をし（　）か。",
+      "answer": "ます",
       "label": "动作询问",
       "pattern": "何をしますか",
       "lesson": "006",
@@ -1442,6 +1370,14 @@
       "pattern": "何をしますか",
       "lesson": "006",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n京都を行きます。",
+      "answer": "京都へ行きます。",
+      "label": "动作询问",
+      "pattern": "何をしますか",
+      "lesson": "006",
+      "type": "correction"
     },
     {
       "prompt": "请填写括号中的关键语法：\n京都（　）行きます。",
@@ -1460,28 +1396,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nきのう何（　）しましたか。",
-      "answer": "を",
-      "label": "动作询问",
-      "pattern": "何をしますか",
-      "lesson": "006",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“踢足球了。”",
       "answer": "サッカーをしました。",
       "label": "动作询问",
       "pattern": "何をしますか",
       "lesson": "006",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nサッカー（　）しました。",
-      "answer": "を",
-      "label": "动作询问",
-      "pattern": "何をしますか",
-      "lesson": "006",
-      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“那是什么？”",
@@ -1492,8 +1412,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n（　）は何ですか。",
-      "answer": "それ",
+      "prompt": "请填写括号中的关键语法：\nそれは何（　）か。",
+      "answer": "です",
       "label": "疑问词",
       "pattern": "なん／なに",
       "lesson": "006",
@@ -1508,6 +1428,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n何の本（　）か。",
+      "answer": "です",
+      "label": "疑问词",
+      "pattern": "なん／なに",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“睡觉之前说什么？”",
       "answer": "寝るまえに、何と言いますか。",
       "label": "疑问词",
@@ -1516,8 +1444,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n寝るまえ（　）、何と言いますか。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\n寝るまえに、何と言い（　）か。",
+      "answer": "ます",
       "label": "疑问词",
       "pattern": "なん／なに",
       "lesson": "006",
@@ -1530,6 +1458,14 @@
       "pattern": "なん／なに",
       "lesson": "006",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n何で東京を行きますか。",
+      "answer": "何で東京へ行きますか。",
+      "label": "疑问词",
+      "pattern": "なん／なに",
+      "lesson": "006",
+      "type": "correction"
     },
     {
       "prompt": "请填写括号中的关键语法：\n何で東京（　）行きますか。",
@@ -1548,12 +1484,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n新幹線で行き（　）。",
+      "answer": "ます",
+      "label": "疑问词",
+      "pattern": "なん／なに",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“特蕾莎几岁？”",
       "answer": "テレーザちゃんは何歳ですか。",
       "label": "疑问词",
       "pattern": "なん／なに",
       "lesson": "006",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nテレーザちゃんは何歳（　）か。",
+      "answer": "です",
+      "label": "疑问词",
+      "pattern": "なん／なに",
+      "lesson": "006",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“买什么？”",
@@ -1564,8 +1516,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n何（　）買いますか。",
-      "answer": "を",
+      "prompt": "请填写括号中的关键语法：\n何を買い（　）か。",
+      "answer": "ます",
       "label": "疑问词",
       "pattern": "なん／なに",
       "lesson": "006",
@@ -1578,14 +1530,6 @@
       "pattern": "名詞（場所）で動詞",
       "lesson": "006",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请改正下面句子：\nわたしは駅に新聞を買います。",
-      "answer": "わたしは駅で新聞を買います。",
-      "label": "动作场所",
-      "pattern": "名詞（場所）で動詞",
-      "lesson": "006",
-      "type": "correction"
     },
     {
       "prompt": "请填写括号中的关键语法：\nわたしは駅で新聞を買い（　）。",
@@ -1604,22 +1548,6 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nどこにそのかばんを買いましたか。",
-      "answer": "どこでそのかばんを買いましたか。",
-      "label": "动作场所",
-      "pattern": "名詞（場所）で動詞",
-      "lesson": "006",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nどこでそのかばん（　）買いましたか。",
-      "answer": "を",
-      "label": "动作场所",
-      "pattern": "名詞（場所）で動詞",
-      "lesson": "006",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“在墨西哥买的。”",
       "answer": "メキシコで買いました。",
       "label": "动作场所",
@@ -1628,36 +1556,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nメキシコに買いました。",
-      "answer": "メキシコで買いました。",
-      "label": "动作场所",
-      "pattern": "名詞（場所）で動詞",
-      "lesson": "006",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nメキシコで買い（　）。",
-      "answer": "ました",
-      "label": "动作场所",
-      "pattern": "名詞（場所）で動詞",
-      "lesson": "006",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“在车站买报纸。”",
       "answer": "駅で新聞を買います。",
       "label": "动作场所",
       "pattern": "名詞（場所）で動詞",
       "lesson": "006",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请改正下面句子：\n駅に新聞を買います。",
-      "answer": "駅で新聞を買います。",
-      "label": "动作场所",
-      "pattern": "名詞（場所）で動詞",
-      "lesson": "006",
-      "type": "correction"
     },
     {
       "prompt": "请填写括号中的关键语法：\n駅で新聞を買い（　）。",
@@ -1676,7 +1580,7 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nいっしょに神戸へ行きますか。",
+      "prompt": "请改正下面句子：\nいっしょに神戸を行きませんか。",
       "answer": "いっしょに神戸へ行きませんか。",
       "label": "邀请表达",
       "pattern": "動詞ませんか",
@@ -1684,8 +1588,8 @@
       "type": "correction"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nいっしょに神戸へ行き（　）。",
-      "answer": "ませんか",
+      "prompt": "请填写括号中的关键语法：\nいっしょに神戸（　）行きませんか。",
+      "answer": "へ",
       "label": "邀请表达",
       "pattern": "動詞ませんか",
       "lesson": "006",
@@ -1700,7 +1604,7 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nいっしょに京都へ行きますか。",
+      "prompt": "请改正下面句子：\nいっしょに京都を行きませんか。",
       "answer": "いっしょに京都へ行きませんか。",
       "label": "邀请表达",
       "pattern": "動詞ませんか",
@@ -1708,8 +1612,8 @@
       "type": "correction"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nいっしょに京都へ行き（　）。",
-      "answer": "ませんか",
+      "prompt": "请填写括号中的关键语法：\nいっしょに京都（　）行きませんか。",
+      "answer": "へ",
       "label": "邀请表达",
       "pattern": "動詞ませんか",
       "lesson": "006",
@@ -1724,8 +1628,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nええ、いいです（　）。",
-      "answer": "ね",
+      "prompt": "请填写括号中的关键语法：\nええ、いい（　）ね。",
+      "answer": "です",
       "label": "邀请表达",
       "pattern": "動詞ませんか",
       "lesson": "006",
@@ -1740,16 +1644,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nあしたテニスをしますか。",
-      "answer": "あしたテニスをしませんか。",
-      "label": "邀请表达",
-      "pattern": "動詞ませんか",
-      "lesson": "006",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nあしたテニスをし（　）。",
-      "answer": "ませんか",
+      "prompt": "请填写括号中的关键语法：\nあしたテニスをし（　）か。",
+      "answer": "ません",
       "label": "邀请表达",
       "pattern": "動詞ませんか",
       "lesson": "006",
@@ -1764,16 +1660,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nミラーさんもいっしょに行きますか。",
-      "answer": "ミラーさんもいっしょに行きませんか。",
-      "label": "邀请表达",
-      "pattern": "動詞ませんか",
-      "lesson": "006",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nミラーさんもいっしょに行き（　）。",
-      "answer": "ませんか",
+      "prompt": "请填写括号中的关键语法：\nミラーさんもいっしょに行き（　）か。",
+      "answer": "ません",
       "label": "邀请表达",
       "pattern": "動詞ませんか",
       "lesson": "006",
@@ -1788,22 +1676,6 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nちょっと休みます。",
-      "answer": "ちょっと休みましょう。",
-      "label": "提议表达",
-      "pattern": "動詞ましょう",
-      "lesson": "006",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nちょっと休み（　）。",
-      "answer": "ましょう",
-      "label": "提议表达",
-      "pattern": "動詞ましょう",
-      "lesson": "006",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“一起吃午饭好吗？”",
       "answer": "いっしょに昼ごはんを食べませんか。",
       "label": "提议表达",
@@ -1812,8 +1684,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nいっしょに昼ごはんを食べ（　）。",
-      "answer": "ませんか",
+      "prompt": "请填写括号中的关键语法：\nいっしょに昼ごはんを食べ（　）か。",
+      "answer": "ません",
       "label": "提议表达",
       "pattern": "動詞ましょう",
       "lesson": "006",
@@ -1828,44 +1700,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nええ、食べます。",
-      "answer": "ええ、食べましょう。",
-      "label": "提议表达",
-      "pattern": "動詞ましょう",
-      "lesson": "006",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nええ、食べ（　）。",
-      "answer": "ましょう",
-      "label": "提议表达",
-      "pattern": "動詞ましょう",
-      "lesson": "006",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“明天10点在车站见吧。”",
       "answer": "あした10時に駅で会いましょう。",
       "label": "提议表达",
       "pattern": "動詞ましょう",
       "lesson": "006",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请改正下面句子：\nあした10時に駅で会います。",
-      "answer": "あした10時に駅で会いましょう。",
-      "label": "提议表达",
-      "pattern": "動詞ましょう",
-      "lesson": "006",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nあした10時に駅で会い（　）。",
-      "answer": "ましょう",
-      "label": "提议表达",
-      "pattern": "動詞ましょう",
-      "lesson": "006",
-      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“明白了。”",
@@ -1876,14 +1716,6 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nわかり（　）。",
-      "answer": "ました",
-      "label": "提议表达",
-      "pattern": "動詞ましょう",
-      "lesson": "006",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“10点在大阪站见吧。”",
       "answer": "10時に大阪駅で会いましょう。",
       "label": "提议表达",
@@ -1892,28 +1724,20 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n10時に大阪駅で会います。",
-      "answer": "10時に大阪駅で会いましょう。",
-      "label": "提议表达",
-      "pattern": "動詞ましょう",
-      "lesson": "006",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n10時に大阪駅で会い（　）。",
-      "answer": "ましょう",
-      "label": "提议表达",
-      "pattern": "動詞ましょう",
-      "lesson": "006",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“星期天去京都了。”",
       "answer": "日曜日京都へ行きました。",
       "label": "理解确认",
       "pattern": "〜か",
       "lesson": "006",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n日曜日京都を行きました。",
+      "answer": "日曜日京都へ行きました。",
+      "label": "理解确认",
+      "pattern": "〜か",
+      "lesson": "006",
+      "type": "correction"
     },
     {
       "prompt": "请填写括号中的关键语法：\n日曜日京都（　）行きました。",
@@ -1932,8 +1756,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n京都ですか。いいです（　）。",
-      "answer": "ね",
+      "prompt": "请填写括号中的关键语法：\n京都ですか。いい（　）ね。",
+      "answer": "です",
       "label": "理解确认",
       "pattern": "〜か",
       "lesson": "006",
@@ -1946,6 +1770,14 @@
       "pattern": "〜か",
       "lesson": "006",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nそう（　）か。",
+      "answer": "です",
+      "label": "理解确认",
+      "pattern": "〜か",
+      "lesson": "006",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“米勒先生。”",
@@ -1964,6 +1796,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n何（　）か。",
+      "answer": "です",
+      "label": "邀请出行",
+      "pattern": "いっしょに行きませんか",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“明天和朋友去赏花。”",
       "answer": "あした友達とお花見をします。",
       "label": "邀请出行",
@@ -1972,8 +1812,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nあした友達とお花見（　）します。",
-      "answer": "を",
+      "prompt": "请填写括号中的关键语法：\nあした友達とお花見をし（　）。",
+      "answer": "ます",
       "label": "邀请出行",
       "pattern": "いっしょに行きませんか",
       "lesson": "006",
@@ -1988,8 +1828,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nいいですね。どこ（　）行きますか。",
-      "answer": "へ",
+      "prompt": "请填写括号中的关键语法：\nいいですね。どこへ行き（　）か。",
+      "answer": "ます",
       "label": "邀请出行",
       "pattern": "いっしょに行きませんか",
       "lesson": "006",
@@ -2004,6 +1844,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n大阪城（　）。",
+      "answer": "です",
+      "label": "邀请出行",
+      "pattern": "いっしょに行きませんか",
+      "lesson": "006",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“几点去？”",
       "answer": "何時に行きますか。",
       "label": "邀请出行",
@@ -2012,8 +1860,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n何時（　）行きますか。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\n何時に行き（　）か。",
+      "answer": "ます",
       "label": "邀请出行",
       "pattern": "いっしょに行きませんか",
       "lesson": "006",

@@ -4,7 +4,7 @@
   "lesson": "013",
   "title": "車が欲しいです",
   "source_files": [
-    "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent-inputs/minna_lesson007/lesson007.md"
+    "lesson007.md"
   ],
   "vocabulary": [
     {
@@ -830,6 +830,14 @@
       "type": "correction"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nわたしは車（　）欲しいです。",
+      "answer": "が",
+      "label": "愿望表达",
+      "pattern": "名詞が欲しいです",
+      "lesson": "013",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“我想交朋友。”",
       "answer": "わたしは友達が欲しいです。",
       "label": "愿望表达",
@@ -846,6 +854,14 @@
       "type": "correction"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nわたしは友達（　）欲しいです。",
+      "answer": "が",
+      "label": "愿望表达",
+      "pattern": "名詞が欲しいです",
+      "lesson": "013",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“现在最想要什么？”",
       "answer": "今何がいちばん欲しいですか。",
       "label": "愿望表达",
@@ -854,12 +870,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n今何をいちばん欲しいですか。",
-      "answer": "今何がいちばん欲しいですか。",
+      "prompt": "请填写括号中的关键语法：\n今何がいちばん欲しい（　）か。",
+      "answer": "です",
       "label": "愿望表达",
       "pattern": "名詞が欲しいです",
       "lesson": "013",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“想要新的手机。”",
@@ -878,6 +894,14 @@
       "type": "correction"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n新しいケータイ（　）欲しいです。",
+      "answer": "が",
+      "label": "愿望表达",
+      "pattern": "名詞が欲しいです",
+      "lesson": "013",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“想要孩子吗？”",
       "answer": "子どもが欲しいですか。",
       "label": "愿望表达",
@@ -894,12 +918,28 @@
       "type": "correction"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n子ども（　）欲しいですか。",
+      "answer": "が",
+      "label": "愿望表达",
+      "pattern": "名詞が欲しいです",
+      "lesson": "013",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“不，不想要。”",
       "answer": "いいえ、欲しくないです。",
       "label": "愿望表达",
       "pattern": "名詞が欲しいです",
       "lesson": "013",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいいえ、欲しくない（　）。",
+      "answer": "です",
+      "label": "愿望表达",
+      "pattern": "名詞が欲しいです",
+      "lesson": "013",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“我想吃寿司。”",
@@ -910,7 +950,7 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nわたしはすしを食べますたいです。",
+      "prompt": "请改正下面句子：\nわたしはすしへ食べたいです。",
       "answer": "わたしはすしを食べたいです。",
       "label": "动作愿望",
       "pattern": "動詞ます形たいです",
@@ -934,12 +974,20 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nわたしはすしが食べますたいです。",
+      "prompt": "请改正下面句子：\nわたしはすしへ食べたいです。",
       "answer": "わたしはすしが食べたいです。",
       "label": "动作愿望",
       "pattern": "動詞ます形たいです",
       "lesson": "013",
       "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしはすし（　）食べたいです。",
+      "answer": "が",
+      "label": "动作愿望",
+      "pattern": "動詞ます形たいです",
+      "lesson": "013",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“我想去冲绳。”",
@@ -950,7 +998,7 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nわたしは沖縄へ行きますたいです。",
+      "prompt": "请改正下面句子：\nわたしは沖縄を行きたいです。",
       "answer": "わたしは沖縄へ行きたいです。",
       "label": "动作愿望",
       "pattern": "動詞ます形たいです",
@@ -982,8 +1030,8 @@
       "type": "correction"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n夏休みはどこ（　）行きたいですか。",
-      "answer": "へ",
+      "prompt": "请填写括号中的关键语法：\n夏休みはどこへ行き（　）か。",
+      "answer": "たいです",
       "label": "动作愿望",
       "pattern": "動詞ます形たいです",
       "lesson": "013",
@@ -998,7 +1046,7 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n沖縄へ行きますたいです。",
+      "prompt": "请改正下面句子：\n沖縄を行きたいです。",
       "answer": "沖縄へ行きたいです。",
       "label": "动作愿望",
       "pattern": "動詞ます形たいです",
@@ -1022,7 +1070,7 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n神戸で何を買いますたいですか。",
+      "prompt": "请改正下面句子：\n神戸で何へ買いたいですか。",
       "answer": "神戸で何を買いたいですか。",
       "label": "动作愿望",
       "pattern": "動詞ます形たいです",
@@ -1046,7 +1094,7 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n靴を買いますたいです。",
+      "prompt": "请改正下面句子：\n靴へ買いたいです。",
       "answer": "靴を買いたいです。",
       "label": "动作愿望",
       "pattern": "動詞ます形たいです",
@@ -1070,6 +1118,22 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请改正下面句子：\nきょうは疲れましたから、何もしたいないです。",
+      "answer": "きょうは疲れましたから、何もしたくないです。",
+      "label": "动作愿望",
+      "pattern": "動詞ます形たいです",
+      "lesson": "013",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nきょうは疲れましたから、何もし（　）。",
+      "answer": "たくないです",
+      "label": "动作愿望",
+      "pattern": "動詞ます形たいです",
+      "lesson": "013",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“我去法国学料理。”",
       "answer": "わたしはフランスへ料理を習いに行きます。",
       "label": "目的表达",
@@ -1086,8 +1150,8 @@
       "type": "correction"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nわたしはフランスへ料理を習いに行き（　）。",
-      "answer": "ます",
+      "prompt": "请填写括号中的关键语法：\nわたしはフランスへ料理を習い（　）行きます。",
+      "answer": "に",
       "label": "目的表达",
       "pattern": "名詞（場所）へ動詞ます形に行きます／来ます／帰ります",
       "lesson": "013",
@@ -1110,8 +1174,8 @@
       "type": "correction"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n神戸へインド料理を食べに行き（　）。",
-      "answer": "ます",
+      "prompt": "请填写括号中的关键语法：\n神戸へインド料理を食べ（　）行きます。",
+      "answer": "に",
       "label": "目的表达",
       "pattern": "名詞（場所）へ動詞ます形に行きます／来ます／帰ります",
       "lesson": "013",
@@ -1134,8 +1198,8 @@
       "type": "correction"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n神戸へ買い物に行き（　）。",
-      "answer": "ます",
+      "prompt": "请填写括号中的关键语法：\n神戸へ買い物（　）行きます。",
+      "answer": "に",
       "label": "目的表达",
       "pattern": "名詞（場所）へ動詞ます形に行きます／来ます／帰ります",
       "lesson": "013",
@@ -1150,8 +1214,16 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n日本へ美術の勉強に来（　）。",
-      "answer": "ました",
+      "prompt": "请改正下面句子：\n日本へ美術の勉強を来ました。",
+      "answer": "日本へ美術の勉強に来ました。",
+      "label": "目的表达",
+      "pattern": "名詞（場所）へ動詞ます形に行きます／来ます／帰ります",
+      "lesson": "013",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n日本へ美術の勉強（　）来ました。",
+      "answer": "に",
       "label": "目的表达",
       "pattern": "名詞（場所）へ動詞ます形に行きます／来ます／帰ります",
       "lesson": "013",
@@ -1166,8 +1238,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n週末は何（　）しますか。",
-      "answer": "を",
+      "prompt": "请填写括号中的关键语法：\n週末は何をし（　）か。",
+      "answer": "ます",
       "label": "目的表达",
       "pattern": "名詞（場所）へ動詞ます形に行きます／来ます／帰ります",
       "lesson": "013",
@@ -1190,8 +1262,8 @@
       "type": "correction"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n子どもと神戸へ船を見に行き（　）。",
-      "answer": "ます",
+      "prompt": "请填写括号中的关键语法：\n子どもと神戸へ船を見（　）行きます。",
+      "answer": "に",
       "label": "目的表达",
       "pattern": "名詞（場所）へ動詞ます形に行きます／来ます／帰ります",
       "lesson": "013",
@@ -1206,8 +1278,16 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n日本（　）何の勉強に来ましたか。",
-      "answer": "へ",
+      "prompt": "请改正下面句子：\n日本へ何の勉強を来ましたか。",
+      "answer": "日本へ何の勉強に来ましたか。",
+      "label": "目的表达",
+      "pattern": "名詞（場所）へ動詞ます形に行きます／来ます／帰ります",
+      "lesson": "013",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n日本へ何の勉強（　）来ましたか。",
+      "answer": "に",
       "label": "目的表达",
       "pattern": "名詞（場所）へ動詞ます形に行きます／来ます／帰ります",
       "lesson": "013",
@@ -1222,8 +1302,16 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n美術の勉強に来（　）。",
-      "answer": "ました",
+      "prompt": "请改正下面句子：\n美術の勉強を来ました。",
+      "answer": "美術の勉強に来ました。",
+      "label": "目的表达",
+      "pattern": "名詞（場所）へ動詞ます形に行きます／来ます／帰ります",
+      "lesson": "013",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n美術の勉強（　）来ました。",
+      "answer": "に",
       "label": "目的表达",
       "pattern": "名詞（場所）へ動詞ます形に行きます／来ます／帰ります",
       "lesson": "013",
@@ -1236,14 +1324,6 @@
       "pattern": "名詞（場所）へ動詞ます形に行きます／来ます／帰ります",
       "lesson": "013",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请改正下面句子：\nあした京都のお祭りを行きます。",
-      "answer": "あした京都のお祭りに行きます。",
-      "label": "目的表达",
-      "pattern": "名詞（場所）へ動詞ます形に行きます／来ます／帰ります",
-      "lesson": "013",
-      "type": "correction"
     },
     {
       "prompt": "请填写括号中的关键语法：\nあした京都のお祭りに行き（　）。",
@@ -1262,14 +1342,6 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n冬休みは何か行きましたか。",
-      "answer": "冬休みはどこか行きましたか。",
-      "label": "不定表达",
-      "pattern": "どこか／何か",
-      "lesson": "013",
-      "type": "correction"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“嗯，去北海道滑雪了。”",
       "answer": "ええ。北海道へスキーに行きました。",
       "label": "不定表达",
@@ -1278,8 +1350,16 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nええ。北海道（　）スキーに行きました。",
-      "answer": "へ",
+      "prompt": "请改正下面句子：\nええ。北海道へスキーを行きました。",
+      "answer": "ええ。北海道へスキーに行きました。",
+      "label": "不定表达",
+      "pattern": "どこか／何か",
+      "lesson": "013",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nええ。北海道へスキー（　）行きました。",
+      "answer": "に",
       "label": "不定表达",
       "pattern": "どこか／何か",
       "lesson": "013",
@@ -1294,12 +1374,44 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请改正下面句子：\nのどが渇きましたから、何か飲みますたいです。",
+      "answer": "のどが渇きましたから、何か飲みたいです。",
+      "label": "不定表达",
+      "pattern": "どこか／何か",
+      "lesson": "013",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nのどが渇きましたから、何か飲み（　）。",
+      "answer": "たいです",
+      "label": "不定表达",
+      "pattern": "どこか／何か",
+      "lesson": "013",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“想吃点什么吗？”",
       "answer": "何か食べたいですか。",
       "label": "不定表达",
       "pattern": "どこか／何か",
       "lesson": "013",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n何か食べますたいですか。",
+      "answer": "何か食べたいですか。",
+      "label": "不定表达",
+      "pattern": "どこか／何か",
+      "lesson": "013",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n何か食べ（　）か。",
+      "answer": "たいです",
+      "label": "不定表达",
+      "pattern": "どこか／何か",
+      "lesson": "013",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“想去某个地方。”",
@@ -1310,7 +1422,7 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n何かへ行きたいです。",
+      "prompt": "请改正下面句子：\nどこかへ行きますたいです。",
       "answer": "どこかへ行きたいです。",
       "label": "不定表达",
       "pattern": "どこか／何か",
@@ -1318,8 +1430,8 @@
       "type": "correction"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nどこか（　）行きたいです。",
-      "answer": "へ",
+      "prompt": "请填写括号中的关键语法：\nどこかへ行き（　）。",
+      "answer": "たいです",
       "label": "不定表达",
       "pattern": "どこか／何か",
       "lesson": "013",
@@ -1342,12 +1454,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nご注文は何（　）か。",
+      "answer": "です",
+      "label": "敬意表达",
+      "pattern": "ご〜",
+      "lesson": "013",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“您的家人好吗？”",
       "answer": "ご家族はお元気ですか。",
       "label": "敬意表达",
       "pattern": "ご〜",
       "lesson": "013",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nご家族はお元気（　）か。",
+      "answer": "です",
+      "label": "敬意表达",
+      "pattern": "ご〜",
+      "lesson": "013",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“已经12点了。一起去吃午饭好吗？”",
@@ -1358,8 +1486,16 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nもう12時ですよ。昼ごはんを食べに行き（　）。",
-      "answer": "ませんか",
+      "prompt": "请改正下面句子：\nもう12時ですよ。昼ごはんを食べを行きませんか。",
+      "answer": "もう12時ですよ。昼ごはんを食べに行きませんか。",
+      "label": "点餐结账",
+      "pattern": "別々にお願いします",
+      "lesson": "013",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nもう12時ですよ。昼ごはんを食べ（　）行きませんか。",
+      "answer": "に",
       "label": "点餐结账",
       "pattern": "別々にお願いします",
       "lesson": "013",
@@ -1382,8 +1518,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nどこ（　）行きますか。",
-      "answer": "へ",
+      "prompt": "请填写括号中的关键语法：\nどこへ行き（　）か。",
+      "answer": "ます",
       "label": "点餐结账",
       "pattern": "別々にお願いします",
       "lesson": "013",
@@ -1398,8 +1534,16 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nそうですね。きょうは日本料理が食べたいです（　）。",
-      "answer": "ね",
+      "prompt": "请改正下面句子：\nそうですね。きょうは日本料理へ食べたいですね。",
+      "answer": "そうですね。きょうは日本料理が食べたいですね。",
+      "label": "点餐结账",
+      "pattern": "別々にお願いします",
+      "lesson": "013",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nそうですね。きょうは日本料理（　）食べたいですね。",
+      "answer": "が",
       "label": "点餐结账",
       "pattern": "別々にお願いします",
       "lesson": "013",
@@ -1412,14 +1556,6 @@
       "pattern": "別々にお願いします",
       "lesson": "013",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nじゃ、「つるや」へ行き（　）。",
-      "answer": "ましょう",
-      "label": "点餐结账",
-      "pattern": "別々にお願いします",
-      "lesson": "013",
-      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“我要天妇罗套餐。”",
@@ -1454,6 +1590,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n1,680円でござい（　）。",
+      "answer": "ます",
+      "label": "点餐结账",
+      "pattern": "別々にお願いします",
+      "lesson": "013",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“不好意思，请分开付。”",
       "answer": "すみません。別々にお願いします。",
       "label": "点餐结账",
@@ -1462,8 +1606,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nすみません。別々（　）お願いします。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\nすみません。別々にお願いし（　）。",
+      "answer": "ます",
       "label": "点餐结账",
       "pattern": "別々にお願いします",
       "lesson": "013",
@@ -1476,6 +1620,14 @@
       "pattern": "別々にお願いします",
       "lesson": "013",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nはい。てんぷら定食は980円、牛どんは700円（　）。",
+      "answer": "です",
+      "label": "点餐结账",
+      "pattern": "別々にお願いします",
+      "lesson": "013",
+      "type": "fill_blank"
     }
   ],
   "training_candidates": [

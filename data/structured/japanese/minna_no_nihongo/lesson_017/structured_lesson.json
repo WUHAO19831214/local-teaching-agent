@@ -1,0 +1,2753 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "017",
+  "title": "写真を撮らないでください",
+  "source_files": [
+    "lesson007.md"
+  ],
+  "vocabulary": [
+    {
+      "word": "大丈夫",
+      "reading": "だいじょうぶ",
+      "meaning": "没问题；不要紧",
+      "part_of_speech": "な形容词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "心配します",
+      "reading": "しんぱいします",
+      "meaning": "担心",
+      "part_of_speech": "动词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ですから",
+      "reading": "ですから",
+      "meaning": "因此",
+      "part_of_speech": "接续词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "払います",
+      "reading": "はらいます",
+      "meaning": "付钱",
+      "part_of_speech": "动词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お金を払います",
+      "reading": "おかねをはらいます",
+      "meaning": "付钱",
+      "part_of_speech": "词组",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "〜までに",
+      "reading": "〜までに",
+      "meaning": "在〜之前",
+      "part_of_speech": "助词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "どうしましたか",
+      "reading": "どうしましたか",
+      "meaning": "怎么了",
+      "part_of_speech": "寒暄语",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "喉",
+      "reading": "のど",
+      "meaning": "嗓子；喉咙",
+      "part_of_speech": "名词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "痛い",
+      "reading": "いたい",
+      "meaning": "疼；痛",
+      "part_of_speech": "い形容词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "〜が痛いです",
+      "reading": "〜がいたいです",
+      "meaning": "〜疼",
+      "part_of_speech": "句型",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "のどが痛いです",
+      "reading": "のどがいたいです",
+      "meaning": "嗓子疼",
+      "part_of_speech": "句子",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "熱",
+      "reading": "ねつ",
+      "meaning": "发烧；体温",
+      "part_of_speech": "名词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "熱がある",
+      "reading": "ねつがある",
+      "meaning": "发烧",
+      "part_of_speech": "句子",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "風邪",
+      "reading": "かぜ",
+      "meaning": "感冒",
+      "part_of_speech": "名词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "2、3日",
+      "reading": "に、さんにち",
+      "meaning": "两三天",
+      "part_of_speech": "连语",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "2、3〜",
+      "reading": "に、さん〜",
+      "meaning": "两三个〜",
+      "part_of_speech": "连语",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "出張します",
+      "reading": "しゅっちょうします",
+      "meaning": "出差",
+      "part_of_speech": "动词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "薬",
+      "reading": "くすり",
+      "meaning": "药",
+      "part_of_speech": "名词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "飲みます",
+      "reading": "のみます",
+      "meaning": "吃",
+      "part_of_speech": "动词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "薬を飲みます",
+      "reading": "くすりをのみます",
+      "meaning": "吃药",
+      "part_of_speech": "词组",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "それから",
+      "reading": "それから",
+      "meaning": "另外；还有",
+      "part_of_speech": "接续词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お風呂",
+      "reading": "おふろ",
+      "meaning": "洗澡；浴室；浴缸",
+      "part_of_speech": "名词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "入ります",
+      "reading": "はいります",
+      "meaning": "进入；洗",
+      "part_of_speech": "动词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お風呂に入ります",
+      "reading": "おふろにはいります",
+      "meaning": "洗澡",
+      "part_of_speech": "词组",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "大事",
+      "reading": "だいじ",
+      "meaning": "珍贵；重要",
+      "part_of_speech": "な形容词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お大事に",
+      "reading": "おだいじに",
+      "meaning": "请多保重",
+      "part_of_speech": "寒暄语",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "忘れます",
+      "reading": "わすれます",
+      "meaning": "忘记",
+      "part_of_speech": "动词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "返します",
+      "reading": "かえします",
+      "meaning": "归还；返回",
+      "part_of_speech": "动词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "残業します",
+      "reading": "ざんぎょうします",
+      "meaning": "加班",
+      "part_of_speech": "动词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "脱ぎます",
+      "reading": "ぬぎます",
+      "meaning": "脱",
+      "part_of_speech": "动词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "靴を脱ぎます",
+      "reading": "くつをぬぎます",
+      "meaning": "脱鞋",
+      "part_of_speech": "词组",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "禁煙",
+      "reading": "きんえん",
+      "meaning": "禁烟",
+      "part_of_speech": "名词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "危ない",
+      "reading": "あぶない",
+      "meaning": "危险",
+      "part_of_speech": "い形容词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "大切",
+      "reading": "たいせつ",
+      "meaning": "重要",
+      "part_of_speech": "な形容词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "無くします",
+      "reading": "なくします",
+      "meaning": "丢失",
+      "part_of_speech": "动词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "覚えます",
+      "reading": "おぼえます",
+      "meaning": "记住",
+      "part_of_speech": "动词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "持って行きます",
+      "reading": "もっていきます",
+      "meaning": "带去；拿去",
+      "part_of_speech": "动词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "出かけます",
+      "reading": "でかけます",
+      "meaning": "外出",
+      "part_of_speech": "动词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "病気",
+      "reading": "びょうき",
+      "meaning": "疾病",
+      "part_of_speech": "名词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "健康保険証",
+      "reading": "けんこうほけんしょう",
+      "meaning": "健康保险证",
+      "part_of_speech": "名词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "持って来ます",
+      "reading": "もってきます",
+      "meaning": "带来；拿来",
+      "part_of_speech": "动词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "上着",
+      "reading": "うわぎ",
+      "meaning": "外套",
+      "part_of_speech": "名词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "下着",
+      "reading": "したぎ",
+      "meaning": "内衣",
+      "part_of_speech": "名词",
+      "lesson": "017",
+      "source": "lesson007.md"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "explanation": "接续「ない」的动词活用形叫做「ない形」。动词从「ます形」变为「ない形」时，根据动词类型采用不同的变化方式。I类动词把「ます形」最后的い段音变成相应的あ段音，再接「ない」；但最后音是「い」时，要变成「わ」。II类动词去掉「ます」后接「ない」。III类动词中，「します」变为「しない」，「来ます」变为「来ない」。",
+      "examples": [
+        "書きます。",
+        "書かない。",
+        "読みます。",
+        "読まない。",
+        "取ります。",
+        "取らない。",
+        "吸います。",
+        "吸わない。",
+        "急ぎます。",
+        "急がない。",
+        "遊びます。",
+        "遊ばない。",
+        "待ちます。",
+        "待たない。",
+        "話します。",
+        "話さない。",
+        "食べます。",
+        "食べない。",
+        "見ます。",
+        "見ない。",
+        "勉強します。",
+        "勉強しない。",
+        "来ます。",
+        "来ない。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "017"
+    },
+    {
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "explanation": "这一句型用于请求或命令对方不要做某事。也可以用来客气地告诉对方没有必要担心或采取某种行动。",
+      "examples": [
+        "写真を撮らないでください。",
+        "ここで写真を撮らないでください。",
+        "そこに車を止めないでください。",
+        "心配しないでください。",
+        "もう12時ですよ。1人で大丈夫ですか。",
+        "ええ、心配しないでください。タクシーで帰りますから。",
+        "お風呂に入らないでください。",
+        "荷物はここに置かないでください。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "017"
+    },
+    {
+      "label": "必须表达",
+      "pattern": "動詞ない形なければなりません",
+      "explanation": "这一句型表示必须做某事。虽然句型中含有否定形式，但整个句子表达的是肯定的义务或必要性。也可以使用「動詞ない形ないといけません」。",
+      "examples": [
+        "パスポートを見せなければなりません。",
+        "パスポートを見せないといけません。",
+        "薬を飲まなければなりません。",
+        "あしたから香港へ出張しなければなりません。",
+        "レポートを出さなければなりません。",
+        "子どももお金を払わなければなりませんか。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "017"
+    },
+    {
+      "label": "不必表达",
+      "pattern": "動詞ない形なくてもいいです",
+      "explanation": "这一句型表示没有必要做某事，相当于“不……也可以”。",
+      "examples": [
+        "日曜日は早く起きなくてもいいです。",
+        "あした来なくてもいいです。",
+        "子どももお金を払わなければなりませんか。",
+        "いいえ、払わなくてもいいです。",
+        "名前を書かなくてもいいです。",
+        "靴を脱がなくてもいいです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "017"
+    },
+    {
+      "label": "宾语主题化",
+      "pattern": "名詞は動詞",
+      "explanation": "把「名詞を動詞」中的名词，也就是直接宾语作为主题提示时，要去掉助词「を」，改用助词「は」，并把名词放在句首。",
+      "examples": [
+        "ここに荷物を置かないでください。",
+        "荷物はここに置かないでください。",
+        "会社の食堂で昼ごはんを食べます。",
+        "昼ごはんは会社の食堂で食べます。",
+        "レポートはあした書きます。",
+        "資料はコピーしなくてもいいです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "017"
+    },
+    {
+      "label": "期限表达",
+      "pattern": "名詞（時間）までに動詞",
+      "explanation": "「までに」表示动作或事情完成的期限，相当于“在……之前”。要注意，「まで」表示持续动作结束的时间，而「までに」表示某个动作完成的最迟期限。",
+      "examples": [
+        "会議は5時までに終わります。",
+        "土曜日までに本を返さなければなりません。",
+        "レポートはいつまでに出さなければなりませんか。",
+        "金曜日までに出してください。",
+        "5時まで働きます。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "017"
+    },
+    {
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "explanation": "医生询问病情时，可以说「どうしましたか」。说明身体症状时，可以使用「〜が痛いです」「熱があります」等表达。医生提出建议或嘱咐时，可以使用「動詞て形ください」「動詞ない形ないでください」。对生病或受伤的人说「お大事に」，表示请多保重。",
+      "examples": [
+        "どうしましたか。",
+        "きのうからのどが痛くて、熱も少しあります。",
+        "そうですか。ちょっと口を開けてください。",
+        "かぜですね。2、3日ゆっくり休んでください。",
+        "あのう、あしたから東京へ出張しなければなりません。",
+        "じゃ、きょうは薬を飲んで、早く寝てください。",
+        "それから今晩はお風呂に入らないでくださいね。",
+        "はい、わかりました。",
+        "じゃ、お大事に。",
+        "どうもありがとうございました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "017"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "書きます。",
+      "meaning": "写。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "source_section": "ない形变化"
+    },
+    {
+      "sentence": "書かない。",
+      "meaning": "不写。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "source_section": "ない形变化"
+    },
+    {
+      "sentence": "読みます。",
+      "meaning": "读。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "source_section": "ない形变化"
+    },
+    {
+      "sentence": "読まない。",
+      "meaning": "不读。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "source_section": "ない形变化"
+    },
+    {
+      "sentence": "取ります。",
+      "meaning": "取。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "source_section": "ない形变化"
+    },
+    {
+      "sentence": "取らない。",
+      "meaning": "不取。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "source_section": "ない形变化"
+    },
+    {
+      "sentence": "吸います。",
+      "meaning": "吸。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "source_section": "ない形变化"
+    },
+    {
+      "sentence": "吸わない。",
+      "meaning": "不吸。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "source_section": "ない形变化"
+    },
+    {
+      "sentence": "急ぎます。",
+      "meaning": "赶快。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "source_section": "ない形变化"
+    },
+    {
+      "sentence": "急がない。",
+      "meaning": "不赶快。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "source_section": "ない形变化"
+    },
+    {
+      "sentence": "遊びます。",
+      "meaning": "玩。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "source_section": "ない形变化"
+    },
+    {
+      "sentence": "遊ばない。",
+      "meaning": "不玩。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "source_section": "ない形变化"
+    },
+    {
+      "sentence": "待ちます。",
+      "meaning": "等。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "source_section": "ない形变化"
+    },
+    {
+      "sentence": "待たない。",
+      "meaning": "不等。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "source_section": "ない形变化"
+    },
+    {
+      "sentence": "話します。",
+      "meaning": "说话。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "source_section": "ない形变化"
+    },
+    {
+      "sentence": "話さない。",
+      "meaning": "不说话。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "source_section": "ない形变化"
+    },
+    {
+      "sentence": "食べます。",
+      "meaning": "吃。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "source_section": "ない形变化"
+    },
+    {
+      "sentence": "食べない。",
+      "meaning": "不吃。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "source_section": "ない形变化"
+    },
+    {
+      "sentence": "見ます。",
+      "meaning": "看。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "source_section": "ない形变化"
+    },
+    {
+      "sentence": "見ない。",
+      "meaning": "不看。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "source_section": "ない形变化"
+    },
+    {
+      "sentence": "勉強します。",
+      "meaning": "学习。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "source_section": "ない形变化"
+    },
+    {
+      "sentence": "勉強しない。",
+      "meaning": "不学习。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "source_section": "ない形变化"
+    },
+    {
+      "sentence": "来ます。",
+      "meaning": "来。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "source_section": "ない形变化"
+    },
+    {
+      "sentence": "来ない。",
+      "meaning": "不来。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "source_section": "ない形变化"
+    },
+    {
+      "sentence": "写真を撮らないでください。",
+      "meaning": "请不要拍照。",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "source_section": "否定请求"
+    },
+    {
+      "sentence": "ここで写真を撮らないでください。",
+      "meaning": "请不要在这里拍照。",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "source_section": "否定请求"
+    },
+    {
+      "sentence": "そこに車を止めないでください。",
+      "meaning": "请不要把车停在那里。",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "source_section": "否定请求"
+    },
+    {
+      "sentence": "心配しないでください。",
+      "meaning": "请不要担心。",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "source_section": "否定请求"
+    },
+    {
+      "sentence": "もう12時ですよ。1人で大丈夫ですか。",
+      "meaning": "已经12点了。一个人没问题吗？",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "source_section": "否定请求"
+    },
+    {
+      "sentence": "ええ、心配しないでください。タクシーで帰りますから。",
+      "meaning": "没问题，请不要担心。因为我坐出租车回去。",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "source_section": "否定请求"
+    },
+    {
+      "sentence": "お風呂に入らないでください。",
+      "meaning": "请不要洗澡。",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "source_section": "否定请求"
+    },
+    {
+      "sentence": "荷物はここに置かないでください。",
+      "meaning": "行李请不要放在这里。",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "source_section": "否定请求"
+    },
+    {
+      "sentence": "パスポートを見せなければなりません。",
+      "meaning": "必须出示护照。",
+      "label": "必须表达",
+      "pattern": "動詞ない形なければなりません",
+      "lesson": "017",
+      "source_section": "必须表达"
+    },
+    {
+      "sentence": "パスポートを見せないといけません。",
+      "meaning": "必须出示护照。",
+      "label": "必须表达",
+      "pattern": "動詞ない形なければなりません",
+      "lesson": "017",
+      "source_section": "必须表达"
+    },
+    {
+      "sentence": "薬を飲まなければなりません。",
+      "meaning": "必须吃药。",
+      "label": "必须表达",
+      "pattern": "動詞ない形なければなりません",
+      "lesson": "017",
+      "source_section": "必须表达"
+    },
+    {
+      "sentence": "あしたから香港へ出張しなければなりません。",
+      "meaning": "从明天开始必须去香港出差。",
+      "label": "必须表达",
+      "pattern": "動詞ない形なければなりません",
+      "lesson": "017",
+      "source_section": "必须表达"
+    },
+    {
+      "sentence": "レポートを出さなければなりません。",
+      "meaning": "必须提交报告。",
+      "label": "必须表达",
+      "pattern": "動詞ない形なければなりません",
+      "lesson": "017",
+      "source_section": "必须表达"
+    },
+    {
+      "sentence": "子どももお金を払わなければなりませんか。",
+      "meaning": "孩子也必须付钱吗？",
+      "label": "必须表达",
+      "pattern": "動詞ない形なければなりません",
+      "lesson": "017",
+      "source_section": "必须表达"
+    },
+    {
+      "sentence": "日曜日は早く起きなくてもいいです。",
+      "meaning": "星期天不用早起。",
+      "label": "不必表达",
+      "pattern": "動詞ない形なくてもいいです",
+      "lesson": "017",
+      "source_section": "不必表达"
+    },
+    {
+      "sentence": "あした来なくてもいいです。",
+      "meaning": "明天不来也可以。",
+      "label": "不必表达",
+      "pattern": "動詞ない形なくてもいいです",
+      "lesson": "017",
+      "source_section": "不必表达"
+    },
+    {
+      "sentence": "子どももお金を払わなければなりませんか。",
+      "meaning": "孩子也必须付钱吗？",
+      "label": "不必表达",
+      "pattern": "動詞ない形なくてもいいです",
+      "lesson": "017",
+      "source_section": "不必表达"
+    },
+    {
+      "sentence": "いいえ、払わなくてもいいです。",
+      "meaning": "不，不付也可以。",
+      "label": "不必表达",
+      "pattern": "動詞ない形なくてもいいです",
+      "lesson": "017",
+      "source_section": "不必表达"
+    },
+    {
+      "sentence": "名前を書かなくてもいいです。",
+      "meaning": "名字不写也可以。",
+      "label": "不必表达",
+      "pattern": "動詞ない形なくてもいいです",
+      "lesson": "017",
+      "source_section": "不必表达"
+    },
+    {
+      "sentence": "靴を脱がなくてもいいです。",
+      "meaning": "鞋不用脱也可以。",
+      "label": "不必表达",
+      "pattern": "動詞ない形なくてもいいです",
+      "lesson": "017",
+      "source_section": "不必表达"
+    },
+    {
+      "sentence": "ここに荷物を置かないでください。",
+      "meaning": "请不要把行李放在这里。",
+      "label": "宾语主题化",
+      "pattern": "名詞は動詞",
+      "lesson": "017",
+      "source_section": "宾语主题化"
+    },
+    {
+      "sentence": "荷物はここに置かないでください。",
+      "meaning": "行李请不要放在这里。",
+      "label": "宾语主题化",
+      "pattern": "名詞は動詞",
+      "lesson": "017",
+      "source_section": "宾语主题化"
+    },
+    {
+      "sentence": "会社の食堂で昼ごはんを食べます。",
+      "meaning": "在公司食堂吃午饭。",
+      "label": "宾语主题化",
+      "pattern": "名詞は動詞",
+      "lesson": "017",
+      "source_section": "宾语主题化"
+    },
+    {
+      "sentence": "昼ごはんは会社の食堂で食べます。",
+      "meaning": "午饭在公司食堂吃。",
+      "label": "宾语主题化",
+      "pattern": "名詞は動詞",
+      "lesson": "017",
+      "source_section": "宾语主题化"
+    },
+    {
+      "sentence": "レポートはあした書きます。",
+      "meaning": "报告明天写。",
+      "label": "宾语主题化",
+      "pattern": "名詞は動詞",
+      "lesson": "017",
+      "source_section": "宾语主题化"
+    },
+    {
+      "sentence": "資料はコピーしなくてもいいです。",
+      "meaning": "资料不用复印也可以。",
+      "label": "宾语主题化",
+      "pattern": "名詞は動詞",
+      "lesson": "017",
+      "source_section": "宾语主题化"
+    },
+    {
+      "sentence": "会議は5時までに終わります。",
+      "meaning": "会议在5点之前结束。",
+      "label": "期限表达",
+      "pattern": "名詞（時間）までに動詞",
+      "lesson": "017",
+      "source_section": "期限表达"
+    },
+    {
+      "sentence": "土曜日までに本を返さなければなりません。",
+      "meaning": "必须在星期六之前还书。",
+      "label": "期限表达",
+      "pattern": "名詞（時間）までに動詞",
+      "lesson": "017",
+      "source_section": "期限表达"
+    },
+    {
+      "sentence": "レポートはいつまでに出さなければなりませんか。",
+      "meaning": "报告必须在什么时候之前提交？",
+      "label": "期限表达",
+      "pattern": "名詞（時間）までに動詞",
+      "lesson": "017",
+      "source_section": "期限表达"
+    },
+    {
+      "sentence": "金曜日までに出してください。",
+      "meaning": "请在星期五之前提交。",
+      "label": "期限表达",
+      "pattern": "名詞（時間）までに動詞",
+      "lesson": "017",
+      "source_section": "期限表达"
+    },
+    {
+      "sentence": "5時まで働きます。",
+      "meaning": "工作到5点。",
+      "label": "期限表达",
+      "pattern": "名詞（時間）までに動詞",
+      "lesson": "017",
+      "source_section": "期限表达"
+    },
+    {
+      "sentence": "どうしましたか。",
+      "meaning": "怎么了？",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "lesson": "017",
+      "source_section": "看病表达"
+    },
+    {
+      "sentence": "きのうからのどが痛くて、熱も少しあります。",
+      "meaning": "从昨天开始嗓子疼，还有一点儿发烧。",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "lesson": "017",
+      "source_section": "看病表达"
+    },
+    {
+      "sentence": "そうですか。ちょっと口を開けてください。",
+      "meaning": "是吗。请张一下嘴。",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "lesson": "017",
+      "source_section": "看病表达"
+    },
+    {
+      "sentence": "かぜですね。2、3日ゆっくり休んでください。",
+      "meaning": "是感冒。请好好休息两三天。",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "lesson": "017",
+      "source_section": "看病表达"
+    },
+    {
+      "sentence": "あのう、あしたから東京へ出張しなければなりません。",
+      "meaning": "那个，从明天开始必须去东京出差。",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "lesson": "017",
+      "source_section": "看病表达"
+    },
+    {
+      "sentence": "じゃ、きょうは薬を飲んで、早く寝てください。",
+      "meaning": "那么，今天请吃药，早点睡。",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "lesson": "017",
+      "source_section": "看病表达"
+    },
+    {
+      "sentence": "それから今晩はお風呂に入らないでくださいね。",
+      "meaning": "另外，今晚请不要洗澡。",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "lesson": "017",
+      "source_section": "看病表达"
+    },
+    {
+      "sentence": "はい、わかりました。",
+      "meaning": "好的，明白了。",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "lesson": "017",
+      "source_section": "看病表达"
+    },
+    {
+      "sentence": "じゃ、お大事に。",
+      "meaning": "那么，请多保重。",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "lesson": "017",
+      "source_section": "看病表达"
+    },
+    {
+      "sentence": "どうもありがとうございました。",
+      "meaning": "非常感谢。",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "lesson": "017",
+      "source_section": "看病表达"
+    }
+  ],
+  "dialogues": [],
+  "exercises": [
+    {
+      "prompt": "请把下面中文翻译成日语：\n“写。”",
+      "answer": "書きます。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n書き（　）。",
+      "answer": "ます",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不写。”",
+      "answer": "書かない。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“读。”",
+      "answer": "読みます。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n読み（　）。",
+      "answer": "ます",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不读。”",
+      "answer": "読まない。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“取。”",
+      "answer": "取ります。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n取り（　）。",
+      "answer": "ます",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不取。”",
+      "answer": "取らない。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“吸。”",
+      "answer": "吸います。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n吸い（　）。",
+      "answer": "ます",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不吸。”",
+      "answer": "吸わない。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“赶快。”",
+      "answer": "急ぎます。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n急ぎ（　）。",
+      "answer": "ます",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不赶快。”",
+      "answer": "急がない。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“玩。”",
+      "answer": "遊びます。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n遊び（　）。",
+      "answer": "ます",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不玩。”",
+      "answer": "遊ばない。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“等。”",
+      "answer": "待ちます。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n待ち（　）。",
+      "answer": "ます",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不等。”",
+      "answer": "待たない。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“说话。”",
+      "answer": "話します。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n話し（　）。",
+      "answer": "ます",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不说话。”",
+      "answer": "話さない。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“吃。”",
+      "answer": "食べます。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n食べ（　）。",
+      "answer": "ます",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不吃。”",
+      "answer": "食べない。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“看。”",
+      "answer": "見ます。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n見（　）。",
+      "answer": "ます",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不看。”",
+      "answer": "見ない。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“学习。”",
+      "answer": "勉強します。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n勉強し（　）。",
+      "answer": "ます",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不学习。”",
+      "answer": "勉強しない。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“来。”",
+      "answer": "来ます。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n来（　）。",
+      "answer": "ます",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不来。”",
+      "answer": "来ない。",
+      "label": "ない形变化",
+      "pattern": "動詞ない形",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请不要拍照。”",
+      "answer": "写真を撮らないでください。",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n写真を撮らないてください。",
+      "answer": "写真を撮らないでください。",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n写真を撮ら（　）。",
+      "answer": "ないでください",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请不要在这里拍照。”",
+      "answer": "ここで写真を撮らないでください。",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nここで写真を撮らないてください。",
+      "answer": "ここで写真を撮らないでください。",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nここで写真を撮ら（　）。",
+      "answer": "ないでください",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请不要把车停在那里。”",
+      "answer": "そこに車を止めないでください。",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nそこに車を止めないてください。",
+      "answer": "そこに車を止めないでください。",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nそこに車を止め（　）。",
+      "answer": "ないでください",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请不要担心。”",
+      "answer": "心配しないでください。",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n心配しないてください。",
+      "answer": "心配しないでください。",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n心配し（　）。",
+      "answer": "ないでください",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“已经12点了。一个人没问题吗？”",
+      "answer": "もう12時ですよ。1人で大丈夫ですか。",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nもう12時ですよ。1人で大丈夫（　）か。",
+      "answer": "です",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“没问题，请不要担心。因为我坐出租车回去。”",
+      "answer": "ええ、心配しないでください。タクシーで帰りますから。",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nええ、心配しないてください。タクシーで帰りますから。",
+      "answer": "ええ、心配しないでください。タクシーで帰りますから。",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nええ、心配し（　）。タクシーで帰りますから。",
+      "answer": "ないでください",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请不要洗澡。”",
+      "answer": "お風呂に入らないでください。",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nお風呂に入らないてください。",
+      "answer": "お風呂に入らないでください。",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nお風呂に入ら（　）。",
+      "answer": "ないでください",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“行李请不要放在这里。”",
+      "answer": "荷物はここに置かないでください。",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n荷物はここに置かないてください。",
+      "answer": "荷物はここに置かないでください。",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n荷物はここに置か（　）。",
+      "answer": "ないでください",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“必须出示护照。”",
+      "answer": "パスポートを見せなければなりません。",
+      "label": "必须表达",
+      "pattern": "動詞ない形なければなりません",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nパスポートを見せないければなりません。",
+      "answer": "パスポートを見せなければなりません。",
+      "label": "必须表达",
+      "pattern": "動詞ない形なければなりません",
+      "lesson": "017",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nパスポートを見せ（　）。",
+      "answer": "なければなりません",
+      "label": "必须表达",
+      "pattern": "動詞ない形なければなりません",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“必须出示护照。”",
+      "answer": "パスポートを見せないといけません。",
+      "label": "必须表达",
+      "pattern": "動詞ない形なければなりません",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nパスポートを見せないといけ（　）。",
+      "answer": "ません",
+      "label": "必须表达",
+      "pattern": "動詞ない形なければなりません",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“必须吃药。”",
+      "answer": "薬を飲まなければなりません。",
+      "label": "必须表达",
+      "pattern": "動詞ない形なければなりません",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n薬を飲まないければなりません。",
+      "answer": "薬を飲まなければなりません。",
+      "label": "必须表达",
+      "pattern": "動詞ない形なければなりません",
+      "lesson": "017",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n薬を飲ま（　）。",
+      "answer": "なければなりません",
+      "label": "必须表达",
+      "pattern": "動詞ない形なければなりません",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“从明天开始必须去香港出差。”",
+      "answer": "あしたから香港へ出張しなければなりません。",
+      "label": "必须表达",
+      "pattern": "動詞ない形なければなりません",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nあしたから香港へ出張しないければなりません。",
+      "answer": "あしたから香港へ出張しなければなりません。",
+      "label": "必须表达",
+      "pattern": "動詞ない形なければなりません",
+      "lesson": "017",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあしたから香港へ出張し（　）。",
+      "answer": "なければなりません",
+      "label": "必须表达",
+      "pattern": "動詞ない形なければなりません",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“必须提交报告。”",
+      "answer": "レポートを出さなければなりません。",
+      "label": "必须表达",
+      "pattern": "動詞ない形なければなりません",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nレポートを出さないければなりません。",
+      "answer": "レポートを出さなければなりません。",
+      "label": "必须表达",
+      "pattern": "動詞ない形なければなりません",
+      "lesson": "017",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nレポートを出さ（　）。",
+      "answer": "なければなりません",
+      "label": "必须表达",
+      "pattern": "動詞ない形なければなりません",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“孩子也必须付钱吗？”",
+      "answer": "子どももお金を払わなければなりませんか。",
+      "label": "必须表达",
+      "pattern": "動詞ない形なければなりません",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n子どももお金を払わないければなりませんか。",
+      "answer": "子どももお金を払わなければなりませんか。",
+      "label": "必须表达",
+      "pattern": "動詞ない形なければなりません",
+      "lesson": "017",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n子どももお金を払わ（　）か。",
+      "answer": "なければなりません",
+      "label": "必须表达",
+      "pattern": "動詞ない形なければなりません",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“星期天不用早起。”",
+      "answer": "日曜日は早く起きなくてもいいです。",
+      "label": "不必表达",
+      "pattern": "動詞ない形なくてもいいです",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n日曜日は早く起きなくますもいいです。",
+      "answer": "日曜日は早く起きなくてもいいです。",
+      "label": "不必表达",
+      "pattern": "動詞ない形なくてもいいです",
+      "lesson": "017",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n日曜日は早く起きなく（　）。",
+      "answer": "てもいいです",
+      "label": "不必表达",
+      "pattern": "動詞ない形なくてもいいです",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“明天不来也可以。”",
+      "answer": "あした来なくてもいいです。",
+      "label": "不必表达",
+      "pattern": "動詞ない形なくてもいいです",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nあした来なくますもいいです。",
+      "answer": "あした来なくてもいいです。",
+      "label": "不必表达",
+      "pattern": "動詞ない形なくてもいいです",
+      "lesson": "017",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあした来なく（　）。",
+      "answer": "てもいいです",
+      "label": "不必表达",
+      "pattern": "動詞ない形なくてもいいです",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，不付也可以。”",
+      "answer": "いいえ、払わなくてもいいです。",
+      "label": "不必表达",
+      "pattern": "動詞ない形なくてもいいです",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nいいえ、払わなくますもいいです。",
+      "answer": "いいえ、払わなくてもいいです。",
+      "label": "不必表达",
+      "pattern": "動詞ない形なくてもいいです",
+      "lesson": "017",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいいえ、払わなく（　）。",
+      "answer": "てもいいです",
+      "label": "不必表达",
+      "pattern": "動詞ない形なくてもいいです",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“名字不写也可以。”",
+      "answer": "名前を書かなくてもいいです。",
+      "label": "不必表达",
+      "pattern": "動詞ない形なくてもいいです",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n名前を書かなくますもいいです。",
+      "answer": "名前を書かなくてもいいです。",
+      "label": "不必表达",
+      "pattern": "動詞ない形なくてもいいです",
+      "lesson": "017",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n名前を書かなく（　）。",
+      "answer": "てもいいです",
+      "label": "不必表达",
+      "pattern": "動詞ない形なくてもいいです",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“鞋不用脱也可以。”",
+      "answer": "靴を脱がなくてもいいです。",
+      "label": "不必表达",
+      "pattern": "動詞ない形なくてもいいです",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n靴を脱がなくますもいいです。",
+      "answer": "靴を脱がなくてもいいです。",
+      "label": "不必表达",
+      "pattern": "動詞ない形なくてもいいです",
+      "lesson": "017",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n靴を脱がなく（　）。",
+      "answer": "てもいいです",
+      "label": "不必表达",
+      "pattern": "動詞ない形なくてもいいです",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请不要把行李放在这里。”",
+      "answer": "ここに荷物を置かないでください。",
+      "label": "宾语主题化",
+      "pattern": "名詞は動詞",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nここに荷物を置かないてください。",
+      "answer": "ここに荷物を置かないでください。",
+      "label": "宾语主题化",
+      "pattern": "名詞は動詞",
+      "lesson": "017",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nここに荷物を置か（　）。",
+      "answer": "ないでください",
+      "label": "宾语主题化",
+      "pattern": "名詞は動詞",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在公司食堂吃午饭。”",
+      "answer": "会社の食堂で昼ごはんを食べます。",
+      "label": "宾语主题化",
+      "pattern": "名詞は動詞",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n会社の食堂で昼ごはんを食べ（　）。",
+      "answer": "ます",
+      "label": "宾语主题化",
+      "pattern": "名詞は動詞",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“午饭在公司食堂吃。”",
+      "answer": "昼ごはんは会社の食堂で食べます。",
+      "label": "宾语主题化",
+      "pattern": "名詞は動詞",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n昼ごはんは会社の食堂で食べ（　）。",
+      "answer": "ます",
+      "label": "宾语主题化",
+      "pattern": "名詞は動詞",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“报告明天写。”",
+      "answer": "レポートはあした書きます。",
+      "label": "宾语主题化",
+      "pattern": "名詞は動詞",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nレポートはあした書き（　）。",
+      "answer": "ます",
+      "label": "宾语主题化",
+      "pattern": "名詞は動詞",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“资料不用复印也可以。”",
+      "answer": "資料はコピーしなくてもいいです。",
+      "label": "宾语主题化",
+      "pattern": "名詞は動詞",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n資料はコピーしなくますもいいです。",
+      "answer": "資料はコピーしなくてもいいです。",
+      "label": "宾语主题化",
+      "pattern": "名詞は動詞",
+      "lesson": "017",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n資料はコピーしなく（　）。",
+      "answer": "てもいいです",
+      "label": "宾语主题化",
+      "pattern": "名詞は動詞",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“会议在5点之前结束。”",
+      "answer": "会議は5時までに終わります。",
+      "label": "期限表达",
+      "pattern": "名詞（時間）までに動詞",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n会議は5時までに終わり（　）。",
+      "answer": "ます",
+      "label": "期限表达",
+      "pattern": "名詞（時間）までに動詞",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“必须在星期六之前还书。”",
+      "answer": "土曜日までに本を返さなければなりません。",
+      "label": "期限表达",
+      "pattern": "名詞（時間）までに動詞",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n土曜日までに本を返さないければなりません。",
+      "answer": "土曜日までに本を返さなければなりません。",
+      "label": "期限表达",
+      "pattern": "名詞（時間）までに動詞",
+      "lesson": "017",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n土曜日までに本を返さ（　）。",
+      "answer": "なければなりません",
+      "label": "期限表达",
+      "pattern": "名詞（時間）までに動詞",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“报告必须在什么时候之前提交？”",
+      "answer": "レポートはいつまでに出さなければなりませんか。",
+      "label": "期限表达",
+      "pattern": "名詞（時間）までに動詞",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nレポートはいつまでに出さないければなりませんか。",
+      "answer": "レポートはいつまでに出さなければなりませんか。",
+      "label": "期限表达",
+      "pattern": "名詞（時間）までに動詞",
+      "lesson": "017",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nレポートはいつまでに出さ（　）か。",
+      "answer": "なければなりません",
+      "label": "期限表达",
+      "pattern": "名詞（時間）までに動詞",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请在星期五之前提交。”",
+      "answer": "金曜日までに出してください。",
+      "label": "期限表达",
+      "pattern": "名詞（時間）までに動詞",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n金曜日までに出しますください。",
+      "answer": "金曜日までに出してください。",
+      "label": "期限表达",
+      "pattern": "名詞（時間）までに動詞",
+      "lesson": "017",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n金曜日までに出し（　）。",
+      "answer": "てください",
+      "label": "期限表达",
+      "pattern": "名詞（時間）までに動詞",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“工作到5点。”",
+      "answer": "5時まで働きます。",
+      "label": "期限表达",
+      "pattern": "名詞（時間）までに動詞",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n5時まで働き（　）。",
+      "answer": "ます",
+      "label": "期限表达",
+      "pattern": "名詞（時間）までに動詞",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“怎么了？”",
+      "answer": "どうしましたか。",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“从昨天开始嗓子疼，还有一点儿发烧。”",
+      "answer": "きのうからのどが痛くて、熱も少しあります。",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nきのうからのどが痛くて、熱も少しあり（　）。",
+      "answer": "ます",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是吗。请张一下嘴。”",
+      "answer": "そうですか。ちょっと口を開けてください。",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nそうですか。ちょっと口を開けますください。",
+      "answer": "そうですか。ちょっと口を開けてください。",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "lesson": "017",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nそうですか。ちょっと口を開け（　）。",
+      "answer": "てください",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是感冒。请好好休息两三天。”",
+      "answer": "かぜですね。2、3日ゆっくり休んでください。",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那个，从明天开始必须去东京出差。”",
+      "answer": "あのう、あしたから東京へ出張しなければなりません。",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nあのう、あしたから東京へ出張しないければなりません。",
+      "answer": "あのう、あしたから東京へ出張しなければなりません。",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "lesson": "017",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあのう、あしたから東京へ出張し（　）。",
+      "answer": "なければなりません",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那么，今天请吃药，早点睡。”",
+      "answer": "じゃ、きょうは薬を飲んで、早く寝てください。",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nじゃ、きょうは薬を飲んで、早く寝ますください。",
+      "answer": "じゃ、きょうは薬を飲んで、早く寝てください。",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "lesson": "017",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nじゃ、きょうは薬を飲んで、早く寝（　）。",
+      "answer": "てください",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“另外，今晚请不要洗澡。”",
+      "answer": "それから今晩はお風呂に入らないでくださいね。",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nそれから今晩はお風呂に入らないてくださいね。",
+      "answer": "それから今晩はお風呂に入らないでくださいね。",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "lesson": "017",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nそれから今晩はお風呂に入ら（　）ね。",
+      "answer": "ないでください",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "lesson": "017",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“好的，明白了。”",
+      "answer": "はい、わかりました。",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那么，请多保重。”",
+      "answer": "じゃ、お大事に。",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“非常感谢。”",
+      "answer": "どうもありがとうございました。",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "lesson": "017",
+      "type": "translate_zh_to_ja"
+    }
+  ],
+  "training_candidates": [
+    {
+      "text": "書きます。",
+      "label": "ない形变化",
+      "pattern": "I類動詞",
+      "explanation": "「き」变为「か」，接「ない」。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "書かない。",
+      "label": "ない形变化",
+      "pattern": "書かない",
+      "explanation": "「書きます」的ない形。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "読みます。",
+      "label": "ない形变化",
+      "pattern": "I類動詞",
+      "explanation": "「み」变为「ま」，接「ない」。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "読まない。",
+      "label": "ない形变化",
+      "pattern": "読まない",
+      "explanation": "「読みます」的ない形。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "取ります。",
+      "label": "ない形变化",
+      "pattern": "I類動詞",
+      "explanation": "「り」变为「ら」，接「ない」。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "取らない。",
+      "label": "ない形变化",
+      "pattern": "取らない",
+      "explanation": "「取ります」的ない形。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "吸います。",
+      "label": "ない形变化",
+      "pattern": "I類動詞",
+      "explanation": "最后音是「い」时变为「わ」。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "吸わない。",
+      "label": "ない形变化",
+      "pattern": "吸わない",
+      "explanation": "「吸います」的ない形。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "急ぎます。",
+      "label": "ない形变化",
+      "pattern": "I類動詞",
+      "explanation": "「ぎ」变为「が」，接「ない」。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "急がない。",
+      "label": "ない形变化",
+      "pattern": "急がない",
+      "explanation": "「急ぎます」的ない形。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "遊びます。",
+      "label": "ない形变化",
+      "pattern": "I類動詞",
+      "explanation": "「び」变为「ば」，接「ない」。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "遊ばない。",
+      "label": "ない形变化",
+      "pattern": "遊ばない",
+      "explanation": "「遊びます」的ない形。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "待ちます。",
+      "label": "ない形变化",
+      "pattern": "I類動詞",
+      "explanation": "「ち」变为「た」，接「ない」。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "待たない。",
+      "label": "ない形变化",
+      "pattern": "待たない",
+      "explanation": "「待ちます」的ない形。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "話します。",
+      "label": "ない形变化",
+      "pattern": "I類動詞",
+      "explanation": "「し」变为「さ」，接「ない」。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "話さない。",
+      "label": "ない形变化",
+      "pattern": "話さない",
+      "explanation": "「話します」的ない形。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "食べます。",
+      "label": "ない形变化",
+      "pattern": "II類動詞",
+      "explanation": "II类动词去掉「ます」后接「ない」。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "食べない。",
+      "label": "ない形变化",
+      "pattern": "食べない",
+      "explanation": "「食べます」的ない形。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "見ます。",
+      "label": "ない形变化",
+      "pattern": "II類動詞",
+      "explanation": "II类动词去掉「ます」后接「ない」。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "見ない。",
+      "label": "ない形变化",
+      "pattern": "見ない",
+      "explanation": "「見ます」的ない形。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "勉強します。",
+      "label": "ない形变化",
+      "pattern": "III類動詞",
+      "explanation": "「します」变为「しない」。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "勉強しない。",
+      "label": "ない形变化",
+      "pattern": "勉強しない",
+      "explanation": "「勉強します」的ない形。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "来ます。",
+      "label": "ない形变化",
+      "pattern": "III類動詞",
+      "explanation": "「来ます」变为「来ない」。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "来ない。",
+      "label": "ない形变化",
+      "pattern": "来ない",
+      "explanation": "「来ます」的ない形。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "写真を撮らないでください。",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "explanation": "请求对方不要拍照。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ここで写真を撮らないでください。",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "explanation": "禁止在这里拍照。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そこに車を止めないでください。",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "explanation": "请求不要在那里停车。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "心配しないでください。",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "explanation": "客气地告诉对方不用担心。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "もう12時ですよ。1人で大丈夫ですか。",
+      "label": "否定请求",
+      "pattern": "大丈夫ですか",
+      "explanation": "询问对方一个人是否没问题。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ええ、心配しないでください。タクシーで帰りますから。",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "explanation": "表示不用担心，并补充理由。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "お風呂に入らないでください。",
+      "label": "否定请求",
+      "pattern": "動詞ない形ないでください",
+      "explanation": "医生嘱咐不要洗澡。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "荷物はここに置かないでください。",
+      "label": "否定请求",
+      "pattern": "名詞は動詞ない形ないでください",
+      "explanation": "把宾语主题化后提出否定请求。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "パスポートを見せなければなりません。",
+      "label": "必须表达",
+      "pattern": "動詞ない形なければなりません",
+      "explanation": "表示必须出示护照。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "パスポートを見せないといけません。",
+      "label": "必须表达",
+      "pattern": "動詞ない形ないといけません",
+      "explanation": "「ないといけません」也表示必须。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "薬を飲まなければなりません。",
+      "label": "必须表达",
+      "pattern": "動詞ない形なければなりません",
+      "explanation": "表示必须吃药。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あしたから香港へ出張しなければなりません。",
+      "label": "必须表达",
+      "pattern": "動詞ない形なければなりません",
+      "explanation": "表示从明天开始必须出差。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "レポートを出さなければなりません。",
+      "label": "必须表达",
+      "pattern": "動詞ない形なければなりません",
+      "explanation": "表示必须提交报告。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "子どももお金を払わなければなりませんか。",
+      "label": "必须表达",
+      "pattern": "動詞ない形なければなりませんか",
+      "explanation": "询问孩子是否也必须付钱。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "日曜日は早く起きなくてもいいです。",
+      "label": "不必表达",
+      "pattern": "動詞ない形なくてもいいです",
+      "explanation": "表示星期天没有早起的必要。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あした来なくてもいいです。",
+      "label": "不必表达",
+      "pattern": "動詞ない形なくてもいいです",
+      "explanation": "表示明天不来也可以。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "子どももお金を払わなければなりませんか。",
+      "label": "不必表达",
+      "pattern": "動詞ない形なければなりませんか",
+      "explanation": "询问是否必须付钱。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、払わなくてもいいです。",
+      "label": "不必表达",
+      "pattern": "動詞ない形なくてもいいです",
+      "explanation": "表示没有付钱的必要。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "名前を書かなくてもいいです。",
+      "label": "不必表达",
+      "pattern": "動詞ない形なくてもいいです",
+      "explanation": "表示不用写名字。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "靴を脱がなくてもいいです。",
+      "label": "不必表达",
+      "pattern": "動詞ない形なくてもいいです",
+      "explanation": "表示不用脱鞋。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ここに荷物を置かないでください。",
+      "label": "宾语主题化",
+      "pattern": "名詞を動詞",
+      "explanation": "「荷物を」是动词的直接宾语。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "荷物はここに置かないでください。",
+      "label": "宾语主题化",
+      "pattern": "名詞は動詞",
+      "explanation": "把「荷物」作为主题提示。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "会社の食堂で昼ごはんを食べます。",
+      "label": "宾语主题化",
+      "pattern": "名詞を動詞",
+      "explanation": "「昼ごはんを」是吃的对象。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "昼ごはんは会社の食堂で食べます。",
+      "label": "宾语主题化",
+      "pattern": "名詞は動詞",
+      "explanation": "把午饭作为主题。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "レポートはあした書きます。",
+      "label": "宾语主题化",
+      "pattern": "名詞は動詞",
+      "explanation": "把报告作为主题提示。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "資料はコピーしなくてもいいです。",
+      "label": "宾语主题化",
+      "pattern": "名詞は動詞ない形なくてもいいです",
+      "explanation": "把资料作为主题，说明不用复印。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "会議は5時までに終わります。",
+      "label": "期限表达",
+      "pattern": "時間までに動詞",
+      "explanation": "表示会议最迟在5点前结束。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "土曜日までに本を返さなければなりません。",
+      "label": "期限表达",
+      "pattern": "時間までに動詞ない形なければなりません",
+      "explanation": "表示还书的期限。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "レポートはいつまでに出さなければなりませんか。",
+      "label": "期限表达",
+      "pattern": "いつまでに動詞ない形なければなりませんか",
+      "explanation": "询问提交报告的期限。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "金曜日までに出してください。",
+      "label": "期限表达",
+      "pattern": "時間までに動詞て形ください",
+      "explanation": "要求在星期五前提交。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "5時まで働きます。",
+      "label": "期限表达",
+      "pattern": "時間まで動詞",
+      "explanation": "「まで」表示动作持续到5点。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どうしましたか。",
+      "label": "看病表达",
+      "pattern": "どうしましたか",
+      "explanation": "医生询问病人的情况。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きのうからのどが痛くて、熱も少しあります。",
+      "label": "看病表达",
+      "pattern": "名詞が痛くて、名詞もあります",
+      "explanation": "说明多个身体症状。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そうですか。ちょっと口を開けてください。",
+      "label": "看病表达",
+      "pattern": "動詞て形ください",
+      "explanation": "医生请病人张嘴。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "かぜですね。2、3日ゆっくり休んでください。",
+      "label": "看病表达",
+      "pattern": "動詞て形ください",
+      "explanation": "医生建议病人休息。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あのう、あしたから東京へ出張しなければなりません。",
+      "label": "看病表达",
+      "pattern": "動詞ない形なければなりません",
+      "explanation": "说明必须出差。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "じゃ、きょうは薬を飲んで、早く寝てください。",
+      "label": "看病表达",
+      "pattern": "動詞て形、動詞て形ください",
+      "explanation": "连接两个医嘱。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "それから今晩はお風呂に入らないでくださいね。",
+      "label": "看病表达",
+      "pattern": "動詞ない形ないでください",
+      "explanation": "医生嘱咐不要洗澡。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい、わかりました。",
+      "label": "看病表达",
+      "pattern": "わかりました",
+      "explanation": "表示理解医嘱。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "じゃ、お大事に。",
+      "label": "看病表达",
+      "pattern": "お大事に",
+      "explanation": "对病人表示关心。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どうもありがとうございました。",
+      "label": "看病表达",
+      "pattern": "どうもありがとうございました",
+      "explanation": "病人向医生表示感谢。",
+      "lesson": "017",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    }
+  ],
+  "notes": [
+    "Incremental import batch: 20260802_120452_a409ce1f",
+    "Exercises regenerated from structured examples."
+  ]
+}

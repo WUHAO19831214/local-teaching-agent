@@ -4,7 +4,7 @@
   "lesson": "010",
   "title": "コンビニがあります",
   "source_files": [
-    "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent-inputs/minna_lesson007/lesson007.md"
+    "lesson007.md"
   ],
   "vocabulary": [
     {
@@ -1039,12 +1039,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nコンピューターがあり（　）。",
+      "answer": "ます",
+      "label": "存在表达",
+      "pattern": "名詞があります／います",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“有樱花树。”",
       "answer": "桜があります。",
       "label": "存在表达",
       "pattern": "名詞があります／います",
       "lesson": "010",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n桜があり（　）。",
+      "answer": "ます",
+      "label": "存在表达",
+      "pattern": "名詞があります／います",
+      "lesson": "010",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“有一个公园。”",
@@ -1055,12 +1071,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n公園があり（　）。",
+      "answer": "ます",
+      "label": "存在表达",
+      "pattern": "名詞があります／います",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“有一个男人。”",
       "answer": "男の人がいます。",
       "label": "存在表达",
       "pattern": "名詞があります／います",
       "lesson": "010",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n男の人がい（　）。",
+      "answer": "ます",
+      "label": "存在表达",
+      "pattern": "名詞があります／います",
+      "lesson": "010",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“有一条狗。”",
@@ -1071,6 +1103,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n犬がい（　）。",
+      "answer": "ます",
+      "label": "存在表达",
+      "pattern": "名詞があります／います",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“那里有便利店。”",
       "answer": "あそこにコンビニがあります。",
       "label": "存在表达",
@@ -1079,16 +1119,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nあそこでコンビニがあります。",
-      "answer": "あそこにコンビニがあります。",
-      "label": "存在表达",
-      "pattern": "名詞があります／います",
-      "lesson": "010",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nあそこ（　）コンビニがあります。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\nあそこにコンビニがあり（　）。",
+      "answer": "ます",
       "label": "存在表达",
       "pattern": "名詞があります／います",
       "lesson": "010",
@@ -1103,16 +1135,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nロビーで佐藤さんがいます。",
-      "answer": "ロビーに佐藤さんがいます。",
-      "label": "存在表达",
-      "pattern": "名詞があります／います",
-      "lesson": "010",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nロビー（　）佐藤さんがいます。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\nロビーに佐藤さんがい（　）。",
+      "answer": "ます",
       "label": "存在表达",
       "pattern": "名詞があります／います",
       "lesson": "010",
@@ -1127,16 +1151,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nわたしの部屋で机があります。",
-      "answer": "わたしの部屋に机があります。",
-      "label": "存在场所",
-      "pattern": "場所に名詞があります／います",
-      "lesson": "010",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nわたしの部屋（　）机があります。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\nわたしの部屋に机があり（　）。",
+      "answer": "ます",
       "label": "存在场所",
       "pattern": "場所に名詞があります／います",
       "lesson": "010",
@@ -1151,16 +1167,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n事務所でミラーさんがいます。",
-      "answer": "事務所にミラーさんがいます。",
-      "label": "存在场所",
-      "pattern": "場所に名詞があります／います",
-      "lesson": "010",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n事務所（　）ミラーさんがいます。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\n事務所にミラーさんがい（　）。",
+      "answer": "ます",
       "label": "存在场所",
       "pattern": "場所に名詞があります／います",
       "lesson": "010",
@@ -1175,16 +1183,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n地下で何がありますか。",
-      "answer": "地下に何がありますか。",
-      "label": "存在场所",
-      "pattern": "場所に名詞があります／います",
-      "lesson": "010",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n地下（　）何がありますか。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\n地下に何があり（　）か。",
+      "answer": "ます",
       "label": "存在场所",
       "pattern": "場所に名詞があります／います",
       "lesson": "010",
@@ -1199,6 +1199,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nレストランがあり（　）。",
+      "answer": "ます",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“接待处有谁？”",
       "answer": "受付にだれがいますか。",
       "label": "存在场所",
@@ -1207,16 +1215,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n受付でだれがいますか。",
-      "answer": "受付にだれがいますか。",
-      "label": "存在场所",
-      "pattern": "場所に名詞があります／います",
-      "lesson": "010",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n受付（　）だれがいますか。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\n受付にだれがい（　）か。",
+      "answer": "ます",
       "label": "存在场所",
       "pattern": "場所に名詞があります／います",
       "lesson": "010",
@@ -1231,6 +1231,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n木村さんがい（　）。",
+      "answer": "ます",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“这栋楼里有ATM吗？”",
       "answer": "このビルにATMがありますか。",
       "label": "存在场所",
@@ -1239,16 +1247,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nこのビルでATMがありますか。",
-      "answer": "このビルにATMがありますか。",
-      "label": "存在场所",
-      "pattern": "場所に名詞があります／います",
-      "lesson": "010",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n（　）ビルにATMがありますか。",
-      "answer": "この",
+      "prompt": "请填写括号中的关键语法：\nこのビルにATMがあり（　）か。",
+      "answer": "ます",
       "label": "存在场所",
       "pattern": "場所に名詞があります／います",
       "lesson": "010",
@@ -1263,16 +1263,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nはい、2階であります。",
-      "answer": "はい、2階にあります。",
-      "label": "存在场所",
-      "pattern": "場所に名詞があります／います",
-      "lesson": "010",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nはい、2階（　）あります。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\nはい、2階にあり（　）。",
+      "answer": "ます",
       "label": "存在场所",
       "pattern": "場所に名詞があります／います",
       "lesson": "010",
@@ -1287,16 +1279,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n庭でだれがいますか。",
-      "answer": "庭にだれがいますか。",
-      "label": "存在场所",
-      "pattern": "場所に名詞があります／います",
-      "lesson": "010",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n庭（　）だれがいますか。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\n庭にだれがい（　）か。",
+      "answer": "ます",
       "label": "存在场所",
       "pattern": "場所に名詞があります／います",
       "lesson": "010",
@@ -1311,6 +1295,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nだれもいません。猫がい（　）。",
+      "answer": "ます",
+      "label": "存在场所",
+      "pattern": "場所に名詞があります／います",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“东京迪士尼乐园在千叶县。”",
       "answer": "東京ディズニーランドは千葉県にあります。",
       "label": "所在表达",
@@ -1319,16 +1311,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n東京ディズニーランドは千葉県であります。",
-      "answer": "東京ディズニーランドは千葉県にあります。",
-      "label": "所在表达",
-      "pattern": "名詞は場所にあります／います",
-      "lesson": "010",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n東京ディズニーランドは千葉県（　）あります。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\n東京ディズニーランドは千葉県にあり（　）。",
+      "answer": "ます",
       "label": "所在表达",
       "pattern": "名詞は場所にあります／います",
       "lesson": "010",
@@ -1343,16 +1327,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nミラーさんは事務所でいます。",
-      "answer": "ミラーさんは事務所にいます。",
-      "label": "所在表达",
-      "pattern": "名詞は場所にあります／います",
-      "lesson": "010",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nミラーさんは事務所（　）います。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\nミラーさんは事務所にい（　）。",
+      "answer": "ます",
       "label": "所在表达",
       "pattern": "名詞は場所にあります／います",
       "lesson": "010",
@@ -1367,16 +1343,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n東京ディズニーランドはどこでありますか。",
-      "answer": "東京ディズニーランドはどこにありますか。",
-      "label": "所在表达",
-      "pattern": "名詞は場所にあります／います",
-      "lesson": "010",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n東京ディズニーランドはどこ（　）ありますか。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\n東京ディズニーランドはどこにあり（　）か。",
+      "answer": "ます",
       "label": "所在表达",
       "pattern": "名詞は場所にあります／います",
       "lesson": "010",
@@ -1391,16 +1359,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n千葉県であります。",
-      "answer": "千葉県にあります。",
-      "label": "所在表达",
-      "pattern": "名詞は場所にあります／います",
-      "lesson": "010",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n千葉県（　）あります。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\n千葉県にあり（　）。",
+      "answer": "ます",
       "label": "所在表达",
       "pattern": "名詞は場所にあります／います",
       "lesson": "010",
@@ -1415,16 +1375,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nミラーさんはどこでいますか。",
-      "answer": "ミラーさんはどこにいますか。",
-      "label": "所在表达",
-      "pattern": "名詞は場所にあります／います",
-      "lesson": "010",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nミラーさんはどこ（　）いますか。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\nミラーさんはどこにい（　）か。",
+      "answer": "ます",
       "label": "所在表达",
       "pattern": "名詞は場所にあります／います",
       "lesson": "010",
@@ -1439,16 +1391,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n事務所でいます。",
-      "answer": "事務所にいます。",
-      "label": "所在表达",
-      "pattern": "名詞は場所にあります／います",
-      "lesson": "010",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n事務所（　）います。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\n事務所にい（　）。",
+      "answer": "ます",
       "label": "所在表达",
       "pattern": "名詞は場所にあります／います",
       "lesson": "010",
@@ -1463,16 +1407,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n家族はニューヨークでいます。",
-      "answer": "家族はニューヨークにいます。",
-      "label": "所在表达",
-      "pattern": "名詞は場所にあります／います",
-      "lesson": "010",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n家族はニューヨーク（　）います。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\n家族はニューヨークにい（　）。",
+      "answer": "ます",
       "label": "所在表达",
       "pattern": "名詞は場所にあります／います",
       "lesson": "010",
@@ -1487,16 +1423,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n郵便局はどこでありますか。",
-      "answer": "郵便局はどこにありますか。",
-      "label": "所在表达",
-      "pattern": "名詞は場所にあります／います",
-      "lesson": "010",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n郵便局はどこ（　）ありますか。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\n郵便局はどこにあり（　）か。",
+      "answer": "ます",
       "label": "所在表达",
       "pattern": "名詞は場所にあります／います",
       "lesson": "010",
@@ -1511,16 +1439,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n駅の近くです。銀行の前であります。",
-      "answer": "駅の近くです。銀行の前にあります。",
-      "label": "所在表达",
-      "pattern": "名詞は場所にあります／います",
-      "lesson": "010",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n駅の近くです。銀行の前（　）あります。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\n駅の近くです。銀行の前にあり（　）。",
+      "answer": "ます",
       "label": "所在表达",
       "pattern": "名詞は場所にあります／います",
       "lesson": "010",
@@ -1535,16 +1455,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n会議室でいます。",
-      "answer": "会議室にいます。",
-      "label": "所在表达",
-      "pattern": "名詞は場所にあります／います",
-      "lesson": "010",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n会議室（　）います。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\n会議室にい（　）。",
+      "answer": "ます",
       "label": "所在表达",
       "pattern": "名詞は場所にあります／います",
       "lesson": "010",
@@ -1559,12 +1471,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n東京ディズニーランドはどこ（　）か。",
+      "answer": "です",
+      "label": "所在替换",
+      "pattern": "名詞は場所です",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“在千叶县。”",
       "answer": "千葉県です。",
       "label": "所在替换",
       "pattern": "名詞は場所です",
       "lesson": "010",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n千葉県（　）。",
+      "answer": "です",
+      "label": "所在替换",
+      "pattern": "名詞は場所です",
+      "lesson": "010",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“邮局在哪里？”",
@@ -1575,12 +1503,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n郵便局はどこ（　）か。",
+      "answer": "です",
+      "label": "所在替换",
+      "pattern": "名詞は場所です",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“在车站附近。”",
       "answer": "駅の近くです。",
       "label": "所在替换",
       "pattern": "名詞は場所です",
       "lesson": "010",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n駅の近く（　）。",
+      "answer": "です",
+      "label": "所在替换",
+      "pattern": "名詞は場所です",
+      "lesson": "010",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“米勒先生在哪里？”",
@@ -1591,12 +1535,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nミラーさんはどこ（　）か。",
+      "answer": "です",
+      "label": "所在替换",
+      "pattern": "名詞は場所です",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“在会议室。”",
       "answer": "会議室です。",
       "label": "所在替换",
       "pattern": "名詞は場所です",
       "lesson": "010",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n会議室（　）。",
+      "answer": "です",
+      "label": "所在替换",
+      "pattern": "名詞は場所です",
+      "lesson": "010",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“桌子上有照片。”",
@@ -1607,16 +1567,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n机の上で写真があります。",
-      "answer": "机の上に写真があります。",
-      "label": "位置表达",
-      "pattern": "名詞1の名詞2（位置）",
-      "lesson": "010",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n机の上（　）写真があります。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\n机の上に写真があり（　）。",
+      "answer": "ます",
       "label": "位置表达",
       "pattern": "名詞1の名詞2（位置）",
       "lesson": "010",
@@ -1631,16 +1583,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n郵便局は銀行の隣であります。",
-      "answer": "郵便局は銀行の隣にあります。",
-      "label": "位置表达",
-      "pattern": "名詞1の名詞2（位置）",
-      "lesson": "010",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n郵便局は銀行の隣（　）あります。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\n郵便局は銀行の隣にあり（　）。",
+      "answer": "ます",
       "label": "位置表达",
       "pattern": "名詞1の名詞2（位置）",
       "lesson": "010",
@@ -1655,16 +1599,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n本屋は花屋とスーパーの間であります。",
-      "answer": "本屋は花屋とスーパーの間にあります。",
-      "label": "位置表达",
-      "pattern": "名詞1の名詞2（位置）",
-      "lesson": "010",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n本屋は花屋とスーパーの間（　）あります。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\n本屋は花屋とスーパーの間にあり（　）。",
+      "answer": "ます",
       "label": "位置表达",
       "pattern": "名詞1の名詞2（位置）",
       "lesson": "010",
@@ -1679,22 +1615,6 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n駅の近くで友達で会いました。",
-      "answer": "駅の近くで友達に会いました。",
-      "label": "位置表达",
-      "pattern": "名詞1の名詞2（位置）",
-      "lesson": "010",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n駅の近くで友達（　）会いました。",
-      "answer": "に",
-      "label": "位置表达",
-      "pattern": "名詞1の名詞2（位置）",
-      "lesson": "010",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“箱子里有什么？”",
       "answer": "箱の中に何がありますか。",
       "label": "位置表达",
@@ -1703,16 +1623,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n箱の中で何がありますか。",
-      "answer": "箱の中に何がありますか。",
-      "label": "位置表达",
-      "pattern": "名詞1の名詞2（位置）",
-      "lesson": "010",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n箱の中（　）何がありますか。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\n箱の中に何があり（　）か。",
+      "answer": "ます",
       "label": "位置表达",
       "pattern": "名詞1の名詞2（位置）",
       "lesson": "010",
@@ -1727,12 +1639,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n写真などがあり（　）。",
+      "answer": "ます",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“在那栋楼里。”",
       "answer": "あのビルの中です。",
       "label": "位置表达",
       "pattern": "名詞1の名詞2（位置）",
       "lesson": "010",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあのビルの中（　）。",
+      "answer": "です",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“那边有泰国菜的柜台。”",
@@ -1743,16 +1671,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nあちらでタイ料理のコーナーがあります。",
-      "answer": "あちらにタイ料理のコーナーがあります。",
-      "label": "位置表达",
-      "pattern": "名詞1の名詞2（位置）",
-      "lesson": "010",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nあちら（　）タイ料理のコーナーがあります。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\nあちらにタイ料理のコーナーがあり（　）。",
+      "answer": "ます",
       "label": "位置表达",
       "pattern": "名詞1の名詞2（位置）",
       "lesson": "010",
@@ -1767,6 +1687,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nナンプラーはいちばん下（　）。",
+      "answer": "です",
+      "label": "位置表达",
+      "pattern": "名詞1の名詞2（位置）",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“盒子里有信和照片。”",
       "answer": "箱の中に手紙や写真があります。",
       "label": "部分列举",
@@ -1775,16 +1703,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n箱の中に手紙写真があります。",
-      "answer": "箱の中に手紙や写真があります。",
-      "label": "部分列举",
-      "pattern": "名詞1や名詞2",
-      "lesson": "010",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n箱の中（　）手紙や写真があります。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\n箱の中に手紙や写真があり（　）。",
+      "answer": "ます",
       "label": "部分列举",
       "pattern": "名詞1や名詞2",
       "lesson": "010",
@@ -1799,16 +1719,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n箱の中に手紙写真などがあります。",
-      "answer": "箱の中に手紙や写真などがあります。",
-      "label": "部分列举",
-      "pattern": "名詞1や名詞2",
-      "lesson": "010",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n箱の中（　）手紙や写真などがあります。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\n箱の中に手紙や写真などがあり（　）。",
+      "answer": "ます",
       "label": "部分列举",
       "pattern": "名詞1や名詞2",
       "lesson": "010",
@@ -1823,12 +1735,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nすみません。アジアストアはどこ（　）か。",
+      "answer": "です",
+      "label": "询问商品位置",
+      "pattern": "ナンプラー、ありますか",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“亚洲超市吗？”",
       "answer": "アジアストアですか。",
       "label": "询问商品位置",
       "pattern": "ナンプラー、ありますか",
       "lesson": "010",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nアジアストア（　）か。",
+      "answer": "です",
+      "label": "询问商品位置",
+      "pattern": "ナンプラー、ありますか",
+      "lesson": "010",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“那里有一栋白色的大楼吧。”",
@@ -1839,8 +1767,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nあそこに白いビルがあります（　）。",
-      "answer": "ね",
+      "prompt": "请填写括号中的关键语法：\nあそこに白いビルがあり（　）ね。",
+      "answer": "ます",
       "label": "询问商品位置",
       "pattern": "ナンプラー、ありますか",
       "lesson": "010",
@@ -1863,6 +1791,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nそうですか。どうもすみ（　）。",
+      "answer": "ません",
+      "label": "询问商品位置",
+      "pattern": "ナンプラー、ありますか",
+      "lesson": "010",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“不用谢。”",
       "answer": "いいえ。",
       "label": "询问商品位置",
@@ -1877,6 +1813,14 @@
       "pattern": "ナンプラー、ありますか",
       "lesson": "010",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあのう、ナンプラー、あり（　）か。",
+      "answer": "ます",
+      "label": "询问商品位置",
+      "pattern": "ナンプラー、ありますか",
+      "lesson": "010",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“有。”",

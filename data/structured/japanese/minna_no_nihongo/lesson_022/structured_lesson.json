@@ -1,0 +1,2471 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "022",
+  "title": "これはミラーさんが作ったケーキです",
+  "source_files": [
+    "lesson007.md"
+  ],
+  "vocabulary": [
+    {
+      "word": "ケーキ",
+      "reading": "ケーキ",
+      "meaning": "蛋糕",
+      "part_of_speech": "名词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "万里の長城",
+      "reading": "ばんりのちょうじょう",
+      "meaning": "万里长城",
+      "part_of_speech": "名词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "着ます",
+      "reading": "きます",
+      "meaning": "穿",
+      "part_of_speech": "动词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "着物を着ます",
+      "reading": "きものをきます",
+      "meaning": "穿和服",
+      "part_of_speech": "词组",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お探しですか",
+      "reading": "おさがしですか",
+      "meaning": "您在找〜吗",
+      "part_of_speech": "寒暄语",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "不動産屋",
+      "reading": "ふどうさんや",
+      "meaning": "房屋中介",
+      "part_of_speech": "名词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "家賃",
+      "reading": "やちん",
+      "meaning": "房租",
+      "part_of_speech": "名词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "では",
+      "reading": "では",
+      "meaning": "那么",
+      "part_of_speech": "接续词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "こちら",
+      "reading": "こちら",
+      "meaning": "这个；这边",
+      "part_of_speech": "名词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ダイニングキッチン",
+      "reading": "ダイニングキッチン",
+      "meaning": "带餐厅的厨房",
+      "part_of_speech": "名词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "和室",
+      "reading": "わしつ",
+      "meaning": "日式房间",
+      "part_of_speech": "名词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "押し入れ",
+      "reading": "おしいれ",
+      "meaning": "日式壁橱",
+      "part_of_speech": "名词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "布団",
+      "reading": "ふとん",
+      "meaning": "被褥",
+      "part_of_speech": "名词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "眼鏡",
+      "reading": "めがね",
+      "meaning": "眼镜",
+      "part_of_speech": "名词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "かけます",
+      "reading": "かけます",
+      "meaning": "戴；佩戴",
+      "part_of_speech": "动词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "眼鏡をかけます",
+      "reading": "めがねをかけます",
+      "meaning": "戴眼镜",
+      "part_of_speech": "词组",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "パリ",
+      "reading": "パリ",
+      "meaning": "巴黎",
+      "part_of_speech": "名词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "帽子",
+      "reading": "ぼうし",
+      "meaning": "帽子",
+      "part_of_speech": "名词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "コート",
+      "reading": "コート",
+      "meaning": "大衣",
+      "part_of_speech": "名词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "履きます",
+      "reading": "はきます",
+      "meaning": "穿",
+      "part_of_speech": "动词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "靴を履きます",
+      "reading": "くつをはきます",
+      "meaning": "穿鞋",
+      "part_of_speech": "词组",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "します",
+      "reading": "します",
+      "meaning": "系；戴",
+      "part_of_speech": "动词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ネクタイをします",
+      "reading": "ネクタイをします",
+      "meaning": "系领带",
+      "part_of_speech": "词组",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "被ります",
+      "reading": "かぶります",
+      "meaning": "戴",
+      "part_of_speech": "动词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "帽子を被ります",
+      "reading": "ぼうしをかぶります",
+      "meaning": "戴帽子",
+      "part_of_speech": "词组",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "生まれます",
+      "reading": "うまれます",
+      "meaning": "出生",
+      "part_of_speech": "动词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お弁当",
+      "reading": "おべんとう",
+      "meaning": "盒饭",
+      "part_of_speech": "名词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "私達",
+      "reading": "わたしたち",
+      "meaning": "我们",
+      "part_of_speech": "名词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ユーモア",
+      "reading": "ユーモア",
+      "meaning": "幽默",
+      "part_of_speech": "名词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ロボット",
+      "reading": "ロボット",
+      "meaning": "机器人",
+      "part_of_speech": "名词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "都合",
+      "reading": "つごう",
+      "meaning": "方便；情况",
+      "part_of_speech": "名词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "よく",
+      "reading": "よく",
+      "meaning": "经常",
+      "part_of_speech": "副词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "セーター",
+      "reading": "セーター",
+      "meaning": "毛衣",
+      "part_of_speech": "名词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "スーツ",
+      "reading": "スーツ",
+      "meaning": "西装；套装",
+      "part_of_speech": "名词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "えーと",
+      "reading": "えーと",
+      "meaning": "那个；嗯",
+      "part_of_speech": "感叹词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "おめでとうございます",
+      "reading": "おめでとうございます",
+      "meaning": "祝贺您",
+      "part_of_speech": "寒暄语",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "成人式",
+      "reading": "せいじんしき",
+      "meaning": "成人礼",
+      "part_of_speech": "名词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "みんなのアンケート",
+      "reading": "みんなのアンケート",
+      "meaning": "大家的问卷调查",
+      "part_of_speech": "名词",
+      "lesson": "022",
+      "source": "lesson007.md"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "explanation": "日语中，用来修饰名词的词语或句子都放在被修饰的名词前面。修饰名词的句子中，动词、い形容词、な形容词和名词使用普通形。な形容词修饰名词时使用「〜な」，名词修饰名词时使用「〜の」。",
+      "examples": [
+        "ミラーさんのうち。",
+        "新しいうち。",
+        "きれいなうち。",
+        "これはミラーさんが作ったケーキです。",
+        "あそこにいる人はミラーさんです。",
+        "これはミラーさんが住んでいたうちです。",
+        "ミラーさんが住んでいたうちは古いです。",
+        "ミラーさんが住んでいたうちを買いました。",
+        "わたしはミラーさんが住んでいたうちが好きです。",
+        "ミラーさんが住んでいたうちに猫がいました。",
+        "ミラーさんが住んでいたうちへ行ったことがあります。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "022"
+    },
+    {
+      "label": "修饰句主语",
+      "pattern": "名詞が普通形＋名詞",
+      "explanation": "在修饰名词的句子中，句子的主语通常用助词「が」表示，不能用主题助词「は」。",
+      "examples": [
+        "これはミラーさんが作ったケーキです。",
+        "わたしはカリナさんがかいた絵が好きです。",
+        "あなたは彼が生まれた所を知っていますか。",
+        "カリナさんがかいた絵はどれですか。",
+        "あれです。あの海の絵です。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "022"
+    },
+    {
+      "label": "人物地点修饰",
+      "pattern": "動詞普通形＋人／物／所",
+      "explanation": "动词普通形可以修饰表示人、物、地点等的名词。根据动作的时态和肯定、否定，使用辞书形、ない形、た形或なかった形。",
+      "examples": [
+        "京都へ行く人。",
+        "京都へ行かない人。",
+        "京都へ行った人。",
+        "京都へ行かなかった人。",
+        "あそこにいる人はミラーさんです。",
+        "あの着物を着ている人はだれですか。",
+        "木村さんです。",
+        "山田さん、奥さんに初めて会った所はどこですか。",
+        "大阪城です。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "022"
+    },
+    {
+      "label": "特征修饰人物",
+      "pattern": "形容詞普通形＋人／名詞の人",
+      "explanation": "形容词和名词也可以修饰表示人物的名词。い形容词使用普通形，な形容词使用「〜な」，名词使用「〜の」。",
+      "examples": [
+        "背が高くて、髪が黒い人。",
+        "親切で、きれいな人。",
+        "65歳の人。",
+        "あの髪が長い人です。",
+        "あの眼鏡をかけている人を知っています。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "022"
+    },
+    {
+      "label": "内容修饰",
+      "pattern": "動詞辞書形＋時間／約束／用事",
+      "explanation": "说明做某件事的时间、约定或事情的内容时，把要做的动作变为辞书形，放在「時間」「約束」「用事」等名词前面。",
+      "examples": [
+        "買い物に行く時間がありません。",
+        "わたしは朝ごはんを食べる時間がありません。",
+        "わたしは友達と映画を見る約束があります。",
+        "きょうは市役所へ行く用事があります。",
+        "日曜日は友達に会う約束があります。",
+        "テレビを見る時間がありません。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "022"
+    },
+    {
+      "label": "过去动作修饰",
+      "pattern": "動詞た形＋名詞",
+      "explanation": "已经完成的动作修饰名词时，使用动词た形。被修饰的名词可以是物品、事情、场所或经历。",
+      "examples": [
+        "これは万里の長城で撮った写真です。",
+        "カリナさんがかいた絵はどれですか。",
+        "山田さんと行ったコンサートはどうでしたか。",
+        "とてもよかったです。",
+        "きのう買った傘をなくしました。",
+        "きのう習ったことばを忘れました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "022"
+    },
+    {
+      "label": "希望事物特征",
+      "pattern": "どんな名詞が欲しいですか",
+      "explanation": "询问对方想要什么样的人或物时，可以使用「どんな名詞が欲しいですか」。回答时，可以用修饰句具体说明所希望的事物特征。",
+      "examples": [
+        "どんなうちが欲しいですか。",
+        "広い庭があるうちが欲しいです。",
+        "どんなかばんが欲しいですか。",
+        "パソコンを入れるかばんが欲しいです。",
+        "プールがあるうちが欲しいです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "022"
+    },
+    {
+      "label": "共同提议",
+      "pattern": "動詞ます形ましょうか",
+      "explanation": "第14课学习的「動詞ます形ましょうか」表示说话人主动提出为对方做某事。本课会话中的这一句型表示说话人提议听话人和自己一起做某事。",
+      "examples": [
+        "この部屋、きょう見ることができますか。",
+        "ええ。今から行きましょうか。",
+        "ええ、お願いします。",
+        "日曜日、サッカーを見に行きませんか。",
+        "今から部屋を見に行きましょうか。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "022"
+    },
+    {
+      "label": "租房咨询",
+      "pattern": "どんな部屋をお探しですか",
+      "explanation": "在房屋中介询问客人的租房要求时，可以说「どんな部屋をお探しですか」。「お探しですか」是「探していますか」的礼貌表达。说明预算、距离和房间条件时，可以使用「〜ぐらいで」「〜から遠くない所がいいです」。询问某个空间用途时，可以使用「ここは何ですか」「〜を入れる所です」。",
+      "examples": [
+        "どんな部屋をお探しですか。",
+        "そうですね。家賃は8万円ぐらいで、駅から遠くない所がいいです。",
+        "では、こちらはいかがですか。",
+        "駅から10分で、家賃は83,000円です。",
+        "ダイニングキッチンと和室ですね。",
+        "すみません。ここは何ですか。",
+        "押し入れです。布団を入れる所ですよ。",
+        "そうですか。",
+        "この部屋、きょう見ることができますか。",
+        "ええ。今から行きましょうか。",
+        "ええ、お願いします。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "022"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "ミラーさんのうち。",
+      "meaning": "米勒先生的家。",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "lesson": "022",
+      "source_section": "名词修饰句"
+    },
+    {
+      "sentence": "新しいうち。",
+      "meaning": "新的房子。",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "lesson": "022",
+      "source_section": "名词修饰句"
+    },
+    {
+      "sentence": "きれいなうち。",
+      "meaning": "漂亮的房子。",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "lesson": "022",
+      "source_section": "名词修饰句"
+    },
+    {
+      "sentence": "これはミラーさんが作ったケーキです。",
+      "meaning": "这是米勒先生做的蛋糕。",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "lesson": "022",
+      "source_section": "名词修饰句"
+    },
+    {
+      "sentence": "あそこにいる人はミラーさんです。",
+      "meaning": "在那里的人是米勒先生。",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "lesson": "022",
+      "source_section": "名词修饰句"
+    },
+    {
+      "sentence": "これはミラーさんが住んでいたうちです。",
+      "meaning": "这是米勒先生住过的房子。",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "lesson": "022",
+      "source_section": "名词修饰句"
+    },
+    {
+      "sentence": "ミラーさんが住んでいたうちは古いです。",
+      "meaning": "米勒先生住过的房子很旧。",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "lesson": "022",
+      "source_section": "名词修饰句"
+    },
+    {
+      "sentence": "ミラーさんが住んでいたうちを買いました。",
+      "meaning": "买下了米勒先生住过的房子。",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "lesson": "022",
+      "source_section": "名词修饰句"
+    },
+    {
+      "sentence": "わたしはミラーさんが住んでいたうちが好きです。",
+      "meaning": "我喜欢米勒先生住过的房子。",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "lesson": "022",
+      "source_section": "名词修饰句"
+    },
+    {
+      "sentence": "ミラーさんが住んでいたうちに猫がいました。",
+      "meaning": "米勒先生住过的房子里有一只猫。",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "lesson": "022",
+      "source_section": "名词修饰句"
+    },
+    {
+      "sentence": "ミラーさんが住んでいたうちへ行ったことがあります。",
+      "meaning": "我去过米勒先生住过的房子。",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "lesson": "022",
+      "source_section": "名词修饰句"
+    },
+    {
+      "sentence": "これはミラーさんが作ったケーキです。",
+      "meaning": "这是米勒先生做的蛋糕。",
+      "label": "修饰句主语",
+      "pattern": "名詞が普通形＋名詞",
+      "lesson": "022",
+      "source_section": "修饰句主语"
+    },
+    {
+      "sentence": "わたしはカリナさんがかいた絵が好きです。",
+      "meaning": "我喜欢卡莉娜画的画。",
+      "label": "修饰句主语",
+      "pattern": "名詞が普通形＋名詞",
+      "lesson": "022",
+      "source_section": "修饰句主语"
+    },
+    {
+      "sentence": "あなたは彼が生まれた所を知っていますか。",
+      "meaning": "你知道他出生的地方吗？",
+      "label": "修饰句主语",
+      "pattern": "名詞が普通形＋名詞",
+      "lesson": "022",
+      "source_section": "修饰句主语"
+    },
+    {
+      "sentence": "カリナさんがかいた絵はどれですか。",
+      "meaning": "卡莉娜画的画是哪一幅？",
+      "label": "修饰句主语",
+      "pattern": "名詞が普通形＋名詞",
+      "lesson": "022",
+      "source_section": "修饰句主语"
+    },
+    {
+      "sentence": "あれです。あの海の絵です。",
+      "meaning": "是那幅。就是那幅海的画。",
+      "label": "修饰句主语",
+      "pattern": "名詞が普通形＋名詞",
+      "lesson": "022",
+      "source_section": "修饰句主语"
+    },
+    {
+      "sentence": "京都へ行く人。",
+      "meaning": "去京都的人。",
+      "label": "人物地点修饰",
+      "pattern": "動詞普通形＋人／物／所",
+      "lesson": "022",
+      "source_section": "人物地点修饰"
+    },
+    {
+      "sentence": "京都へ行かない人。",
+      "meaning": "不去京都的人。",
+      "label": "人物地点修饰",
+      "pattern": "動詞普通形＋人／物／所",
+      "lesson": "022",
+      "source_section": "人物地点修饰"
+    },
+    {
+      "sentence": "京都へ行った人。",
+      "meaning": "去了京都的人。",
+      "label": "人物地点修饰",
+      "pattern": "動詞普通形＋人／物／所",
+      "lesson": "022",
+      "source_section": "人物地点修饰"
+    },
+    {
+      "sentence": "京都へ行かなかった人。",
+      "meaning": "没有去京都的人。",
+      "label": "人物地点修饰",
+      "pattern": "動詞普通形＋人／物／所",
+      "lesson": "022",
+      "source_section": "人物地点修饰"
+    },
+    {
+      "sentence": "あそこにいる人はミラーさんです。",
+      "meaning": "在那里的人是米勒先生。",
+      "label": "人物地点修饰",
+      "pattern": "動詞普通形＋人／物／所",
+      "lesson": "022",
+      "source_section": "人物地点修饰"
+    },
+    {
+      "sentence": "あの着物を着ている人はだれですか。",
+      "meaning": "那个穿和服的人是谁？",
+      "label": "人物地点修饰",
+      "pattern": "動詞普通形＋人／物／所",
+      "lesson": "022",
+      "source_section": "人物地点修饰"
+    },
+    {
+      "sentence": "木村さんです。",
+      "meaning": "是木村女士。",
+      "label": "人物地点修饰",
+      "pattern": "動詞普通形＋人／物／所",
+      "lesson": "022",
+      "source_section": "人物地点修饰"
+    },
+    {
+      "sentence": "山田さん、奥さんに初めて会った所はどこですか。",
+      "meaning": "山田先生，第一次见到您太太的地方是哪里？",
+      "label": "人物地点修饰",
+      "pattern": "動詞普通形＋人／物／所",
+      "lesson": "022",
+      "source_section": "人物地点修饰"
+    },
+    {
+      "sentence": "大阪城です。",
+      "meaning": "是大阪城。",
+      "label": "人物地点修饰",
+      "pattern": "動詞普通形＋人／物／所",
+      "lesson": "022",
+      "source_section": "人物地点修饰"
+    },
+    {
+      "sentence": "背が高くて、髪が黒い人。",
+      "meaning": "个子高、头发黑的人。",
+      "label": "特征修饰人物",
+      "pattern": "形容詞普通形＋人／名詞の人",
+      "lesson": "022",
+      "source_section": "特征修饰人物"
+    },
+    {
+      "sentence": "親切で、きれいな人。",
+      "meaning": "亲切又漂亮的人。",
+      "label": "特征修饰人物",
+      "pattern": "形容詞普通形＋人／名詞の人",
+      "lesson": "022",
+      "source_section": "特征修饰人物"
+    },
+    {
+      "sentence": "65歳の人。",
+      "meaning": "65岁的人。",
+      "label": "特征修饰人物",
+      "pattern": "形容詞普通形＋人／名詞の人",
+      "lesson": "022",
+      "source_section": "特征修饰人物"
+    },
+    {
+      "sentence": "あの髪が長い人です。",
+      "meaning": "是那个头发长的人。",
+      "label": "特征修饰人物",
+      "pattern": "形容詞普通形＋人／名詞の人",
+      "lesson": "022",
+      "source_section": "特征修饰人物"
+    },
+    {
+      "sentence": "あの眼鏡をかけている人を知っています。",
+      "meaning": "我认识那个戴眼镜的人。",
+      "label": "特征修饰人物",
+      "pattern": "形容詞普通形＋人／名詞の人",
+      "lesson": "022",
+      "source_section": "特征修饰人物"
+    },
+    {
+      "sentence": "買い物に行く時間がありません。",
+      "meaning": "没有去购物的时间。",
+      "label": "内容修饰",
+      "pattern": "動詞辞書形＋時間／約束／用事",
+      "lesson": "022",
+      "source_section": "内容修饰"
+    },
+    {
+      "sentence": "わたしは朝ごはんを食べる時間がありません。",
+      "meaning": "我没有吃早饭的时间。",
+      "label": "内容修饰",
+      "pattern": "動詞辞書形＋時間／約束／用事",
+      "lesson": "022",
+      "source_section": "内容修饰"
+    },
+    {
+      "sentence": "わたしは友達と映画を見る約束があります。",
+      "meaning": "我和朋友约好了去看电影。",
+      "label": "内容修饰",
+      "pattern": "動詞辞書形＋時間／約束／用事",
+      "lesson": "022",
+      "source_section": "内容修饰"
+    },
+    {
+      "sentence": "きょうは市役所へ行く用事があります。",
+      "meaning": "今天有去市政府办的事情。",
+      "label": "内容修饰",
+      "pattern": "動詞辞書形＋時間／約束／用事",
+      "lesson": "022",
+      "source_section": "内容修饰"
+    },
+    {
+      "sentence": "日曜日は友達に会う約束があります。",
+      "meaning": "星期天和朋友有约。",
+      "label": "内容修饰",
+      "pattern": "動詞辞書形＋時間／約束／用事",
+      "lesson": "022",
+      "source_section": "内容修饰"
+    },
+    {
+      "sentence": "テレビを見る時間がありません。",
+      "meaning": "没有看电视的时间。",
+      "label": "内容修饰",
+      "pattern": "動詞辞書形＋時間／約束／用事",
+      "lesson": "022",
+      "source_section": "内容修饰"
+    },
+    {
+      "sentence": "これは万里の長城で撮った写真です。",
+      "meaning": "这是在万里长城拍的照片。",
+      "label": "过去动作修饰",
+      "pattern": "動詞た形＋名詞",
+      "lesson": "022",
+      "source_section": "过去动作修饰"
+    },
+    {
+      "sentence": "カリナさんがかいた絵はどれですか。",
+      "meaning": "卡莉娜画的画是哪一幅？",
+      "label": "过去动作修饰",
+      "pattern": "動詞た形＋名詞",
+      "lesson": "022",
+      "source_section": "过去动作修饰"
+    },
+    {
+      "sentence": "山田さんと行ったコンサートはどうでしたか。",
+      "meaning": "和山田先生一起去的音乐会怎么样？",
+      "label": "过去动作修饰",
+      "pattern": "動詞た形＋名詞",
+      "lesson": "022",
+      "source_section": "过去动作修饰"
+    },
+    {
+      "sentence": "とてもよかったです。",
+      "meaning": "非常好。",
+      "label": "过去动作修饰",
+      "pattern": "動詞た形＋名詞",
+      "lesson": "022",
+      "source_section": "过去动作修饰"
+    },
+    {
+      "sentence": "きのう買った傘をなくしました。",
+      "meaning": "把昨天买的伞弄丢了。",
+      "label": "过去动作修饰",
+      "pattern": "動詞た形＋名詞",
+      "lesson": "022",
+      "source_section": "过去动作修饰"
+    },
+    {
+      "sentence": "きのう習ったことばを忘れました。",
+      "meaning": "忘记了昨天学的词语。",
+      "label": "过去动作修饰",
+      "pattern": "動詞た形＋名詞",
+      "lesson": "022",
+      "source_section": "过去动作修饰"
+    },
+    {
+      "sentence": "どんなうちが欲しいですか。",
+      "meaning": "想要什么样的房子？",
+      "label": "希望事物特征",
+      "pattern": "どんな名詞が欲しいですか",
+      "lesson": "022",
+      "source_section": "希望事物特征"
+    },
+    {
+      "sentence": "広い庭があるうちが欲しいです。",
+      "meaning": "想要有宽敞院子的房子。",
+      "label": "希望事物特征",
+      "pattern": "どんな名詞が欲しいですか",
+      "lesson": "022",
+      "source_section": "希望事物特征"
+    },
+    {
+      "sentence": "どんなかばんが欲しいですか。",
+      "meaning": "想要什么样的包？",
+      "label": "希望事物特征",
+      "pattern": "どんな名詞が欲しいですか",
+      "lesson": "022",
+      "source_section": "希望事物特征"
+    },
+    {
+      "sentence": "パソコンを入れるかばんが欲しいです。",
+      "meaning": "想要能放电脑的包。",
+      "label": "希望事物特征",
+      "pattern": "どんな名詞が欲しいですか",
+      "lesson": "022",
+      "source_section": "希望事物特征"
+    },
+    {
+      "sentence": "プールがあるうちが欲しいです。",
+      "meaning": "想要有游泳池的房子。",
+      "label": "希望事物特征",
+      "pattern": "どんな名詞が欲しいですか",
+      "lesson": "022",
+      "source_section": "希望事物特征"
+    },
+    {
+      "sentence": "この部屋、きょう見ることができますか。",
+      "meaning": "这个房间今天可以看吗？",
+      "label": "共同提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "022",
+      "source_section": "共同提议"
+    },
+    {
+      "sentence": "ええ。今から行きましょうか。",
+      "meaning": "可以。现在一起去吧？",
+      "label": "共同提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "022",
+      "source_section": "共同提议"
+    },
+    {
+      "sentence": "ええ、お願いします。",
+      "meaning": "好的，拜托了。",
+      "label": "共同提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "022",
+      "source_section": "共同提议"
+    },
+    {
+      "sentence": "日曜日、サッカーを見に行きませんか。",
+      "meaning": "星期天一起去看足球吗？",
+      "label": "共同提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "022",
+      "source_section": "共同提议"
+    },
+    {
+      "sentence": "今から部屋を見に行きましょうか。",
+      "meaning": "现在一起去看房间吧？",
+      "label": "共同提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "022",
+      "source_section": "共同提议"
+    },
+    {
+      "sentence": "どんな部屋をお探しですか。",
+      "meaning": "您在找什么样的房间？",
+      "label": "租房咨询",
+      "pattern": "どんな部屋をお探しですか",
+      "lesson": "022",
+      "source_section": "租房咨询"
+    },
+    {
+      "sentence": "そうですね。家賃は8万円ぐらいで、駅から遠くない所がいいです。",
+      "meaning": "嗯，房租大约8万日元，离车站不远的地方比较好。",
+      "label": "租房咨询",
+      "pattern": "どんな部屋をお探しですか",
+      "lesson": "022",
+      "source_section": "租房咨询"
+    },
+    {
+      "sentence": "では、こちらはいかがですか。",
+      "meaning": "那么，这间怎么样？",
+      "label": "租房咨询",
+      "pattern": "どんな部屋をお探しですか",
+      "lesson": "022",
+      "source_section": "租房咨询"
+    },
+    {
+      "sentence": "駅から10分で、家賃は83,000円です。",
+      "meaning": "离车站10分钟，房租83,000日元。",
+      "label": "租房咨询",
+      "pattern": "どんな部屋をお探しですか",
+      "lesson": "022",
+      "source_section": "租房咨询"
+    },
+    {
+      "sentence": "ダイニングキッチンと和室ですね。",
+      "meaning": "是带餐厅的厨房和日式房间啊。",
+      "label": "租房咨询",
+      "pattern": "どんな部屋をお探しですか",
+      "lesson": "022",
+      "source_section": "租房咨询"
+    },
+    {
+      "sentence": "すみません。ここは何ですか。",
+      "meaning": "请问，这里是什么？",
+      "label": "租房咨询",
+      "pattern": "どんな部屋をお探しですか",
+      "lesson": "022",
+      "source_section": "租房咨询"
+    },
+    {
+      "sentence": "押し入れです。布団を入れる所ですよ。",
+      "meaning": "是壁橱。是放被褥的地方。",
+      "label": "租房咨询",
+      "pattern": "どんな部屋をお探しですか",
+      "lesson": "022",
+      "source_section": "租房咨询"
+    },
+    {
+      "sentence": "そうですか。",
+      "meaning": "是吗。",
+      "label": "租房咨询",
+      "pattern": "どんな部屋をお探しですか",
+      "lesson": "022",
+      "source_section": "租房咨询"
+    },
+    {
+      "sentence": "この部屋、きょう見ることができますか。",
+      "meaning": "这个房间今天能看吗？",
+      "label": "租房咨询",
+      "pattern": "どんな部屋をお探しですか",
+      "lesson": "022",
+      "source_section": "租房咨询"
+    },
+    {
+      "sentence": "ええ。今から行きましょうか。",
+      "meaning": "可以。现在一起去吧？",
+      "label": "租房咨询",
+      "pattern": "どんな部屋をお探しですか",
+      "lesson": "022",
+      "source_section": "租房咨询"
+    },
+    {
+      "sentence": "ええ、お願いします。",
+      "meaning": "好的，拜托了。",
+      "label": "租房咨询",
+      "pattern": "どんな部屋をお探しですか",
+      "lesson": "022",
+      "source_section": "租房咨询"
+    }
+  ],
+  "dialogues": [],
+  "exercises": [
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生的家。”",
+      "answer": "ミラーさんのうち。",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“新的房子。”",
+      "answer": "新しいうち。",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“漂亮的房子。”",
+      "answer": "きれいなうち。",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这是米勒先生做的蛋糕。”",
+      "answer": "これはミラーさんが作ったケーキです。",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nこれはミラーさんが作ったケーキ（　）。",
+      "answer": "です",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在那里的人是米勒先生。”",
+      "answer": "あそこにいる人はミラーさんです。",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあそこにいる人はミラーさん（　）。",
+      "answer": "です",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这是米勒先生住过的房子。”",
+      "answer": "これはミラーさんが住んでいたうちです。",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nこれはミラーさんが住んでいたうち（　）。",
+      "answer": "です",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生住过的房子很旧。”",
+      "answer": "ミラーさんが住んでいたうちは古いです。",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nミラーさんが住んでいたうちは古い（　）。",
+      "answer": "です",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“买下了米勒先生住过的房子。”",
+      "answer": "ミラーさんが住んでいたうちを買いました。",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我喜欢米勒先生住过的房子。”",
+      "answer": "わたしはミラーさんが住んでいたうちが好きです。",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしはミラーさんが住んでいたうちが好き（　）。",
+      "answer": "です",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“米勒先生住过的房子里有一只猫。”",
+      "answer": "ミラーさんが住んでいたうちに猫がいました。",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我去过米勒先生住过的房子。”",
+      "answer": "ミラーさんが住んでいたうちへ行ったことがあります。",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nミラーさんが住んでいたうちへ行ったことがあり（　）。",
+      "answer": "ます",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我喜欢卡莉娜画的画。”",
+      "answer": "わたしはカリナさんがかいた絵が好きです。",
+      "label": "修饰句主语",
+      "pattern": "名詞が普通形＋名詞",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしはカリナさんがかいた絵が好き（　）。",
+      "answer": "です",
+      "label": "修饰句主语",
+      "pattern": "名詞が普通形＋名詞",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“你知道他出生的地方吗？”",
+      "answer": "あなたは彼が生まれた所を知っていますか。",
+      "label": "修饰句主语",
+      "pattern": "名詞が普通形＋名詞",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあなたは彼が生まれた所を知ってい（　）か。",
+      "answer": "ます",
+      "label": "修饰句主语",
+      "pattern": "名詞が普通形＋名詞",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“卡莉娜画的画是哪一幅？”",
+      "answer": "カリナさんがかいた絵はどれですか。",
+      "label": "修饰句主语",
+      "pattern": "名詞が普通形＋名詞",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nカリナさんがかいた絵はどれ（　）か。",
+      "answer": "です",
+      "label": "修饰句主语",
+      "pattern": "名詞が普通形＋名詞",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是那幅。就是那幅海的画。”",
+      "answer": "あれです。あの海の絵です。",
+      "label": "修饰句主语",
+      "pattern": "名詞が普通形＋名詞",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあれです。あの海の絵（　）。",
+      "answer": "です",
+      "label": "修饰句主语",
+      "pattern": "名詞が普通形＋名詞",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“去京都的人。”",
+      "answer": "京都へ行く人。",
+      "label": "人物地点修饰",
+      "pattern": "動詞普通形＋人／物／所",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不去京都的人。”",
+      "answer": "京都へ行かない人。",
+      "label": "人物地点修饰",
+      "pattern": "動詞普通形＋人／物／所",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“去了京都的人。”",
+      "answer": "京都へ行った人。",
+      "label": "人物地点修饰",
+      "pattern": "動詞普通形＋人／物／所",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“没有去京都的人。”",
+      "answer": "京都へ行かなかった人。",
+      "label": "人物地点修饰",
+      "pattern": "動詞普通形＋人／物／所",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那个穿和服的人是谁？”",
+      "answer": "あの着物を着ている人はだれですか。",
+      "label": "人物地点修饰",
+      "pattern": "動詞普通形＋人／物／所",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあの着物を着ている人はだれ（　）か。",
+      "answer": "です",
+      "label": "人物地点修饰",
+      "pattern": "動詞普通形＋人／物／所",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是木村女士。”",
+      "answer": "木村さんです。",
+      "label": "人物地点修饰",
+      "pattern": "動詞普通形＋人／物／所",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n木村さん（　）。",
+      "answer": "です",
+      "label": "人物地点修饰",
+      "pattern": "動詞普通形＋人／物／所",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“山田先生，第一次见到您太太的地方是哪里？”",
+      "answer": "山田さん、奥さんに初めて会った所はどこですか。",
+      "label": "人物地点修饰",
+      "pattern": "動詞普通形＋人／物／所",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n山田さん、奥さんに初めて会った所はどこ（　）か。",
+      "answer": "です",
+      "label": "人物地点修饰",
+      "pattern": "動詞普通形＋人／物／所",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是大阪城。”",
+      "answer": "大阪城です。",
+      "label": "人物地点修饰",
+      "pattern": "動詞普通形＋人／物／所",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n大阪城（　）。",
+      "answer": "です",
+      "label": "人物地点修饰",
+      "pattern": "動詞普通形＋人／物／所",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“个子高、头发黑的人。”",
+      "answer": "背が高くて、髪が黒い人。",
+      "label": "特征修饰人物",
+      "pattern": "形容詞普通形＋人／名詞の人",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“亲切又漂亮的人。”",
+      "answer": "親切で、きれいな人。",
+      "label": "特征修饰人物",
+      "pattern": "形容詞普通形＋人／名詞の人",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“65岁的人。”",
+      "answer": "65歳の人。",
+      "label": "特征修饰人物",
+      "pattern": "形容詞普通形＋人／名詞の人",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是那个头发长的人。”",
+      "answer": "あの髪が長い人です。",
+      "label": "特征修饰人物",
+      "pattern": "形容詞普通形＋人／名詞の人",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあの髪が長い人（　）。",
+      "answer": "です",
+      "label": "特征修饰人物",
+      "pattern": "形容詞普通形＋人／名詞の人",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我认识那个戴眼镜的人。”",
+      "answer": "あの眼鏡をかけている人を知っています。",
+      "label": "特征修饰人物",
+      "pattern": "形容詞普通形＋人／名詞の人",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあの眼鏡をかけている人を知ってい（　）。",
+      "answer": "ます",
+      "label": "特征修饰人物",
+      "pattern": "形容詞普通形＋人／名詞の人",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“没有去购物的时间。”",
+      "answer": "買い物に行く時間がありません。",
+      "label": "内容修饰",
+      "pattern": "動詞辞書形＋時間／約束／用事",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n買い物に行く時間があり（　）。",
+      "answer": "ません",
+      "label": "内容修饰",
+      "pattern": "動詞辞書形＋時間／約束／用事",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我没有吃早饭的时间。”",
+      "answer": "わたしは朝ごはんを食べる時間がありません。",
+      "label": "内容修饰",
+      "pattern": "動詞辞書形＋時間／約束／用事",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしは朝ごはんを食べる時間があり（　）。",
+      "answer": "ません",
+      "label": "内容修饰",
+      "pattern": "動詞辞書形＋時間／約束／用事",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“我和朋友约好了去看电影。”",
+      "answer": "わたしは友達と映画を見る約束があります。",
+      "label": "内容修饰",
+      "pattern": "動詞辞書形＋時間／約束／用事",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nわたしは友達と映画を見る約束があり（　）。",
+      "answer": "ます",
+      "label": "内容修饰",
+      "pattern": "動詞辞書形＋時間／約束／用事",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“今天有去市政府办的事情。”",
+      "answer": "きょうは市役所へ行く用事があります。",
+      "label": "内容修饰",
+      "pattern": "動詞辞書形＋時間／約束／用事",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nきょうは市役所へ行く用事があり（　）。",
+      "answer": "ます",
+      "label": "内容修饰",
+      "pattern": "動詞辞書形＋時間／約束／用事",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“星期天和朋友有约。”",
+      "answer": "日曜日は友達に会う約束があります。",
+      "label": "内容修饰",
+      "pattern": "動詞辞書形＋時間／約束／用事",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n日曜日は友達に会う約束があり（　）。",
+      "answer": "ます",
+      "label": "内容修饰",
+      "pattern": "動詞辞書形＋時間／約束／用事",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“没有看电视的时间。”",
+      "answer": "テレビを見る時間がありません。",
+      "label": "内容修饰",
+      "pattern": "動詞辞書形＋時間／約束／用事",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nテレビを見る時間があり（　）。",
+      "answer": "ません",
+      "label": "内容修饰",
+      "pattern": "動詞辞書形＋時間／約束／用事",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这是在万里长城拍的照片。”",
+      "answer": "これは万里の長城で撮った写真です。",
+      "label": "过去动作修饰",
+      "pattern": "動詞た形＋名詞",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nこれは万里の長城で撮った写真（　）。",
+      "answer": "です",
+      "label": "过去动作修饰",
+      "pattern": "動詞た形＋名詞",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“和山田先生一起去的音乐会怎么样？”",
+      "answer": "山田さんと行ったコンサートはどうでしたか。",
+      "label": "过去动作修饰",
+      "pattern": "動詞た形＋名詞",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n山田さんと行ったコンサートはどう（　）か。",
+      "answer": "でした",
+      "label": "过去动作修饰",
+      "pattern": "動詞た形＋名詞",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“非常好。”",
+      "answer": "とてもよかったです。",
+      "label": "过去动作修饰",
+      "pattern": "動詞た形＋名詞",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nとてもよかった（　）。",
+      "answer": "です",
+      "label": "过去动作修饰",
+      "pattern": "動詞た形＋名詞",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“把昨天买的伞弄丢了。”",
+      "answer": "きのう買った傘をなくしました。",
+      "label": "过去动作修饰",
+      "pattern": "動詞た形＋名詞",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“忘记了昨天学的词语。”",
+      "answer": "きのう習ったことばを忘れました。",
+      "label": "过去动作修饰",
+      "pattern": "動詞た形＋名詞",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“想要什么样的房子？”",
+      "answer": "どんなうちが欲しいですか。",
+      "label": "希望事物特征",
+      "pattern": "どんな名詞が欲しいですか",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nどんなうちを欲しいですか。",
+      "answer": "どんなうちが欲しいですか。",
+      "label": "希望事物特征",
+      "pattern": "どんな名詞が欲しいですか",
+      "lesson": "022",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nどんなうち（　）欲しいですか。",
+      "answer": "が",
+      "label": "希望事物特征",
+      "pattern": "どんな名詞が欲しいですか",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“想要有宽敞院子的房子。”",
+      "answer": "広い庭があるうちが欲しいです。",
+      "label": "希望事物特征",
+      "pattern": "どんな名詞が欲しいですか",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n広い庭があるうちを欲しいです。",
+      "answer": "広い庭があるうちが欲しいです。",
+      "label": "希望事物特征",
+      "pattern": "どんな名詞が欲しいですか",
+      "lesson": "022",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n広い庭があるうち（　）欲しいです。",
+      "answer": "が",
+      "label": "希望事物特征",
+      "pattern": "どんな名詞が欲しいですか",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“想要什么样的包？”",
+      "answer": "どんなかばんが欲しいですか。",
+      "label": "希望事物特征",
+      "pattern": "どんな名詞が欲しいですか",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nどんなかばんを欲しいですか。",
+      "answer": "どんなかばんが欲しいですか。",
+      "label": "希望事物特征",
+      "pattern": "どんな名詞が欲しいですか",
+      "lesson": "022",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nどんなかばん（　）欲しいですか。",
+      "answer": "が",
+      "label": "希望事物特征",
+      "pattern": "どんな名詞が欲しいですか",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“想要能放电脑的包。”",
+      "answer": "パソコンを入れるかばんが欲しいです。",
+      "label": "希望事物特征",
+      "pattern": "どんな名詞が欲しいですか",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nパソコンを入れるかばんを欲しいです。",
+      "answer": "パソコンを入れるかばんが欲しいです。",
+      "label": "希望事物特征",
+      "pattern": "どんな名詞が欲しいですか",
+      "lesson": "022",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nパソコンを入れるかばん（　）欲しいです。",
+      "answer": "が",
+      "label": "希望事物特征",
+      "pattern": "どんな名詞が欲しいですか",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“想要有游泳池的房子。”",
+      "answer": "プールがあるうちが欲しいです。",
+      "label": "希望事物特征",
+      "pattern": "どんな名詞が欲しいですか",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nプールがあるうちを欲しいです。",
+      "answer": "プールがあるうちが欲しいです。",
+      "label": "希望事物特征",
+      "pattern": "どんな名詞が欲しいですか",
+      "lesson": "022",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nプールがあるうち（　）欲しいです。",
+      "answer": "が",
+      "label": "希望事物特征",
+      "pattern": "どんな名詞が欲しいですか",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这个房间今天可以看吗？”",
+      "answer": "この部屋、きょう見ることができますか。",
+      "label": "共同提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nこの部屋、きょう見ることができ（　）か。",
+      "answer": "ます",
+      "label": "共同提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“可以。现在一起去吧？”",
+      "answer": "ええ。今から行きましょうか。",
+      "label": "共同提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“好的，拜托了。”",
+      "answer": "ええ、お願いします。",
+      "label": "共同提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nええ、お願いし（　）。",
+      "answer": "ます",
+      "label": "共同提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“星期天一起去看足球吗？”",
+      "answer": "日曜日、サッカーを見に行きませんか。",
+      "label": "共同提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n日曜日、サッカーを見を行きませんか。",
+      "answer": "日曜日、サッカーを見に行きませんか。",
+      "label": "共同提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "022",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n日曜日、サッカーを見（　）行きませんか。",
+      "answer": "に",
+      "label": "共同提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“现在一起去看房间吧？”",
+      "answer": "今から部屋を見に行きましょうか。",
+      "label": "共同提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n今から部屋を見を行きましょうか。",
+      "answer": "今から部屋を見に行きましょうか。",
+      "label": "共同提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "022",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n今から部屋を見（　）行きましょうか。",
+      "answer": "に",
+      "label": "共同提议",
+      "pattern": "動詞ます形ましょうか",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“您在找什么样的房间？”",
+      "answer": "どんな部屋をお探しですか。",
+      "label": "租房咨询",
+      "pattern": "どんな部屋をお探しですか",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nどんな部屋をお探し（　）か。",
+      "answer": "です",
+      "label": "租房咨询",
+      "pattern": "どんな部屋をお探しですか",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“嗯，房租大约8万日元，离车站不远的地方比较好。”",
+      "answer": "そうですね。家賃は8万円ぐらいで、駅から遠くない所がいいです。",
+      "label": "租房咨询",
+      "pattern": "どんな部屋をお探しですか",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nそうですね。家賃は8万円ぐらいで、駅から遠くない所がいい（　）。",
+      "answer": "です",
+      "label": "租房咨询",
+      "pattern": "どんな部屋をお探しですか",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“那么，这间怎么样？”",
+      "answer": "では、こちらはいかがですか。",
+      "label": "租房咨询",
+      "pattern": "どんな部屋をお探しですか",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nでは、こちらはいかが（　）か。",
+      "answer": "です",
+      "label": "租房咨询",
+      "pattern": "どんな部屋をお探しですか",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“离车站10分钟，房租83,000日元。”",
+      "answer": "駅から10分で、家賃は83,000円です。",
+      "label": "租房咨询",
+      "pattern": "どんな部屋をお探しですか",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n駅から10分で、家賃は83,000円（　）。",
+      "answer": "です",
+      "label": "租房咨询",
+      "pattern": "どんな部屋をお探しですか",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是带餐厅的厨房和日式房间啊。”",
+      "answer": "ダイニングキッチンと和室ですね。",
+      "label": "租房咨询",
+      "pattern": "どんな部屋をお探しですか",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nダイニングキッチンと和室（　）ね。",
+      "answer": "です",
+      "label": "租房咨询",
+      "pattern": "どんな部屋をお探しですか",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请问，这里是什么？”",
+      "answer": "すみません。ここは何ですか。",
+      "label": "租房咨询",
+      "pattern": "どんな部屋をお探しですか",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nすみません。ここは何（　）か。",
+      "answer": "です",
+      "label": "租房咨询",
+      "pattern": "どんな部屋をお探しですか",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是壁橱。是放被褥的地方。”",
+      "answer": "押し入れです。布団を入れる所ですよ。",
+      "label": "租房咨询",
+      "pattern": "どんな部屋をお探しですか",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n押し入れです。布団を入れる所（　）よ。",
+      "answer": "です",
+      "label": "租房咨询",
+      "pattern": "どんな部屋をお探しですか",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是吗。”",
+      "answer": "そうですか。",
+      "label": "租房咨询",
+      "pattern": "どんな部屋をお探しですか",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nそう（　）か。",
+      "answer": "です",
+      "label": "租房咨询",
+      "pattern": "どんな部屋をお探しですか",
+      "lesson": "022",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这个房间今天能看吗？”",
+      "answer": "この部屋、きょう見ることができますか。",
+      "label": "租房咨询",
+      "pattern": "どんな部屋をお探しですか",
+      "lesson": "022",
+      "type": "translate_zh_to_ja"
+    }
+  ],
+  "training_candidates": [
+    {
+      "text": "ミラーさんのうち。",
+      "label": "名词修饰句",
+      "pattern": "名詞の名詞",
+      "explanation": "名词用「の」修饰后面的名词。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "新しいうち。",
+      "label": "名词修饰句",
+      "pattern": "い形容詞名詞",
+      "explanation": "い形容词直接修饰名词。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きれいなうち。",
+      "label": "名词修饰句",
+      "pattern": "な形容詞な名詞",
+      "explanation": "な形容词保留「な」修饰名词。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "これはミラーさんが作ったケーキです。",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "explanation": "「ミラーさんが作った」修饰「ケーキ」。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あそこにいる人はミラーさんです。",
+      "label": "名词修饰句",
+      "pattern": "普通形＋名詞",
+      "explanation": "「あそこにいる」修饰「人」。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "これはミラーさんが住んでいたうちです。",
+      "label": "名词修饰句",
+      "pattern": "動詞て形いた＋名詞",
+      "explanation": "过去持续状态修饰名词。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんが住んでいたうちは古いです。",
+      "label": "名词修饰句",
+      "pattern": "修飾句＋名詞は形容詞です",
+      "explanation": "被修饰的名词可以作主题。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんが住んでいたうちを買いました。",
+      "label": "名词修饰句",
+      "pattern": "修飾句＋名詞を動詞ました",
+      "explanation": "被修饰的名词可以作宾语。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしはミラーさんが住んでいたうちが好きです。",
+      "label": "名词修饰句",
+      "pattern": "修飾句＋名詞が好きです",
+      "explanation": "被修饰的名词可以作「好き」的对象。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんが住んでいたうちに猫がいました。",
+      "label": "名词修饰句",
+      "pattern": "修飾句＋名詞に名詞がいました",
+      "explanation": "被修饰的名词可以表示存在场所。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ミラーさんが住んでいたうちへ行ったことがあります。",
+      "label": "名词修饰句",
+      "pattern": "修飾句＋名詞へ動詞た形ことがあります",
+      "explanation": "被修饰的名词可以表示移动目的地。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "これはミラーさんが作ったケーキです。",
+      "label": "修饰句主语",
+      "pattern": "名詞が動詞た形＋名詞",
+      "explanation": "修饰句中的主语「ミラーさん」后用「が」。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしはカリナさんがかいた絵が好きです。",
+      "label": "修饰句主语",
+      "pattern": "名詞が動詞た形＋名詞",
+      "explanation": "「カリナさんがかいた」修饰「絵」。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あなたは彼が生まれた所を知っていますか。",
+      "label": "修饰句主语",
+      "pattern": "名詞が動詞た形＋名詞",
+      "explanation": "「彼が」是修饰句中的主语。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "カリナさんがかいた絵はどれですか。",
+      "label": "修饰句主语",
+      "pattern": "修飾句＋名詞はどれですか",
+      "explanation": "询问被修饰名词是哪一个。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あれです。あの海の絵です。",
+      "label": "修饰句主语",
+      "pattern": "指示詞です",
+      "explanation": "用指示词和名词短语回答。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "京都へ行く人。",
+      "label": "人物地点修饰",
+      "pattern": "動詞辞書形＋人",
+      "explanation": "表示将去或平时去京都的人。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "京都へ行かない人。",
+      "label": "人物地点修饰",
+      "pattern": "動詞ない形＋人",
+      "explanation": "表示不去京都的人。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "京都へ行った人。",
+      "label": "人物地点修饰",
+      "pattern": "動詞た形＋人",
+      "explanation": "表示已经去过京都的人。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "京都へ行かなかった人。",
+      "label": "人物地点修饰",
+      "pattern": "動詞なかった形＋人",
+      "explanation": "表示没有去京都的人。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あそこにいる人はミラーさんです。",
+      "label": "人物地点修饰",
+      "pattern": "動詞て形いる＋人",
+      "explanation": "说明在那里的人是谁。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あの着物を着ている人はだれですか。",
+      "label": "人物地点修饰",
+      "pattern": "動詞て形いる＋人",
+      "explanation": "用穿着状态修饰人物。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "木村さんです。",
+      "label": "人物地点修饰",
+      "pattern": "名前です",
+      "explanation": "回答人物姓名。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "山田さん、奥さんに初めて会った所はどこですか。",
+      "label": "人物地点修饰",
+      "pattern": "動詞た形＋所",
+      "explanation": "询问动作发生的地点。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "大阪城です。",
+      "label": "人物地点修饰",
+      "pattern": "場所です",
+      "explanation": "回答地点。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "背が高くて、髪が黒い人。",
+      "label": "特征修饰人物",
+      "pattern": "形容詞句＋人",
+      "explanation": "用两个身体特征修饰人物。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "親切で、きれいな人。",
+      "label": "特征修饰人物",
+      "pattern": "な形容詞で、な形容詞な人",
+      "explanation": "用多个な形容词修饰人物。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "65歳の人。",
+      "label": "特征修饰人物",
+      "pattern": "名詞の人",
+      "explanation": "年龄名词后用「の」修饰人物。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あの髪が長い人です。",
+      "label": "特征修饰人物",
+      "pattern": "名詞が形容詞＋人",
+      "explanation": "用头发长这一特点说明人物。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あの眼鏡をかけている人を知っています。",
+      "label": "特征修饰人物",
+      "pattern": "動詞て形いる＋人",
+      "explanation": "用戴眼镜的状态修饰人物。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "買い物に行く時間がありません。",
+      "label": "内容修饰",
+      "pattern": "動詞辞書形＋時間",
+      "explanation": "说明没有去购物的时间。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしは朝ごはんを食べる時間がありません。",
+      "label": "内容修饰",
+      "pattern": "動詞辞書形＋時間",
+      "explanation": "说明时间的具体用途。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わたしは友達と映画を見る約束があります。",
+      "label": "内容修饰",
+      "pattern": "動詞辞書形＋約束",
+      "explanation": "说明约定的内容。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きょうは市役所へ行く用事があります。",
+      "label": "内容修饰",
+      "pattern": "動詞辞書形＋用事",
+      "explanation": "说明要办的事情。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "日曜日は友達に会う約束があります。",
+      "label": "内容修饰",
+      "pattern": "動詞辞書形＋約束",
+      "explanation": "说明星期天的约定。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "テレビを見る時間がありません。",
+      "label": "内容修饰",
+      "pattern": "動詞辞書形＋時間",
+      "explanation": "说明没有做某事的时间。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "これは万里の長城で撮った写真です。",
+      "label": "过去动作修饰",
+      "pattern": "動詞た形＋名詞",
+      "explanation": "「万里の長城で撮った」修饰「写真」。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "カリナさんがかいた絵はどれですか。",
+      "label": "过去动作修饰",
+      "pattern": "動詞た形＋名詞",
+      "explanation": "「かいた」表示已经画完。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "山田さんと行ったコンサートはどうでしたか。",
+      "label": "过去动作修饰",
+      "pattern": "動詞た形＋名詞",
+      "explanation": "询问参加过的音乐会的感想。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "とてもよかったです。",
+      "label": "过去动作修饰",
+      "pattern": "とてもよかったです",
+      "explanation": "回答过去的感想。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きのう買った傘をなくしました。",
+      "label": "过去动作修饰",
+      "pattern": "動詞た形＋名詞を動詞ました",
+      "explanation": "说明弄丢的是昨天买的伞。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "きのう習ったことばを忘れました。",
+      "label": "过去动作修饰",
+      "pattern": "動詞た形＋名詞を動詞ました",
+      "explanation": "说明忘记的是昨天学的词语。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どんなうちが欲しいですか。",
+      "label": "希望事物特征",
+      "pattern": "どんな名詞が欲しいですか",
+      "explanation": "询问想要什么样的房子。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "広い庭があるうちが欲しいです。",
+      "label": "希望事物特征",
+      "pattern": "修飾句＋名詞が欲しいです",
+      "explanation": "用「有宽敞院子」修饰房子。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どんなかばんが欲しいですか。",
+      "label": "希望事物特征",
+      "pattern": "どんな名詞が欲しいですか",
+      "explanation": "询问想要什么样的包。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "パソコンを入れるかばんが欲しいです。",
+      "label": "希望事物特征",
+      "pattern": "動詞辞書形＋名詞が欲しいです",
+      "explanation": "说明包的用途。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "プールがあるうちが欲しいです。",
+      "label": "希望事物特征",
+      "pattern": "名詞がある＋名詞が欲しいです",
+      "explanation": "说明希望房子里有游泳池。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "この部屋、きょう見ることができますか。",
+      "label": "共同提议",
+      "pattern": "動詞辞書形ことができますか",
+      "explanation": "询问今天是否可以看房。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ええ。今から行きましょうか。",
+      "label": "共同提议",
+      "pattern": "動詞ます形ましょうか",
+      "explanation": "提议双方现在一起去。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ええ、お願いします。",
+      "label": "共同提议",
+      "pattern": "お願いします",
+      "explanation": "接受提议。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "日曜日、サッカーを見に行きませんか。",
+      "label": "共同提议",
+      "pattern": "動詞ます形に行きませんか",
+      "explanation": "邀请对方一起去看足球。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "今から部屋を見に行きましょうか。",
+      "label": "共同提议",
+      "pattern": "動詞ます形に行きましょうか",
+      "explanation": "提议一起去做某事。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どんな部屋をお探しですか。",
+      "label": "租房咨询",
+      "pattern": "どんな名詞をお探しですか",
+      "explanation": "礼貌地询问客人的需求。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そうですね。家賃は8万円ぐらいで、駅から遠くない所がいいです。",
+      "label": "租房咨询",
+      "pattern": "条件で、修飾句＋所がいいです",
+      "explanation": "说明预算和地点要求。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "では、こちらはいかがですか。",
+      "label": "租房咨询",
+      "pattern": "こちらはいかがですか",
+      "explanation": "礼貌地推荐房源。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "駅から10分で、家賃は83,000円です。",
+      "label": "租房咨询",
+      "pattern": "時間で、金額です",
+      "explanation": "说明距离和房租。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ダイニングキッチンと和室ですね。",
+      "label": "租房咨询",
+      "pattern": "名詞と名詞ですね",
+      "explanation": "确认房间配置。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "すみません。ここは何ですか。",
+      "label": "租房咨询",
+      "pattern": "ここは何ですか",
+      "explanation": "询问某个空间是什么。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "押し入れです。布団を入れる所ですよ。",
+      "label": "租房咨询",
+      "pattern": "動詞辞書形＋所です",
+      "explanation": "说明壁橱的用途。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そうですか。",
+      "label": "租房咨询",
+      "pattern": "そうですか",
+      "explanation": "表示理解新信息。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "この部屋、きょう見ることができますか。",
+      "label": "租房咨询",
+      "pattern": "動詞辞書形ことができますか",
+      "explanation": "询问是否可以看房。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ええ。今から行きましょうか。",
+      "label": "租房咨询",
+      "pattern": "動詞ます形ましょうか",
+      "explanation": "提议现在一起去。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ええ、お願いします。",
+      "label": "租房咨询",
+      "pattern": "お願いします",
+      "explanation": "接受对方提议。",
+      "lesson": "022",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    }
+  ],
+  "notes": [
+    "Incremental import batch: 20260802_122054_44f0795b",
+    "Exercises regenerated from structured examples."
+  ]
+}

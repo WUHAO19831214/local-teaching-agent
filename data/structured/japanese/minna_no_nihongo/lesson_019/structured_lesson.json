@@ -1,0 +1,2119 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "019",
+  "title": "相撲を見たことがあります",
+  "source_files": [
+    "lesson007.md"
+  ],
+  "vocabulary": [
+    {
+      "word": "相撲",
+      "reading": "すもう",
+      "meaning": "相扑",
+      "part_of_speech": "名词",
+      "lesson": "019",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "日",
+      "reading": "ひ",
+      "meaning": "日子",
+      "part_of_speech": "名词",
+      "lesson": "019",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "だんだん",
+      "reading": "だんだん",
+      "meaning": "渐渐",
+      "part_of_speech": "副词",
+      "lesson": "019",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "なります",
+      "reading": "なります",
+      "meaning": "变成；成为",
+      "part_of_speech": "动词",
+      "lesson": "019",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "一度",
+      "reading": "いちど",
+      "meaning": "一次",
+      "part_of_speech": "名词・副词",
+      "lesson": "019",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "一度も",
+      "reading": "いちども",
+      "meaning": "一次也〜",
+      "part_of_speech": "副词",
+      "lesson": "019",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お茶",
+      "reading": "おちゃ",
+      "meaning": "茶",
+      "part_of_speech": "名词",
+      "lesson": "019",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "調子",
+      "reading": "ちょうし",
+      "meaning": "情况；状态",
+      "part_of_speech": "名词",
+      "lesson": "019",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "調子がいい",
+      "reading": "ちょうしがいい",
+      "meaning": "状态好",
+      "part_of_speech": "句子",
+      "lesson": "019",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "調子が悪い",
+      "reading": "ちょうしがわるい",
+      "meaning": "状态不好",
+      "part_of_speech": "句子",
+      "lesson": "019",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "おかげさまで",
+      "reading": "おかげさまで",
+      "meaning": "托您的福",
+      "part_of_speech": "寒暄语",
+      "lesson": "019",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ダイエット",
+      "reading": "ダイエット",
+      "meaning": "减肥",
+      "part_of_speech": "名词",
+      "lesson": "019",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "乾杯します",
+      "reading": "かんぱいします",
+      "meaning": "干杯",
+      "part_of_speech": "动词",
+      "lesson": "019",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "でも",
+      "reading": "でも",
+      "meaning": "不过；但是",
+      "part_of_speech": "接续词",
+      "lesson": "019",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "無理",
+      "reading": "むり",
+      "meaning": "勉强；不合理",
+      "part_of_speech": "な形容词",
+      "lesson": "019",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "体にいい",
+      "reading": "からだにいい",
+      "meaning": "对身体好",
+      "part_of_speech": "句子",
+      "lesson": "019",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "登ります",
+      "reading": "のぼります",
+      "meaning": "登；上",
+      "part_of_speech": "动词",
+      "lesson": "019",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "東京スカイツリー",
+      "reading": "とうきょうスカイツリー",
+      "meaning": "东京晴空塔",
+      "part_of_speech": "名词",
+      "lesson": "019",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "泊まります",
+      "reading": "とまります",
+      "meaning": "住；住宿",
+      "part_of_speech": "动词",
+      "lesson": "019",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ホテルに泊まります",
+      "reading": "ホテルにとまります",
+      "meaning": "住酒店",
+      "part_of_speech": "词组",
+      "lesson": "019",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "掃除します",
+      "reading": "そうじします",
+      "meaning": "打扫",
+      "part_of_speech": "动词",
+      "lesson": "019",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "洗濯します",
+      "reading": "せんたくします",
+      "meaning": "洗衣服",
+      "part_of_speech": "动词",
+      "lesson": "019",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ゴルフ",
+      "reading": "ゴルフ",
+      "meaning": "高尔夫球",
+      "part_of_speech": "名词",
+      "lesson": "019",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "練習",
+      "reading": "れんしゅう",
+      "meaning": "练习",
+      "part_of_speech": "名词",
+      "lesson": "019",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "強い",
+      "reading": "つよい",
+      "meaning": "强",
+      "part_of_speech": "い形容词",
+      "lesson": "019",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "弱い",
+      "reading": "よわい",
+      "meaning": "弱",
+      "part_of_speech": "い形容词",
+      "lesson": "019",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "眠い",
+      "reading": "ねむい",
+      "meaning": "困",
+      "part_of_speech": "い形容词",
+      "lesson": "019",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "もうすぐ",
+      "reading": "もうすぐ",
+      "meaning": "马上；快要",
+      "part_of_speech": "副词",
+      "lesson": "019",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "静岡県",
+      "reading": "しずおかけん",
+      "meaning": "静冈县",
+      "part_of_speech": "名词",
+      "lesson": "019",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "葛飾北斎",
+      "reading": "かつしかほくさい",
+      "meaning": "葛饰北斋",
+      "part_of_speech": "名词",
+      "lesson": "019",
+      "source": "lesson007.md"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "た形变化",
+      "pattern": "動詞た形",
+      "explanation": "以「た」或「だ」结尾的动词活用形叫做「た形」。「た形」的变化方式是把「て形」中的「て」「で」分别变成「た」「だ」。",
+      "examples": [
+        "書いて。",
+        "書いた。",
+        "飲んで。",
+        "飲んだ。",
+        "食べて。",
+        "食べた。",
+        "来て。",
+        "来た。",
+        "して。",
+        "した。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "019"
+    },
+    {
+      "label": "经历表达",
+      "pattern": "動詞た形ことがあります",
+      "explanation": "这一句型用于叙述过去曾经经历或体验过的事情。询问是否有过某种经历时，用「動詞た形ことがありますか」。如果只是单纯叙述过去某个时间做了某件事，则使用普通的过去式。",
+      "examples": [
+        "相撲を見たことがあります。",
+        "馬に乗ったことがあります。",
+        "北海道へ行ったことがありますか。",
+        "はい、一度あります。2年まえに、友達と行きました。",
+        "馬に乗ったことがありますか。",
+        "いいえ、一度もありません。ぜひ乗りたいです。",
+        "去年北海道で馬に乗りました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "019"
+    },
+    {
+      "label": "代表性列举",
+      "pattern": "動詞た形り、動詞た形りします",
+      "explanation": "列举几个具有代表性的动作时，使用「動詞た形り、動詞た形りします」。这一句型列举的动作之间没有时间先后关系。整个句子的时态由句尾的「します」「しました」「したいです」等决定。",
+      "examples": [
+        "休みの日はテニスをしたり、散歩に行ったりします。",
+        "日曜日はテニスをしたり、映画を見たりします。",
+        "日曜日はテニスをしたり、映画を見たりしました。",
+        "冬休みは何をしましたか。",
+        "京都のお寺や神社を見たり、友達とパーティーをしたりしました。",
+        "日本で何をしたいですか。",
+        "旅行したり、お茶を習ったりしたいです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "019"
+    },
+    {
+      "label": "动作列举区别",
+      "pattern": "動詞て形、動詞／動詞た形り、動詞た形りします",
+      "explanation": "「動詞て形、動詞」按照时间顺序叙述连续发生的动作。「動詞た形り、動詞た形りします」只是列举几个具有代表性的动作，动作之间没有时间先后关系。",
+      "examples": [
+        "日曜日はテニスをして、映画を見ました。",
+        "日曜日はテニスをしたり、映画を見たりしました。",
+        "朝起きて、ごはんを食べて、会社へ行きます。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "019"
+    },
+    {
+      "label": "い形容词变化",
+      "pattern": "い形容詞くなります",
+      "explanation": "「なります」表示状态发生变化。い形容词去掉词尾「い」，后接「くなります」。",
+      "examples": [
+        "これからだんだん暑くなります。",
+        "寒いです。",
+        "寒くなります。",
+        "体の調子はどうですか。",
+        "おかげさまでよくなりました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "019"
+    },
+    {
+      "label": "な形容词变化",
+      "pattern": "な形容詞になります",
+      "explanation": "な形容词表示状态变化时，去掉「な」，后接「になります」。",
+      "examples": [
+        "元気になります。",
+        "日本語が上手になりましたね。",
+        "ありがとうございます。でも、まだまだです。",
+        "町がにぎやかになりました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "019"
+    },
+    {
+      "label": "名词变化",
+      "pattern": "名詞になります",
+      "explanation": "名词后接「になります」，表示身份、年龄或状态变成某种情况。",
+      "examples": [
+        "25歳になります。",
+        "テレーザちゃんは何になりたいですか。",
+        "医者になりたいです。",
+        "もうすぐ春になります。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "019"
+    },
+    {
+      "label": "次数表达",
+      "pattern": "一度あります／一度もありません",
+      "explanation": "「一度」表示一次。「一度も」后接否定形，表示一次也没有。",
+      "examples": [
+        "北海道へ行ったことがありますか。",
+        "はい、一度あります。",
+        "馬に乗ったことがありますか。",
+        "いいえ、一度もありません。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "019"
+    },
+    {
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "explanation": "谈论减肥方法时，可以使用「動詞た形り、動詞た形りしました」列举做过的事情。表示某种行为对身体好或不好时，可以说「体にいいです」「体によくないです」。",
+      "examples": [
+        "乾杯。",
+        "マリアさん、あまり食べませんね。",
+        "ええ。きのうからダイエットをしています。",
+        "そうですか。わたしもダイエットをしたことがあります。",
+        "どんなダイエットですか。",
+        "毎日りんごだけ食べたり、お茶をたくさん飲んだりしました。",
+        "でも、無理なダイエットは体によくないですね。",
+        "そうですね。",
+        "マリアさん、このアイスクリーム、おいしいですよ。",
+        "そうですか。",
+        "ダイエットはまたあしたからします。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "019"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "書いて。",
+      "meaning": "写。",
+      "label": "た形变化",
+      "pattern": "動詞た形",
+      "lesson": "019",
+      "source_section": "た形变化"
+    },
+    {
+      "sentence": "書いた。",
+      "meaning": "写了。",
+      "label": "た形变化",
+      "pattern": "動詞た形",
+      "lesson": "019",
+      "source_section": "た形变化"
+    },
+    {
+      "sentence": "飲んで。",
+      "meaning": "喝。",
+      "label": "た形变化",
+      "pattern": "動詞た形",
+      "lesson": "019",
+      "source_section": "た形变化"
+    },
+    {
+      "sentence": "飲んだ。",
+      "meaning": "喝了。",
+      "label": "た形变化",
+      "pattern": "動詞た形",
+      "lesson": "019",
+      "source_section": "た形变化"
+    },
+    {
+      "sentence": "食べて。",
+      "meaning": "吃。",
+      "label": "た形变化",
+      "pattern": "動詞た形",
+      "lesson": "019",
+      "source_section": "た形变化"
+    },
+    {
+      "sentence": "食べた。",
+      "meaning": "吃了。",
+      "label": "た形变化",
+      "pattern": "動詞た形",
+      "lesson": "019",
+      "source_section": "た形变化"
+    },
+    {
+      "sentence": "来て。",
+      "meaning": "来。",
+      "label": "た形变化",
+      "pattern": "動詞た形",
+      "lesson": "019",
+      "source_section": "た形变化"
+    },
+    {
+      "sentence": "来た。",
+      "meaning": "来了。",
+      "label": "た形变化",
+      "pattern": "動詞た形",
+      "lesson": "019",
+      "source_section": "た形变化"
+    },
+    {
+      "sentence": "して。",
+      "meaning": "做。",
+      "label": "た形变化",
+      "pattern": "動詞た形",
+      "lesson": "019",
+      "source_section": "た形变化"
+    },
+    {
+      "sentence": "した。",
+      "meaning": "做了。",
+      "label": "た形变化",
+      "pattern": "動詞た形",
+      "lesson": "019",
+      "source_section": "た形变化"
+    },
+    {
+      "sentence": "相撲を見たことがあります。",
+      "meaning": "看过相扑。",
+      "label": "经历表达",
+      "pattern": "動詞た形ことがあります",
+      "lesson": "019",
+      "source_section": "经历表达"
+    },
+    {
+      "sentence": "馬に乗ったことがあります。",
+      "meaning": "骑过马。",
+      "label": "经历表达",
+      "pattern": "動詞た形ことがあります",
+      "lesson": "019",
+      "source_section": "经历表达"
+    },
+    {
+      "sentence": "北海道へ行ったことがありますか。",
+      "meaning": "去过北海道吗？",
+      "label": "经历表达",
+      "pattern": "動詞た形ことがあります",
+      "lesson": "019",
+      "source_section": "经历表达"
+    },
+    {
+      "sentence": "はい、一度あります。2年まえに、友達と行きました。",
+      "meaning": "是的，去过一次。两年前和朋友一起去了。",
+      "label": "经历表达",
+      "pattern": "動詞た形ことがあります",
+      "lesson": "019",
+      "source_section": "经历表达"
+    },
+    {
+      "sentence": "馬に乗ったことがありますか。",
+      "meaning": "骑过马吗？",
+      "label": "经历表达",
+      "pattern": "動詞た形ことがあります",
+      "lesson": "019",
+      "source_section": "经历表达"
+    },
+    {
+      "sentence": "いいえ、一度もありません。ぜひ乗りたいです。",
+      "meaning": "不，一次也没有。很想骑一次。",
+      "label": "经历表达",
+      "pattern": "動詞た形ことがあります",
+      "lesson": "019",
+      "source_section": "经历表达"
+    },
+    {
+      "sentence": "去年北海道で馬に乗りました。",
+      "meaning": "去年在北海道骑了马。",
+      "label": "经历表达",
+      "pattern": "動詞た形ことがあります",
+      "lesson": "019",
+      "source_section": "经历表达"
+    },
+    {
+      "sentence": "休みの日はテニスをしたり、散歩に行ったりします。",
+      "meaning": "休息日打打网球，散散步。",
+      "label": "代表性列举",
+      "pattern": "動詞た形り、動詞た形りします",
+      "lesson": "019",
+      "source_section": "代表性列举"
+    },
+    {
+      "sentence": "日曜日はテニスをしたり、映画を見たりします。",
+      "meaning": "星期天打打网球，看看电影。",
+      "label": "代表性列举",
+      "pattern": "動詞た形り、動詞た形りします",
+      "lesson": "019",
+      "source_section": "代表性列举"
+    },
+    {
+      "sentence": "日曜日はテニスをしたり、映画を見たりしました。",
+      "meaning": "星期天打了网球，看了电影等。",
+      "label": "代表性列举",
+      "pattern": "動詞た形り、動詞た形りします",
+      "lesson": "019",
+      "source_section": "代表性列举"
+    },
+    {
+      "sentence": "冬休みは何をしましたか。",
+      "meaning": "寒假做了什么？",
+      "label": "代表性列举",
+      "pattern": "動詞た形り、動詞た形りします",
+      "lesson": "019",
+      "source_section": "代表性列举"
+    },
+    {
+      "sentence": "京都のお寺や神社を見たり、友達とパーティーをしたりしました。",
+      "meaning": "参观了京都的寺庙、神社，还和朋友开了聚会等。",
+      "label": "代表性列举",
+      "pattern": "動詞た形り、動詞た形りします",
+      "lesson": "019",
+      "source_section": "代表性列举"
+    },
+    {
+      "sentence": "日本で何をしたいですか。",
+      "meaning": "想在日本做什么？",
+      "label": "代表性列举",
+      "pattern": "動詞た形り、動詞た形りします",
+      "lesson": "019",
+      "source_section": "代表性列举"
+    },
+    {
+      "sentence": "旅行したり、お茶を習ったりしたいです。",
+      "meaning": "想旅行、学茶道等。",
+      "label": "代表性列举",
+      "pattern": "動詞た形り、動詞た形りします",
+      "lesson": "019",
+      "source_section": "代表性列举"
+    },
+    {
+      "sentence": "日曜日はテニスをして、映画を見ました。",
+      "meaning": "星期天打完网球后去看了电影。",
+      "label": "动作列举区别",
+      "pattern": "動詞て形、動詞／動詞た形り、動詞た形りします",
+      "lesson": "019",
+      "source_section": "动作列举区别"
+    },
+    {
+      "sentence": "日曜日はテニスをしたり、映画を見たりしました。",
+      "meaning": "星期天打了网球、看了电影等。",
+      "label": "动作列举区别",
+      "pattern": "動詞て形、動詞／動詞た形り、動詞た形りします",
+      "lesson": "019",
+      "source_section": "动作列举区别"
+    },
+    {
+      "sentence": "朝起きて、ごはんを食べて、会社へ行きます。",
+      "meaning": "早上起床，吃饭，然后去公司。",
+      "label": "动作列举区别",
+      "pattern": "動詞て形、動詞／動詞た形り、動詞た形りします",
+      "lesson": "019",
+      "source_section": "动作列举区别"
+    },
+    {
+      "sentence": "これからだんだん暑くなります。",
+      "meaning": "从现在开始会渐渐变热。",
+      "label": "い形容词变化",
+      "pattern": "い形容詞くなります",
+      "lesson": "019",
+      "source_section": "い形容词变化"
+    },
+    {
+      "sentence": "寒いです。",
+      "meaning": "冷。",
+      "label": "い形容词变化",
+      "pattern": "い形容詞くなります",
+      "lesson": "019",
+      "source_section": "い形容词变化"
+    },
+    {
+      "sentence": "寒くなります。",
+      "meaning": "变冷。",
+      "label": "い形容词变化",
+      "pattern": "い形容詞くなります",
+      "lesson": "019",
+      "source_section": "い形容词变化"
+    },
+    {
+      "sentence": "体の調子はどうですか。",
+      "meaning": "身体状况怎么样？",
+      "label": "い形容词变化",
+      "pattern": "い形容詞くなります",
+      "lesson": "019",
+      "source_section": "い形容词变化"
+    },
+    {
+      "sentence": "おかげさまでよくなりました。",
+      "meaning": "托您的福，已经好起来了。",
+      "label": "い形容词变化",
+      "pattern": "い形容詞くなります",
+      "lesson": "019",
+      "source_section": "い形容词变化"
+    },
+    {
+      "sentence": "元気になります。",
+      "meaning": "恢复健康。",
+      "label": "な形容词变化",
+      "pattern": "な形容詞になります",
+      "lesson": "019",
+      "source_section": "な形容词变化"
+    },
+    {
+      "sentence": "日本語が上手になりましたね。",
+      "meaning": "日语变得很熟练了啊。",
+      "label": "な形容词变化",
+      "pattern": "な形容詞になります",
+      "lesson": "019",
+      "source_section": "な形容词变化"
+    },
+    {
+      "sentence": "ありがとうございます。でも、まだまだです。",
+      "meaning": "谢谢。不过还差得远。",
+      "label": "な形容词变化",
+      "pattern": "な形容詞になります",
+      "lesson": "019",
+      "source_section": "な形容词变化"
+    },
+    {
+      "sentence": "町がにぎやかになりました。",
+      "meaning": "城市变热闹了。",
+      "label": "な形容词变化",
+      "pattern": "な形容詞になります",
+      "lesson": "019",
+      "source_section": "な形容词变化"
+    },
+    {
+      "sentence": "25歳になります。",
+      "meaning": "满25岁。",
+      "label": "名词变化",
+      "pattern": "名詞になります",
+      "lesson": "019",
+      "source_section": "名词变化"
+    },
+    {
+      "sentence": "テレーザちゃんは何になりたいですか。",
+      "meaning": "特蕾莎想成为什么？",
+      "label": "名词变化",
+      "pattern": "名詞になります",
+      "lesson": "019",
+      "source_section": "名词变化"
+    },
+    {
+      "sentence": "医者になりたいです。",
+      "meaning": "想成为医生。",
+      "label": "名词变化",
+      "pattern": "名詞になります",
+      "lesson": "019",
+      "source_section": "名词变化"
+    },
+    {
+      "sentence": "もうすぐ春になります。",
+      "meaning": "马上就要到春天了。",
+      "label": "名词变化",
+      "pattern": "名詞になります",
+      "lesson": "019",
+      "source_section": "名词变化"
+    },
+    {
+      "sentence": "北海道へ行ったことがありますか。",
+      "meaning": "去过北海道吗？",
+      "label": "次数表达",
+      "pattern": "一度あります／一度もありません",
+      "lesson": "019",
+      "source_section": "次数表达"
+    },
+    {
+      "sentence": "はい、一度あります。",
+      "meaning": "是的，去过一次。",
+      "label": "次数表达",
+      "pattern": "一度あります／一度もありません",
+      "lesson": "019",
+      "source_section": "次数表达"
+    },
+    {
+      "sentence": "馬に乗ったことがありますか。",
+      "meaning": "骑过马吗？",
+      "label": "次数表达",
+      "pattern": "一度あります／一度もありません",
+      "lesson": "019",
+      "source_section": "次数表达"
+    },
+    {
+      "sentence": "いいえ、一度もありません。",
+      "meaning": "不，一次也没有。",
+      "label": "次数表达",
+      "pattern": "一度あります／一度もありません",
+      "lesson": "019",
+      "source_section": "次数表达"
+    },
+    {
+      "sentence": "乾杯。",
+      "meaning": "干杯。",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "source_section": "饮食与健康"
+    },
+    {
+      "sentence": "マリアさん、あまり食べませんね。",
+      "meaning": "玛丽亚，你吃得不多啊。",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "source_section": "饮食与健康"
+    },
+    {
+      "sentence": "ええ。きのうからダイエットをしています。",
+      "meaning": "是的。从昨天开始在减肥。",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "source_section": "饮食与健康"
+    },
+    {
+      "sentence": "そうですか。わたしもダイエットをしたことがあります。",
+      "meaning": "是吗。我也减过肥。",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "source_section": "饮食与健康"
+    },
+    {
+      "sentence": "どんなダイエットですか。",
+      "meaning": "是什么样的减肥方法？",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "source_section": "饮食与健康"
+    },
+    {
+      "sentence": "毎日りんごだけ食べたり、お茶をたくさん飲んだりしました。",
+      "meaning": "每天只吃苹果、喝很多茶等。",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "source_section": "饮食与健康"
+    },
+    {
+      "sentence": "でも、無理なダイエットは体によくないですね。",
+      "meaning": "但是，勉强的减肥对身体不好啊。",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "source_section": "饮食与健康"
+    },
+    {
+      "sentence": "そうですね。",
+      "meaning": "是啊。",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "source_section": "饮食与健康"
+    },
+    {
+      "sentence": "マリアさん、このアイスクリーム、おいしいですよ。",
+      "meaning": "玛丽亚，这个冰激凌很好吃哦。",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "source_section": "饮食与健康"
+    },
+    {
+      "sentence": "そうですか。",
+      "meaning": "是吗。",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "source_section": "饮食与健康"
+    },
+    {
+      "sentence": "ダイエットはまたあしたからします。",
+      "meaning": "减肥还是从明天再开始吧。",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "source_section": "饮食与健康"
+    }
+  ],
+  "dialogues": [],
+  "exercises": [
+    {
+      "prompt": "请把下面中文翻译成日语：\n“写。”",
+      "answer": "書いて。",
+      "label": "た形变化",
+      "pattern": "動詞た形",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“写了。”",
+      "answer": "書いた。",
+      "label": "た形变化",
+      "pattern": "動詞た形",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“喝。”",
+      "answer": "飲んで。",
+      "label": "た形变化",
+      "pattern": "動詞た形",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“喝了。”",
+      "answer": "飲んだ。",
+      "label": "た形变化",
+      "pattern": "動詞た形",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“吃。”",
+      "answer": "食べて。",
+      "label": "た形变化",
+      "pattern": "動詞た形",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“吃了。”",
+      "answer": "食べた。",
+      "label": "た形变化",
+      "pattern": "動詞た形",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“来。”",
+      "answer": "来て。",
+      "label": "た形变化",
+      "pattern": "動詞た形",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“来了。”",
+      "answer": "来た。",
+      "label": "た形变化",
+      "pattern": "動詞た形",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“做。”",
+      "answer": "して。",
+      "label": "た形变化",
+      "pattern": "動詞た形",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“做了。”",
+      "answer": "した。",
+      "label": "た形变化",
+      "pattern": "動詞た形",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“看过相扑。”",
+      "answer": "相撲を見たことがあります。",
+      "label": "经历表达",
+      "pattern": "動詞た形ことがあります",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n相撲を見たことがあり（　）。",
+      "answer": "ます",
+      "label": "经历表达",
+      "pattern": "動詞た形ことがあります",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“骑过马。”",
+      "answer": "馬に乗ったことがあります。",
+      "label": "经历表达",
+      "pattern": "動詞た形ことがあります",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n馬に乗ったことがあり（　）。",
+      "answer": "ます",
+      "label": "经历表达",
+      "pattern": "動詞た形ことがあります",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“去过北海道吗？”",
+      "answer": "北海道へ行ったことがありますか。",
+      "label": "经历表达",
+      "pattern": "動詞た形ことがあります",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n北海道へ行ったことがあり（　）か。",
+      "answer": "ます",
+      "label": "经历表达",
+      "pattern": "動詞た形ことがあります",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是的，去过一次。两年前和朋友一起去了。”",
+      "answer": "はい、一度あります。2年まえに、友達と行きました。",
+      "label": "经历表达",
+      "pattern": "動詞た形ことがあります",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“骑过马吗？”",
+      "answer": "馬に乗ったことがありますか。",
+      "label": "经历表达",
+      "pattern": "動詞た形ことがあります",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n馬に乗ったことがあり（　）か。",
+      "answer": "ます",
+      "label": "经历表达",
+      "pattern": "動詞た形ことがあります",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，一次也没有。很想骑一次。”",
+      "answer": "いいえ、一度もありません。ぜひ乗りたいです。",
+      "label": "经历表达",
+      "pattern": "動詞た形ことがあります",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nいいえ、一度もありません。ぜひ乗りますたいです。",
+      "answer": "いいえ、一度もありません。ぜひ乗りたいです。",
+      "label": "经历表达",
+      "pattern": "動詞た形ことがあります",
+      "lesson": "019",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいいえ、一度もありません。ぜひ乗り（　）。",
+      "answer": "たいです",
+      "label": "经历表达",
+      "pattern": "動詞た形ことがあります",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“去年在北海道骑了马。”",
+      "answer": "去年北海道で馬に乗りました。",
+      "label": "经历表达",
+      "pattern": "動詞た形ことがあります",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“休息日打打网球，散散步。”",
+      "answer": "休みの日はテニスをしたり、散歩に行ったりします。",
+      "label": "代表性列举",
+      "pattern": "動詞た形り、動詞た形りします",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n休みの日はテニスをしたり、散歩に行ったりし（　）。",
+      "answer": "ます",
+      "label": "代表性列举",
+      "pattern": "動詞た形り、動詞た形りします",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“星期天打打网球，看看电影。”",
+      "answer": "日曜日はテニスをしたり、映画を見たりします。",
+      "label": "代表性列举",
+      "pattern": "動詞た形り、動詞た形りします",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n日曜日はテニスをしたり、映画を見たりし（　）。",
+      "answer": "ます",
+      "label": "代表性列举",
+      "pattern": "動詞た形り、動詞た形りします",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“星期天打了网球，看了电影等。”",
+      "answer": "日曜日はテニスをしたり、映画を見たりしました。",
+      "label": "代表性列举",
+      "pattern": "動詞た形り、動詞た形りします",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“寒假做了什么？”",
+      "answer": "冬休みは何をしましたか。",
+      "label": "代表性列举",
+      "pattern": "動詞た形り、動詞た形りします",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“参观了京都的寺庙、神社，还和朋友开了聚会等。”",
+      "answer": "京都のお寺や神社を見たり、友達とパーティーをしたりしました。",
+      "label": "代表性列举",
+      "pattern": "動詞た形り、動詞た形りします",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“想在日本做什么？”",
+      "answer": "日本で何をしたいですか。",
+      "label": "代表性列举",
+      "pattern": "動詞た形り、動詞た形りします",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n日本で何をしますたいですか。",
+      "answer": "日本で何をしたいですか。",
+      "label": "代表性列举",
+      "pattern": "動詞た形り、動詞た形りします",
+      "lesson": "019",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n日本で何をし（　）か。",
+      "answer": "たいです",
+      "label": "代表性列举",
+      "pattern": "動詞た形り、動詞た形りします",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“想旅行、学茶道等。”",
+      "answer": "旅行したり、お茶を習ったりしたいです。",
+      "label": "代表性列举",
+      "pattern": "動詞た形り、動詞た形りします",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n旅行したり、お茶を習ったりしますたいです。",
+      "answer": "旅行したり、お茶を習ったりしたいです。",
+      "label": "代表性列举",
+      "pattern": "動詞た形り、動詞た形りします",
+      "lesson": "019",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n旅行したり、お茶を習ったりし（　）。",
+      "answer": "たいです",
+      "label": "代表性列举",
+      "pattern": "動詞た形り、動詞た形りします",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“星期天打完网球后去看了电影。”",
+      "answer": "日曜日はテニスをして、映画を見ました。",
+      "label": "动作列举区别",
+      "pattern": "動詞て形、動詞／動詞た形り、動詞た形りします",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“星期天打了网球、看了电影等。”",
+      "answer": "日曜日はテニスをしたり、映画を見たりしました。",
+      "label": "动作列举区别",
+      "pattern": "動詞て形、動詞／動詞た形り、動詞た形りします",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“早上起床，吃饭，然后去公司。”",
+      "answer": "朝起きて、ごはんを食べて、会社へ行きます。",
+      "label": "动作列举区别",
+      "pattern": "動詞て形、動詞／動詞た形り、動詞た形りします",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n朝起きて、ごはんを食べて、会社を行きます。",
+      "answer": "朝起きて、ごはんを食べて、会社へ行きます。",
+      "label": "动作列举区别",
+      "pattern": "動詞て形、動詞／動詞た形り、動詞た形りします",
+      "lesson": "019",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n朝起きて、ごはんを食べて、会社（　）行きます。",
+      "answer": "へ",
+      "label": "动作列举区别",
+      "pattern": "動詞て形、動詞／動詞た形り、動詞た形りします",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“从现在开始会渐渐变热。”",
+      "answer": "これからだんだん暑くなります。",
+      "label": "い形容词变化",
+      "pattern": "い形容詞くなります",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nこれからだんだん暑くなり（　）。",
+      "answer": "ます",
+      "label": "い形容词变化",
+      "pattern": "い形容詞くなります",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“冷。”",
+      "answer": "寒いです。",
+      "label": "い形容词变化",
+      "pattern": "い形容詞くなります",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n寒い（　）。",
+      "answer": "です",
+      "label": "い形容词变化",
+      "pattern": "い形容詞くなります",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“变冷。”",
+      "answer": "寒くなります。",
+      "label": "い形容词变化",
+      "pattern": "い形容詞くなります",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n寒くなり（　）。",
+      "answer": "ます",
+      "label": "い形容词变化",
+      "pattern": "い形容詞くなります",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“身体状况怎么样？”",
+      "answer": "体の調子はどうですか。",
+      "label": "い形容词变化",
+      "pattern": "い形容詞くなります",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n体の調子はどう（　）か。",
+      "answer": "です",
+      "label": "い形容词变化",
+      "pattern": "い形容詞くなります",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“托您的福，已经好起来了。”",
+      "answer": "おかげさまでよくなりました。",
+      "label": "い形容词变化",
+      "pattern": "い形容詞くなります",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“恢复健康。”",
+      "answer": "元気になります。",
+      "label": "な形容词变化",
+      "pattern": "な形容詞になります",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n元気になり（　）。",
+      "answer": "ます",
+      "label": "な形容词变化",
+      "pattern": "な形容詞になります",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“日语变得很熟练了啊。”",
+      "answer": "日本語が上手になりましたね。",
+      "label": "な形容词变化",
+      "pattern": "な形容詞になります",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“谢谢。不过还差得远。”",
+      "answer": "ありがとうございます。でも、まだまだです。",
+      "label": "な形容词变化",
+      "pattern": "な形容詞になります",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nありがとうございます。でも、まだまだ（　）。",
+      "answer": "です",
+      "label": "な形容词变化",
+      "pattern": "な形容詞になります",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“城市变热闹了。”",
+      "answer": "町がにぎやかになりました。",
+      "label": "な形容词变化",
+      "pattern": "な形容詞になります",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“满25岁。”",
+      "answer": "25歳になります。",
+      "label": "名词变化",
+      "pattern": "名詞になります",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n25歳になり（　）。",
+      "answer": "ます",
+      "label": "名词变化",
+      "pattern": "名詞になります",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“特蕾莎想成为什么？”",
+      "answer": "テレーザちゃんは何になりたいですか。",
+      "label": "名词变化",
+      "pattern": "名詞になります",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nテレーザちゃんは何になりますたいですか。",
+      "answer": "テレーザちゃんは何になりたいですか。",
+      "label": "名词变化",
+      "pattern": "名詞になります",
+      "lesson": "019",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nテレーザちゃんは何になり（　）か。",
+      "answer": "たいです",
+      "label": "名词变化",
+      "pattern": "名詞になります",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“想成为医生。”",
+      "answer": "医者になりたいです。",
+      "label": "名词变化",
+      "pattern": "名詞になります",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n医者になりますたいです。",
+      "answer": "医者になりたいです。",
+      "label": "名词变化",
+      "pattern": "名詞になります",
+      "lesson": "019",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n医者になり（　）。",
+      "answer": "たいです",
+      "label": "名词变化",
+      "pattern": "名詞になります",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“马上就要到春天了。”",
+      "answer": "もうすぐ春になります。",
+      "label": "名词变化",
+      "pattern": "名詞になります",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nもうすぐ春になり（　）。",
+      "answer": "ます",
+      "label": "名词变化",
+      "pattern": "名詞になります",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是的，去过一次。”",
+      "answer": "はい、一度あります。",
+      "label": "次数表达",
+      "pattern": "一度あります／一度もありません",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nはい、一度あり（　）。",
+      "answer": "ます",
+      "label": "次数表达",
+      "pattern": "一度あります／一度もありません",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不，一次也没有。”",
+      "answer": "いいえ、一度もありません。",
+      "label": "次数表达",
+      "pattern": "一度あります／一度もありません",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいいえ、一度もあり（　）。",
+      "answer": "ません",
+      "label": "次数表达",
+      "pattern": "一度あります／一度もありません",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“干杯。”",
+      "answer": "乾杯。",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“玛丽亚，你吃得不多啊。”",
+      "answer": "マリアさん、あまり食べませんね。",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nマリアさん、あまり食べ（　）ね。",
+      "answer": "ません",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是的。从昨天开始在减肥。”",
+      "answer": "ええ。きのうからダイエットをしています。",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nええ。きのうからダイエットをしてい（　）。",
+      "answer": "ます",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是吗。我也减过肥。”",
+      "answer": "そうですか。わたしもダイエットをしたことがあります。",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nそうですか。わたしもダイエットをしたことがあり（　）。",
+      "answer": "ます",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是什么样的减肥方法？”",
+      "answer": "どんなダイエットですか。",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nどんなダイエット（　）か。",
+      "answer": "です",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“每天只吃苹果、喝很多茶等。”",
+      "answer": "毎日りんごだけ食べたり、お茶をたくさん飲んだりしました。",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“但是，勉强的减肥对身体不好啊。”",
+      "answer": "でも、無理なダイエットは体によくないですね。",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nでも、無理なダイエットは体によくない（　）ね。",
+      "answer": "です",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是啊。”",
+      "answer": "そうですね。",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nそう（　）ね。",
+      "answer": "です",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“玛丽亚，这个冰激凌很好吃哦。”",
+      "answer": "マリアさん、このアイスクリーム、おいしいですよ。",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nマリアさん、このアイスクリーム、おいしい（　）よ。",
+      "answer": "です",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是吗。”",
+      "answer": "そうですか。",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nそう（　）か。",
+      "answer": "です",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“减肥还是从明天再开始吧。”",
+      "answer": "ダイエットはまたあしたからします。",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nダイエットはまたあしたからし（　）。",
+      "answer": "ます",
+      "label": "饮食与健康",
+      "pattern": "ダイエットはあしたからします",
+      "lesson": "019",
+      "type": "fill_blank"
+    }
+  ],
+  "training_candidates": [
+    {
+      "text": "書いて。",
+      "label": "た形变化",
+      "pattern": "動詞て形",
+      "explanation": "「書いて」是「書きます」的て形。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "書いた。",
+      "label": "た形变化",
+      "pattern": "動詞た形",
+      "explanation": "把「て」变为「た」。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "飲んで。",
+      "label": "た形变化",
+      "pattern": "動詞て形",
+      "explanation": "「飲んで」是「飲みます」的て形。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "飲んだ。",
+      "label": "た形变化",
+      "pattern": "動詞た形",
+      "explanation": "把「で」变为「だ」。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "食べて。",
+      "label": "た形变化",
+      "pattern": "動詞て形",
+      "explanation": "「食べて」是「食べます」的て形。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "食べた。",
+      "label": "た形变化",
+      "pattern": "動詞た形",
+      "explanation": "II类动词的た形。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "来て。",
+      "label": "た形变化",
+      "pattern": "動詞て形",
+      "explanation": "「来て」是「来ます」的て形。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "来た。",
+      "label": "た形变化",
+      "pattern": "動詞た形",
+      "explanation": "「来ます」的た形是「来た」。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "して。",
+      "label": "た形变化",
+      "pattern": "動詞て形",
+      "explanation": "「して」是「します」的て形。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "した。",
+      "label": "た形变化",
+      "pattern": "動詞た形",
+      "explanation": "「します」的た形是「した」。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "相撲を見たことがあります。",
+      "label": "经历表达",
+      "pattern": "動詞た形ことがあります",
+      "explanation": "表示曾经看过相扑。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "馬に乗ったことがあります。",
+      "label": "经历表达",
+      "pattern": "動詞た形ことがあります",
+      "explanation": "表示曾经有骑马的经历。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "北海道へ行ったことがありますか。",
+      "label": "经历表达",
+      "pattern": "動詞た形ことがありますか",
+      "explanation": "询问是否去过北海道。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい、一度あります。2年まえに、友達と行きました。",
+      "label": "经历表达",
+      "pattern": "一度あります",
+      "explanation": "说明有过一次经历，并补充具体时间。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "馬に乗ったことがありますか。",
+      "label": "经历表达",
+      "pattern": "動詞た形ことがありますか",
+      "explanation": "询问是否有骑马经历。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、一度もありません。ぜひ乗りたいです。",
+      "label": "经历表达",
+      "pattern": "一度もありません",
+      "explanation": "「一度も」与否定形连用，表示一次也没有。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "去年北海道で馬に乗りました。",
+      "label": "经历表达",
+      "pattern": "動詞ました",
+      "explanation": "单纯叙述过去具体时间发生的事情。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "休みの日はテニスをしたり、散歩に行ったりします。",
+      "label": "代表性列举",
+      "pattern": "動詞た形り、動詞た形りします",
+      "explanation": "列举休息日进行的代表性活动。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "日曜日はテニスをしたり、映画を見たりします。",
+      "label": "代表性列举",
+      "pattern": "動詞た形り、動詞た形りします",
+      "explanation": "列举多个动作，没有先后关系。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "日曜日はテニスをしたり、映画を見たりしました。",
+      "label": "代表性列举",
+      "pattern": "動詞た形り、動詞た形りしました",
+      "explanation": "句尾决定整个句子的过去时态。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "冬休みは何をしましたか。",
+      "label": "代表性列举",
+      "pattern": "何をしましたか",
+      "explanation": "询问寒假做了什么。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "京都のお寺や神社を見たり、友達とパーティーをしたりしました。",
+      "label": "代表性列举",
+      "pattern": "動詞た形り、動詞た形りしました",
+      "explanation": "列举寒假做的代表性活动。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "日本で何をしたいですか。",
+      "label": "代表性列举",
+      "pattern": "何をしたいですか",
+      "explanation": "询问想在日本做什么。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "旅行したり、お茶を習ったりしたいです。",
+      "label": "代表性列举",
+      "pattern": "動詞た形り、動詞た形りしたいです",
+      "explanation": "列举想做的多种活动。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "日曜日はテニスをして、映画を見ました。",
+      "label": "动作列举区别",
+      "pattern": "動詞て形、動詞ました",
+      "explanation": "按动作发生的先后顺序叙述。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "日曜日はテニスをしたり、映画を見たりしました。",
+      "label": "动作列举区别",
+      "pattern": "動詞た形り、動詞た形りしました",
+      "explanation": "列举代表性动作，没有先后关系。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "朝起きて、ごはんを食べて、会社へ行きます。",
+      "label": "动作列举区别",
+      "pattern": "動詞て形、動詞て形、動詞",
+      "explanation": "按顺序说明日常动作。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "これからだんだん暑くなります。",
+      "label": "い形容词变化",
+      "pattern": "い形容詞くなります",
+      "explanation": "「暑い」变为「暑くなります」。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "寒いです。",
+      "label": "い形容词变化",
+      "pattern": "い形容詞です",
+      "explanation": "表示当前状态。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "寒くなります。",
+      "label": "い形容词变化",
+      "pattern": "い形容詞くなります",
+      "explanation": "表示状态变冷。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "体の調子はどうですか。",
+      "label": "い形容词变化",
+      "pattern": "名詞はどうですか",
+      "explanation": "询问身体状况。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "おかげさまでよくなりました。",
+      "label": "い形容词变化",
+      "pattern": "よくなりました",
+      "explanation": "「いい」变为「よくなります」。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "元気になります。",
+      "label": "な形容词变化",
+      "pattern": "な形容詞になります",
+      "explanation": "「元気」后接「になります」。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "日本語が上手になりましたね。",
+      "label": "な形容词变化",
+      "pattern": "な形容詞になりました",
+      "explanation": "表示能力状态发生变化。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ありがとうございます。でも、まだまだです。",
+      "label": "な形容词变化",
+      "pattern": "まだまだです",
+      "explanation": "谦虚地表示还不够好。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "町がにぎやかになりました。",
+      "label": "な形容词变化",
+      "pattern": "な形容詞になりました",
+      "explanation": "表示城市变得热闹。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "25歳になります。",
+      "label": "名词变化",
+      "pattern": "名詞になります",
+      "explanation": "表示年龄变为25岁。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "テレーザちゃんは何になりたいですか。",
+      "label": "名词变化",
+      "pattern": "何になりたいですか",
+      "explanation": "询问将来想成为什么。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "医者になりたいです。",
+      "label": "名词变化",
+      "pattern": "名詞になりたいです",
+      "explanation": "表示想成为医生。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "もうすぐ春になります。",
+      "label": "名词变化",
+      "pattern": "名詞になります",
+      "explanation": "表示季节即将变成春天。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "北海道へ行ったことがありますか。",
+      "label": "次数表达",
+      "pattern": "動詞た形ことがありますか",
+      "explanation": "询问过去经历。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい、一度あります。",
+      "label": "次数表达",
+      "pattern": "一度あります",
+      "explanation": "表示有过一次。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "馬に乗ったことがありますか。",
+      "label": "次数表达",
+      "pattern": "動詞た形ことがありますか",
+      "explanation": "询问骑马经历。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "いいえ、一度もありません。",
+      "label": "次数表达",
+      "pattern": "一度もありません",
+      "explanation": "表示一次也没有。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "乾杯。",
+      "label": "饮食与健康",
+      "pattern": "乾杯",
+      "explanation": "聚会时举杯使用。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "マリアさん、あまり食べませんね。",
+      "label": "饮食与健康",
+      "pattern": "あまり動詞ませんね",
+      "explanation": "表示对方吃得不多。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ええ。きのうからダイエットをしています。",
+      "label": "饮食与健康",
+      "pattern": "動詞ています",
+      "explanation": "表示正在持续减肥。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そうですか。わたしもダイエットをしたことがあります。",
+      "label": "饮食与健康",
+      "pattern": "動詞た形ことがあります",
+      "explanation": "表示自己也有减肥经历。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "どんなダイエットですか。",
+      "label": "饮食与健康",
+      "pattern": "どんな名詞ですか",
+      "explanation": "询问减肥方式。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "毎日りんごだけ食べたり、お茶をたくさん飲んだりしました。",
+      "label": "饮食与健康",
+      "pattern": "動詞た形り、動詞た形りしました",
+      "explanation": "列举减肥时做过的代表性行为。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "でも、無理なダイエットは体によくないですね。",
+      "label": "饮食与健康",
+      "pattern": "名詞は体によくないです",
+      "explanation": "表示对身体不好。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そうですね。",
+      "label": "饮食与健康",
+      "pattern": "そうですね",
+      "explanation": "表示同意。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "マリアさん、このアイスクリーム、おいしいですよ。",
+      "label": "饮食与健康",
+      "pattern": "い形容詞ですよ",
+      "explanation": "向对方提供新信息。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そうですか。",
+      "label": "饮食与健康",
+      "pattern": "そうですか",
+      "explanation": "听到新信息后表示理解。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ダイエットはまたあしたからします。",
+      "label": "饮食与健康",
+      "pattern": "名詞は時間からします",
+      "explanation": "表示从明天重新开始减肥。",
+      "lesson": "019",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    }
+  ],
+  "notes": [
+    "Incremental import batch: 20260802_121005_83da0d97",
+    "Exercises regenerated from structured examples."
+  ]
+}

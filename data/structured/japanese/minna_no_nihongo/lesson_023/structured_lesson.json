@@ -1,0 +1,2625 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "023",
+  "title": "このボタンを押すと、お釣りが出ます",
+  "source_files": [
+    "lesson007.md"
+  ],
+  "vocabulary": [
+    {
+      "word": "元気茶",
+      "reading": "げんきちゃ",
+      "meaning": "健康茶",
+      "part_of_speech": "名词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お湯",
+      "reading": "おゆ",
+      "meaning": "热水；开水",
+      "part_of_speech": "名词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "出ます",
+      "reading": "でます",
+      "meaning": "出来；找出",
+      "part_of_speech": "动词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "お釣りが出ます",
+      "reading": "おつりがでます",
+      "meaning": "找零钱",
+      "part_of_speech": "句子",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "本田駅",
+      "reading": "ほんだえき",
+      "meaning": "本田站",
+      "part_of_speech": "名词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "図書館前",
+      "reading": "としょかんまえ",
+      "meaning": "图书馆前",
+      "part_of_speech": "名词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "〜目",
+      "reading": "〜め",
+      "meaning": "第〜个",
+      "part_of_speech": "接尾词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "3つ目",
+      "reading": "みっつめ",
+      "meaning": "第三个",
+      "part_of_speech": "名词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "建物",
+      "reading": "たてもの",
+      "meaning": "建筑物",
+      "part_of_speech": "名词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "道",
+      "reading": "みち",
+      "meaning": "道路",
+      "part_of_speech": "名词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "渡ります",
+      "reading": "わたります",
+      "meaning": "渡过；穿过",
+      "part_of_speech": "动词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "橋を渡ります",
+      "reading": "はしをわたります",
+      "meaning": "过桥",
+      "part_of_speech": "词组",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "道を渡ります",
+      "reading": "みちをわたります",
+      "meaning": "过马路",
+      "part_of_speech": "词组",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "聞きます",
+      "reading": "ききます",
+      "meaning": "问；听",
+      "part_of_speech": "动词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "先生に聞きます",
+      "reading": "せんせいにききます",
+      "meaning": "问老师",
+      "part_of_speech": "词组",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "道を聞きます",
+      "reading": "みちをききます",
+      "meaning": "问路",
+      "part_of_speech": "词组",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "社長",
+      "reading": "しゃちょう",
+      "meaning": "社长；总经理",
+      "part_of_speech": "名词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "回します",
+      "reading": "まわします",
+      "meaning": "转动；旋转",
+      "part_of_speech": "动词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "音",
+      "reading": "おと",
+      "meaning": "声音",
+      "part_of_speech": "名词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "寂しい",
+      "reading": "さびしい",
+      "meaning": "寂寞",
+      "part_of_speech": "い形容词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "何回も",
+      "reading": "なんかいも",
+      "meaning": "多次；好几次",
+      "part_of_speech": "副词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "引きます",
+      "reading": "ひきます",
+      "meaning": "拉；拽",
+      "part_of_speech": "动词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "触ります",
+      "reading": "さわります",
+      "meaning": "摸；碰",
+      "part_of_speech": "动词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "ドアに触ります",
+      "reading": "ドアにさわります",
+      "meaning": "碰门",
+      "part_of_speech": "词组",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "交差点",
+      "reading": "こうさてん",
+      "meaning": "十字路口",
+      "part_of_speech": "名词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "駐車場",
+      "reading": "ちゅうしゃじょう",
+      "meaning": "停车场",
+      "part_of_speech": "名词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "橋",
+      "reading": "はし",
+      "meaning": "桥",
+      "part_of_speech": "名词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "歩きます",
+      "reading": "あるきます",
+      "meaning": "走；步行",
+      "part_of_speech": "动词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "サイズ",
+      "reading": "サイズ",
+      "meaning": "号码；尺寸",
+      "part_of_speech": "名词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "変えます",
+      "reading": "かえます",
+      "meaning": "改变；更换",
+      "part_of_speech": "动词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "故障",
+      "reading": "こしょう",
+      "meaning": "故障",
+      "part_of_speech": "名词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "信号",
+      "reading": "しんごう",
+      "meaning": "红绿灯",
+      "part_of_speech": "名词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "曲がります",
+      "reading": "まがります",
+      "meaning": "转弯；拐弯",
+      "part_of_speech": "动词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "右へ曲がります",
+      "reading": "みぎへまがります",
+      "meaning": "向右拐",
+      "part_of_speech": "词组",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "角",
+      "reading": "かど",
+      "meaning": "拐角；路口",
+      "part_of_speech": "名词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "聖徳太子",
+      "reading": "しょうとくたいし",
+      "meaning": "圣德太子",
+      "part_of_speech": "名词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    },
+    {
+      "word": "法隆寺",
+      "reading": "ほうりゅうじ",
+      "meaning": "法隆寺",
+      "part_of_speech": "名词",
+      "lesson": "023",
+      "source": "lesson007.md"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "动作发生时",
+      "pattern": "動詞辞書形とき、〜",
+      "explanation": "「とき」表示后面主句所叙述的状态、动作或现象成立的时间。「とき」前面的动词使用辞书形时，表示主句的动作发生在「〜とき」所表示的动作之前，或者表示某动作尚未完成时的情形。修饰「とき」的句子时态不受主句时态影响。",
+      "examples": [
+        "図書館で本を借りるとき、カードが要ります。",
+        "パリへ行くとき、かばんを買いました。",
+        "うちへ帰るとき、ケーキを買います。",
+        "新聞を読むとき、眼鏡をかけます。",
+        "図書館で本を借りるとき、何か要りますか。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "023"
+    },
+    {
+      "label": "否定状态时",
+      "pattern": "動詞ない形とき、〜",
+      "explanation": "动词ない形接「とき」，表示在某动作没有发生、某状态不成立的时候进行主句的动作。",
+      "examples": [
+        "使い方がわからないとき、わたしに聞いてください。",
+        "冷蔵庫に何もないとき、どうしますか。",
+        "近くのレストランへ食べに行きます。",
+        "時間がないとき、朝ごはんを食べません。",
+        "バスが来ないとき、タクシーで行きます。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "023"
+    },
+    {
+      "label": "动作完成后",
+      "pattern": "動詞た形とき、〜",
+      "explanation": "「とき」前面的动词使用た形时，表示主句的动作发生在「〜とき」所表示的动作完成之后。",
+      "examples": [
+        "パリへ行ったとき、かばんを買いました。",
+        "会議室を出るとき、エアコンを消しましたか。",
+        "はい、消しました。",
+        "国へ帰ったとき、服や靴を買います。",
+        "うちへ帰ったとき、「ただいま」と言います。",
+        "会社へ来たとき、駅で部長に会いました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "023"
+    },
+    {
+      "label": "形容词状态时",
+      "pattern": "い形容詞とき、〜",
+      "explanation": "い形容词修饰「とき」时，直接使用普通形。表示在某种状态或情况下进行主句的动作。",
+      "examples": [
+        "体の調子が悪いとき、「元気茶」を飲みます。",
+        "若いとき、あまり勉強しませんでした。",
+        "寂しいとき、友達に電話します。",
+        "眠いとき、コーヒーを飲みます。",
+        "忙しいとき、昼ごはんを食べません。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "023"
+    },
+    {
+      "label": "な形容词状态时",
+      "pattern": "な形容詞なとき、〜",
+      "explanation": "な形容词修饰「とき」时，要保留「な」，构成「な形容詞なとき」。",
+      "examples": [
+        "暇なとき、うちへ遊びに来ませんか。",
+        "元気なとき、よくスポーツをしました。",
+        "静かなとき、本を読みます。",
+        "便利なとき、このカードを使います。",
+        "暇なとき、本を読みます。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "023"
+    },
+    {
+      "label": "名词时期",
+      "pattern": "名詞のとき、〜",
+      "explanation": "名词修饰「とき」时，要使用「名詞のとき」。可以表示人生阶段、身份、时期或某种情况。",
+      "examples": [
+        "妻が病気のとき、会社を休みます。",
+        "子どものとき、よく川で泳ぎました。",
+        "学生のとき、アルバイトをしましたか。",
+        "ええ、時々しました。",
+        "26歳のとき、結婚しました。",
+        "留学生のとき、日本に住んでいました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "023"
+    },
+    {
+      "label": "必然结果",
+      "pattern": "動詞辞書形と、〜",
+      "explanation": "「と」表示前面的动作或事情一旦发生，后面的状态、动作、现象或结果就会自然地、必然地发生。常用于说明机器操作、自然规律、路线和客观结果。",
+      "examples": [
+        "このボタンを押すと、お釣りが出ます。",
+        "これを回すと、音が大きくなります。",
+        "右へ曲がると、郵便局があります。",
+        "そこを押すと、お湯が出ますよ。",
+        "道をまっすぐ行くと、左に市役所があります。",
+        "図書館前で降りると、前に公園があります。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "023"
+    },
+    {
+      "label": "感知现象",
+      "pattern": "名詞が形容詞",
+      "explanation": "把自己通过五官直接感受到的现象说出来，或者客观地传达某个状态时，主语用助词「が」表示。这种用法不仅适用于动词句，也适用于形容词句。",
+      "examples": [
+        "音が小さいです。",
+        "音が大きいです。",
+        "お湯が熱いです。",
+        "道が狭いです。",
+        "この建物が古いです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "023"
+    },
+    {
+      "label": "经过场所",
+      "pattern": "場所を移動動詞",
+      "explanation": "和「散歩します」「渡ります」「歩きます」「曲がります」等移动动词一起使用的助词「を」，表示人或物移动时经过、穿过或离开的场所。",
+      "examples": [
+        "公園を散歩します。",
+        "道を渡ります。",
+        "橋を渡ります。",
+        "交差点を右へ曲がります。",
+        "道をまっすぐ行きます。",
+        "会議室を出るとき、エアコンを消しました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "023"
+    },
+    {
+      "label": "顺序表达",
+      "pattern": "数量詞＋目",
+      "explanation": "接尾词「目」接在数量词后，表示顺序，相当于“第……个”。",
+      "examples": [
+        "1つ目です。",
+        "3つ目です。",
+        "図書館前で降りてください。3つ目です。",
+        "3つ目ですね。",
+        "2つ目の信号を右へ曲がってください。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "023"
+    },
+    {
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "explanation": "通过电话询问前往某地的方法时，可以说「そちらまでどうやって行きますか」。说明乘车路线时，可以用「〜から〜番のバスに乗って、〜で降りてください」。说明下车后的路线时，可以使用「動詞辞書形と、〜」。询问办理手续需要什么时，可以说「何か要りますか」。",
+      "examples": [
+        "はい、みどり図書館です。",
+        "あのう、そちらまでどうやって行きますか。",
+        "本田駅から12番のバスに乗って、図書館前で降りてください。",
+        "3つ目です。",
+        "3つ目ですね。",
+        "ええ。降りると、前に公園があります。",
+        "図書館は公園の中の白い建物です。",
+        "わかりました。",
+        "それから本を借りるとき、何か要りますか。",
+        "お名前とご住所がわかる物を持って来てください。",
+        "はい。どうもありがとうございました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "023"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "図書館で本を借りるとき、カードが要ります。",
+      "meaning": "在图书馆借书时，需要借书卡。",
+      "label": "动作发生时",
+      "pattern": "動詞辞書形とき、〜",
+      "lesson": "023",
+      "source_section": "动作发生时"
+    },
+    {
+      "sentence": "パリへ行くとき、かばんを買いました。",
+      "meaning": "去巴黎时，买了一个包。",
+      "label": "动作发生时",
+      "pattern": "動詞辞書形とき、〜",
+      "lesson": "023",
+      "source_section": "动作发生时"
+    },
+    {
+      "sentence": "うちへ帰るとき、ケーキを買います。",
+      "meaning": "回家时买蛋糕。",
+      "label": "动作发生时",
+      "pattern": "動詞辞書形とき、〜",
+      "lesson": "023",
+      "source_section": "动作发生时"
+    },
+    {
+      "sentence": "新聞を読むとき、眼鏡をかけます。",
+      "meaning": "看报纸时戴眼镜。",
+      "label": "动作发生时",
+      "pattern": "動詞辞書形とき、〜",
+      "lesson": "023",
+      "source_section": "动作发生时"
+    },
+    {
+      "sentence": "図書館で本を借りるとき、何か要りますか。",
+      "meaning": "在图书馆借书时，需要什么东西吗？",
+      "label": "动作发生时",
+      "pattern": "動詞辞書形とき、〜",
+      "lesson": "023",
+      "source_section": "动作发生时"
+    },
+    {
+      "sentence": "使い方がわからないとき、わたしに聞いてください。",
+      "meaning": "不知道使用方法时，请问我。",
+      "label": "否定状态时",
+      "pattern": "動詞ない形とき、〜",
+      "lesson": "023",
+      "source_section": "否定状态时"
+    },
+    {
+      "sentence": "冷蔵庫に何もないとき、どうしますか。",
+      "meaning": "冰箱里什么都没有时，怎么办？",
+      "label": "否定状态时",
+      "pattern": "動詞ない形とき、〜",
+      "lesson": "023",
+      "source_section": "否定状态时"
+    },
+    {
+      "sentence": "近くのレストランへ食べに行きます。",
+      "meaning": "去附近的餐厅吃饭。",
+      "label": "否定状态时",
+      "pattern": "動詞ない形とき、〜",
+      "lesson": "023",
+      "source_section": "否定状态时"
+    },
+    {
+      "sentence": "時間がないとき、朝ごはんを食べません。",
+      "meaning": "没有时间时，不吃早饭。",
+      "label": "否定状态时",
+      "pattern": "動詞ない形とき、〜",
+      "lesson": "023",
+      "source_section": "否定状态时"
+    },
+    {
+      "sentence": "バスが来ないとき、タクシーで行きます。",
+      "meaning": "公共汽车不来时，坐出租车去。",
+      "label": "否定状态时",
+      "pattern": "動詞ない形とき、〜",
+      "lesson": "023",
+      "source_section": "否定状态时"
+    },
+    {
+      "sentence": "パリへ行ったとき、かばんを買いました。",
+      "meaning": "去巴黎时，在巴黎买了一个包。",
+      "label": "动作完成后",
+      "pattern": "動詞た形とき、〜",
+      "lesson": "023",
+      "source_section": "动作完成后"
+    },
+    {
+      "sentence": "会議室を出るとき、エアコンを消しましたか。",
+      "meaning": "离开会议室时，关空调了吗？",
+      "label": "动作完成后",
+      "pattern": "動詞た形とき、〜",
+      "lesson": "023",
+      "source_section": "动作完成后"
+    },
+    {
+      "sentence": "はい、消しました。",
+      "meaning": "是的，关了。",
+      "label": "动作完成后",
+      "pattern": "動詞た形とき、〜",
+      "lesson": "023",
+      "source_section": "动作完成后"
+    },
+    {
+      "sentence": "国へ帰ったとき、服や靴を買います。",
+      "meaning": "回国时买衣服和鞋。",
+      "label": "动作完成后",
+      "pattern": "動詞た形とき、〜",
+      "lesson": "023",
+      "source_section": "动作完成后"
+    },
+    {
+      "sentence": "うちへ帰ったとき、「ただいま」と言います。",
+      "meaning": "回到家时说“我回来了”。",
+      "label": "动作完成后",
+      "pattern": "動詞た形とき、〜",
+      "lesson": "023",
+      "source_section": "动作完成后"
+    },
+    {
+      "sentence": "会社へ来たとき、駅で部長に会いました。",
+      "meaning": "来公司时，在车站遇见了部长。",
+      "label": "动作完成后",
+      "pattern": "動詞た形とき、〜",
+      "lesson": "023",
+      "source_section": "动作完成后"
+    },
+    {
+      "sentence": "体の調子が悪いとき、「元気茶」を飲みます。",
+      "meaning": "身体状况不好时，喝“健康茶”。",
+      "label": "形容词状态时",
+      "pattern": "い形容詞とき、〜",
+      "lesson": "023",
+      "source_section": "形容词状态时"
+    },
+    {
+      "sentence": "若いとき、あまり勉強しませんでした。",
+      "meaning": "年轻时，没怎么学习。",
+      "label": "形容词状态时",
+      "pattern": "い形容詞とき、〜",
+      "lesson": "023",
+      "source_section": "形容词状态时"
+    },
+    {
+      "sentence": "寂しいとき、友達に電話します。",
+      "meaning": "寂寞时，给朋友打电话。",
+      "label": "形容词状态时",
+      "pattern": "い形容詞とき、〜",
+      "lesson": "023",
+      "source_section": "形容词状态时"
+    },
+    {
+      "sentence": "眠いとき、コーヒーを飲みます。",
+      "meaning": "困的时候喝咖啡。",
+      "label": "形容词状态时",
+      "pattern": "い形容詞とき、〜",
+      "lesson": "023",
+      "source_section": "形容词状态时"
+    },
+    {
+      "sentence": "忙しいとき、昼ごはんを食べません。",
+      "meaning": "忙的时候不吃午饭。",
+      "label": "形容词状态时",
+      "pattern": "い形容詞とき、〜",
+      "lesson": "023",
+      "source_section": "形容词状态时"
+    },
+    {
+      "sentence": "暇なとき、うちへ遊びに来ませんか。",
+      "meaning": "有空时，来我家玩好吗？",
+      "label": "な形容词状态时",
+      "pattern": "な形容詞なとき、〜",
+      "lesson": "023",
+      "source_section": "な形容词状态时"
+    },
+    {
+      "sentence": "元気なとき、よくスポーツをしました。",
+      "meaning": "身体好时，经常运动。",
+      "label": "な形容词状态时",
+      "pattern": "な形容詞なとき、〜",
+      "lesson": "023",
+      "source_section": "な形容词状态时"
+    },
+    {
+      "sentence": "静かなとき、本を読みます。",
+      "meaning": "安静的时候看书。",
+      "label": "な形容词状态时",
+      "pattern": "な形容詞なとき、〜",
+      "lesson": "023",
+      "source_section": "な形容词状态时"
+    },
+    {
+      "sentence": "便利なとき、このカードを使います。",
+      "meaning": "方便的时候使用这张卡。",
+      "label": "な形容词状态时",
+      "pattern": "な形容詞なとき、〜",
+      "lesson": "023",
+      "source_section": "な形容词状态时"
+    },
+    {
+      "sentence": "暇なとき、本を読みます。",
+      "meaning": "有空时看书。",
+      "label": "な形容词状态时",
+      "pattern": "な形容詞なとき、〜",
+      "lesson": "023",
+      "source_section": "な形容词状态时"
+    },
+    {
+      "sentence": "妻が病気のとき、会社を休みます。",
+      "meaning": "妻子生病时，向公司请假。",
+      "label": "名词时期",
+      "pattern": "名詞のとき、〜",
+      "lesson": "023",
+      "source_section": "名词时期"
+    },
+    {
+      "sentence": "子どものとき、よく川で泳ぎました。",
+      "meaning": "小时候，经常在河里游泳。",
+      "label": "名词时期",
+      "pattern": "名詞のとき、〜",
+      "lesson": "023",
+      "source_section": "名词时期"
+    },
+    {
+      "sentence": "学生のとき、アルバイトをしましたか。",
+      "meaning": "学生时代打过工吗？",
+      "label": "名词时期",
+      "pattern": "名詞のとき、〜",
+      "lesson": "023",
+      "source_section": "名词时期"
+    },
+    {
+      "sentence": "ええ、時々しました。",
+      "meaning": "是的，有时打工。",
+      "label": "名词时期",
+      "pattern": "名詞のとき、〜",
+      "lesson": "023",
+      "source_section": "名词时期"
+    },
+    {
+      "sentence": "26歳のとき、結婚しました。",
+      "meaning": "26岁时结婚了。",
+      "label": "名词时期",
+      "pattern": "名詞のとき、〜",
+      "lesson": "023",
+      "source_section": "名词时期"
+    },
+    {
+      "sentence": "留学生のとき、日本に住んでいました。",
+      "meaning": "当留学生时，住在日本。",
+      "label": "名词时期",
+      "pattern": "名詞のとき、〜",
+      "lesson": "023",
+      "source_section": "名词时期"
+    },
+    {
+      "sentence": "このボタンを押すと、お釣りが出ます。",
+      "meaning": "一按这个按钮，零钱就会出来。",
+      "label": "必然结果",
+      "pattern": "動詞辞書形と、〜",
+      "lesson": "023",
+      "source_section": "必然结果"
+    },
+    {
+      "sentence": "これを回すと、音が大きくなります。",
+      "meaning": "一转这个，声音就会变大。",
+      "label": "必然结果",
+      "pattern": "動詞辞書形と、〜",
+      "lesson": "023",
+      "source_section": "必然结果"
+    },
+    {
+      "sentence": "右へ曲がると、郵便局があります。",
+      "meaning": "向右一拐，就有邮局。",
+      "label": "必然结果",
+      "pattern": "動詞辞書形と、〜",
+      "lesson": "023",
+      "source_section": "必然结果"
+    },
+    {
+      "sentence": "そこを押すと、お湯が出ますよ。",
+      "meaning": "按那里，热水就会出来。",
+      "label": "必然结果",
+      "pattern": "動詞辞書形と、〜",
+      "lesson": "023",
+      "source_section": "必然结果"
+    },
+    {
+      "sentence": "道をまっすぐ行くと、左に市役所があります。",
+      "meaning": "沿着这条路一直走，左边就有市政府。",
+      "label": "必然结果",
+      "pattern": "動詞辞書形と、〜",
+      "lesson": "023",
+      "source_section": "必然结果"
+    },
+    {
+      "sentence": "図書館前で降りると、前に公園があります。",
+      "meaning": "在图书馆前下车后，前面就有公园。",
+      "label": "必然结果",
+      "pattern": "動詞辞書形と、〜",
+      "lesson": "023",
+      "source_section": "必然结果"
+    },
+    {
+      "sentence": "音が小さいです。",
+      "meaning": "声音很小。",
+      "label": "感知现象",
+      "pattern": "名詞が形容詞",
+      "lesson": "023",
+      "source_section": "感知现象"
+    },
+    {
+      "sentence": "音が大きいです。",
+      "meaning": "声音很大。",
+      "label": "感知现象",
+      "pattern": "名詞が形容詞",
+      "lesson": "023",
+      "source_section": "感知现象"
+    },
+    {
+      "sentence": "お湯が熱いです。",
+      "meaning": "热水很烫。",
+      "label": "感知现象",
+      "pattern": "名詞が形容詞",
+      "lesson": "023",
+      "source_section": "感知现象"
+    },
+    {
+      "sentence": "道が狭いです。",
+      "meaning": "道路很窄。",
+      "label": "感知现象",
+      "pattern": "名詞が形容詞",
+      "lesson": "023",
+      "source_section": "感知现象"
+    },
+    {
+      "sentence": "この建物が古いです。",
+      "meaning": "这栋建筑很旧。",
+      "label": "感知现象",
+      "pattern": "名詞が形容詞",
+      "lesson": "023",
+      "source_section": "感知现象"
+    },
+    {
+      "sentence": "公園を散歩します。",
+      "meaning": "在公园散步。",
+      "label": "经过场所",
+      "pattern": "場所を移動動詞",
+      "lesson": "023",
+      "source_section": "经过场所"
+    },
+    {
+      "sentence": "道を渡ります。",
+      "meaning": "过马路。",
+      "label": "经过场所",
+      "pattern": "場所を移動動詞",
+      "lesson": "023",
+      "source_section": "经过场所"
+    },
+    {
+      "sentence": "橋を渡ります。",
+      "meaning": "过桥。",
+      "label": "经过场所",
+      "pattern": "場所を移動動詞",
+      "lesson": "023",
+      "source_section": "经过场所"
+    },
+    {
+      "sentence": "交差点を右へ曲がります。",
+      "meaning": "在十字路口向右拐。",
+      "label": "经过场所",
+      "pattern": "場所を移動動詞",
+      "lesson": "023",
+      "source_section": "经过场所"
+    },
+    {
+      "sentence": "道をまっすぐ行きます。",
+      "meaning": "沿着道路一直走。",
+      "label": "经过场所",
+      "pattern": "場所を移動動詞",
+      "lesson": "023",
+      "source_section": "经过场所"
+    },
+    {
+      "sentence": "会議室を出るとき、エアコンを消しました。",
+      "meaning": "离开会议室时，关了空调。",
+      "label": "经过场所",
+      "pattern": "場所を移動動詞",
+      "lesson": "023",
+      "source_section": "经过场所"
+    },
+    {
+      "sentence": "1つ目です。",
+      "meaning": "是第一个。",
+      "label": "顺序表达",
+      "pattern": "数量詞＋目",
+      "lesson": "023",
+      "source_section": "顺序表达"
+    },
+    {
+      "sentence": "3つ目です。",
+      "meaning": "是第三个。",
+      "label": "顺序表达",
+      "pattern": "数量詞＋目",
+      "lesson": "023",
+      "source_section": "顺序表达"
+    },
+    {
+      "sentence": "図書館前で降りてください。3つ目です。",
+      "meaning": "请在图书馆前下车。是第三站。",
+      "label": "顺序表达",
+      "pattern": "数量詞＋目",
+      "lesson": "023",
+      "source_section": "顺序表达"
+    },
+    {
+      "sentence": "3つ目ですね。",
+      "meaning": "是第三个，对吧。",
+      "label": "顺序表达",
+      "pattern": "数量詞＋目",
+      "lesson": "023",
+      "source_section": "顺序表达"
+    },
+    {
+      "sentence": "2つ目の信号を右へ曲がってください。",
+      "meaning": "请在第二个红绿灯处向右拐。",
+      "label": "顺序表达",
+      "pattern": "数量詞＋目",
+      "lesson": "023",
+      "source_section": "顺序表达"
+    },
+    {
+      "sentence": "はい、みどり図書館です。",
+      "meaning": "您好，这里是绿图书馆。",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "source_section": "电话问路"
+    },
+    {
+      "sentence": "あのう、そちらまでどうやって行きますか。",
+      "meaning": "请问，到你们那里怎么去？",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "source_section": "电话问路"
+    },
+    {
+      "sentence": "本田駅から12番のバスに乗って、図書館前で降りてください。",
+      "meaning": "请从本田站乘12路公共汽车，在图书馆前下车。",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "source_section": "电话问路"
+    },
+    {
+      "sentence": "3つ目です。",
+      "meaning": "是第三站。",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "source_section": "电话问路"
+    },
+    {
+      "sentence": "3つ目ですね。",
+      "meaning": "是第三站，对吧。",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "source_section": "电话问路"
+    },
+    {
+      "sentence": "ええ。降りると、前に公園があります。",
+      "meaning": "是的。下车后，前面有一座公园。",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "source_section": "电话问路"
+    },
+    {
+      "sentence": "図書館は公園の中の白い建物です。",
+      "meaning": "图书馆是公园里面的白色建筑。",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "source_section": "电话问路"
+    },
+    {
+      "sentence": "わかりました。",
+      "meaning": "明白了。",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "source_section": "电话问路"
+    },
+    {
+      "sentence": "それから本を借りるとき、何か要りますか。",
+      "meaning": "另外，借书时需要什么吗？",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "source_section": "电话问路"
+    },
+    {
+      "sentence": "お名前とご住所がわかる物を持って来てください。",
+      "meaning": "请带能证明姓名和住址的东西来。",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "source_section": "电话问路"
+    },
+    {
+      "sentence": "はい。どうもありがとうございました。",
+      "meaning": "好的，非常感谢。",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "source_section": "电话问路"
+    }
+  ],
+  "dialogues": [],
+  "exercises": [
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在图书馆借书时，需要借书卡。”",
+      "answer": "図書館で本を借りるとき、カードが要ります。",
+      "label": "动作发生时",
+      "pattern": "動詞辞書形とき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n図書館で本を借りるとき、カードが要り（　）。",
+      "answer": "ます",
+      "label": "动作发生时",
+      "pattern": "動詞辞書形とき、〜",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“去巴黎时，买了一个包。”",
+      "answer": "パリへ行くとき、かばんを買いました。",
+      "label": "动作发生时",
+      "pattern": "動詞辞書形とき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“回家时买蛋糕。”",
+      "answer": "うちへ帰るとき、ケーキを買います。",
+      "label": "动作发生时",
+      "pattern": "動詞辞書形とき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nうちへ帰るとき、ケーキを買い（　）。",
+      "answer": "ます",
+      "label": "动作发生时",
+      "pattern": "動詞辞書形とき、〜",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“看报纸时戴眼镜。”",
+      "answer": "新聞を読むとき、眼鏡をかけます。",
+      "label": "动作发生时",
+      "pattern": "動詞辞書形とき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n新聞を読むとき、眼鏡をかけ（　）。",
+      "answer": "ます",
+      "label": "动作发生时",
+      "pattern": "動詞辞書形とき、〜",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在图书馆借书时，需要什么东西吗？”",
+      "answer": "図書館で本を借りるとき、何か要りますか。",
+      "label": "动作发生时",
+      "pattern": "動詞辞書形とき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n図書館で本を借りるとき、何か要り（　）か。",
+      "answer": "ます",
+      "label": "动作发生时",
+      "pattern": "動詞辞書形とき、〜",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“不知道使用方法时，请问我。”",
+      "answer": "使い方がわからないとき、わたしに聞いてください。",
+      "label": "否定状态时",
+      "pattern": "動詞ない形とき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n使い方がわからないとき、わたしに聞いますください。",
+      "answer": "使い方がわからないとき、わたしに聞いてください。",
+      "label": "否定状态时",
+      "pattern": "動詞ない形とき、〜",
+      "lesson": "023",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n使い方がわからないとき、わたしに聞い（　）。",
+      "answer": "てください",
+      "label": "否定状态时",
+      "pattern": "動詞ない形とき、〜",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“冰箱里什么都没有时，怎么办？”",
+      "answer": "冷蔵庫に何もないとき、どうしますか。",
+      "label": "否定状态时",
+      "pattern": "動詞ない形とき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n冷蔵庫に何もないとき、どうし（　）か。",
+      "answer": "ます",
+      "label": "否定状态时",
+      "pattern": "動詞ない形とき、〜",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“去附近的餐厅吃饭。”",
+      "answer": "近くのレストランへ食べに行きます。",
+      "label": "否定状态时",
+      "pattern": "動詞ない形とき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n近くのレストランへ食べを行きます。",
+      "answer": "近くのレストランへ食べに行きます。",
+      "label": "否定状态时",
+      "pattern": "動詞ない形とき、〜",
+      "lesson": "023",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n近くのレストランへ食べ（　）行きます。",
+      "answer": "に",
+      "label": "否定状态时",
+      "pattern": "動詞ない形とき、〜",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“没有时间时，不吃早饭。”",
+      "answer": "時間がないとき、朝ごはんを食べません。",
+      "label": "否定状态时",
+      "pattern": "動詞ない形とき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n時間がないとき、朝ごはんを食べ（　）。",
+      "answer": "ません",
+      "label": "否定状态时",
+      "pattern": "動詞ない形とき、〜",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“公共汽车不来时，坐出租车去。”",
+      "answer": "バスが来ないとき、タクシーで行きます。",
+      "label": "否定状态时",
+      "pattern": "動詞ない形とき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nバスが来ないとき、タクシーで行き（　）。",
+      "answer": "ます",
+      "label": "否定状态时",
+      "pattern": "動詞ない形とき、〜",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“去巴黎时，在巴黎买了一个包。”",
+      "answer": "パリへ行ったとき、かばんを買いました。",
+      "label": "动作完成后",
+      "pattern": "動詞た形とき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“离开会议室时，关空调了吗？”",
+      "answer": "会議室を出るとき、エアコンを消しましたか。",
+      "label": "动作完成后",
+      "pattern": "動詞た形とき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是的，关了。”",
+      "answer": "はい、消しました。",
+      "label": "动作完成后",
+      "pattern": "動詞た形とき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“回国时买衣服和鞋。”",
+      "answer": "国へ帰ったとき、服や靴を買います。",
+      "label": "动作完成后",
+      "pattern": "動詞た形とき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n国へ帰ったとき、服や靴を買い（　）。",
+      "answer": "ます",
+      "label": "动作完成后",
+      "pattern": "動詞た形とき、〜",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“回到家时说“我回来了”。”",
+      "answer": "うちへ帰ったとき、「ただいま」と言います。",
+      "label": "动作完成后",
+      "pattern": "動詞た形とき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nうちへ帰ったとき、「ただいま」と言い（　）。",
+      "answer": "ます",
+      "label": "动作完成后",
+      "pattern": "動詞た形とき、〜",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“来公司时，在车站遇见了部长。”",
+      "answer": "会社へ来たとき、駅で部長に会いました。",
+      "label": "动作完成后",
+      "pattern": "動詞た形とき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“身体状况不好时，喝“健康茶”。”",
+      "answer": "体の調子が悪いとき、「元気茶」を飲みます。",
+      "label": "形容词状态时",
+      "pattern": "い形容詞とき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n体の調子が悪いとき、「元気茶」を飲み（　）。",
+      "answer": "ます",
+      "label": "形容词状态时",
+      "pattern": "い形容詞とき、〜",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“年轻时，没怎么学习。”",
+      "answer": "若いとき、あまり勉強しませんでした。",
+      "label": "形容词状态时",
+      "pattern": "い形容詞とき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n若いとき、あまり勉強し（　）。",
+      "answer": "ませんでした",
+      "label": "形容词状态时",
+      "pattern": "い形容詞とき、〜",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“寂寞时，给朋友打电话。”",
+      "answer": "寂しいとき、友達に電話します。",
+      "label": "形容词状态时",
+      "pattern": "い形容詞とき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n寂しいとき、友達に電話し（　）。",
+      "answer": "ます",
+      "label": "形容词状态时",
+      "pattern": "い形容詞とき、〜",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“困的时候喝咖啡。”",
+      "answer": "眠いとき、コーヒーを飲みます。",
+      "label": "形容词状态时",
+      "pattern": "い形容詞とき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n眠いとき、コーヒーを飲み（　）。",
+      "answer": "ます",
+      "label": "形容词状态时",
+      "pattern": "い形容詞とき、〜",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“忙的时候不吃午饭。”",
+      "answer": "忙しいとき、昼ごはんを食べません。",
+      "label": "形容词状态时",
+      "pattern": "い形容詞とき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n忙しいとき、昼ごはんを食べ（　）。",
+      "answer": "ません",
+      "label": "形容词状态时",
+      "pattern": "い形容詞とき、〜",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“有空时，来我家玩好吗？”",
+      "answer": "暇なとき、うちへ遊びに来ませんか。",
+      "label": "な形容词状态时",
+      "pattern": "な形容詞なとき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n暇なとき、うちへ遊びに来（　）か。",
+      "answer": "ません",
+      "label": "な形容词状态时",
+      "pattern": "な形容詞なとき、〜",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“身体好时，经常运动。”",
+      "answer": "元気なとき、よくスポーツをしました。",
+      "label": "な形容词状态时",
+      "pattern": "な形容詞なとき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“安静的时候看书。”",
+      "answer": "静かなとき、本を読みます。",
+      "label": "な形容词状态时",
+      "pattern": "な形容詞なとき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n静かなとき、本を読み（　）。",
+      "answer": "ます",
+      "label": "な形容词状态时",
+      "pattern": "な形容詞なとき、〜",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“方便的时候使用这张卡。”",
+      "answer": "便利なとき、このカードを使います。",
+      "label": "な形容词状态时",
+      "pattern": "な形容詞なとき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n便利なとき、このカードを使い（　）。",
+      "answer": "ます",
+      "label": "な形容词状态时",
+      "pattern": "な形容詞なとき、〜",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“有空时看书。”",
+      "answer": "暇なとき、本を読みます。",
+      "label": "な形容词状态时",
+      "pattern": "な形容詞なとき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n暇なとき、本を読み（　）。",
+      "answer": "ます",
+      "label": "な形容词状态时",
+      "pattern": "な形容詞なとき、〜",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“妻子生病时，向公司请假。”",
+      "answer": "妻が病気のとき、会社を休みます。",
+      "label": "名词时期",
+      "pattern": "名詞のとき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n妻が病気のとき、会社を休み（　）。",
+      "answer": "ます",
+      "label": "名词时期",
+      "pattern": "名詞のとき、〜",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“小时候，经常在河里游泳。”",
+      "answer": "子どものとき、よく川で泳ぎました。",
+      "label": "名词时期",
+      "pattern": "名詞のとき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“学生时代打过工吗？”",
+      "answer": "学生のとき、アルバイトをしましたか。",
+      "label": "名词时期",
+      "pattern": "名詞のとき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是的，有时打工。”",
+      "answer": "ええ、時々しました。",
+      "label": "名词时期",
+      "pattern": "名詞のとき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“26岁时结婚了。”",
+      "answer": "26歳のとき、結婚しました。",
+      "label": "名词时期",
+      "pattern": "名詞のとき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“当留学生时，住在日本。”",
+      "answer": "留学生のとき、日本に住んでいました。",
+      "label": "名词时期",
+      "pattern": "名詞のとき、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“一按这个按钮，零钱就会出来。”",
+      "answer": "このボタンを押すと、お釣りが出ます。",
+      "label": "必然结果",
+      "pattern": "動詞辞書形と、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nこのボタンを押すと、お釣りが出（　）。",
+      "answer": "ます",
+      "label": "必然结果",
+      "pattern": "動詞辞書形と、〜",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“一转这个，声音就会变大。”",
+      "answer": "これを回すと、音が大きくなります。",
+      "label": "必然结果",
+      "pattern": "動詞辞書形と、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nこれを回すと、音が大きくなり（　）。",
+      "answer": "ます",
+      "label": "必然结果",
+      "pattern": "動詞辞書形と、〜",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“向右一拐，就有邮局。”",
+      "answer": "右へ曲がると、郵便局があります。",
+      "label": "必然结果",
+      "pattern": "動詞辞書形と、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n右へ曲がると、郵便局があり（　）。",
+      "answer": "ます",
+      "label": "必然结果",
+      "pattern": "動詞辞書形と、〜",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“按那里，热水就会出来。”",
+      "answer": "そこを押すと、お湯が出ますよ。",
+      "label": "必然结果",
+      "pattern": "動詞辞書形と、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nそこを押すと、お湯が出（　）よ。",
+      "answer": "ます",
+      "label": "必然结果",
+      "pattern": "動詞辞書形と、〜",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“沿着这条路一直走，左边就有市政府。”",
+      "answer": "道をまっすぐ行くと、左に市役所があります。",
+      "label": "必然结果",
+      "pattern": "動詞辞書形と、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n道をまっすぐ行くと、左に市役所があり（　）。",
+      "answer": "ます",
+      "label": "必然结果",
+      "pattern": "動詞辞書形と、〜",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在图书馆前下车后，前面就有公园。”",
+      "answer": "図書館前で降りると、前に公園があります。",
+      "label": "必然结果",
+      "pattern": "動詞辞書形と、〜",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n図書館前で降りると、前に公園があり（　）。",
+      "answer": "ます",
+      "label": "必然结果",
+      "pattern": "動詞辞書形と、〜",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“声音很小。”",
+      "answer": "音が小さいです。",
+      "label": "感知现象",
+      "pattern": "名詞が形容詞",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n音が小さい（　）。",
+      "answer": "です",
+      "label": "感知现象",
+      "pattern": "名詞が形容詞",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“声音很大。”",
+      "answer": "音が大きいです。",
+      "label": "感知现象",
+      "pattern": "名詞が形容詞",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n音が大きい（　）。",
+      "answer": "です",
+      "label": "感知现象",
+      "pattern": "名詞が形容詞",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“热水很烫。”",
+      "answer": "お湯が熱いです。",
+      "label": "感知现象",
+      "pattern": "名詞が形容詞",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nお湯が熱い（　）。",
+      "answer": "です",
+      "label": "感知现象",
+      "pattern": "名詞が形容詞",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“道路很窄。”",
+      "answer": "道が狭いです。",
+      "label": "感知现象",
+      "pattern": "名詞が形容詞",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n道が狭い（　）。",
+      "answer": "です",
+      "label": "感知现象",
+      "pattern": "名詞が形容詞",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“这栋建筑很旧。”",
+      "answer": "この建物が古いです。",
+      "label": "感知现象",
+      "pattern": "名詞が形容詞",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nこの建物が古い（　）。",
+      "answer": "です",
+      "label": "感知现象",
+      "pattern": "名詞が形容詞",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在公园散步。”",
+      "answer": "公園を散歩します。",
+      "label": "经过场所",
+      "pattern": "場所を移動動詞",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n公園を散歩し（　）。",
+      "answer": "ます",
+      "label": "经过场所",
+      "pattern": "場所を移動動詞",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“过马路。”",
+      "answer": "道を渡ります。",
+      "label": "经过场所",
+      "pattern": "場所を移動動詞",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n道を渡り（　）。",
+      "answer": "ます",
+      "label": "经过场所",
+      "pattern": "場所を移動動詞",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“过桥。”",
+      "answer": "橋を渡ります。",
+      "label": "经过场所",
+      "pattern": "場所を移動動詞",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n橋を渡り（　）。",
+      "answer": "ます",
+      "label": "经过场所",
+      "pattern": "場所を移動動詞",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“在十字路口向右拐。”",
+      "answer": "交差点を右へ曲がります。",
+      "label": "经过场所",
+      "pattern": "場所を移動動詞",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n交差点を右へ曲がり（　）。",
+      "answer": "ます",
+      "label": "经过场所",
+      "pattern": "場所を移動動詞",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“沿着道路一直走。”",
+      "answer": "道をまっすぐ行きます。",
+      "label": "经过场所",
+      "pattern": "場所を移動動詞",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n道をまっすぐ行き（　）。",
+      "answer": "ます",
+      "label": "经过场所",
+      "pattern": "場所を移動動詞",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“离开会议室时，关了空调。”",
+      "answer": "会議室を出るとき、エアコンを消しました。",
+      "label": "经过场所",
+      "pattern": "場所を移動動詞",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是第一个。”",
+      "answer": "1つ目です。",
+      "label": "顺序表达",
+      "pattern": "数量詞＋目",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n1つ目（　）。",
+      "answer": "です",
+      "label": "顺序表达",
+      "pattern": "数量詞＋目",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是第三个。”",
+      "answer": "3つ目です。",
+      "label": "顺序表达",
+      "pattern": "数量詞＋目",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n3つ目（　）。",
+      "answer": "です",
+      "label": "顺序表达",
+      "pattern": "数量詞＋目",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请在图书馆前下车。是第三站。”",
+      "answer": "図書館前で降りてください。3つ目です。",
+      "label": "顺序表达",
+      "pattern": "数量詞＋目",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n図書館前で降りますください。3つ目です。",
+      "answer": "図書館前で降りてください。3つ目です。",
+      "label": "顺序表达",
+      "pattern": "数量詞＋目",
+      "lesson": "023",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n図書館前で降り（　）。3つ目です。",
+      "answer": "てください",
+      "label": "顺序表达",
+      "pattern": "数量詞＋目",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是第三个，对吧。”",
+      "answer": "3つ目ですね。",
+      "label": "顺序表达",
+      "pattern": "数量詞＋目",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n3つ目（　）ね。",
+      "answer": "です",
+      "label": "顺序表达",
+      "pattern": "数量詞＋目",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请在第二个红绿灯处向右拐。”",
+      "answer": "2つ目の信号を右へ曲がってください。",
+      "label": "顺序表达",
+      "pattern": "数量詞＋目",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n2つ目の信号を右へ曲がっますください。",
+      "answer": "2つ目の信号を右へ曲がってください。",
+      "label": "顺序表达",
+      "pattern": "数量詞＋目",
+      "lesson": "023",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n2つ目の信号を右へ曲がっ（　）。",
+      "answer": "てください",
+      "label": "顺序表达",
+      "pattern": "数量詞＋目",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“您好，这里是绿图书馆。”",
+      "answer": "はい、みどり図書館です。",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nはい、みどり図書館（　）。",
+      "answer": "です",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请问，到你们那里怎么去？”",
+      "answer": "あのう、そちらまでどうやって行きますか。",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあのう、そちらまでどうやって行き（　）か。",
+      "answer": "ます",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请从本田站乘12路公共汽车，在图书馆前下车。”",
+      "answer": "本田駅から12番のバスに乗って、図書館前で降りてください。",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\n本田駅から12番のバスに乗って、図書館前で降りますください。",
+      "answer": "本田駅から12番のバスに乗って、図書館前で降りてください。",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n本田駅から12番のバスに乗って、図書館前で降り（　）。",
+      "answer": "てください",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是第三站。”",
+      "answer": "3つ目です。",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是第三站，对吧。”",
+      "answer": "3つ目ですね。",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“是的。下车后，前面有一座公园。”",
+      "answer": "ええ。降りると、前に公園があります。",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nええ。降りると、前に公園があり（　）。",
+      "answer": "ます",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“图书馆是公园里面的白色建筑。”",
+      "answer": "図書館は公園の中の白い建物です。",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n図書館は公園の中の白い建物（　）。",
+      "answer": "です",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“明白了。”",
+      "answer": "わかりました。",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“另外，借书时需要什么吗？”",
+      "answer": "それから本を借りるとき、何か要りますか。",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nそれから本を借りるとき、何か要り（　）か。",
+      "answer": "ます",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“请带能证明姓名和住址的东西来。”",
+      "answer": "お名前とご住所がわかる物を持って来てください。",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nお名前とご住所がわかる物を持って来ますください。",
+      "answer": "お名前とご住所がわかる物を持って来てください。",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nお名前とご住所がわかる物を持って来（　）。",
+      "answer": "てください",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "type": "fill_blank"
+    },
+    {
+      "prompt": "请把下面中文翻译成日语：\n“好的，非常感谢。”",
+      "answer": "はい。どうもありがとうございました。",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "lesson": "023",
+      "type": "translate_zh_to_ja"
+    }
+  ],
+  "training_candidates": [
+    {
+      "text": "図書館で本を借りるとき、カードが要ります。",
+      "label": "动作发生时",
+      "pattern": "動詞辞書形とき、〜",
+      "explanation": "借书这一动作尚未完成时，需要借书卡。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "パリへ行くとき、かばんを買いました。",
+      "label": "动作发生时",
+      "pattern": "動詞辞書形とき、〜",
+      "explanation": "包是在到达巴黎之前买的。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "うちへ帰るとき、ケーキを買います。",
+      "label": "动作发生时",
+      "pattern": "動詞辞書形とき、〜",
+      "explanation": "表示回家途中买蛋糕。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "新聞を読むとき、眼鏡をかけます。",
+      "label": "动作发生时",
+      "pattern": "動詞辞書形とき、〜",
+      "explanation": "说明看报纸时采取的动作。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "図書館で本を借りるとき、何か要りますか。",
+      "label": "动作发生时",
+      "pattern": "動詞辞書形とき、〜",
+      "explanation": "询问借书时是否需要某物。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "使い方がわからないとき、わたしに聞いてください。",
+      "label": "否定状态时",
+      "pattern": "動詞ない形とき、〜",
+      "explanation": "表示不知道使用方法时的处理方式。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "冷蔵庫に何もないとき、どうしますか。",
+      "label": "否定状态时",
+      "pattern": "動詞ない形とき、〜",
+      "explanation": "询问冰箱里没有食物时怎么办。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "近くのレストランへ食べに行きます。",
+      "label": "否定状态时",
+      "pattern": "場所へ動詞ます形に行きます",
+      "explanation": "回答去附近餐厅吃饭。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "時間がないとき、朝ごはんを食べません。",
+      "label": "否定状态时",
+      "pattern": "動詞ない形とき、〜",
+      "explanation": "表示没有时间时的行为。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "バスが来ないとき、タクシーで行きます。",
+      "label": "否定状态时",
+      "pattern": "動詞ない形とき、〜",
+      "explanation": "说明公共汽车不来时采用其他交通方式。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "パリへ行ったとき、かばんを買いました。",
+      "label": "动作完成后",
+      "pattern": "動詞た形とき、〜",
+      "explanation": "包是在到达巴黎之后买的。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "会議室を出るとき、エアコンを消しましたか。",
+      "label": "动作完成后",
+      "pattern": "動詞辞書形とき、〜",
+      "explanation": "关空调发生在离开会议室之前。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい、消しました。",
+      "label": "动作完成后",
+      "pattern": "動詞ました",
+      "explanation": "回答已经关了空调。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "国へ帰ったとき、服や靴を買います。",
+      "label": "动作完成后",
+      "pattern": "動詞た形とき、〜",
+      "explanation": "表示回到国内之后买衣服和鞋。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "うちへ帰ったとき、「ただいま」と言います。",
+      "label": "动作完成后",
+      "pattern": "動詞た形とき、〜",
+      "explanation": "回到家以后说固定寒暄语。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "会社へ来たとき、駅で部長に会いました。",
+      "label": "动作完成后",
+      "pattern": "動詞た形とき、〜",
+      "explanation": "说明来公司的过程中已经到达某地后发生的事情。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "体の調子が悪いとき、「元気茶」を飲みます。",
+      "label": "形容词状态时",
+      "pattern": "い形容詞とき、〜",
+      "explanation": "表示身体状况不好时采取的行为。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "若いとき、あまり勉強しませんでした。",
+      "label": "形容词状态时",
+      "pattern": "い形容詞とき、〜",
+      "explanation": "表示年轻时期的情况。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "寂しいとき、友達に電話します。",
+      "label": "形容词状态时",
+      "pattern": "い形容詞とき、〜",
+      "explanation": "说明感到寂寞时做什么。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "眠いとき、コーヒーを飲みます。",
+      "label": "形容词状态时",
+      "pattern": "い形容詞とき、〜",
+      "explanation": "说明困倦状态下的行为。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "忙しいとき、昼ごはんを食べません。",
+      "label": "形容词状态时",
+      "pattern": "い形容詞とき、〜",
+      "explanation": "说明忙碌时的行为。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "暇なとき、うちへ遊びに来ませんか。",
+      "label": "な形容词状态时",
+      "pattern": "な形容詞なとき、〜",
+      "explanation": "「暇」修饰「とき」时保留「な」。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "元気なとき、よくスポーツをしました。",
+      "label": "な形容词状态时",
+      "pattern": "な形容詞なとき、〜",
+      "explanation": "表示身体健康时的行为。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "静かなとき、本を読みます。",
+      "label": "な形容词状态时",
+      "pattern": "な形容詞なとき、〜",
+      "explanation": "说明环境安静时做什么。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "便利なとき、このカードを使います。",
+      "label": "な形容词状态时",
+      "pattern": "な形容詞なとき、〜",
+      "explanation": "表示方便时使用某物。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "暇なとき、本を読みます。",
+      "label": "な形容词状态时",
+      "pattern": "な形容詞なとき、〜",
+      "explanation": "表示有空时的行为。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "妻が病気のとき、会社を休みます。",
+      "label": "名词时期",
+      "pattern": "名詞のとき、〜",
+      "explanation": "「病気」是名词，后接「のとき」。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "子どものとき、よく川で泳ぎました。",
+      "label": "名词时期",
+      "pattern": "名詞のとき、〜",
+      "explanation": "表示童年时期。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "学生のとき、アルバイトをしましたか。",
+      "label": "名词时期",
+      "pattern": "名詞のとき、〜",
+      "explanation": "询问学生时代的经历。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ええ、時々しました。",
+      "label": "名词时期",
+      "pattern": "時々動詞ました",
+      "explanation": "回答过去偶尔做过。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "26歳のとき、結婚しました。",
+      "label": "名词时期",
+      "pattern": "名詞のとき、〜",
+      "explanation": "表示在26岁时发生的事情。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "留学生のとき、日本に住んでいました。",
+      "label": "名词时期",
+      "pattern": "名詞のとき、〜",
+      "explanation": "说明作为留学生时期的状态。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "このボタンを押すと、お釣りが出ます。",
+      "label": "必然结果",
+      "pattern": "動詞辞書形と、〜",
+      "explanation": "说明按钮操作后必然出现的结果。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "これを回すと、音が大きくなります。",
+      "label": "必然结果",
+      "pattern": "動詞辞書形と、〜",
+      "explanation": "说明旋转后声音会变大。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "右へ曲がると、郵便局があります。",
+      "label": "必然结果",
+      "pattern": "動詞辞書形と、〜",
+      "explanation": "说明沿路线前进后出现的地点。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "そこを押すと、お湯が出ますよ。",
+      "label": "必然结果",
+      "pattern": "動詞辞書形と、〜",
+      "explanation": "说明热水器的操作方法。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "道をまっすぐ行くと、左に市役所があります。",
+      "label": "必然结果",
+      "pattern": "動詞辞書形と、〜",
+      "explanation": "用于指路。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "図書館前で降りると、前に公園があります。",
+      "label": "必然结果",
+      "pattern": "動詞辞書形と、〜",
+      "explanation": "说明下车后看到的客观位置关系。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "音が小さいです。",
+      "label": "感知现象",
+      "pattern": "名詞が形容詞です",
+      "explanation": "客观描述声音很小。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "音が大きいです。",
+      "label": "感知现象",
+      "pattern": "名詞が形容詞です",
+      "explanation": "说明声音很大。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "お湯が熱いです。",
+      "label": "感知现象",
+      "pattern": "名詞が形容詞です",
+      "explanation": "直接描述感受到的温度。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "道が狭いです。",
+      "label": "感知现象",
+      "pattern": "名詞が形容詞です",
+      "explanation": "客观说明道路狭窄。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "この建物が古いです。",
+      "label": "感知现象",
+      "pattern": "名詞が形容詞です",
+      "explanation": "说明眼前建筑物的状态。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "公園を散歩します。",
+      "label": "经过场所",
+      "pattern": "場所を移動動詞",
+      "explanation": "「を」表示散步经过的场所。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "道を渡ります。",
+      "label": "经过场所",
+      "pattern": "場所を移動動詞",
+      "explanation": "「を」表示穿过的道路。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "橋を渡ります。",
+      "label": "经过场所",
+      "pattern": "場所を移動動詞",
+      "explanation": "表示通过桥。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "交差点を右へ曲がります。",
+      "label": "经过场所",
+      "pattern": "場所を移動動詞",
+      "explanation": "表示在十字路口转弯。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "道をまっすぐ行きます。",
+      "label": "经过场所",
+      "pattern": "場所を移動動詞",
+      "explanation": "表示沿道路前进。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "会議室を出るとき、エアコンを消しました。",
+      "label": "经过场所",
+      "pattern": "場所を出ます",
+      "explanation": "「を」表示离开的场所。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "1つ目です。",
+      "label": "顺序表达",
+      "pattern": "数量詞＋目です",
+      "explanation": "表示第一个。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "3つ目です。",
+      "label": "顺序表达",
+      "pattern": "数量詞＋目です",
+      "explanation": "表示第三个。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "図書館前で降りてください。3つ目です。",
+      "label": "顺序表达",
+      "pattern": "数量詞＋目です",
+      "explanation": "说明公共汽车站的顺序。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "3つ目ですね。",
+      "label": "顺序表达",
+      "pattern": "数量詞＋目ですね",
+      "explanation": "确认是第三个。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "2つ目の信号を右へ曲がってください。",
+      "label": "顺序表达",
+      "pattern": "数量詞＋目の名詞",
+      "explanation": "表示第二个红绿灯。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい、みどり図書館です。",
+      "label": "电话问路",
+      "pattern": "名詞です",
+      "explanation": "接电话时说明机构名称。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "あのう、そちらまでどうやって行きますか。",
+      "label": "电话问路",
+      "pattern": "そちらまでどうやって行きますか",
+      "explanation": "询问前往对方所在地的方法。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "本田駅から12番のバスに乗って、図書館前で降りてください。",
+      "label": "电话问路",
+      "pattern": "場所から乗り物に乗って、場所で降りてください",
+      "explanation": "说明乘车路线。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "3つ目です。",
+      "label": "电话问路",
+      "pattern": "数量詞＋目です",
+      "explanation": "说明是第三站。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "3つ目ですね。",
+      "label": "电话问路",
+      "pattern": "数量詞＋目ですね",
+      "explanation": "确认站点顺序。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "ええ。降りると、前に公園があります。",
+      "label": "电话问路",
+      "pattern": "動詞辞書形と、〜",
+      "explanation": "说明下车后自然看到的地点。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "図書館は公園の中の白い建物です。",
+      "label": "电话问路",
+      "pattern": "名詞は場所の形容詞名詞です",
+      "explanation": "说明图书馆建筑的位置和特征。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "わかりました。",
+      "label": "电话问路",
+      "pattern": "わかりました",
+      "explanation": "表示理解路线。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "それから本を借りるとき、何か要りますか。",
+      "label": "电话问路",
+      "pattern": "動詞辞書形とき、何か要りますか",
+      "explanation": "询问借书时所需物品。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "お名前とご住所がわかる物を持って来てください。",
+      "label": "电话问路",
+      "pattern": "普通形＋物を持って来てください",
+      "explanation": "要求带能证明姓名和住址的物品。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    },
+    {
+      "text": "はい。どうもありがとうございました。",
+      "label": "电话问路",
+      "pattern": "どうもありがとうございました",
+      "explanation": "表示感谢。",
+      "lesson": "023",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "lesson007.md"
+    }
+  ],
+  "notes": [
+    "Incremental import batch: 20260802_122446_16059ff9",
+    "Exercises regenerated from structured examples."
+  ]
+}

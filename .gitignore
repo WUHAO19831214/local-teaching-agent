@@ -21,3 +21,9 @@ data/training.generated.csv
 
 data/materials/**/images/
 data/materials/**/source.json
+
+# Local audio link and source-audit / model-evaluation output
+/data/audio
+/data/reports/curriculum_audit_*/
+/data/reports/model_compare/
+/data/review/model_compare_samples_*.csv

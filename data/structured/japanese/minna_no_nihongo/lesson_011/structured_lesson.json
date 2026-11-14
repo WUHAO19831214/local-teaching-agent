@@ -4,7 +4,7 @@
   "lesson": "011",
   "title": "テーブルが7つあります",
   "source_files": [
-    "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent-inputs/minna_lesson007/lesson007.md"
+    "lesson007.md"
   ],
   "vocabulary": [
     {
@@ -1109,8 +1109,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n会議室（　）テーブルが7つあります。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\n会議室にテーブルが7つあり（　）。",
+      "answer": "ます",
       "label": "数量表达",
       "pattern": "数量詞",
       "lesson": "011",
@@ -1125,44 +1125,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nりんご4つを買いました。",
-      "answer": "りんごを4つ買いました。",
-      "label": "数量表达",
-      "pattern": "数量詞",
-      "lesson": "011",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nりんご（　）4つ買いました。",
-      "answer": "を",
-      "label": "数量表达",
-      "pattern": "数量詞",
-      "lesson": "011",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“买了8个橘子。”",
       "answer": "みかんを8つ買いました。",
       "label": "数量表达",
       "pattern": "数量詞",
       "lesson": "011",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请改正下面句子：\nみかん8つを買いました。",
-      "answer": "みかんを8つ買いました。",
-      "label": "数量表达",
-      "pattern": "数量詞",
-      "lesson": "011",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nみかん（　）8つ買いました。",
-      "answer": "を",
-      "label": "数量表达",
-      "pattern": "数量詞",
-      "lesson": "011",
-      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“富士大学有3名外国学生。”",
@@ -1173,8 +1141,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n富士大学（　）外国人の学生が3人います。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\n富士大学に外国人の学生が3人い（　）。",
+      "answer": "ます",
       "label": "数量表达",
       "pattern": "数量詞",
       "lesson": "011",
@@ -1187,30 +1155,6 @@
       "pattern": "数量詞",
       "lesson": "011",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请改正下面句子：\n切手5枚をとはがきを2枚ください。",
-      "answer": "切手を5枚とはがきを2枚ください。",
-      "label": "数量表达",
-      "pattern": "数量詞",
-      "lesson": "011",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n切手（　）5枚とはがきを2枚ください。",
-      "answer": "を",
-      "label": "数量表达",
-      "pattern": "数量詞",
-      "lesson": "011",
-      "type": "fill_blank"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nりんごを4つ買い（　）。",
-      "answer": "ました",
-      "label": "数量词位置",
-      "pattern": "名詞を数量詞動詞",
-      "lesson": "011",
-      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“有2名外国学生。”",
@@ -1237,14 +1181,6 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n国で2か月日本語を勉強し（　）。",
-      "answer": "ました",
-      "label": "数量词位置",
-      "pattern": "名詞を数量詞動詞",
-      "lesson": "011",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“我在日本待一年。”",
       "answer": "わたしは日本に1年います。",
       "label": "数量词位置",
@@ -1269,28 +1205,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n田中さんは3か月スペイン語を勉強し（　）。",
-      "answer": "ました",
-      "label": "数量词位置",
-      "pattern": "名詞を数量詞動詞",
-      "lesson": "011",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“买了几个苹果？”",
       "answer": "りんごをいくつ買いましたか。",
       "label": "数量询问",
       "pattern": "いくつ",
       "lesson": "011",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nりんご（　）いくつ買いましたか。",
-      "answer": "を",
-      "label": "数量询问",
-      "pattern": "いくつ",
-      "lesson": "011",
-      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“买了4个。”",
@@ -1309,14 +1229,6 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nみかん（　）いくつ買いましたか。",
-      "answer": "を",
-      "label": "数量询问",
-      "pattern": "いくつ",
-      "lesson": "011",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“买了8个。”",
       "answer": "8つ買いました。",
       "label": "数量询问",
@@ -1333,8 +1245,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n（　）会社に外国人が何人いますか。",
-      "answer": "この",
+      "prompt": "请填写括号中的关键语法：\nこの会社に外国人が何人い（　）か。",
+      "answer": "ます",
       "label": "量词疑问",
       "pattern": "なん＋量詞",
       "lesson": "011",
@@ -1349,6 +1261,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n5人い（　）。",
+      "answer": "ます",
+      "label": "量词疑问",
+      "pattern": "なん＋量詞",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“富士大学有外国学生吗？”",
       "answer": "富士大学に外国人の学生がいますか。",
       "label": "量词疑问",
@@ -1357,8 +1277,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n富士大学（　）外国人の学生がいますか。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\n富士大学に外国人の学生がい（　）か。",
+      "answer": "ます",
       "label": "量词疑问",
       "pattern": "なん＋量詞",
       "lesson": "011",
@@ -1373,12 +1293,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nはい、3人い（　）。",
+      "answer": "ます",
+      "label": "量词疑问",
+      "pattern": "なん＋量詞",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“兄弟姐妹有几个人？”",
       "answer": "兄弟は何人ですか。",
       "label": "量词疑问",
       "pattern": "なん＋量詞",
       "lesson": "011",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n兄弟は何人（　）か。",
+      "answer": "です",
+      "label": "量词疑问",
+      "pattern": "なん＋量詞",
+      "lesson": "011",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“4个人。有两个姐姐和一个哥哥。”",
@@ -1389,6 +1325,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n4人です。姉が2人と兄が1人い（　）。",
+      "answer": "ます",
+      "label": "量词疑问",
+      "pattern": "なん＋量詞",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“每天晚上学几个小时日语？”",
       "answer": "毎晩何時間日本語を勉強しますか。",
       "label": "量词疑问",
@@ -1397,8 +1341,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n毎晩何時間日本語（　）勉強しますか。",
-      "answer": "を",
+      "prompt": "请填写括号中的关键语法：\n毎晩何時間日本語を勉強し（　）か。",
+      "answer": "ます",
       "label": "量词疑问",
       "pattern": "なん＋量詞",
       "lesson": "011",
@@ -1413,28 +1357,20 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n2時間勉強し（　）。",
+      "answer": "ます",
+      "label": "量词疑问",
+      "pattern": "なん＋量詞",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“田中先生学了多长时间西班牙语？”",
       "answer": "田中さんはどのくらいスペイン語を勉強しましたか。",
       "label": "时间长度询问",
       "pattern": "どのくらい",
       "lesson": "011",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请改正下面句子：\n田中さんは何くらいスペイン語を勉強しましたか。",
-      "answer": "田中さんはどのくらいスペイン語を勉強しましたか。",
-      "label": "时间长度询问",
-      "pattern": "どのくらい",
-      "lesson": "011",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n田中さんはどのくらいスペイン語（　）勉強しましたか。",
-      "answer": "を",
-      "label": "时间长度询问",
-      "pattern": "どのくらい",
-      "lesson": "011",
-      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“学了3个月。”",
@@ -1453,22 +1389,6 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n何くらい日本語を勉強しましたか。",
-      "answer": "どのくらい日本語を勉強しましたか。",
-      "label": "时间长度询问",
-      "pattern": "どのくらい",
-      "lesson": "011",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nどのくらい日本語（　）勉強しましたか。",
-      "answer": "を",
-      "label": "时间长度询问",
-      "pattern": "どのくらい",
-      "lesson": "011",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“学了3年。”",
       "answer": "3年勉強しました。",
       "label": "时间长度询问",
@@ -1485,16 +1405,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n大阪から東京まで新幹線で何くらいかかりますか。",
-      "answer": "大阪から東京まで新幹線でどのくらいかかりますか。",
-      "label": "时间长度询问",
-      "pattern": "どのくらい",
-      "lesson": "011",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n大阪（　）東京（　）新幹線でどのくらいかかりますか。",
-      "answer": "から／まで",
+      "prompt": "请填写括号中的关键语法：\n大阪から東京まで新幹線でどのくらいかかり（　）か。",
+      "answer": "ます",
       "label": "时间长度询问",
       "pattern": "どのくらい",
       "lesson": "011",
@@ -1509,6 +1421,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n2時間半かかり（　）。",
+      "answer": "ます",
+      "label": "时间长度询问",
+      "pattern": "どのくらい",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“一周打几次网球？”",
       "answer": "1週間に何回テニスをしますか。",
       "label": "大约数量",
@@ -1517,8 +1437,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n1週間（　）何回テニスをしますか。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\n1週間に何回テニスをし（　）か。",
+      "answer": "ます",
       "label": "大约数量",
       "pattern": "数量詞ぐらい",
       "lesson": "011",
@@ -1533,12 +1453,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n2回だけぐらいします。",
-      "answer": "2回ぐらいします。",
+      "prompt": "请填写括号中的关键语法：\n2回ぐらいし（　）。",
+      "answer": "ます",
       "label": "大约数量",
       "pattern": "数量詞ぐらい",
       "lesson": "011",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“学校里大约有30位老师。”",
@@ -1549,16 +1469,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n学校に先生が30人だけぐらいいます。",
-      "answer": "学校に先生が30人ぐらいいます。",
-      "label": "大约数量",
-      "pattern": "数量詞ぐらい",
-      "lesson": "011",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n学校（　）先生が30人ぐらいいます。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\n学校に先生が30人ぐらいい（　）。",
+      "answer": "ます",
       "label": "大约数量",
       "pattern": "数量詞ぐらい",
       "lesson": "011",
@@ -1573,12 +1485,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n15分だけぐらいかかります。",
-      "answer": "15分ぐらいかかります。",
+      "prompt": "请填写括号中的关键语法：\n15分ぐらいかかり（　）。",
+      "answer": "ます",
       "label": "大约数量",
       "pattern": "数量詞ぐらい",
       "lesson": "011",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“海运大约2个月。”",
@@ -1589,12 +1501,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n船便で2か月だけぐらいです。",
-      "answer": "船便で2か月ぐらいです。",
+      "prompt": "请填写括号中的关键语法：\n船便で2か月ぐらい（　）。",
+      "answer": "です",
       "label": "大约数量",
       "pattern": "数量詞ぐらい",
       "lesson": "011",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“一个月看两次电影。”",
@@ -1605,8 +1517,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n1か月（　）2回映画を見ます。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\n1か月に2回映画を見（　）。",
+      "answer": "ます",
       "label": "频度表达",
       "pattern": "数量詞（期間）に数量詞",
       "lesson": "011",
@@ -1621,16 +1533,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n3か月しかですか。上手ですね。",
-      "answer": "3か月だけですか。上手ですね。",
-      "label": "限定表达",
-      "pattern": "数量詞だけ／名詞だけ",
-      "lesson": "011",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n3か月だけですか。上手です（　）。",
-      "answer": "ね",
+      "prompt": "请填写括号中的关键语法：\n3か月だけですか。上手（　）ね。",
+      "answer": "です",
       "label": "限定表达",
       "pattern": "数量詞だけ／名詞だけ",
       "lesson": "011",
@@ -1645,16 +1549,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nパワー電気に外国人の社員が1人しかいます。",
-      "answer": "パワー電気に外国人の社員が1人だけいます。",
-      "label": "限定表达",
-      "pattern": "数量詞だけ／名詞だけ",
-      "lesson": "011",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nパワー電気（　）外国人の社員が1人だけいます。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\nパワー電気に外国人の社員が1人だけい（　）。",
+      "answer": "ます",
       "label": "限定表达",
       "pattern": "数量詞だけ／名詞だけ",
       "lesson": "011",
@@ -1669,12 +1565,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n休みは日曜日しかです。",
-      "answer": "休みは日曜日だけです。",
+      "prompt": "请填写括号中的关键语法：\n休みは日曜日だけ（　）。",
+      "answer": "です",
       "label": "限定表达",
       "pattern": "数量詞だけ／名詞だけ",
       "lesson": "011",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“天气真好啊。出门啊？”",
@@ -1683,6 +1579,14 @@
       "pattern": "これ、お願いします",
       "lesson": "011",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいい天気ですね。お出かけ（　）か。",
+      "answer": "です",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“是的，到邮局去一下。”",
@@ -1709,12 +1613,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n行ってき（　）。",
+      "answer": "ます",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“这个，请寄到澳大利亚。”",
       "answer": "これ、オーストラリアまでお願いします。",
       "label": "邮寄表达",
       "pattern": "これ、お願いします",
       "lesson": "011",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nこれ、オーストラリアまでお願いし（　）。",
+      "answer": "ます",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“海运，还是空运？”",
@@ -1725,6 +1645,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n船便ですか、航空便（　）か。",
+      "answer": "です",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“空运多少钱？”",
       "answer": "航空便はいくらですか。",
       "label": "邮寄表达",
@@ -1733,12 +1661,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n航空便はいくら（　）か。",
+      "answer": "です",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“7,600日元。”",
       "answer": "7,600円です。",
       "label": "邮寄表达",
       "pattern": "これ、お願いします",
       "lesson": "011",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n7,600円（　）。",
+      "answer": "です",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“海运呢？”",
@@ -1757,12 +1701,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n3,450円（　）。",
+      "answer": "です",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“要多长时间？”",
       "answer": "どのくらいかかりますか。",
       "label": "邮寄表达",
       "pattern": "これ、お願いします",
       "lesson": "011",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nどのくらいかかり（　）か。",
+      "answer": "ます",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“空运1周，海运大约2个月。”",
@@ -1773,12 +1733,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n航空便で1週間、船便で2か月ぐらい（　）。",
+      "answer": "です",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“那么，请海运。”",
       "answer": "じゃ、船便でお願いします。",
       "label": "邮寄表达",
       "pattern": "これ、お願いします",
       "lesson": "011",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nじゃ、船便でお願いし（　）。",
+      "answer": "ます",
+      "label": "邮寄表达",
+      "pattern": "これ、お願いします",
+      "lesson": "011",
+      "type": "fill_blank"
     }
   ],
   "training_candidates": [

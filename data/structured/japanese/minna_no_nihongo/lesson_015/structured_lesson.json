@@ -4,7 +4,7 @@
   "lesson": "015",
   "title": "写真を撮ってもいいですか",
   "source_files": [
-    "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent-inputs/minna_lesson007/lesson007.md"
+    "lesson007.md"
   ],
   "vocabulary": [
     {
@@ -693,7 +693,7 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n写真を撮ってはいけないですか。",
+      "prompt": "请改正下面句子：\n写真を撮っますもいいですか。",
       "answer": "写真を撮ってもいいですか。",
       "label": "许可表达",
       "pattern": "動詞て形もいいですか",
@@ -701,8 +701,8 @@
       "type": "correction"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n写真（　）撮ってもいいですか。",
-      "answer": "を",
+      "prompt": "请填写括号中的关键语法：\n写真を撮っ（　）か。",
+      "answer": "てもいいです",
       "label": "许可表达",
       "pattern": "動詞て形もいいですか",
       "lesson": "015",
@@ -717,7 +717,7 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nこのカタログをもらってはいけないですか。",
+      "prompt": "请改正下面句子：\nこのカタログをもらっますもいいですか。",
       "answer": "このカタログをもらってもいいですか。",
       "label": "许可表达",
       "pattern": "動詞て形もいいですか",
@@ -725,8 +725,8 @@
       "type": "correction"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n（　）カタログをもらってもいいですか。",
-      "answer": "この",
+      "prompt": "请填写括号中的关键语法：\nこのカタログをもらっ（　）か。",
+      "answer": "てもいいです",
       "label": "许可表达",
       "pattern": "動詞て形もいいですか",
       "lesson": "015",
@@ -749,7 +749,7 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nこの辞書を借りてはいけないですか。",
+      "prompt": "请改正下面句子：\nこの辞書を借りますもいいですか。",
       "answer": "この辞書を借りてもいいですか。",
       "label": "许可表达",
       "pattern": "動詞て形もいいですか",
@@ -757,8 +757,8 @@
       "type": "correction"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n（　）辞書を借りてもいいですか。",
-      "answer": "この",
+      "prompt": "请填写括号中的关键语法：\nこの辞書を借り（　）か。",
+      "answer": "てもいいです",
       "label": "许可表达",
       "pattern": "動詞て形もいいですか",
       "lesson": "015",
@@ -789,7 +789,7 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nここでたばこを吸ってはいけないですか。",
+      "prompt": "请改正下面句子：\nここでたばこを吸っますもいいですか。",
       "answer": "ここでたばこを吸ってもいいですか。",
       "label": "许可表达",
       "pattern": "動詞て形もいいですか",
@@ -797,8 +797,8 @@
       "type": "correction"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nここでたばこ（　）吸ってもいいですか。",
-      "answer": "を",
+      "prompt": "请填写括号中的关键语法：\nここでたばこを吸っ（　）か。",
+      "answer": "てもいいです",
       "label": "许可表达",
       "pattern": "動詞て形もいいですか",
       "lesson": "015",
@@ -813,7 +813,7 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nええ、吸ってはいけないですよ。",
+      "prompt": "请改正下面句子：\nええ、吸っますもいいですよ。",
       "answer": "ええ、吸ってもいいですよ。",
       "label": "许可表达",
       "pattern": "動詞て形もいいですか",
@@ -821,8 +821,8 @@
       "type": "correction"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nええ、吸ってもいいです（　）。",
-      "answer": "よ",
+      "prompt": "请填写括号中的关键语法：\nええ、吸っ（　）よ。",
+      "answer": "てもいいです",
       "label": "许可表达",
       "pattern": "動詞て形もいいですか",
       "lesson": "015",
@@ -835,6 +835,22 @@
       "pattern": "動詞て形もいいですか",
       "lesson": "015",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请改正下面句子：\nいいえ、吸っますはいけません。禁煙ですから。",
+      "answer": "いいえ、吸ってはいけません。禁煙ですから。",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "lesson": "015",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nいいえ、吸っ（　）。禁煙ですから。",
+      "answer": "てはいけません",
+      "label": "许可表达",
+      "pattern": "動詞て形もいいですか",
+      "lesson": "015",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“不可以在这里玩。”",
@@ -861,7 +877,7 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nここでたばこを吸ってもいいです。禁煙ですから。",
+      "prompt": "请改正下面句子：\nここでたばこを吸っますはいけません。禁煙ですから。",
       "answer": "ここでたばこを吸ってはいけません。禁煙ですから。",
       "label": "禁止表达",
       "pattern": "動詞て形はいけません",
@@ -869,8 +885,8 @@
       "type": "correction"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nここでたばこ（　）吸ってはいけません。禁煙ですから。",
-      "answer": "を",
+      "prompt": "请填写括号中的关键语法：\nここでたばこを吸っ（　）。禁煙ですから。",
+      "answer": "てはいけません",
       "label": "禁止表达",
       "pattern": "動詞て形はいけません",
       "lesson": "015",
@@ -885,7 +901,7 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nここに入ってもいいです。",
+      "prompt": "请改正下面句子：\nここに入っますはいけません。",
       "answer": "ここに入ってはいけません。",
       "label": "禁止表达",
       "pattern": "動詞て形はいけません",
@@ -893,8 +909,8 @@
       "type": "correction"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nここに入ってはいけ（　）。",
-      "answer": "ません",
+      "prompt": "请填写括号中的关键语法：\nここに入っ（　）。",
+      "answer": "てはいけません",
       "label": "禁止表达",
       "pattern": "動詞て形はいけません",
       "lesson": "015",
@@ -909,7 +925,7 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nここに座ってもいいです。",
+      "prompt": "请改正下面句子：\nここに座っますはいけません。",
       "answer": "ここに座ってはいけません。",
       "label": "禁止表达",
       "pattern": "動詞て形はいけません",
@@ -917,8 +933,8 @@
       "type": "correction"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nここに座ってはいけ（　）。",
-      "answer": "ません",
+      "prompt": "请填写括号中的关键语法：\nここに座っ（　）。",
+      "answer": "てはいけません",
       "label": "禁止表达",
       "pattern": "動詞て形はいけません",
       "lesson": "015",
@@ -1013,8 +1029,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n市役所の電話番号（　）知っていますか。",
-      "answer": "を",
+      "prompt": "请填写括号中的关键语法：\n市役所の電話番号を知ってい（　）か。",
+      "answer": "ます",
       "label": "状态习惯身份",
       "pattern": "動詞て形います",
       "lesson": "015",
@@ -1061,8 +1077,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nマリアさんはどこ（　）住んでいますか。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\nマリアさんはどこに住んでい（　）か。",
+      "answer": "ます",
       "label": "状态习惯身份",
       "pattern": "動詞て形います",
       "lesson": "015",
@@ -1093,6 +1109,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nワンさんは結婚してい（　）か。",
+      "answer": "ます",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“不，是单身。”",
       "answer": "いいえ、独身です。",
       "label": "状态习惯身份",
@@ -1101,12 +1125,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nいいえ、独身（　）。",
+      "answer": "です",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“您的工作是什么？”",
       "answer": "お仕事は何ですか。",
       "label": "状态习惯身份",
       "pattern": "動詞て形います",
       "lesson": "015",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nお仕事は何（　）か。",
+      "answer": "です",
+      "label": "状态习惯身份",
+      "pattern": "動詞て形います",
+      "lesson": "015",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“是教师。在高中教书。”",
@@ -1133,8 +1173,16 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nここ（　）座ってもいいですか。",
-      "answer": "に",
+      "prompt": "请改正下面句子：\nここに座っますもいいですか。",
+      "answer": "ここに座ってもいいですか。",
+      "label": "结果存在",
+      "pattern": "名詞に動詞",
+      "lesson": "015",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nここに座っ（　）か。",
+      "answer": "てもいいです",
       "label": "结果存在",
       "pattern": "名詞に動詞",
       "lesson": "015",
@@ -1149,8 +1197,16 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n京都駅から16番のバス（　）乗ってください。",
-      "answer": "に",
+      "prompt": "请改正下面句子：\n京都駅から16番のバスに乗っますください。",
+      "answer": "京都駅から16番のバスに乗ってください。",
+      "label": "结果存在",
+      "pattern": "名詞に動詞",
+      "lesson": "015",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n京都駅から16番のバスに乗っ（　）。",
+      "answer": "てください",
       "label": "结果存在",
       "pattern": "名詞に動詞",
       "lesson": "015",
@@ -1165,8 +1221,16 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nここ（　）車を止めてください。",
-      "answer": "に",
+      "prompt": "请改正下面句子：\nここに車を止めますください。",
+      "answer": "ここに車を止めてください。",
+      "label": "放置场所",
+      "pattern": "名詞1に名詞2を動詞",
+      "lesson": "015",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nここに車を止め（　）。",
+      "answer": "てください",
       "label": "放置场所",
       "pattern": "名詞1に名詞2を動詞",
       "lesson": "015",
@@ -1181,8 +1245,16 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nここ（　）住所を書いてください。",
-      "answer": "に",
+      "prompt": "请改正下面句子：\nここに住所を書いますください。",
+      "answer": "ここに住所を書いてください。",
+      "label": "放置场所",
+      "pattern": "名詞1に名詞2を動詞",
+      "lesson": "015",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nここに住所を書い（　）。",
+      "answer": "てください",
       "label": "放置场所",
       "pattern": "名詞1に名詞2を動詞",
       "lesson": "015",
@@ -1197,8 +1269,16 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nここ（　）資料を置いてください。",
-      "answer": "に",
+      "prompt": "请改正下面句子：\nここに資料を置いますください。",
+      "answer": "ここに資料を置いてください。",
+      "label": "放置场所",
+      "pattern": "名詞1に名詞2を動詞",
+      "lesson": "015",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nここに資料を置い（　）。",
+      "answer": "てください",
       "label": "放置场所",
       "pattern": "名詞1に名詞2を動詞",
       "lesson": "015",
@@ -1213,20 +1293,20 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nいい映画（　）ね。",
+      "answer": "でした",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“是啊。我想起了家人。”",
       "answer": "ええ。わたしは家族を思い出しました。",
       "label": "询问家人",
       "pattern": "ご家族は？",
       "lesson": "015",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nええ。わたしは家族（　）思い出しました。",
-      "answer": "を",
-      "label": "询问家人",
-      "pattern": "ご家族は？",
-      "lesson": "015",
-      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“是吗。米勒先生的家人呢？”",
@@ -1245,6 +1325,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n両親と姉が1人い（　）。",
+      "answer": "ます",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“他们在哪里？”",
       "answer": "どちらにいらっしゃいますか。",
       "label": "询问家人",
@@ -1253,8 +1341,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nどちら（　）いらっしゃいますか。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\nどちらにいらっしゃい（　）か。",
+      "answer": "ます",
       "label": "询问家人",
       "pattern": "ご家族は？",
       "lesson": "015",
@@ -1269,8 +1357,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n両親はニューヨークの近く（　）住んでいます。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\n両親はニューヨークの近くに住んでい（　）。",
+      "answer": "ます",
       "label": "询问家人",
       "pattern": "ご家族は？",
       "lesson": "015",
@@ -1283,6 +1371,14 @@
       "pattern": "ご家族は？",
       "lesson": "015",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n姉はロンドンで働いてい（　）。",
+      "answer": "ます",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "lesson": "015",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“木村先生的家人呢？”",
@@ -1301,6 +1397,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n3人です。父は銀行員（　）。",
+      "answer": "です",
+      "label": "询问家人",
+      "pattern": "ご家族は？",
+      "lesson": "015",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“母亲在高中教英语。”",
       "answer": "母は高校で英語を教えています。",
       "label": "询问家人",
@@ -1309,8 +1413,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n母は高校で英語（　）教えています。",
-      "answer": "を",
+      "prompt": "请填写括号中的关键语法：\n母は高校で英語を教えてい（　）。",
+      "answer": "ます",
       "label": "询问家人",
       "pattern": "ご家族は？",
       "lesson": "015",

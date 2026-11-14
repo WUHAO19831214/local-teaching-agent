@@ -4,7 +4,7 @@
   "lesson": "016",
   "title": "ジョギングをして、会社へ行きます",
   "source_files": [
-    "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent-inputs/minna_lesson007/lesson007.md"
+    "lesson007.md"
   ],
   "vocabulary": [
     {
@@ -1138,7 +1138,7 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n朝ジョギングをします、シャワーを浴びて、会社へ行きます。",
+      "prompt": "请改正下面句子：\n朝ジョギングをして、シャワーを浴びて、会社を行きます。",
       "answer": "朝ジョギングをして、シャワーを浴びて、会社へ行きます。",
       "label": "动作连接",
       "pattern": "動詞て形、動詞て形、動詞",
@@ -1146,8 +1146,8 @@
       "type": "correction"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n朝ジョギングをして、シャワーを浴びて、会社へ行き（　）。",
-      "answer": "ます",
+      "prompt": "请填写括号中的关键语法：\n朝ジョギングをして、シャワーを浴びて、会社（　）行きます。",
+      "answer": "へ",
       "label": "动作连接",
       "pattern": "動詞て形、動詞て形、動詞",
       "lesson": "016",
@@ -1162,36 +1162,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n神戸へ行っます、映画を見て、お茶を飲みました。",
-      "answer": "神戸へ行って、映画を見て、お茶を飲みました。",
-      "label": "动作连接",
-      "pattern": "動詞て形、動詞て形、動詞",
-      "lesson": "016",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n神戸へ行って、映画を見て、お茶を飲み（　）。",
-      "answer": "ました",
-      "label": "动作连接",
-      "pattern": "動詞て形、動詞て形、動詞",
-      "lesson": "016",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“昨天做了什么？”",
       "answer": "きのう何をしましたか。",
       "label": "动作连接",
       "pattern": "動詞て形、動詞て形、動詞",
       "lesson": "016",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nきのう何（　）しましたか。",
-      "answer": "を",
-      "label": "动作连接",
-      "pattern": "動詞て形、動詞て形、動詞",
-      "lesson": "016",
-      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“去了图书馆，借了书，然后见了朋友。”",
@@ -1202,22 +1178,6 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n図書館へ行っます、本を借りて、それから友達に会いました。",
-      "answer": "図書館へ行って、本を借りて、それから友達に会いました。",
-      "label": "动作连接",
-      "pattern": "動詞て形、動詞て形、動詞",
-      "lesson": "016",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n図書館へ行って、本を借りて、それから友達に会い（　）。",
-      "answer": "ました",
-      "label": "动作连接",
-      "pattern": "動詞て形、動詞て形、動詞",
-      "lesson": "016",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“到大学怎么去？”",
       "answer": "大学までどうやって行きますか。",
       "label": "动作连接",
@@ -1226,20 +1186,20 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n大学までどうやって行き（　）か。",
+      "answer": "ます",
+      "label": "动作连接",
+      "pattern": "動詞て形、動詞て形、動詞",
+      "lesson": "016",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“从京都站坐16路公共汽车，在大学前下车。”",
       "answer": "京都駅から16番のバスに乗って、大学前で降ります。",
       "label": "动作连接",
       "pattern": "動詞て形、動詞て形、動詞",
       "lesson": "016",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请改正下面句子：\n京都駅から16番のバスに乗っます、大学前で降ります。",
-      "answer": "京都駅から16番のバスに乗って、大学前で降ります。",
-      "label": "动作连接",
-      "pattern": "動詞て形、動詞て形、動詞",
-      "lesson": "016",
-      "type": "correction"
     },
     {
       "prompt": "请填写括号中的关键语法：\n京都駅から16番のバスに乗って、大学前で降り（　）。",
@@ -1258,16 +1218,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nこの部屋は広いで、明るいです。",
-      "answer": "この部屋は広くて、明るいです。",
-      "label": "い形容词连接",
-      "pattern": "い形容詞くて",
-      "lesson": "016",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n（　）部屋は広くて、明るいです。",
-      "answer": "この",
+      "prompt": "请填写括号中的关键语法：\nこの部屋は広くて、明るい（　）。",
+      "answer": "です",
       "label": "い形容词连接",
       "pattern": "い形容詞くて",
       "lesson": "016",
@@ -1282,12 +1234,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nミラーさんは若いで、元気です。",
-      "answer": "ミラーさんは若くて、元気です。",
+      "prompt": "请填写括号中的关键语法：\nミラーさんは若くて、元気（　）。",
+      "answer": "です",
       "label": "い形容词连接",
       "pattern": "い形容詞くて",
       "lesson": "016",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“昨天天气好，也很热。”",
@@ -1298,12 +1250,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nきのうは天気がよいで、暑かったです。",
-      "answer": "きのうは天気がよくて、暑かったです。",
+      "prompt": "请填写括号中的关键语法：\nきのうは天気がよくて、暑かった（　）。",
+      "answer": "です",
       "label": "い形容词连接",
       "pattern": "い形容詞くて",
       "lesson": "016",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“是那辆蓝色的、新的自行车。”",
@@ -1314,12 +1266,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nあの青いで、新しい自転車です。",
-      "answer": "あの青くて、新しい自転車です。",
+      "prompt": "请填写括号中的关键语法：\nあの青くて、新しい自転車（　）。",
+      "answer": "です",
       "label": "い形容词连接",
       "pattern": "い形容詞くて",
       "lesson": "016",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“这个房间虽小，但是干净。”",
@@ -1330,8 +1282,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n（　）部屋は狭いですが、きれいです。",
-      "answer": "この",
+      "prompt": "请填写括号中的关键语法：\nこの部屋は狭いですが、きれい（　）。",
+      "answer": "です",
       "label": "い形容词连接",
       "pattern": "い形容詞くて",
       "lesson": "016",
@@ -1346,12 +1298,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nミラーさんはハンサムな、親切です。",
-      "answer": "ミラーさんはハンサムで、親切です。",
+      "prompt": "请填写括号中的关键语法：\nミラーさんはハンサムで、親切（　）。",
+      "answer": "です",
       "label": "な形容词连接",
       "pattern": "な形容詞で",
       "lesson": "016",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“奈良是一个安静又美丽的城市。”",
@@ -1362,12 +1314,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n奈良は静かな、きれいな町です。",
-      "answer": "奈良は静かで、きれいな町です。",
+      "prompt": "请填写括号中的关键语法：\n奈良は静かで、きれいな町（　）。",
+      "answer": "です",
       "label": "な形容词连接",
       "pattern": "な形容詞で",
       "lesson": "016",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“那个人健康又开朗。”",
@@ -1378,20 +1330,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nその人は元気な、明るいです。",
-      "answer": "その人は元気で、明るいです。",
+      "prompt": "请填写括号中的关键语法：\nその人は元気で、明るい（　）。",
+      "answer": "です",
       "label": "な形容词连接",
       "pattern": "な形容詞で",
       "lesson": "016",
-      "type": "correction"
-    },
-    {
-      "prompt": "请改正下面句子：\nこの部屋は狭いなすが、きれいです。",
-      "answer": "この部屋は狭いですが、きれいです。",
-      "label": "な形容词连接",
-      "pattern": "な形容詞で",
-      "lesson": "016",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“卡莉娜是印度尼西亚人，是富士大学的留学生。”",
@@ -1402,12 +1346,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nカリナさんはインドネシア人な、富士大学の留学生です。",
-      "answer": "カリナさんはインドネシア人で、富士大学の留学生です。",
+      "prompt": "请填写括号中的关键语法：\nカリナさんはインドネシア人で、富士大学の留学生（　）。",
+      "answer": "です",
       "label": "名词连接",
       "pattern": "名詞で",
       "lesson": "016",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“卡莉娜是学生，玛丽亚是家庭主妇。”",
@@ -1418,12 +1362,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nカリナさんは学生な、マリアさんは主婦です。",
-      "answer": "カリナさんは学生で、マリアさんは主婦です。",
+      "prompt": "请填写括号中的关键语法：\nカリナさんは学生で、マリアさんは主婦（　）。",
+      "answer": "です",
       "label": "名词连接",
       "pattern": "名詞で",
       "lesson": "016",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“那个人是谁？”",
@@ -1434,12 +1378,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nあの人はだれなすか。",
-      "answer": "あの人はだれですか。",
+      "prompt": "请填写括号中的关键语法：\nあの人はだれ（　）か。",
+      "answer": "です",
       "label": "名词连接",
       "pattern": "名詞で",
       "lesson": "016",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“是卡莉娜。是印度尼西亚人，是富士大学的留学生。”",
@@ -1450,12 +1394,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nカリナさんなす。インドネシア人で、富士大学の留学生です。",
-      "answer": "カリナさんです。インドネシア人で、富士大学の留学生です。",
+      "prompt": "请填写括号中的关键语法：\nカリナさんです。インドネシア人で、富士大学の留学生（　）。",
+      "answer": "です",
       "label": "名词连接",
       "pattern": "名詞で",
       "lesson": "016",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“音乐会结束后，在餐厅吃了饭。”",
@@ -1466,22 +1410,6 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nコンサートが終わってまで、レストランで食事しました。",
-      "answer": "コンサートが終わってから、レストランで食事しました。",
-      "label": "先后顺序",
-      "pattern": "動詞て形から、動詞",
-      "lesson": "016",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nコンサートが終わってから、レストランで食事し（　）。",
-      "answer": "ました",
-      "label": "先后顺序",
-      "pattern": "動詞て形から、動詞",
-      "lesson": "016",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“把钱放进去之后，请按按钮。”",
       "answer": "お金を入れてから、ボタンを押してください。",
       "label": "先后顺序",
@@ -1490,7 +1418,7 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nお金を入れてまで、ボタンを押してください。",
+      "prompt": "请改正下面句子：\nお金を入れてから、ボタンを押しますください。",
       "answer": "お金を入れてから、ボタンを押してください。",
       "label": "先后顺序",
       "pattern": "動詞て形から、動詞",
@@ -1498,8 +1426,8 @@
       "type": "correction"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nお金（　）入れてから、ボタンを押してください。",
-      "answer": "を",
+      "prompt": "请填写括号中的关键语法：\nお金を入れてから、ボタンを押し（　）。",
+      "answer": "てください",
       "label": "先后顺序",
       "pattern": "動詞て形から、動詞",
       "lesson": "016",
@@ -1514,28 +1442,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nもう昼ごはん（　）食べましたか。",
-      "answer": "を",
-      "label": "先后顺序",
-      "pattern": "動詞て形から、動詞",
-      "lesson": "016",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“这项工作结束之后吃。”",
       "answer": "この仕事が終わってから、食べます。",
       "label": "先后顺序",
       "pattern": "動詞て形から、動詞",
       "lesson": "016",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请改正下面句子：\nこの仕事が終わってまで、食べます。",
-      "answer": "この仕事が終わってから、食べます。",
-      "label": "先后顺序",
-      "pattern": "動詞て形から、動詞",
-      "lesson": "016",
-      "type": "correction"
     },
     {
       "prompt": "请填写括号中的关键语法：\nこの仕事が終わってから、食べ（　）。",
@@ -1554,8 +1466,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n今から大阪城（　）見学しますか。",
-      "answer": "を",
+      "prompt": "请填写括号中的关键语法：\n今から大阪城を見学し（　）か。",
+      "answer": "ます",
       "label": "先后顺序",
       "pattern": "動詞て形から、動詞",
       "lesson": "016",
@@ -1568,14 +1480,6 @@
       "pattern": "動詞て形から、動詞",
       "lesson": "016",
       "type": "translate_zh_to_ja"
-    },
-    {
-      "prompt": "请改正下面句子：\nいいえ。昼ごはんを食べてまで、見学します。",
-      "answer": "いいえ。昼ごはんを食べてから、見学します。",
-      "label": "先后顺序",
-      "pattern": "動詞て形から、動詞",
-      "lesson": "016",
-      "type": "correction"
     },
     {
       "prompt": "请填写括号中的关键语法：\nいいえ。昼ごはんを食べてから、見学し（　）。",
@@ -1594,12 +1498,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n大阪は食べ物をおいしいです。",
-      "answer": "大阪は食べ物がおいしいです。",
+      "prompt": "请填写括号中的关键语法：\n大阪は食べ物がおいしい（　）。",
+      "answer": "です",
       "label": "属性描述",
       "pattern": "名詞1は名詞2が形容詞",
       "lesson": "016",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“德国的弗兰肯葡萄酒很有名。”",
@@ -1610,12 +1514,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nドイツのフランケンはワインを有名です。",
-      "answer": "ドイツのフランケンはワインが有名です。",
+      "prompt": "请填写括号中的关键语法：\nドイツのフランケンはワインが有名（　）。",
+      "answer": "です",
       "label": "属性描述",
       "pattern": "名詞1は名詞2が形容詞",
       "lesson": "016",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“玛丽亚头发长。”",
@@ -1626,12 +1530,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nマリアさんは髪を長いです。",
-      "answer": "マリアさんは髪が長いです。",
+      "prompt": "请填写括号中的关键语法：\nマリアさんは髪が長い（　）。",
+      "answer": "です",
       "label": "属性描述",
       "pattern": "名詞1は名詞2が形容詞",
       "lesson": "016",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“玛丽亚是哪一位？”",
@@ -1642,6 +1546,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nマリアさんはどの人（　）か。",
+      "answer": "です",
+      "label": "属性描述",
+      "pattern": "名詞1は名詞2が形容詞",
+      "lesson": "016",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“是那个头发长的人。”",
       "answer": "あの髪が長い人です。",
       "label": "属性描述",
@@ -1650,12 +1562,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nあの髪を長い人です。",
-      "answer": "あの髪が長い人です。",
+      "prompt": "请填写括号中的关键语法：\nあの髪が長い人（　）。",
+      "answer": "です",
       "label": "属性描述",
       "pattern": "名詞1は名詞2が形容詞",
       "lesson": "016",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“7点从家里出去。”",
@@ -1666,16 +1578,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n7時にうちに出ます。",
-      "answer": "7時にうちを出ます。",
-      "label": "起点出处",
-      "pattern": "場所を出ます／乗り物を降ります",
-      "lesson": "016",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n7時（　）うちを出ます。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\n7時にうちを出（　）。",
+      "answer": "ます",
       "label": "起点出处",
       "pattern": "場所を出ます／乗り物を降ります",
       "lesson": "016",
@@ -1690,28 +1594,20 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n梅田で電車に降りました。",
-      "answer": "梅田で電車を降りました。",
-      "label": "起点出处",
-      "pattern": "場所を出ます／乗り物を降ります",
-      "lesson": "016",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n梅田で電車（　）降りました。",
-      "answer": "を",
-      "label": "起点出处",
-      "pattern": "場所を出ます／乗り物を降ります",
-      "lesson": "016",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“在大学前下车。”",
       "answer": "大学前で降ります。",
       "label": "起点出处",
       "pattern": "場所を出ます／乗り物を降ります",
       "lesson": "016",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n大学前で降り（　）。",
+      "answer": "ます",
+      "label": "起点出处",
+      "pattern": "場所を出ます／乗り物を降ります",
+      "lesson": "016",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“下电车。”",
@@ -1722,34 +1618,10 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n電車に降ります。",
-      "answer": "電車を降ります。",
+      "prompt": "请填写括号中的关键语法：\n電車を降り（　）。",
+      "answer": "ます",
       "label": "起点出处",
       "pattern": "場所を出ます／乗り物を降ります",
-      "lesson": "016",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n電車（　）降ります。",
-      "answer": "を",
-      "label": "起点出处",
-      "pattern": "場所を出ます／乗り物を降ります",
-      "lesson": "016",
-      "type": "fill_blank"
-    },
-    {
-      "prompt": "请改正下面句子：\n大学まで何行きますか。",
-      "answer": "大学までどうやって行きますか。",
-      "label": "方法询问",
-      "pattern": "どうやって",
-      "lesson": "016",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n京都駅から16番のバス（　）乗って、大学前で降ります。",
-      "answer": "に",
-      "label": "方法询问",
-      "pattern": "どうやって",
       "lesson": "016",
       "type": "fill_blank"
     },
@@ -1762,12 +1634,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n何使いますか。",
-      "answer": "どうやって使いますか。",
+      "prompt": "请填写括号中的关键语法：\nどうやって使い（　）か。",
+      "answer": "ます",
       "label": "方法询问",
       "pattern": "どうやって",
       "lesson": "016",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“首先请按这里。”",
@@ -1778,8 +1650,16 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nまずここ（　）押してください。",
-      "answer": "を",
+      "prompt": "请改正下面句子：\nまずここを押しますください。",
+      "answer": "まずここを押してください。",
+      "label": "方法询问",
+      "pattern": "どうやって",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nまずここを押し（　）。",
+      "answer": "てください",
       "label": "方法询问",
       "pattern": "どうやって",
       "lesson": "016",
@@ -1794,12 +1674,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nミラーさんの傘はどこですか。",
-      "answer": "ミラーさんの傘はどれですか。",
+      "prompt": "请填写括号中的关键语法：\nミラーさんの傘はどれ（　）か。",
+      "answer": "です",
       "label": "三者以上选择",
       "pattern": "どれ／どの名詞",
       "lesson": "016",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“是那把蓝色的。”",
@@ -1810,6 +1690,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nあの青いの（　）。",
+      "answer": "です",
+      "label": "三者以上选择",
+      "pattern": "どれ／どの名詞",
+      "lesson": "016",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“桑托斯先生是哪一位？”",
       "answer": "サントスさんはどの人ですか。",
       "label": "三者以上选择",
@@ -1818,12 +1706,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nサントスさんはどこ人ですか。",
-      "answer": "サントスさんはどの人ですか。",
+      "prompt": "请填写括号中的关键语法：\nサントスさんはどの人（　）か。",
+      "answer": "です",
       "label": "三者以上选择",
       "pattern": "どれ／どの名詞",
       "lesson": "016",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“是那个个子高、头发黑的人。”",
@@ -1834,6 +1722,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nあの背が高くて、髪が黒い人（　）。",
+      "answer": "です",
+      "label": "三者以上选择",
+      "pattern": "どれ／どの名詞",
+      "lesson": "016",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“太郎的自行车是哪辆？”",
       "answer": "太郎ちゃんの自転車はどれですか。",
       "label": "三者以上选择",
@@ -1842,12 +1738,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n太郎ちゃんの自転車はどこですか。",
-      "answer": "太郎ちゃんの自転車はどれですか。",
+      "prompt": "请填写括号中的关键语法：\n太郎ちゃんの自転車はどれ（　）か。",
+      "answer": "です",
       "label": "三者以上选择",
       "pattern": "どれ／どの名詞",
       "lesson": "016",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“不好意思，请教我一下使用方法。”",
@@ -1858,8 +1754,16 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nすみませんが、ちょっと使い方（　）教えてください。",
-      "answer": "を",
+      "prompt": "请改正下面句子：\nすみませんが、ちょっと使い方を教えますください。",
+      "answer": "すみませんが、ちょっと使い方を教えてください。",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nすみませんが、ちょっと使い方を教え（　）。",
+      "answer": "てください",
       "label": "操作说明",
       "pattern": "使い方を教えてください",
       "lesson": "016",
@@ -1874,12 +1778,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nお引き出し（　）か。",
+      "answer": "です",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“是的。”",
       "answer": "そうです。",
       "label": "操作说明",
       "pattern": "使い方を教えてください",
       "lesson": "016",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nそう（　）。",
+      "answer": "です",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“那么，首先请按这里。”",
@@ -1890,8 +1810,16 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nじゃ、まずここ（　）押してください。",
-      "answer": "を",
+      "prompt": "请改正下面句子：\nじゃ、まずここを押しますください。",
+      "answer": "じゃ、まずここを押してください。",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nじゃ、まずここを押し（　）。",
+      "answer": "てください",
       "label": "操作说明",
       "pattern": "使い方を教えてください",
       "lesson": "016",
@@ -1906,8 +1834,16 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n次（　）キャッシュカードをここに入れて、暗証番号を押してください。",
-      "answer": "に",
+      "prompt": "请改正下面句子：\n次にキャッシュカードをここに入れて、暗証番号を押しますください。",
+      "answer": "次にキャッシュカードをここに入れて、暗証番号を押してください。",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n次にキャッシュカードをここに入れて、暗証番号を押し（　）。",
+      "answer": "てください",
       "label": "操作说明",
       "pattern": "使い方を教えてください",
       "lesson": "016",
@@ -1930,8 +1866,16 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nじゃ、金額（　）押してください。",
-      "answer": "を",
+      "prompt": "请改正下面句子：\nじゃ、金額を押しますください。",
+      "answer": "じゃ、金額を押してください。",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nじゃ、金額を押し（　）。",
+      "answer": "てください",
       "label": "操作说明",
       "pattern": "使い方を教えてください",
       "lesson": "016",
@@ -1954,8 +1898,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n（　）「万」「円」を押します。",
-      "answer": "この",
+      "prompt": "请填写括号中的关键语法：\nこの「万」「円」を押し（　）。",
+      "answer": "ます",
       "label": "操作说明",
       "pattern": "使い方を教えてください",
       "lesson": "016",
@@ -1970,8 +1914,16 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nそれから（　）「確認」ボタンを押してください。",
-      "answer": "この",
+      "prompt": "请改正下面句子：\nそれからこの「確認」ボタンを押しますください。",
+      "answer": "それからこの「確認」ボタンを押してください。",
+      "label": "操作说明",
+      "pattern": "使い方を教えてください",
+      "lesson": "016",
+      "type": "correction"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nそれからこの「確認」ボタンを押し（　）。",
+      "answer": "てください",
       "label": "操作说明",
       "pattern": "使い方を教えてください",
       "lesson": "016",

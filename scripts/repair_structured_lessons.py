@@ -23,7 +23,7 @@ STRUCTURED_DIR = PROJECT_ROOT / "data" / "structured"
 
 def write_csv(path: Path, rows: list[dict[str, str]]) -> None:
     with path.open("w", encoding="utf-8", newline="") as file:
-        writer = csv.DictWriter(file, fieldnames=EXERCISE_FIELDS)
+        writer = csv.DictWriter(file, fieldnames=EXERCISE_FIELDS, lineterminator="\n")
         writer.writeheader()
         for row in rows:
             writer.writerow({field: row.get(field, "") for field in EXERCISE_FIELDS})

@@ -4,7 +4,7 @@
   "lesson": "009",
   "title": "イタリア料理が好きです",
   "source_files": [
-    "/Users/wuhao/LocalProjects/Codex/macmini/local-teaching-agent-inputs/minna_lesson007/lesson007.md"
+    "lesson007.md"
   ],
   "vocabulary": [
     {
@@ -973,12 +973,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nわたしは日本語を少しわかります。",
-      "answer": "わたしは日本語が少しわかります。",
+      "prompt": "请填写括号中的关键语法：\nわたしは日本語が少しわかり（　）。",
+      "answer": "ます",
       "label": "对象助词",
       "pattern": "名詞があります／わかります",
       "lesson": "009",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“我有车。”",
@@ -989,12 +989,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nわたしは車をあります。",
-      "answer": "わたしは車があります。",
+      "prompt": "请填写括号中的关键语法：\nわたしは車があり（　）。",
+      "answer": "ます",
       "label": "对象助词",
       "pattern": "名詞があります／わかります",
       "lesson": "009",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“有零钱吗？”",
@@ -1005,12 +1005,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n細かいお金をありますか。",
-      "answer": "細かいお金がありますか。",
+      "prompt": "请填写括号中的关键语法：\n細かいお金があり（　）か。",
+      "answer": "ます",
       "label": "对象助词",
       "pattern": "名詞があります／わかります",
       "lesson": "009",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“不，没有。”",
@@ -1021,6 +1021,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nいいえ、あり（　）。",
+      "answer": "ません",
+      "label": "对象助词",
+      "pattern": "名詞があります／わかります",
+      "lesson": "009",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“王先生懂印度尼西亚语吗？”",
       "answer": "ワンさんはインドネシア語がわかりますか。",
       "label": "对象助词",
@@ -1029,12 +1037,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nワンさんはインドネシア語をわかりますか。",
-      "answer": "ワンさんはインドネシア語がわかりますか。",
+      "prompt": "请填写括号中的关键语法：\nワンさんはインドネシア語がわかり（　）か。",
+      "answer": "ます",
       "label": "对象助词",
       "pattern": "名詞があります／わかります",
       "lesson": "009",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“不，完全不懂。”",
@@ -1045,6 +1053,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nいいえ、全然わかり（　）。",
+      "answer": "ません",
+      "label": "对象助词",
+      "pattern": "名詞があります／わかります",
+      "lesson": "009",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“我喜欢意大利菜。”",
       "answer": "わたしはイタリア料理が好きです。",
       "label": "喜好能力",
@@ -1053,12 +1069,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nわたしはイタリア料理を好きです。",
-      "answer": "わたしはイタリア料理が好きです。",
+      "prompt": "请填写括号中的关键语法：\nわたしはイタリア料理が好き（　）。",
+      "answer": "です",
       "label": "喜好能力",
       "pattern": "名詞が好きです／嫌いです／上手です／下手です",
       "lesson": "009",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“喜欢酒吗？”",
@@ -1069,12 +1085,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nお酒を好きですか。",
-      "answer": "お酒が好きですか。",
+      "prompt": "请填写括号中的关键语法：\nお酒が好き（　）か。",
+      "answer": "です",
       "label": "喜好能力",
       "pattern": "名詞が好きです／嫌いです／上手です／下手です",
       "lesson": "009",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“不，不喜欢。”",
@@ -1101,12 +1117,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nどんなスポーツを好きですか。",
-      "answer": "どんなスポーツが好きですか。",
+      "prompt": "请填写括号中的关键语法：\nどんなスポーツが好き（　）か。",
+      "answer": "です",
       "label": "喜好能力",
       "pattern": "名詞が好きです／嫌いです／上手です／下手です",
       "lesson": "009",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“喜欢足球。”",
@@ -1117,12 +1133,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nサッカーを好きです。",
-      "answer": "サッカーが好きです。",
+      "prompt": "请填写括号中的关键语法：\nサッカーが好き（　）。",
+      "answer": "です",
       "label": "喜好能力",
       "pattern": "名詞が好きです／嫌いです／上手です／下手です",
       "lesson": "009",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“卡莉娜画画好吗？”",
@@ -1133,12 +1149,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nカリナさんは絵を上手ですか。",
-      "answer": "カリナさんは絵が上手ですか。",
+      "prompt": "请填写括号中的关键语法：\nカリナさんは絵が上手（　）か。",
+      "answer": "です",
       "label": "喜好能力",
       "pattern": "名詞が好きです／嫌いです／上手です／下手です",
       "lesson": "009",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“是的，非常好。”",
@@ -1149,12 +1165,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nはい、とても上手（　）。",
+      "answer": "です",
+      "label": "喜好能力",
+      "pattern": "名詞が好きです／嫌いです／上手です／下手です",
+      "lesson": "009",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“喜欢什么样的音乐？”",
       "answer": "どんな音楽が好きですか。",
       "label": "种类询问",
       "pattern": "どんな名詞",
       "lesson": "009",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nどんな音楽が好き（　）か。",
+      "answer": "です",
+      "label": "种类询问",
+      "pattern": "どんな名詞",
+      "lesson": "009",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“喜欢爵士乐。”",
@@ -1165,12 +1197,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nジャズが好き（　）。",
+      "answer": "です",
+      "label": "种类询问",
+      "pattern": "どんな名詞",
+      "lesson": "009",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“精通英语。”",
       "answer": "英語がよくわかります。",
       "label": "程度数量副词",
       "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
       "lesson": "009",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n英語がよくわかり（　）。",
+      "answer": "ます",
+      "label": "程度数量副词",
+      "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
+      "lesson": "009",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“懂一点儿英语。”",
@@ -1181,12 +1229,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n英語が少しわかり（　）。",
+      "answer": "ます",
+      "label": "程度数量副词",
+      "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
+      "lesson": "009",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“不太懂英语。”",
       "answer": "英語があまりわかりません。",
       "label": "程度数量副词",
       "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
       "lesson": "009",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n英語があまりわかり（　）。",
+      "answer": "ません",
+      "label": "程度数量副词",
+      "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
+      "lesson": "009",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“有很多钱。”",
@@ -1197,12 +1261,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nお金がたくさんあり（　）。",
+      "answer": "ます",
+      "label": "程度数量副词",
+      "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
+      "lesson": "009",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“一点儿钱也没有。”",
       "answer": "お金が全然ありません。",
       "label": "程度数量副词",
       "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
       "lesson": "009",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nお金が全然あり（　）。",
+      "answer": "ません",
+      "label": "程度数量副词",
+      "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
+      "lesson": "009",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“这里有点儿冷。”",
@@ -1213,12 +1293,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nここは少し寒い（　）。",
+      "answer": "です",
+      "label": "程度数量副词",
+      "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
+      "lesson": "009",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“那部电影一点儿意思也没有。”",
       "answer": "あの映画は全然おもしろくないです。",
       "label": "程度数量副词",
       "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
       "lesson": "009",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nあの映画は全然おもしろくない（　）。",
+      "answer": "です",
+      "label": "程度数量副词",
+      "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
+      "lesson": "009",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“今天是孩子的生日，所以早点回去。”",
@@ -1229,12 +1325,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nきょうは子どもの誕生日です、早く帰ります。",
-      "answer": "きょうは子どもの誕生日ですから、早く帰ります。",
+      "prompt": "请填写括号中的关键语法：\nきょうは子どもの誕生日ですから、早く帰り（　）。",
+      "answer": "ます",
       "label": "原因表达",
       "pattern": "〜から、〜",
       "lesson": "009",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“因为没有时间，所以不看报纸。”",
@@ -1245,16 +1341,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n時間がありません、新聞を読みません。",
-      "answer": "時間がありませんから、新聞を読みません。",
-      "label": "原因表达",
-      "pattern": "〜から、〜",
-      "lesson": "009",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\n時間があり（　）ら、新聞を読みません。",
-      "answer": "ませんか",
+      "prompt": "请填写括号中的关键语法：\n時間がありませんから、新聞を読み（　）。",
+      "answer": "ません",
       "label": "原因表达",
       "pattern": "〜から、〜",
       "lesson": "009",
@@ -1269,8 +1357,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n毎朝新聞（　）読みますか。",
-      "answer": "を",
+      "prompt": "请填写括号中的关键语法：\n毎朝新聞を読み（　）か。",
+      "answer": "ます",
       "label": "原因表达",
       "pattern": "〜から、〜",
       "lesson": "009",
@@ -1285,22 +1373,6 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\nいいえ、読みません。時間がありません。",
-      "answer": "いいえ、読みません。時間がありませんから。",
-      "label": "原因表达",
-      "pattern": "〜から、〜",
-      "lesson": "009",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nいいえ、読みません。時間があり（　）ら。",
-      "answer": "ませんか",
-      "label": "原因表达",
-      "pattern": "〜から、〜",
-      "lesson": "009",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“因为和朋友有约，所以不去。”",
       "answer": "友達と約束がありますから、行きません。",
       "label": "原因表达",
@@ -1309,12 +1381,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n友達と約束があります、行きません。",
-      "answer": "友達と約束がありますから、行きません。",
+      "prompt": "请填写括号中的关键语法：\n友達と約束がありますから、行き（　）。",
+      "answer": "ません",
       "label": "原因表达",
       "pattern": "〜から、〜",
       "lesson": "009",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“早上为什么不看报纸？”",
@@ -1325,16 +1397,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n何朝新聞を読みませんか。",
-      "answer": "どうして朝新聞を読みませんか。",
-      "label": "原因询问",
-      "pattern": "どうして",
-      "lesson": "009",
-      "type": "correction"
-    },
-    {
-      "prompt": "请填写括号中的关键语法：\nどうして朝新聞を読み（　）。",
-      "answer": "ませんか",
+      "prompt": "请填写括号中的关键语法：\nどうして朝新聞を読み（　）か。",
+      "answer": "ません",
       "label": "原因询问",
       "pattern": "どうして",
       "lesson": "009",
@@ -1349,20 +1413,20 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\n時間があり（　）ら。",
-      "answer": "ませんか",
-      "label": "原因询问",
-      "pattern": "どうして",
-      "lesson": "009",
-      "type": "fill_blank"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“今天要早些回去。”",
       "answer": "きょうは早く帰ります。",
       "label": "原因询问",
       "pattern": "どうして",
       "lesson": "009",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nきょうは早く帰り（　）。",
+      "answer": "ます",
+      "label": "原因询问",
+      "pattern": "どうして",
+      "lesson": "009",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“为什么？”",
@@ -1373,12 +1437,12 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n何ですか。",
-      "answer": "どうしてですか。",
+      "prompt": "请填写括号中的关键语法：\nどうして（　）か。",
+      "answer": "です",
       "label": "原因询问",
       "pattern": "どうして",
       "lesson": "009",
-      "type": "correction"
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“因为是孩子的生日。”",
@@ -1397,14 +1461,6 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请改正下面句子：\n何きのう早く帰りましたか。",
-      "answer": "どうしてきのう早く帰りましたか。",
-      "label": "原因询问",
-      "pattern": "どうして",
-      "lesson": "009",
-      "type": "correction"
-    },
-    {
       "prompt": "请把下面中文翻译成日语：\n“因为有事。”",
       "answer": "用事がありましたから。",
       "label": "原因询问",
@@ -1421,12 +1477,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\n木村さんですか。ミラー（　）。",
+      "answer": "です",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“啊，米勒先生，晚上好。你好吗？”",
       "answer": "ああ、ミラーさん、こんばんは。お元気ですか。",
       "label": "委婉拒绝",
       "pattern": "残念ですが",
       "lesson": "009",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nああ、ミラーさん、こんばんは。お元気（　）か。",
+      "answer": "です",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“嗯，我很好。”",
@@ -1437,6 +1509,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nええ、元気（　）。",
+      "answer": "です",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“那个，木村先生，一起去听古典音乐会怎么样？”",
       "answer": "あのう、木村さん、クラシックのコンサート、いっしょにいかがですか。",
       "label": "委婉拒绝",
@@ -1445,8 +1525,8 @@
       "type": "translate_zh_to_ja"
     },
     {
-      "prompt": "请填写括号中的关键语法：\nあのう、木村さん、クラシックのコンサート、いっしょ（　）いかがですか。",
-      "answer": "に",
+      "prompt": "请填写括号中的关键语法：\nあのう、木村さん、クラシックのコンサート、いっしょにいかが（　）か。",
+      "answer": "です",
       "label": "委婉拒绝",
       "pattern": "残念ですが",
       "lesson": "009",
@@ -1461,12 +1541,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nいいですね。いつ（　）か。",
+      "answer": "です",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“下星期五晚上。”",
       "answer": "来週の金曜日の晩です。",
       "label": "委婉拒绝",
       "pattern": "残念ですが",
       "lesson": "009",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\n来週の金曜日の晩（　）。",
+      "answer": "です",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "type": "fill_blank"
     },
     {
       "prompt": "请把下面中文翻译成日语：\n“星期五吗？星期五晚上有点儿……”",
@@ -1485,6 +1581,14 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nだめ（　）か。",
+      "answer": "です",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“嗯，很遗憾，因为和朋友有约，所以……”",
       "answer": "ええ、残念ですが、友達と約束がありますから、……。",
       "label": "委婉拒绝",
@@ -1501,12 +1605,28 @@
       "type": "translate_zh_to_ja"
     },
     {
+      "prompt": "请填写括号中的关键语法：\nそう（　）か。",
+      "answer": "です",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "type": "fill_blank"
+    },
+    {
       "prompt": "请把下面中文翻译成日语：\n“那下次再请多关照吧。”",
       "answer": "また今度お願いします。",
       "label": "委婉拒绝",
       "pattern": "残念ですが",
       "lesson": "009",
       "type": "translate_zh_to_ja"
+    },
+    {
+      "prompt": "请填写括号中的关键语法：\nまた今度お願いし（　）。",
+      "answer": "ます",
+      "label": "委婉拒绝",
+      "pattern": "残念ですが",
+      "lesson": "009",
+      "type": "fill_blank"
     }
   ],
   "training_candidates": [
