@@ -1,0 +1,853 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "035",
+  "title": "大家的日语 初级2 第二版 第35课 知识点整理",
+  "source_files": [
+    "data/imports/minna2/main/page_0132.txt",
+    "data/imports/minna2/main/page_0133.txt",
+    "data/imports/minna2/main/page_0134.txt",
+    "data/imports/minna2/main/page_0135.txt",
+    "data/imports/minna2/main/page_0136.txt",
+    "data/imports/minna2/main/page_0137.txt",
+    "data/imports/minna2/main/page_0138.txt",
+    "data/imports/minna2/main/page_0139.txt",
+    "data/imports/minna2/main/page_0140.txt",
+    "data/imports/minna2/main/page_0141.txt",
+    "data/imports/minna2/main/page_0142.txt",
+    "data/imports/minna2/main/page_0143.txt",
+    "data/imports/minna2/main/page_0144.txt",
+    "data/imports/minna2/main/page_0145.txt",
+    "data/imports/minna2/main/page_0146.txt",
+    "data/imports/minna2/main/page_0147.txt",
+    "reference/MinnaNoDS/minna-no-ds.yaml"
+  ],
+  "vocabulary": [
+    {
+      "word": "咲きます［花が～］",
+      "reading": "さきます［はなが～］",
+      "meaning": "花开",
+      "part_of_speech": "动词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "変わります［色が～］",
+      "reading": "かわります［いろが～］",
+      "meaning": "颜色变化",
+      "part_of_speech": "动词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "困ります",
+      "reading": "こまります",
+      "meaning": "遇到麻烦，有困难",
+      "part_of_speech": "动词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "付けます［丸を～］",
+      "reading": "つけます［まるを～］",
+      "meaning": "画上（圆圈），标记",
+      "part_of_speech": "动词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "治ります［病気が～］",
+      "reading": "なおります［びょうきが～］",
+      "meaning": "（病）痊愈",
+      "part_of_speech": "动词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "直ります［故障が～］",
+      "reading": "なおります［こしょうが～］",
+      "meaning": "（机器）修好，修复",
+      "part_of_speech": "动词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "クリックします",
+      "reading": "クリックします",
+      "meaning": "点击",
+      "part_of_speech": "动词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "入力します",
+      "reading": "にゅうりょくします",
+      "meaning": "输入",
+      "part_of_speech": "动词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "正しい",
+      "reading": "ただしい",
+      "meaning": "正确的，对的",
+      "part_of_speech": "い形容词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "向こう",
+      "reading": "むこう",
+      "meaning": "那边，对岸",
+      "part_of_speech": "名词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "島",
+      "reading": "しま",
+      "meaning": "岛屿",
+      "part_of_speech": "名词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "港",
+      "reading": "みなと",
+      "meaning": "港口",
+      "part_of_speech": "名词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "近所",
+      "reading": "きんじょ",
+      "meaning": "附近，街区",
+      "part_of_speech": "名词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "屋上",
+      "reading": "おくじょう",
+      "meaning": "屋顶",
+      "part_of_speech": "名词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "海外",
+      "reading": "かいがい",
+      "meaning": "海外",
+      "part_of_speech": "名词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "山登り",
+      "reading": "やまのぼり",
+      "meaning": "登山",
+      "part_of_speech": "名词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "歴史",
+      "reading": "れきし",
+      "meaning": "历史",
+      "part_of_speech": "名词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "機会",
+      "reading": "きかい",
+      "meaning": "机会",
+      "part_of_speech": "名词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "許可",
+      "reading": "きょか",
+      "meaning": "许可，允许",
+      "part_of_speech": "名词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "丸",
+      "reading": "まる",
+      "meaning": "圆圈",
+      "part_of_speech": "名词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ふりがな",
+      "reading": "ふりがな",
+      "meaning": "注音假名",
+      "part_of_speech": "名词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "設備",
+      "reading": "せつび",
+      "meaning": "设备，设施",
+      "part_of_speech": "名词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "レバー",
+      "reading": "レバー",
+      "meaning": "拉杆",
+      "part_of_speech": "名词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "キー",
+      "reading": "キー",
+      "meaning": "键",
+      "part_of_speech": "名词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "カーテン",
+      "reading": "カーテン",
+      "meaning": "窗帘",
+      "part_of_speech": "名词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ひも",
+      "reading": "ひも",
+      "meaning": "绳子",
+      "part_of_speech": "名词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "炊飯器",
+      "reading": "すいはんき",
+      "meaning": "电饭锅",
+      "part_of_speech": "名词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "葉",
+      "reading": "は",
+      "meaning": "叶子",
+      "part_of_speech": "名词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "昔",
+      "reading": "むかし",
+      "meaning": "从前，古代",
+      "part_of_speech": "名词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "もっと",
+      "reading": "もっと",
+      "meaning": "更，更加",
+      "part_of_speech": "副词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "これで 終わりましょう。",
+      "reading": "これで おわりましょう。",
+      "meaning": "就到此结束吧。",
+      "part_of_speech": "寒暄语",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "箱根",
+      "reading": "はこね",
+      "meaning": "箱根（神奈川县的度假胜地）",
+      "part_of_speech": "地名",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "日光",
+      "reading": "にっこう",
+      "meaning": "日光（栃木县的观光胜地）",
+      "part_of_speech": "地名",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "アフリカ",
+      "reading": "アフリカ",
+      "meaning": "非洲",
+      "part_of_speech": "地名",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "マンガミュージアム",
+      "reading": "マンガミュージアム",
+      "meaning": "京都国际漫画博物馆",
+      "part_of_speech": "地名",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "みんなの 学校",
+      "reading": "みんなの がっこう",
+      "meaning": "大家学校（虚构）",
+      "part_of_speech": "地名",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "大黒ずし",
+      "reading": "だいこくずし",
+      "meaning": "大黑寿司（虚构）",
+      "part_of_speech": "地名",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "IMCパソコン教室",
+      "reading": "IMCパソコンきょうしつ",
+      "meaning": "IMC电脑教室（虚构）",
+      "part_of_speech": "地名",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "母の 味",
+      "reading": "ははの あじ",
+      "meaning": "母亲的味道（虚构）",
+      "part_of_speech": "书名",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "はる",
+      "reading": "はる",
+      "meaning": "春（虚构的理发店）",
+      "part_of_speech": "店名",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "佐藤歯科",
+      "reading": "さとうしか",
+      "meaning": "佐藤牙科（虚构）",
+      "part_of_speech": "店名",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "毎日クッキング",
+      "reading": "まいにちクッキング",
+      "meaning": "每天烹饪（虚构）",
+      "part_of_speech": "店名",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "それなら",
+      "reading": "それなら",
+      "meaning": "那么，那样的话",
+      "part_of_speech": "接续词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "夜行バス",
+      "reading": "やこうバス",
+      "meaning": "夜行巴士",
+      "part_of_speech": "名词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "さあ",
+      "reading": "さあ",
+      "meaning": "（不确定或犹豫时）这个嘛，让我想想",
+      "part_of_speech": "感叹词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "旅行社",
+      "reading": "りょこうしゃ",
+      "meaning": "旅行社",
+      "part_of_speech": "名词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "詳しい",
+      "reading": "くわしい",
+      "meaning": "详细的",
+      "part_of_speech": "い形容词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "スキー場",
+      "reading": "スキーじょう",
+      "meaning": "滑雪场",
+      "part_of_speech": "名词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "草津",
+      "reading": "くさつ",
+      "meaning": "群马县的度假胜地",
+      "part_of_speech": "地名",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "志賀高原",
+      "reading": "しがこうげん",
+      "meaning": "长野县的国立公园",
+      "part_of_speech": "地名",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "朱",
+      "reading": "しゅ",
+      "meaning": "朱红色",
+      "part_of_speech": "名词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "交わります",
+      "reading": "まじわります",
+      "meaning": "交往，交朋友",
+      "part_of_speech": "动词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ことわざ",
+      "reading": "ことわざ",
+      "meaning": "谚语",
+      "part_of_speech": "名词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "関係",
+      "reading": "かんけい",
+      "meaning": "关系",
+      "part_of_speech": "名词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "仲よく します",
+      "reading": "なかよく します",
+      "meaning": "友好相处",
+      "part_of_speech": "词组",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "必要［な］",
+      "reading": "ひつよう［な］",
+      "meaning": "必要的，必需的",
+      "part_of_speech": "な形容词",
+      "lesson": "035",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "～ば",
+      "pattern": "动词假定形；い形容词去い＋ければ；な形容词／名词＋なら",
+      "explanation": "表示前半句是后半句成立的必要条件，也可根据对方的话或某种状况作出判断。后半句使用意志、命令、请求等表达时有接续限制。",
+      "examples": [
+        "春になれば、桜が咲きます。",
+        "天気がよければ、向こうに島が見えます。",
+        "そのボタンを押せば、開きますよ。",
+        "旅行社へ行けばもっと詳しいことがわかりますよ。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "035"
+    },
+    {
+      "label": "疑问词＋～ばいいですか",
+      "pattern": "疑问词＋动词假定形＋いいですか",
+      "explanation": "表示向听话人寻求建议或指示，与「～たらいいですか」用法相同。",
+      "examples": [
+        "本を借りたいんですが、どうすればいいですか。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "035"
+    },
+    {
+      "label": "名词＋なら",
+      "pattern": "名词＋なら",
+      "explanation": "承接对方提到的话题，就这一话题提供信息或建议。",
+      "examples": [
+        "北海道旅行なら、6月がいいです。",
+        "夜行バスなら、朝着きますから、便利ですよ。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "035"
+    },
+    {
+      "label": "～はありませんか",
+      "pattern": "～はありませんか",
+      "explanation": "用否定疑问句礼貌地询问，给对方留下否定回答的余地。",
+      "examples": [
+        "鈴木さん、冬休みに友達とスキーに行きたいんですが、どこかいい所、ありませんか。",
+        "2、3日旅行をしようと思っているんですが、どこかいい所はありますか。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "035"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "天気がよければ、向こうに島が見えます。",
+      "meaning": "如果天气好的话，可以看到对岸的岛屿。",
+      "label": "～ば",
+      "pattern": "天気が良ければ、向こうに島が見えます。",
+      "lesson": "035",
+      "source_section": "文型",
+      "source_page": 132,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "車の窓が開かないんですが。",
+      "meaning": "车窗开不了啊。",
+      "label": "例文",
+      "pattern": "車 の窓が 開かないんですが。",
+      "lesson": "035",
+      "source_section": "例文",
+      "source_page": 132,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "そのボタンを押せば、開きますよ。",
+      "meaning": "按一下那个按钮，就会打开的哦。",
+      "label": "～ば",
+      "pattern": "そのボタンを押せば、開きますよ。",
+      "lesson": "035",
+      "source_section": "例文",
+      "source_page": 132,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "とても便利です。でも、もう少し物価が安ければ、もっといいと思います。",
+      "meaning": "非常方便。不过，我觉得物价再便宜一点就更好了。",
+      "label": "～ば",
+      "pattern": "い形容词假定形",
+      "lesson": "035",
+      "source_section": "例文",
+      "source_page": 132,
+      "ocr_evidence_coverage": 0.967
+    },
+    {
+      "sentence": "あしたまでにレポートを出さなければなりませんか。",
+      "meaning": "报告必须在明天之前交吗？",
+      "label": "～なければなりません",
+      "pattern": "レポートを出さなければ なりませんか。",
+      "lesson": "035",
+      "source_section": "例文",
+      "source_page": 132,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "無理なら、金曜日までに出してください。",
+      "meaning": "如果有些勉强的话，那就在星期五之前交吧。",
+      "label": "～ば",
+      "pattern": "無理なら、金曜日までに 出して ください。",
+      "lesson": "035",
+      "source_section": "例文",
+      "source_page": 132,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "鈴木さん、冬休みに友達とスキーに行きたいんですが、どこかいい所、ありませんか。",
+      "meaning": "铃木，寒假我想和朋友去滑雪，有什么好地方吗？",
+      "label": "～はありませんか",
+      "pattern": "～はありませんか",
+      "lesson": "035",
+      "source_section": "会话",
+      "source_page": 133,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "それなら、草津か志賀高原がいいと思いますよ。",
+      "meaning": "那么，草津或者志贺高原会比较好。",
+      "label": "～と思います",
+      "pattern": "それなら、草津か 志賀高原が いいと 思いますよ。",
+      "lesson": "035",
+      "source_section": "会话",
+      "source_page": 133,
+      "ocr_evidence_coverage": 0.95
+    },
+    {
+      "sentence": "夜行バスなら、朝着きますから、便利ですよ。",
+      "meaning": "如果是夜行巴士的话，早上就能到达，所以很方便哦。",
+      "label": "～なら",
+      "pattern": "夜行バスなら、朝 着きますから、便利ですよ。",
+      "lesson": "035",
+      "source_section": "会话",
+      "source_page": 133,
+      "ocr_evidence_coverage": 0.944
+    },
+    {
+      "sentence": "旅行社へ行けばもっと詳しいことがわかりますよ。",
+      "meaning": "如果去旅行社的话，会知道更多详细的事情哦。",
+      "label": "～ば",
+      "pattern": "旅行社へ 行けば もっと 詳しい ことが わかりますよ。",
+      "lesson": "035",
+      "source_section": "会话",
+      "source_page": 133,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "本を借りたいんですが、どうすればいいですか。",
+      "meaning": "我想借书，怎么办才好呢？",
+      "label": "どう～ばいいですか",
+      "pattern": "疑问词＋动词假定形＋いいですか",
+      "lesson": "035",
+      "source_section": "例文",
+      "source_page": 132,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "2、3日旅行をしようと思っているんですが、どこかいい所はありますか。",
+      "meaning": "我想去旅行两三天，有什么好的地方吗？",
+      "label": "～はありませんか",
+      "pattern": "～はありませんか",
+      "lesson": "035",
+      "source_section": "例文",
+      "source_page": 132,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "春になれば、桜が咲きます。",
+      "meaning": "到了春天，樱花就会开放。",
+      "label": "～ば",
+      "pattern": "动词假定形",
+      "lesson": "035",
+      "source_section": "文型",
+      "source_page": 132,
+      "ocr_evidence_coverage": 0.909
+    },
+    {
+      "sentence": "北海道旅行なら、6月がいいです。",
+      "meaning": "如果去北海道旅行，六月比较好。",
+      "label": "～なら",
+      "pattern": "名词＋なら",
+      "lesson": "035",
+      "source_section": "文型",
+      "source_page": 132,
+      "ocr_evidence_coverage": 1.0
+    }
+  ],
+  "dialogues": [
+    {
+      "text": "鈴木さん、冬休みに友達とスキーに行きたいんですが、どこかいい所、ありませんか。",
+      "lesson": "035",
+      "source_section": "会话"
+    },
+    {
+      "text": "それなら、草津か志賀高原がいいと思いますよ。",
+      "lesson": "035",
+      "source_section": "会话"
+    },
+    {
+      "text": "夜行バスなら、朝着きますから、便利ですよ。",
+      "lesson": "035",
+      "source_section": "会话"
+    },
+    {
+      "text": "旅行社へ行けばもっと詳しいことがわかりますよ。",
+      "lesson": "035",
+      "source_section": "会话"
+    }
+  ],
+  "exercises": [],
+  "training_candidates": [
+    {
+      "text": "天気がよければ、向こうに島が見えます。",
+      "label": "～ば",
+      "pattern": "天気が良ければ、向こうに島が見えます。",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "035",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "車の窓が開かないんですが。",
+      "label": "例文",
+      "pattern": "車 の窓が 開かないんですが。",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "035",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "そのボタンを押せば、開きますよ。",
+      "label": "～ば",
+      "pattern": "そのボタンを押せば、開きますよ。",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "035",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "とても便利です。でも、もう少し物価が安ければ、もっといいと思います。",
+      "label": "～ば",
+      "pattern": "い形容词假定形",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "035",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "あしたまでにレポートを出さなければなりませんか。",
+      "label": "～なければなりません",
+      "pattern": "レポートを出さなければ なりませんか。",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "035",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "無理なら、金曜日までに出してください。",
+      "label": "～ば",
+      "pattern": "無理なら、金曜日までに 出して ください。",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "035",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "鈴木さん、冬休みに友達とスキーに行きたいんですが、どこかいい所、ありませんか。",
+      "label": "～はありませんか",
+      "pattern": "～はありませんか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "035",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "それなら、草津か志賀高原がいいと思いますよ。",
+      "label": "～と思います",
+      "pattern": "それなら、草津か 志賀高原が いいと 思いますよ。",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "035",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "夜行バスなら、朝着きますから、便利ですよ。",
+      "label": "～なら",
+      "pattern": "夜行バスなら、朝 着きますから、便利ですよ。",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "035",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "旅行社へ行けばもっと詳しいことがわかりますよ。",
+      "label": "～ば",
+      "pattern": "旅行社へ 行けば もっと 詳しい ことが わかりますよ。",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "035",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "本を借りたいんですが、どうすればいいですか。",
+      "label": "どう～ばいいですか",
+      "pattern": "疑问词＋动词假定形＋いいですか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "035",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "2、3日旅行をしようと思っているんですが、どこかいい所はありますか。",
+      "label": "～はありませんか",
+      "pattern": "～はありませんか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "035",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "春になれば、桜が咲きます。",
+      "label": "～ば",
+      "pattern": "动词假定形",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "035",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "北海道旅行なら、6月がいいです。",
+      "label": "～なら",
+      "pattern": "名词＋なら",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "035",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    }
+  ],
+  "notes": [
+    "Local OCR + local Gemma first pass; review before teacher approval or ANN training.",
+    "Main textbook PDF pages 132-147.",
+    "Examples are limited to core pages and require at least 0.68 ordered OCR character coverage.",
+    "Rejected 0 ungrounded or non-core model example candidates."
+  ]
+}

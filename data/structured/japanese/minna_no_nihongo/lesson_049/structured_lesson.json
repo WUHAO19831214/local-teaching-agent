@@ -1,0 +1,681 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "049",
+  "title": "大家的日语 初级2 第二版 第49课 知识点整理",
+  "source_files": [
+    "data/imports/minna2/main/page_0308.txt",
+    "data/imports/minna2/main/page_0309.txt",
+    "data/imports/minna2/main/page_0310.txt",
+    "data/imports/minna2/main/page_0311.txt",
+    "data/imports/minna2/main/page_0312.txt",
+    "data/imports/minna2/main/page_0313.txt",
+    "data/imports/minna2/main/page_0314.txt",
+    "data/imports/minna2/main/page_0315.txt",
+    "data/imports/minna2/main/page_0316.txt",
+    "data/imports/minna2/main/page_0317.txt",
+    "data/imports/minna2/main/page_0318.txt",
+    "data/imports/minna2/main/page_0319.txt",
+    "reference/MinnaNoDS/minna-no-ds.yaml"
+  ],
+  "vocabulary": [
+    {
+      "word": "利用します",
+      "reading": "りようします",
+      "meaning": "利用；使用",
+      "part_of_speech": "动词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "勤めます［会社に～］",
+      "reading": "つとめます［かいしゃに～］",
+      "meaning": "工作；任职（于公司）",
+      "part_of_speech": "动词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "掛けます［いすに～］",
+      "reading": "かけます［いすに～］",
+      "meaning": "坐；坐在（椅子上）",
+      "part_of_speech": "动词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "過ごします",
+      "reading": "すごします",
+      "meaning": "度过（时间）；消磨（时间）",
+      "part_of_speech": "动词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "いらっしゃいます",
+      "reading": "いらっしゃいます",
+      "meaning": "（尊敬语）在、去、来",
+      "part_of_speech": "动词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "召し上がります",
+      "reading": "めしあがります",
+      "meaning": "（尊敬语）吃；喝",
+      "part_of_speech": "动词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "おっしゃいます",
+      "reading": "おっしゃいます",
+      "meaning": "（尊敬语）说",
+      "part_of_speech": "动词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "なさいます",
+      "reading": "なさいます",
+      "meaning": "（尊敬语）做",
+      "part_of_speech": "动词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ご覧に なります",
+      "reading": "ごらんに なります",
+      "meaning": "（尊敬语）看；观看",
+      "part_of_speech": "动词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ご存じです",
+      "reading": "ごぞんじです",
+      "meaning": "（尊敬语）知道",
+      "part_of_speech": "动词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "あいさつ",
+      "reading": "あいさつ",
+      "meaning": "寒暄，问候；致辞",
+      "part_of_speech": "名词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "旅館",
+      "reading": "りょかん",
+      "meaning": "旅馆；日式酒店",
+      "part_of_speech": "名词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "バス停",
+      "reading": "バスてい",
+      "meaning": "公交车站",
+      "part_of_speech": "名词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "奥様",
+      "reading": "おくさま",
+      "meaning": "（他人的）妻子",
+      "part_of_speech": "名词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～様",
+      "reading": "～さま",
+      "meaning": "（尊敬语）～先生/女士",
+      "part_of_speech": "接尾词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "たまに",
+      "reading": "たまに",
+      "meaning": "偶尔；有时",
+      "part_of_speech": "副词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "どなたでも",
+      "reading": "どなたでも",
+      "meaning": "任何人；任何一位",
+      "part_of_speech": "代词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～と いいます",
+      "reading": "～と いいます",
+      "meaning": "（名字）是～",
+      "part_of_speech": "句型",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "－年－組",
+      "reading": "－ねん－くみ",
+      "meaning": "～年级～班",
+      "part_of_speech": "量词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "出します［熱を～］",
+      "reading": "だします［ねつを～］",
+      "meaning": "发（热）",
+      "part_of_speech": "动词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "よろしく お伝え ください。",
+      "reading": "よろしく おつたえ ください。",
+      "meaning": "请代我转告。",
+      "part_of_speech": "寒暄语",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "失礼いたします。",
+      "reading": "しつれいいたします。",
+      "meaning": "失礼了。",
+      "part_of_speech": "寒暄语",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ひまわり小学校",
+      "reading": "ひまわりしょうがっこう",
+      "meaning": "（虚构的）小学",
+      "part_of_speech": "名词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "経歴",
+      "reading": "けいれき",
+      "meaning": "经历；履历",
+      "part_of_speech": "名词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "医学部",
+      "reading": "いがくぶ",
+      "meaning": "医学部",
+      "part_of_speech": "名词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "目指します",
+      "reading": "めざします",
+      "meaning": "以...为目标",
+      "part_of_speech": "动词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "進みます",
+      "reading": "すすみます",
+      "meaning": "升（学）；前进",
+      "part_of_speech": "动词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "iPS細胞",
+      "reading": "iPSさいぼう",
+      "meaning": "诱导多能干细胞",
+      "part_of_speech": "名词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "開発します",
+      "reading": "かいはつします",
+      "meaning": "开发；创造",
+      "part_of_speech": "动词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "マウス",
+      "reading": "マウス",
+      "meaning": "老鼠",
+      "part_of_speech": "名词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ヒト",
+      "reading": "ヒト",
+      "meaning": "人，人类",
+      "part_of_speech": "名词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "受賞します",
+      "reading": "じゅしょうします",
+      "meaning": "获奖",
+      "part_of_speech": "动词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "講演会",
+      "reading": "こうえんかい",
+      "meaning": "演讲会",
+      "part_of_speech": "名词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "山中伸弥",
+      "reading": "やまなかしんや",
+      "meaning": "日本医学科学家",
+      "part_of_speech": "名词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ノーベル賞",
+      "reading": "ノーベルしょう",
+      "meaning": "诺贝尔奖",
+      "part_of_speech": "名词",
+      "lesson": "049",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "お／ご＋名词・形容词・副词",
+      "pattern": "日语固有词汇多接「お」，汉语来源词汇多接「ご」，具体搭配按单词记忆",
+      "explanation": "在名词、形容词或副词前加「お／ご」，可对其所有者或处于该状态的人表示敬意；不仅动词，句中其他词语也常使用敬语。",
+      "examples": [
+        "お名前は何とおっしゃいますか。",
+        "お仕事は何をなさっていますか。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "049"
+    },
+    {
+      "label": "尊敬动词",
+      "pattern": "五段动词：ます词干尾音改为同行あ段＋れます；一段动词：去ます＋られます",
+      "explanation": "对动作主体表示敬意，形式与被动动词相同，作为一段动词活用；要根据动作主体和上下文与被动句区分。",
+      "examples": [
+        "課長は帰られました。",
+        "この本を読まれましたか。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "049"
+    },
+    {
+      "label": "お／ご～になります",
+      "pattern": "お＋动词ます词干＋になります；ご＋部分サ变动词名词＋になります",
+      "explanation": "一般比尊敬动词更礼貌。ます词干只有一个音拍的动词以及有特殊尊敬语的动词通常不用这一形式。",
+      "examples": [
+        "社長はお帰りになりました。",
+        "お出かけになりました。",
+        "映画をご覧になりますか。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "049"
+    },
+    {
+      "label": "特殊尊敬语",
+      "pattern": "いらっしゃいます／ご覧になります／おっしゃいます／なさいます等",
+      "explanation": "部分动词有固定的特殊尊敬语，应优先使用。いらっしゃる、なさる、くださる、おっしゃる的ます形活用需要特别记忆。",
+      "examples": [
+        "部長はアメリカへ出張なさいます。",
+        "映画をご覧になりますか。",
+        "お名前は何とおっしゃいますか。",
+        "お仕事は何をなさっていますか。",
+        "松本部長はいらっしゃいますか。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "049"
+    },
+    {
+      "label": "お／ご～ください",
+      "pattern": "お＋动词ます词干＋ください；ご＋サ变动词名词＋ください",
+      "explanation": "是「～てください」的尊敬表达。有特殊尊敬语的动词使用其相应的尊敬形式。",
+      "examples": [
+        "しばらくお待ちください。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "049"
+    },
+    {
+      "label": "～まして／～ますので",
+      "pattern": "动词ます词干＋まして；动词礼貌形＋ので",
+      "explanation": "「～まして」是礼貌的接续形式；「～ますので」用礼貌形陈述原因，比「普通形＋ので」更郑重。",
+      "examples": [
+        "実はハンスがゆうべ熱を出しまして、けさもまだ下がらないんです。",
+        "それできょうは学校を休ませますので、先生によろしくお伝えください。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "049"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "課長は帰られました。",
+      "meaning": "科长回去了。",
+      "label": "尊敬語",
+      "pattern": "尊敬語",
+      "lesson": "049",
+      "source_section": "例文",
+      "source_page": 308,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "社長はお帰りになりました。",
+      "meaning": "社长回去了。",
+      "label": "尊敬語",
+      "pattern": "尊敬語",
+      "lesson": "049",
+      "source_section": "例文",
+      "source_page": 308,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "部長はアメリカへ出張なさいます。",
+      "meaning": "部长要去美国出差。",
+      "label": "尊敬語",
+      "pattern": "尊敬語",
+      "lesson": "049",
+      "source_section": "例文",
+      "source_page": 308,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "お名前は何とおっしゃいますか。",
+      "meaning": "您叫什么名字？",
+      "label": "尊敬語",
+      "pattern": "尊敬語",
+      "lesson": "049",
+      "source_section": "例文",
+      "source_page": 308,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "お仕事は何をなさっていますか。",
+      "meaning": "您做什么工作？",
+      "label": "お/ご + 名词",
+      "pattern": "お/ご + 名词",
+      "lesson": "049",
+      "source_section": "例文",
+      "source_page": 308,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "松本部長はいらっしゃいますか。",
+      "meaning": "松本部长在吗？",
+      "label": "尊敬語",
+      "pattern": "尊敬語",
+      "lesson": "049",
+      "source_section": "例文",
+      "source_page": 308,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "映画をご覧になりますか。",
+      "meaning": "您想看电影吗？",
+      "label": "尊敬語",
+      "pattern": "尊敬語",
+      "lesson": "049",
+      "source_section": "例文",
+      "source_page": 308,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "それできょうは学校を休ませますので、先生によろしくお伝えください。",
+      "meaning": "所以今天让他请假不上学，请代我向老师问好。",
+      "label": "～ますので",
+      "pattern": "动词礼貌形＋ので",
+      "lesson": "049",
+      "source_section": "会话",
+      "source_page": 309,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "しばらくお待ちください。",
+      "meaning": "请稍等。",
+      "label": "お～ください",
+      "pattern": "お＋动词ます词干＋ください",
+      "lesson": "049",
+      "source_section": "文型",
+      "source_page": 308,
+      "ocr_evidence_coverage": 0.909
+    },
+    {
+      "sentence": "この本を読まれましたか。",
+      "meaning": "这本书您读了吗？",
+      "label": "尊敬动词",
+      "pattern": "动词尊敬形（与被动形同形）",
+      "lesson": "049",
+      "source_section": "例文",
+      "source_page": 308,
+      "ocr_evidence_coverage": 0.818
+    },
+    {
+      "sentence": "お出かけになりました。",
+      "meaning": "部长外出了。",
+      "label": "お～になります",
+      "pattern": "お＋动词ます词干＋になります",
+      "lesson": "049",
+      "source_section": "例文",
+      "source_page": 308,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "では、伊藤先生に伝えていただきたいんですが……。",
+      "meaning": "那么，我想请伊藤老师转达一下……",
+      "label": "～ていただきたいんですが",
+      "pattern": "动词て形＋いただきたいんですが",
+      "lesson": "049",
+      "source_section": "会话",
+      "source_page": 309,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "実はハンスがゆうべ熱を出しまして、けさもまだ下がらないんです。",
+      "meaning": "其实汉斯昨晚发烧了，今天早上也还没退。",
+      "label": "～まして",
+      "pattern": "动词ます词干＋まして",
+      "lesson": "049",
+      "source_section": "会话",
+      "source_page": 309,
+      "ocr_evidence_coverage": 1.0
+    }
+  ],
+  "dialogues": [
+    {
+      "text": "それできょうは学校を休ませますので、先生によろしくお伝えください。",
+      "lesson": "049",
+      "source_section": "会话"
+    },
+    {
+      "text": "では、伊藤先生に伝えていただきたいんですが……。",
+      "lesson": "049",
+      "source_section": "会话"
+    },
+    {
+      "text": "実はハンスがゆうべ熱を出しまして、けさもまだ下がらないんです。",
+      "lesson": "049",
+      "source_section": "会话"
+    }
+  ],
+  "exercises": [],
+  "training_candidates": [
+    {
+      "text": "課長は帰られました。",
+      "label": "尊敬語",
+      "pattern": "尊敬語",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "049",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "社長はお帰りになりました。",
+      "label": "尊敬語",
+      "pattern": "尊敬語",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "049",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "部長はアメリカへ出張なさいます。",
+      "label": "尊敬語",
+      "pattern": "尊敬語",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "049",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "お名前は何とおっしゃいますか。",
+      "label": "尊敬語",
+      "pattern": "尊敬語",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "049",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "お仕事は何をなさっていますか。",
+      "label": "お/ご + 名词",
+      "pattern": "お/ご + 名词",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "049",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "松本部長はいらっしゃいますか。",
+      "label": "尊敬語",
+      "pattern": "尊敬語",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "049",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "映画をご覧になりますか。",
+      "label": "尊敬語",
+      "pattern": "尊敬語",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "049",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "それできょうは学校を休ませますので、先生によろしくお伝えください。",
+      "label": "～ますので",
+      "pattern": "动词礼貌形＋ので",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "049",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "しばらくお待ちください。",
+      "label": "お～ください",
+      "pattern": "お＋动词ます词干＋ください",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "049",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "この本を読まれましたか。",
+      "label": "尊敬动词",
+      "pattern": "动词尊敬形（与被动形同形）",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "049",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "お出かけになりました。",
+      "label": "お～になります",
+      "pattern": "お＋动词ます词干＋になります",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "049",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "では、伊藤先生に伝えていただきたいんですが……。",
+      "label": "～ていただきたいんですが",
+      "pattern": "动词て形＋いただきたいんですが",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "049",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "実はハンスがゆうべ熱を出しまして、けさもまだ下がらないんです。",
+      "label": "～まして",
+      "pattern": "动词ます词干＋まして",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "049",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    }
+  ],
+  "notes": [
+    "Local OCR + local Gemma first pass; review before teacher approval or ANN training.",
+    "Main textbook PDF pages 308-319.",
+    "Examples are limited to core pages and require at least 0.68 ordered OCR character coverage.",
+    "Rejected 12 ungrounded or non-core model example candidates."
+  ]
+}

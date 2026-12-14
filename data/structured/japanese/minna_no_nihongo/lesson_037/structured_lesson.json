@@ -1,0 +1,854 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "037",
+  "title": "大家的日语 初级2 第二版 第37课 知识点整理",
+  "source_files": [
+    "data/imports/minna2/main/page_0160.txt",
+    "data/imports/minna2/main/page_0161.txt",
+    "data/imports/minna2/main/page_0162.txt",
+    "data/imports/minna2/main/page_0163.txt",
+    "data/imports/minna2/main/page_0164.txt",
+    "data/imports/minna2/main/page_0165.txt",
+    "data/imports/minna2/main/page_0166.txt",
+    "data/imports/minna2/main/page_0167.txt",
+    "data/imports/minna2/main/page_0168.txt",
+    "data/imports/minna2/main/page_0169.txt",
+    "data/imports/minna2/main/page_0170.txt",
+    "data/imports/minna2/main/page_0171.txt",
+    "reference/MinnaNoDS/minna-no-ds.yaml"
+  ],
+  "vocabulary": [
+    {
+      "word": "褒めます",
+      "reading": "ほめます",
+      "meaning": "表扬",
+      "part_of_speech": "动词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "しかります",
+      "reading": "しかります",
+      "meaning": "责骂",
+      "part_of_speech": "动词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "誘います",
+      "reading": "さそいます",
+      "meaning": "邀请，请求加入",
+      "part_of_speech": "动词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "招待します",
+      "reading": "しょうたいします",
+      "meaning": "邀请",
+      "part_of_speech": "动词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "頼みます",
+      "reading": "たのみます",
+      "meaning": "请求，拜托",
+      "part_of_speech": "动词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "注意します",
+      "reading": "ちゅういします",
+      "meaning": "警告，提醒",
+      "part_of_speech": "动词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "盗みます［物を～］",
+      "reading": "ぬすみます［ものを～］",
+      "meaning": "偷，抢",
+      "part_of_speech": "动词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "踏みます",
+      "reading": "ふみます",
+      "meaning": "踩到（别人的脚）",
+      "part_of_speech": "动词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "壊します",
+      "reading": "こわします",
+      "meaning": "弄坏，破坏",
+      "part_of_speech": "动词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "汚します",
+      "reading": "よごします",
+      "meaning": "弄脏",
+      "part_of_speech": "动词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "行います",
+      "reading": "おこないます",
+      "meaning": "举行，进行",
+      "part_of_speech": "动词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "輸出します",
+      "reading": "ゆしゅつします",
+      "meaning": "出口",
+      "part_of_speech": "动词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "輸入します",
+      "reading": "ゆにゅうします",
+      "meaning": "进口",
+      "part_of_speech": "动词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "翻訳します",
+      "reading": "ほんやくします",
+      "meaning": "翻译",
+      "part_of_speech": "动词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "発明します",
+      "reading": "はつめいします",
+      "meaning": "发明",
+      "part_of_speech": "动词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "発見します",
+      "reading": "はっけんします",
+      "meaning": "发现",
+      "part_of_speech": "动词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "米",
+      "reading": "こめ",
+      "meaning": "米",
+      "part_of_speech": "名词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "麦",
+      "reading": "むぎ",
+      "meaning": "麦子",
+      "part_of_speech": "名词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "石油",
+      "reading": "せきゆ",
+      "meaning": "石油",
+      "part_of_speech": "名词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "原料",
+      "reading": "げんりょう",
+      "meaning": "原料",
+      "part_of_speech": "名词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "インスタントラーメン",
+      "reading": "インスタントラーメン",
+      "meaning": "泡面",
+      "part_of_speech": "名词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "デート",
+      "reading": "デート",
+      "meaning": "约会",
+      "part_of_speech": "名词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "泥棒",
+      "reading": "どろぼう",
+      "meaning": "小偷，窃贼",
+      "part_of_speech": "名词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "警官",
+      "reading": "けいかん",
+      "meaning": "警察",
+      "part_of_speech": "名词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "世界中",
+      "reading": "せかいじゅう",
+      "meaning": "全世界",
+      "part_of_speech": "名词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～中",
+      "reading": "～じゅう",
+      "meaning": "整个～，遍及～",
+      "part_of_speech": "接尾词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "－世紀",
+      "reading": "－せいき",
+      "meaning": "-世纪",
+      "part_of_speech": "接尾词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "何語",
+      "reading": "なにご",
+      "meaning": "什么语言",
+      "part_of_speech": "疑问词组",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "誰か",
+      "reading": "だれか",
+      "meaning": "某人",
+      "part_of_speech": "代词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "よかったですね。",
+      "reading": "よかったですね。",
+      "meaning": "真不错啊。",
+      "part_of_speech": "寒暄语",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "オリンピック",
+      "reading": "オリンピック",
+      "meaning": "奥运会",
+      "part_of_speech": "名词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ワールドカップ",
+      "reading": "ワールドカップ",
+      "meaning": "世界杯",
+      "part_of_speech": "名词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "東大寺",
+      "reading": "とうだいじ",
+      "meaning": "东大寺",
+      "part_of_speech": "名词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "大仏",
+      "reading": "だいぶつ",
+      "meaning": "大佛",
+      "part_of_speech": "名词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "江戸時代",
+      "reading": "えどじだい",
+      "meaning": "江户时代（1603-1868）",
+      "part_of_speech": "名词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ポルトガル",
+      "reading": "ポルトガル",
+      "meaning": "葡萄牙",
+      "part_of_speech": "名词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "サウジアラビア",
+      "reading": "サウジアラビア",
+      "meaning": "沙特阿拉伯",
+      "part_of_speech": "名词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ロシア",
+      "reading": "ロシア",
+      "meaning": "俄罗斯",
+      "part_of_speech": "名词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "皆様",
+      "reading": "みなさま",
+      "meaning": "各位，大家",
+      "part_of_speech": "称呼语",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "焼けます［うちが～］",
+      "reading": "やけます［うちが～］",
+      "meaning": "（房子）烧毁",
+      "part_of_speech": "动词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "その後",
+      "reading": "そのご",
+      "meaning": "之后",
+      "part_of_speech": "接续词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "世界遺産",
+      "reading": "せかいいさん",
+      "meaning": "世界遗产",
+      "part_of_speech": "名词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～の 一つ",
+      "reading": "～の ひとつ",
+      "meaning": "~的其中一个",
+      "part_of_speech": "词组",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "金色",
+      "reading": "きんいろ",
+      "meaning": "金色",
+      "part_of_speech": "名词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "本物",
+      "reading": "ほんもの",
+      "meaning": "真品",
+      "part_of_speech": "名词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "金",
+      "reading": "きん",
+      "meaning": "金",
+      "part_of_speech": "名词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "－キロ",
+      "reading": "－キロ",
+      "meaning": "-公斤，-公里",
+      "part_of_speech": "量词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "美しい",
+      "reading": "うつくしい",
+      "meaning": "美丽的，漂亮的",
+      "part_of_speech": "い形容词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "豪華［な］",
+      "reading": "ごうか［な］",
+      "meaning": "豪华的",
+      "part_of_speech": "な形容词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "彫刻",
+      "reading": "ちょうこく",
+      "meaning": "雕刻，雕塑",
+      "part_of_speech": "名词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "言い伝え",
+      "reading": "いいつたえ",
+      "meaning": "传说，口碑",
+      "part_of_speech": "名词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "眠ります",
+      "reading": "ねむります",
+      "meaning": "睡觉",
+      "part_of_speech": "动词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "彫ります",
+      "reading": "ほります",
+      "meaning": "雕刻，刻画",
+      "part_of_speech": "动词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "仲間",
+      "reading": "なかま",
+      "meaning": "同事，朋友",
+      "part_of_speech": "名词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "しかし",
+      "reading": "しかし",
+      "meaning": "然而，但是",
+      "part_of_speech": "接续词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "その あと",
+      "reading": "その あと",
+      "meaning": "之后",
+      "part_of_speech": "接续词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "一生懸命",
+      "reading": "いっしょうけんめい",
+      "meaning": "非常努力地",
+      "part_of_speech": "副词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ねずみ",
+      "reading": "ねずみ",
+      "meaning": "老鼠",
+      "part_of_speech": "名词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "一匹も いません。",
+      "reading": "いっぴき もいません。",
+      "meaning": "没有一只（老鼠）。",
+      "part_of_speech": "句子",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "東照宮",
+      "reading": "とうしょうぐう",
+      "meaning": "东照宫（栃木县日光，供奉德川家康的神社）",
+      "part_of_speech": "名词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "眠り猫",
+      "reading": "ねむりねこ",
+      "meaning": "睡猫",
+      "part_of_speech": "名词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "左甚五郎",
+      "reading": "ひだりじんごろう",
+      "meaning": "江户时代的著名雕刻家",
+      "part_of_speech": "名词",
+      "lesson": "037",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "被动动词",
+      "pattern": "五段动词：ます词干尾音改为同行あ段＋れます；一段动词：去ます＋られます",
+      "explanation": "被动动词作为一段动词活用。可用于从动作承受者立场叙述，也可在不特别指出行为者时，以物或事为主语叙述。",
+      "examples": [
+        "法隆寺は607年に建てられました。",
+        "また新しい星が発見されましたよ。",
+        "金閣寺は14世紀に建てられました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "037"
+    },
+    {
+      "label": "被动（对人的行为）",
+      "pattern": "名词（人）は＋名词（人）に＋被动动词",
+      "explanation": "从动作承受者的立场表达他人对自己所做的行为，施动者用「に」表示。",
+      "examples": [
+        "子どものとき、よく兄にしかられました。",
+        "出張のレポートの書き方について注意されました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "037"
+    },
+    {
+      "label": "迷惑被动",
+      "pattern": "名词（人）は＋名词（人）に＋名词を＋被动动词",
+      "explanation": "表示他人对自己的所有物等做了某事，通常带有承受者感到困扰或麻烦的意味。表达感谢或受益时通常用「～てもらいます」。",
+      "examples": [
+        "だれかに傘をまちがえられたんです。",
+        "ラッシュの電車で足を踏まれました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "037"
+    },
+    {
+      "label": "〜から/で 造られます (材料/来源)",
+      "pattern": "名词は＋原料＋から／材料＋で＋造られます",
+      "explanation": "制造某物时，发生化学变化、看不出原样的原料用「から」，保留材料性质的材料用「で」。",
+      "examples": [
+        "ビールは麦から造られます。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "037"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "子どものとき、よく兄にしかられました。",
+      "meaning": "小时候经常被哥哥批评。",
+      "label": "被动（对人的行为）",
+      "pattern": "名词（人）は＋名词（人）に＋被动动词",
+      "lesson": "037",
+      "source_section": "文型",
+      "source_page": 160,
+      "ocr_evidence_coverage": 0.824
+    },
+    {
+      "sentence": "出張のレポートの書き方について注意されました。",
+      "meaning": "别人提醒了我出差报告的写法。",
+      "label": "被动（对人的行为）",
+      "pattern": "名词（人）は＋名词（人）に＋被动动词",
+      "lesson": "037",
+      "source_section": "例文",
+      "source_page": 160,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "だれかに傘をまちがえられたんです。",
+      "meaning": "我的伞被人拿错了。",
+      "label": "被動動詞",
+      "pattern": "人Aに 人Bを被動動詞",
+      "lesson": "037",
+      "source_section": "例文",
+      "source_page": 160,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "また新しい星が発見されましたよ。",
+      "meaning": "发现了一颗新的星星哦。",
+      "label": "被動動詞",
+      "pattern": "名語が被動動詞",
+      "lesson": "037",
+      "source_section": "例文",
+      "source_page": 160,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "ポルトガル語が使われています。",
+      "meaning": "使用葡萄牙语。",
+      "label": "被動動詞",
+      "pattern": "名語が被動動詞",
+      "lesson": "037",
+      "source_section": "例文",
+      "source_page": 160,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "皆様、あちらが有名な金閣寺です。",
+      "meaning": "各位，那边是著名的金阁寺。",
+      "label": "〜の N",
+      "pattern": "N1の N2",
+      "lesson": "037",
+      "source_section": "会话",
+      "source_page": 161,
+      "ocr_evidence_coverage": 0.929
+    },
+    {
+      "sentence": "金閣寺は14世紀に建てられました。",
+      "meaning": "金阁寺是在14世纪建造的。",
+      "label": "被動動詞",
+      "pattern": "名語が被動動詞",
+      "lesson": "037",
+      "source_section": "会话",
+      "source_page": 161,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "金が20キロぐらい使われました。",
+      "meaning": "使用了二十公斤左右的黄金。",
+      "label": "被動動詞",
+      "pattern": "名語が被動動詞",
+      "lesson": "037",
+      "source_section": "会话",
+      "source_page": 161,
+      "ocr_evidence_coverage": 0.933
+    },
+    {
+      "sentence": "1950年に一度焼けてしまいましたが、その後新しい建物が建てられて、1994年に世界遺産になりました。",
+      "meaning": "1950年曾被烧毁一次，之后建了新建筑，1994年成为世界遗产。",
+      "label": "被動動詞",
+      "pattern": "名語が被動動詞",
+      "lesson": "037",
+      "source_section": "会话",
+      "source_page": 161,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "ビールは麦から造られます。",
+      "meaning": "啤酒是用小麦酿造的。",
+      "label": "〜から/で 造られます",
+      "pattern": "Aから/で Bが造られます",
+      "lesson": "037",
+      "source_section": "例文",
+      "source_page": 160,
+      "ocr_evidence_coverage": 0.917
+    },
+    {
+      "sentence": "ラッシュの電車で足を踏まれました。",
+      "meaning": "在高峰时段的电车上被人踩了脚。",
+      "label": "迷惑被动",
+      "pattern": "名词（人）は＋名词（人）に＋名词を＋被动动词",
+      "lesson": "037",
+      "source_section": "文型",
+      "source_page": 160,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "法隆寺は607年に建てられました。",
+      "meaning": "法隆寺建于607年。",
+      "label": "物・事の被动",
+      "pattern": "名词（物／事）が／は＋被动动词",
+      "lesson": "037",
+      "source_section": "文型",
+      "source_page": 160,
+      "ocr_evidence_coverage": 0.875
+    }
+  ],
+  "dialogues": [
+    {
+      "text": "皆様、あちらが有名な金閣寺です。",
+      "lesson": "037",
+      "source_section": "会话"
+    },
+    {
+      "text": "金閣寺は14世紀に建てられました。",
+      "lesson": "037",
+      "source_section": "会话"
+    },
+    {
+      "text": "金が20キロぐらい使われました。",
+      "lesson": "037",
+      "source_section": "会话"
+    },
+    {
+      "text": "1950年に一度焼けてしまいましたが、その後新しい建物が建てられて、1994年に世界遺産になりました。",
+      "lesson": "037",
+      "source_section": "会话"
+    }
+  ],
+  "exercises": [],
+  "training_candidates": [
+    {
+      "text": "子どものとき、よく兄にしかられました。",
+      "label": "被动（对人的行为）",
+      "pattern": "名词（人）は＋名词（人）に＋被动动词",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "037",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "出張のレポートの書き方について注意されました。",
+      "label": "被动（对人的行为）",
+      "pattern": "名词（人）は＋名词（人）に＋被动动词",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "037",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "だれかに傘をまちがえられたんです。",
+      "label": "被動動詞",
+      "pattern": "人Aに 人Bを被動動詞",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "037",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "また新しい星が発見されましたよ。",
+      "label": "被動動詞",
+      "pattern": "名語が被動動詞",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "037",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ポルトガル語が使われています。",
+      "label": "被動動詞",
+      "pattern": "名語が被動動詞",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "037",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "皆様、あちらが有名な金閣寺です。",
+      "label": "〜の N",
+      "pattern": "N1の N2",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "037",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "金閣寺は14世紀に建てられました。",
+      "label": "被動動詞",
+      "pattern": "名語が被動動詞",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "037",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "金が20キロぐらい使われました。",
+      "label": "被動動詞",
+      "pattern": "名語が被動動詞",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "037",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "1950年に一度焼けてしまいましたが、その後新しい建物が建てられて、1994年に世界遺産になりました。",
+      "label": "被動動詞",
+      "pattern": "名語が被動動詞",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "037",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ビールは麦から造られます。",
+      "label": "〜から/で 造られます",
+      "pattern": "Aから/で Bが造られます",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "037",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ラッシュの電車で足を踏まれました。",
+      "label": "迷惑被动",
+      "pattern": "名词（人）は＋名词（人）に＋名词を＋被动动词",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "037",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "法隆寺は607年に建てられました。",
+      "label": "物・事の被动",
+      "pattern": "名词（物／事）が／は＋被动动词",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "037",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    }
+  ],
+  "notes": [
+    "Local OCR + local Gemma first pass; review before teacher approval or ANN training.",
+    "Main textbook PDF pages 160-171.",
+    "Examples are limited to core pages and require at least 0.68 ordered OCR character coverage.",
+    "Rejected 0 ungrounded or non-core model example candidates."
+  ]
+}

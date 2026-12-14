@@ -1,0 +1,637 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "027",
+  "title": "第27課",
+  "source_files": [
+    "data/imports/minna2/main/page_0034.txt",
+    "data/imports/minna2/main/page_0035.txt",
+    "data/imports/minna2/main/page_0036.txt",
+    "data/imports/minna2/main/page_0037.txt",
+    "data/imports/minna2/main/page_0038.txt",
+    "data/imports/minna2/main/page_0039.txt",
+    "data/imports/minna2/main/page_0040.txt",
+    "data/imports/minna2/main/page_0041.txt",
+    "data/imports/minna2/main/page_0042.txt",
+    "data/imports/minna2/main/page_0043.txt",
+    "data/imports/minna2/main/page_0044.txt",
+    "data/imports/minna2/main/page_0045.txt",
+    "reference/MinnaNoDS/minna-no-ds.yaml"
+  ],
+  "vocabulary": [
+    {
+      "word": "飼います",
+      "reading": "かいます",
+      "meaning": "饲养，养殖",
+      "part_of_speech": "动词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "走ります［道を～］",
+      "reading": "はしります［みちを～］",
+      "meaning": "跑，沿着路行驶",
+      "part_of_speech": "动词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "見えます［山が～］",
+      "reading": "みえます［やまが～］",
+      "meaning": "（山等）能看见",
+      "part_of_speech": "动词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "聞こえます［音が～］",
+      "reading": "きこえます［おとが～］",
+      "meaning": "（声音等）能听到",
+      "part_of_speech": "动词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "できます［道が～］",
+      "reading": "できます［みちが～］",
+      "meaning": "（道路等）能建成，能实现",
+      "part_of_speech": "动词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "開きます［教室を～］",
+      "reading": "ひらきます［きょうしつを～］",
+      "meaning": "开，举行",
+      "part_of_speech": "动词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "心配［な］",
+      "reading": "しんぱい［な］",
+      "meaning": "担心，焦虑",
+      "part_of_speech": "な形容词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ペット",
+      "reading": "ペット",
+      "meaning": "宠物",
+      "part_of_speech": "名词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "鳥",
+      "reading": "とり",
+      "meaning": "鸟",
+      "part_of_speech": "名词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "声",
+      "reading": "こえ",
+      "meaning": "声音",
+      "part_of_speech": "名词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "波",
+      "reading": "なみ",
+      "meaning": "波",
+      "part_of_speech": "名词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "花火",
+      "reading": "はなび",
+      "meaning": "烟花",
+      "part_of_speech": "名词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "道具",
+      "reading": "どうぐ",
+      "meaning": "工具，设备",
+      "part_of_speech": "名词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "クリーニング",
+      "reading": "クリーニング",
+      "meaning": "干洗，洗衣",
+      "part_of_speech": "名词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "家",
+      "reading": "いえ",
+      "meaning": "家，住宅",
+      "part_of_speech": "名词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "マンション",
+      "reading": "マンション",
+      "meaning": "公寓，高层住宅",
+      "part_of_speech": "名词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "キッチン",
+      "reading": "キッチン",
+      "meaning": "厨房",
+      "part_of_speech": "名词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～教室",
+      "reading": "～きょうしつ",
+      "meaning": "～教室",
+      "part_of_speech": "接尾词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "パーティールーム",
+      "reading": "パーティールーム",
+      "meaning": "派对房间",
+      "part_of_speech": "名词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "方",
+      "reading": "かた",
+      "meaning": "人（尊敬）",
+      "part_of_speech": "名词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～後",
+      "reading": "～ご",
+      "meaning": "～后",
+      "part_of_speech": "接尾词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～しか",
+      "reading": "～しか",
+      "meaning": "只有～",
+      "part_of_speech": "助词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ほかの",
+      "reading": "ほかの",
+      "meaning": "其他的",
+      "part_of_speech": "连体词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "はっきり",
+      "reading": "はっきり",
+      "meaning": "清楚地",
+      "part_of_speech": "副词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "家具",
+      "reading": "かぐ",
+      "meaning": "家具",
+      "part_of_speech": "名词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "本棚",
+      "reading": "ほんだな",
+      "meaning": "书架",
+      "part_of_speech": "名词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "いつか",
+      "reading": "いつか",
+      "meaning": "有一天，将来",
+      "part_of_speech": "时间副词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "建てます",
+      "reading": "たてます",
+      "meaning": "建造",
+      "part_of_speech": "动词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "すばらしい",
+      "reading": "すばらしい",
+      "meaning": "了不起的，极好的",
+      "part_of_speech": "い形容词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "子どもたち",
+      "reading": "こどもたち",
+      "meaning": "孩子们",
+      "part_of_speech": "名词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "大好き［な］",
+      "reading": "だいすき［な］",
+      "meaning": "非常喜欢",
+      "part_of_speech": "な形容词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "主人公",
+      "reading": "しゅじんこう",
+      "meaning": "主人公",
+      "part_of_speech": "名词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "形",
+      "reading": "かたち",
+      "meaning": "形状",
+      "part_of_speech": "名词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "不思議［な］",
+      "reading": "ふしぎ［な］",
+      "meaning": "不可思议的，神秘的",
+      "part_of_speech": "な形容词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ポケット",
+      "reading": "ポケット",
+      "meaning": "口袋",
+      "part_of_speech": "名词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "例えば",
+      "reading": "たとえば",
+      "meaning": "例如",
+      "part_of_speech": "接续词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "付けます",
+      "reading": "つけます",
+      "meaning": "安装，配上",
+      "part_of_speech": "动词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "自由に",
+      "reading": "じゆうに",
+      "meaning": "自由地",
+      "part_of_speech": "副词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "空",
+      "reading": "そら",
+      "meaning": "天空",
+      "part_of_speech": "名词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "飛びます",
+      "reading": "とびます",
+      "meaning": "飞",
+      "part_of_speech": "动词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "昔",
+      "reading": "むかし",
+      "meaning": "从前，古代",
+      "part_of_speech": "时间副词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "自分",
+      "reading": "じぶん",
+      "meaning": "自己",
+      "part_of_speech": "代词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "将来",
+      "reading": "しょうらい",
+      "meaning": "将来",
+      "part_of_speech": "名词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ドラえもん",
+      "reading": "ドラえもん",
+      "meaning": "哆啦A梦（卡通人物名）",
+      "part_of_speech": "名词",
+      "lesson": "027",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "可能动词 (〜られます/〜れる)",
+      "pattern": "五段动词：ます词干尾音改为同行え段＋ます；一段动词：去掉ます＋られます",
+      "explanation": "表示能力或某种条件下的可能性，可能动词的对象通常用「が」。自然看见、听见用「見えます」「聞こえます」，不要与有意识动作的「見られます」「聞けます」混淆。",
+      "examples": [
+        "わたしは日本語が少し話せます。",
+        "このマンションでペットが飼えますか。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "027"
+    },
+    {
+      "label": "〜しか (否定)",
+      "pattern": "名词/数量词 + しか + 否定形",
+      "explanation": "用于否定句中，表示“只有～”，强调范围的限制。",
+      "examples": [
+        "1週間しか休めません。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "027"
+    },
+    {
+      "label": "〜ことができません",
+      "pattern": "动词字典形＋ことができません",
+      "explanation": "表示无法做到某事。本课文法页把它作为初级1句型的复习内容；本课新学的可能动词也有相应否定形。",
+      "examples": [],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "027"
+    },
+    {
+      "label": "〜んです/〜のです",
+      "pattern": "普通形 + んです/のです",
+      "explanation": "用于解释、说明或强调说话的内容，语气更委婉，常用于回答问题或提供背景信息。",
+      "examples": [
+        "海が見えるんです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "027"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "わたしは日本語が少し話せます。",
+      "meaning": "我能说一点日语。",
+      "label": "可能动词",
+      "pattern": "可能动词",
+      "lesson": "027",
+      "source_section": "例文",
+      "source_page": 34,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "山がはっきり見えます。",
+      "meaning": "能清楚地看见山。",
+      "label": "見えます",
+      "pattern": "見えます",
+      "lesson": "027",
+      "source_section": "例文",
+      "source_page": 34,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "駅の前に大きいスーパーができました。",
+      "meaning": "车站前面建起了一家大超市。",
+      "label": "できます",
+      "pattern": "できます",
+      "lesson": "027",
+      "source_section": "例文",
+      "source_page": 34,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "鳥の声が聞こえますね。",
+      "meaning": "能听到鸟的声音呢。",
+      "label": "聞こえます",
+      "pattern": "聞こえます",
+      "lesson": "027",
+      "source_section": "例文",
+      "source_page": 34,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "1週間しか休めません。",
+      "meaning": "只能休息一星期。",
+      "label": "〜しか",
+      "pattern": "〜しか",
+      "lesson": "027",
+      "source_section": "例文",
+      "source_page": 34,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "このマンションでペットが飼えますか。",
+      "meaning": "在这个公寓可以饲养宠物吗？",
+      "label": "可能动词",
+      "pattern": "可能动词",
+      "lesson": "027",
+      "source_section": "例文",
+      "source_page": 34,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "海が見えるんです。",
+      "meaning": "（这里）能看见大海。",
+      "label": "見えます",
+      "pattern": "見えます／～んです",
+      "lesson": "027",
+      "source_section": "会话",
+      "source_page": 35,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "これはわたしが作ったんですよ。",
+      "meaning": "这是我做的。",
+      "label": "〜んです/〜のです",
+      "pattern": "〜んです/〜のです",
+      "lesson": "027",
+      "source_section": "会话",
+      "source_page": 35,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "わたしの夢はいつか自分で家を建てることなんです。",
+      "meaning": "我的梦想是有一天能自己盖房子。",
+      "label": "将来/目标",
+      "pattern": "〜ことなんです",
+      "lesson": "027",
+      "source_section": "会话",
+      "source_page": 35,
+      "ocr_evidence_coverage": 1.0
+    }
+  ],
+  "dialogues": [
+    {
+      "text": "海が見えるんです。",
+      "lesson": "027",
+      "source_section": "会话"
+    },
+    {
+      "text": "これはわたしが作ったんですよ。",
+      "lesson": "027",
+      "source_section": "会话"
+    },
+    {
+      "text": "わたしの夢はいつか自分で家を建てることなんです。",
+      "lesson": "027",
+      "source_section": "会话"
+    }
+  ],
+  "exercises": [],
+  "training_candidates": [
+    {
+      "text": "わたしは日本語が少し話せます。",
+      "label": "可能动词",
+      "pattern": "可能动词",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "027",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "山がはっきり見えます。",
+      "label": "見えます",
+      "pattern": "見えます",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "027",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "駅の前に大きいスーパーができました。",
+      "label": "できます",
+      "pattern": "できます",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "027",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "鳥の声が聞こえますね。",
+      "label": "聞こえます",
+      "pattern": "聞こえます",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "027",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "1週間しか休めません。",
+      "label": "〜しか",
+      "pattern": "〜しか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "027",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "このマンションでペットが飼えますか。",
+      "label": "可能动词",
+      "pattern": "可能动词",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "027",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "海が見えるんです。",
+      "label": "見えます",
+      "pattern": "見えます／～んです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "027",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "これはわたしが作ったんですよ。",
+      "label": "〜んです/〜のです",
+      "pattern": "〜んです/〜のです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "027",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "わたしの夢はいつか自分で家を建てることなんです。",
+      "label": "将来/目标",
+      "pattern": "〜ことなんです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "027",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    }
+  ],
+  "notes": [
+    "Local OCR + local Gemma first pass; review before teacher approval or ANN training.",
+    "Main textbook PDF pages 34-45.",
+    "Examples are limited to core pages and require at least 0.68 ordered OCR character coverage.",
+    "Rejected 3 ungrounded or non-core model example candidates."
+  ]
+}

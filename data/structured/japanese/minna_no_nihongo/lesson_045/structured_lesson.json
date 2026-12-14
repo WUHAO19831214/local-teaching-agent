@@ -1,0 +1,591 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "045",
+  "title": "大家的日语 初级2 第二版 第45课 知识点整理",
+  "source_files": [
+    "data/imports/minna2/main/page_0258.txt",
+    "data/imports/minna2/main/page_0259.txt",
+    "data/imports/minna2/main/page_0260.txt",
+    "data/imports/minna2/main/page_0261.txt",
+    "data/imports/minna2/main/page_0262.txt",
+    "data/imports/minna2/main/page_0263.txt",
+    "data/imports/minna2/main/page_0264.txt",
+    "data/imports/minna2/main/page_0265.txt",
+    "data/imports/minna2/main/page_0266.txt",
+    "data/imports/minna2/main/page_0267.txt",
+    "data/imports/minna2/main/page_0268.txt",
+    "data/imports/minna2/main/page_0269.txt",
+    "data/imports/minna2/main/page_0270.txt",
+    "data/imports/minna2/main/page_0271.txt",
+    "reference/MinnaNoDS/minna-no-ds.yaml"
+  ],
+  "vocabulary": [
+    {
+      "word": "信じます",
+      "reading": "しんじます",
+      "meaning": "相信，信任",
+      "part_of_speech": "动词",
+      "lesson": "045",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "キャンセルします",
+      "reading": "キャンセルします",
+      "meaning": "取消",
+      "part_of_speech": "动词",
+      "lesson": "045",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "知らせます",
+      "reading": "しらせます",
+      "meaning": "通知，告知",
+      "part_of_speech": "动词",
+      "lesson": "045",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "保証書",
+      "reading": "ほしょうしょ",
+      "meaning": "保修单，保证书",
+      "part_of_speech": "名词",
+      "lesson": "045",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "領収書",
+      "reading": "りょうしゅうしょ",
+      "meaning": "收据",
+      "part_of_speech": "名词",
+      "lesson": "045",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "キャンプ",
+      "reading": "キャンプ",
+      "meaning": "露营",
+      "part_of_speech": "名词",
+      "lesson": "045",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "中止",
+      "reading": "ちゅうし",
+      "meaning": "中止",
+      "part_of_speech": "名词",
+      "lesson": "045",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "点",
+      "reading": "てん",
+      "meaning": "点，分数",
+      "part_of_speech": "名词",
+      "lesson": "045",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "梅",
+      "reading": "うめ",
+      "meaning": "梅花",
+      "part_of_speech": "名词",
+      "lesson": "045",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "１１０番",
+      "reading": "１１０ばん",
+      "meaning": "110报警电话",
+      "part_of_speech": "名词",
+      "lesson": "045",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "１１９番",
+      "reading": "１１９ばん",
+      "meaning": "119火警、急救电话",
+      "part_of_speech": "名词",
+      "lesson": "045",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "急に",
+      "reading": "きゅうに",
+      "meaning": "突然地",
+      "part_of_speech": "副词",
+      "lesson": "045",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "無理に",
+      "reading": "むりに",
+      "meaning": "勉强地，强行",
+      "part_of_speech": "副词",
+      "lesson": "045",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "楽しみに して います",
+      "reading": "たのしみに して います",
+      "meaning": "期待，盼望",
+      "part_of_speech": "词组",
+      "lesson": "045",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "以上です。",
+      "reading": "いじょうです。",
+      "meaning": "我讲完了，以上。（结束语）",
+      "part_of_speech": "结束语",
+      "lesson": "045",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "係員",
+      "reading": "かかりいん",
+      "meaning": "负责人，工作人员",
+      "part_of_speech": "名词",
+      "lesson": "045",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "コース",
+      "reading": "コース",
+      "meaning": "路线；课程",
+      "part_of_speech": "名词",
+      "lesson": "045",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "スタート",
+      "reading": "スタート",
+      "meaning": "开始",
+      "part_of_speech": "名词",
+      "lesson": "045",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "－位",
+      "reading": "－い",
+      "meaning": "～名（名次）",
+      "part_of_speech": "量词",
+      "lesson": "045",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "優勝します",
+      "reading": "ゆうしょうします",
+      "meaning": "获胜，夺冠",
+      "part_of_speech": "动词",
+      "lesson": "045",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "悩み",
+      "reading": "なやみ",
+      "meaning": "烦恼，忧虑",
+      "part_of_speech": "名词",
+      "lesson": "045",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "目覚まし［時計］",
+      "reading": "めざまし［どけい］",
+      "meaning": "闹钟（钟表）",
+      "part_of_speech": "名词",
+      "lesson": "045",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "目が 覚めます",
+      "reading": "めが さめます",
+      "meaning": "醒来",
+      "part_of_speech": "词组",
+      "lesson": "045",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "大学生",
+      "reading": "だいがくせい",
+      "meaning": "大学生",
+      "part_of_speech": "名词",
+      "lesson": "045",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "回答",
+      "reading": "かいとう",
+      "meaning": "回答，回复",
+      "part_of_speech": "名词",
+      "lesson": "045",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "鳴ります",
+      "reading": "なります",
+      "meaning": "响，鸣响",
+      "part_of_speech": "动词",
+      "lesson": "045",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "セットします",
+      "reading": "セットします",
+      "meaning": "设置",
+      "part_of_speech": "动词",
+      "lesson": "045",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "それでも",
+      "reading": "それでも",
+      "meaning": "尽管如此",
+      "part_of_speech": "接续词",
+      "lesson": "045",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "～場合は",
+      "pattern": "动词普通形＋場合は；い形容词普通形＋場合は；な形容词词干＋な＋場合は；名词＋の＋場合は",
+      "explanation": "假定某种情况发生，后半句表示应对方法或该情况带来的结果。「場合」是名词，接续方式与名词修饰相同。",
+      "examples": [
+        "カードをなくした場合は、すぐカード会社に連絡してください。",
+        "調子が悪い場合は、この番号に連絡してください。",
+        "必要な場合は、言ってください。",
+        "火事や地震の場合は、絶対にエレベーターを使わないでください。",
+        "すみません。コースをまちがえた場合は、どうしたらいいですか。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "045"
+    },
+    {
+      "label": "～のに（意外・不满）",
+      "pattern": "动词／い形容词普通形＋のに；な形容词词干／名词＋な＋のに",
+      "explanation": "后半句与前半句原本预想的情况不同，常带有意外或不满。与「が」相比更能表达说话人的心情；不用于未发生的假设条件。",
+      "examples": [
+        "約束をしたのに、彼女は来ませんでした。",
+        "いいえ。一生懸命練習して覚えたのに、途中で忘れてしまいました。",
+        "冬なのに、桜が咲いていますね。",
+        "一生懸命練習したのに、優勝できなくて、残念です。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "045"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "カードをなくした場合は、すぐカード会社に連絡してください。",
+      "meaning": "如果丢失了卡，请立即联系卡公司。",
+      "label": "～場合は",
+      "pattern": "动词た形＋場合は",
+      "lesson": "045",
+      "source_section": "文型",
+      "source_page": 258,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "調子が悪い場合は、この番号に連絡してください。",
+      "meaning": "如果机器状态不好，请联系这个号码。",
+      "label": "～場合は",
+      "pattern": "い形容词普通形＋場合は",
+      "lesson": "045",
+      "source_section": "例文",
+      "source_page": 258,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "火事や地震の場合は、絶対にエレベーターを使わないでください。",
+      "meaning": "发生火灾或地震时，绝对不要使用电梯。",
+      "label": "～場合は",
+      "pattern": "名词＋の＋場合は",
+      "lesson": "045",
+      "source_section": "例文",
+      "source_page": 258,
+      "ocr_evidence_coverage": 0.964
+    },
+    {
+      "sentence": "あのう、この図書館ではコピーの領収書がもらえますか。",
+      "meaning": "请问，这个图书馆可以开复印的收据吗？",
+      "label": "例文",
+      "pattern": "文型",
+      "lesson": "045",
+      "source_section": "例文",
+      "source_page": 258,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "もし気分が悪くなったら、係員に言ってください。",
+      "meaning": "如果感觉不舒服，请告诉工作人员。",
+      "label": "会话",
+      "pattern": "会话",
+      "lesson": "045",
+      "source_section": "会话",
+      "source_page": 259,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "すみません。コースをまちがえた場合は、どうしたらいいですか。",
+      "meaning": "如果走错路线了，该怎么办呢？",
+      "label": "～場合は",
+      "pattern": "动词た形＋場合は",
+      "lesson": "045",
+      "source_section": "会话",
+      "source_page": 259,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "元の所に戻って、続けてください。",
+      "meaning": "请回到原来的地方，继续前进。",
+      "label": "会话",
+      "pattern": "会话",
+      "lesson": "045",
+      "source_section": "会话",
+      "source_page": 259,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "一生懸命練習したのに、優勝できなくて、残念です。",
+      "meaning": "明明努力练习了，却没能夺冠，真遗憾。",
+      "label": "～のに（意外・不满）",
+      "pattern": "动词た形＋のに",
+      "lesson": "045",
+      "source_section": "会话",
+      "source_page": 259,
+      "ocr_evidence_coverage": 0.905
+    },
+    {
+      "sentence": "約束をしたのに、彼女は来ませんでした。",
+      "meaning": "明明约好了，她却没来。",
+      "label": "～のに（意外・不满）",
+      "pattern": "普通形＋のに",
+      "lesson": "045",
+      "source_section": "文型",
+      "source_page": 258,
+      "ocr_evidence_coverage": 0.941
+    },
+    {
+      "sentence": "必要な場合は、言ってください。",
+      "meaning": "如果需要，请说一声。",
+      "label": "～場合は",
+      "pattern": "な形容词词干＋な＋場合は",
+      "lesson": "045",
+      "source_section": "例文",
+      "source_page": 258,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "いいえ。一生懸命練習して覚えたのに、途中で忘れてしまいました。",
+      "meaning": "没有，明明努力练习记住了，却在途中忘了。",
+      "label": "～のに（意外・不满）",
+      "pattern": "动词た形＋のに",
+      "lesson": "045",
+      "source_section": "例文",
+      "source_page": 258,
+      "ocr_evidence_coverage": 0.821
+    },
+    {
+      "sentence": "冬なのに、桜が咲いていますね。",
+      "meaning": "明明是冬天，樱花却开着呢。",
+      "label": "～のに（意外・不满）",
+      "pattern": "名词＋な＋のに",
+      "lesson": "045",
+      "source_section": "例文",
+      "source_page": 258,
+      "ocr_evidence_coverage": 0.846
+    },
+    {
+      "sentence": "その場合は、近くの係員に名前を言って、帰ってください。",
+      "meaning": "那种情况下，请把名字告诉附近的工作人员，然后回去。",
+      "label": "～場合は",
+      "pattern": "名词＋の＋場合は",
+      "lesson": "045",
+      "source_section": "会话",
+      "source_page": 259,
+      "ocr_evidence_coverage": 0.958
+    }
+  ],
+  "dialogues": [
+    {
+      "text": "もし気分が悪くなったら、係員に言ってください。",
+      "lesson": "045",
+      "source_section": "会话"
+    },
+    {
+      "text": "すみません。コースをまちがえた場合は、どうしたらいいですか。",
+      "lesson": "045",
+      "source_section": "会话"
+    },
+    {
+      "text": "元の所に戻って、続けてください。",
+      "lesson": "045",
+      "source_section": "会话"
+    },
+    {
+      "text": "一生懸命練習したのに、優勝できなくて、残念です。",
+      "lesson": "045",
+      "source_section": "会话"
+    },
+    {
+      "text": "その場合は、近くの係員に名前を言って、帰ってください。",
+      "lesson": "045",
+      "source_section": "会话"
+    }
+  ],
+  "exercises": [],
+  "training_candidates": [
+    {
+      "text": "カードをなくした場合は、すぐカード会社に連絡してください。",
+      "label": "～場合は",
+      "pattern": "动词た形＋場合は",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "045",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "調子が悪い場合は、この番号に連絡してください。",
+      "label": "～場合は",
+      "pattern": "い形容词普通形＋場合は",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "045",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "火事や地震の場合は、絶対にエレベーターを使わないでください。",
+      "label": "～場合は",
+      "pattern": "名词＋の＋場合は",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "045",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "あのう、この図書館ではコピーの領収書がもらえますか。",
+      "label": "例文",
+      "pattern": "文型",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "045",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "もし気分が悪くなったら、係員に言ってください。",
+      "label": "会话",
+      "pattern": "会话",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "045",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "すみません。コースをまちがえた場合は、どうしたらいいですか。",
+      "label": "～場合は",
+      "pattern": "动词た形＋場合は",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "045",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "元の所に戻って、続けてください。",
+      "label": "会话",
+      "pattern": "会话",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "045",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "一生懸命練習したのに、優勝できなくて、残念です。",
+      "label": "～のに（意外・不满）",
+      "pattern": "动词た形＋のに",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "045",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "約束をしたのに、彼女は来ませんでした。",
+      "label": "～のに（意外・不满）",
+      "pattern": "普通形＋のに",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "045",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "必要な場合は、言ってください。",
+      "label": "～場合は",
+      "pattern": "な形容词词干＋な＋場合は",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "045",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "いいえ。一生懸命練習して覚えたのに、途中で忘れてしまいました。",
+      "label": "～のに（意外・不满）",
+      "pattern": "动词た形＋のに",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "045",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "冬なのに、桜が咲いていますね。",
+      "label": "～のに（意外・不满）",
+      "pattern": "名词＋な＋のに",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "045",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "その場合は、近くの係員に名前を言って、帰ってください。",
+      "label": "～場合は",
+      "pattern": "名词＋の＋場合は",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "045",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    }
+  ],
+  "notes": [
+    "Local OCR + local Gemma first pass; review before teacher approval or ANN training.",
+    "Main textbook PDF pages 258-271.",
+    "Examples are limited to core pages and require at least 0.68 ordered OCR character coverage.",
+    "Rejected 10 ungrounded or non-core model example candidates."
+  ]
+}

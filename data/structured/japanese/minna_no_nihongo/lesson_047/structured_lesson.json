@@ -1,0 +1,658 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "047",
+  "title": "第47課 语法和词汇整理",
+  "source_files": [
+    "data/imports/minna2/main/page_0284.txt",
+    "data/imports/minna2/main/page_0285.txt",
+    "data/imports/minna2/main/page_0286.txt",
+    "data/imports/minna2/main/page_0287.txt",
+    "data/imports/minna2/main/page_0288.txt",
+    "data/imports/minna2/main/page_0289.txt",
+    "data/imports/minna2/main/page_0290.txt",
+    "data/imports/minna2/main/page_0291.txt",
+    "data/imports/minna2/main/page_0292.txt",
+    "data/imports/minna2/main/page_0293.txt",
+    "data/imports/minna2/main/page_0294.txt",
+    "data/imports/minna2/main/page_0295.txt",
+    "reference/MinnaNoDS/minna-no-ds.yaml"
+  ],
+  "vocabulary": [
+    {
+      "word": "吹きます［風が～］",
+      "reading": "ふきます［かぜが～］",
+      "meaning": "吹（风）",
+      "part_of_speech": "动词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "燃えます［ごみが～］",
+      "reading": "もえます［ごみが～］",
+      "meaning": "（垃圾）燃烧",
+      "part_of_speech": "动词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "亡くなります",
+      "reading": "なくなります",
+      "meaning": "去世（委婉表达）",
+      "part_of_speech": "动词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "集まります［人が～］",
+      "reading": "あつまります［ひとが～］",
+      "meaning": "聚集",
+      "part_of_speech": "动词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "別れます［人が～］",
+      "reading": "わかれます［ひとが～］",
+      "meaning": "分开，分离",
+      "part_of_speech": "动词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "します［音／声が～］",
+      "reading": "します［おと／こえが～］",
+      "meaning": "听到（声音），有（声音）",
+      "part_of_speech": "动词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "します［味が～］",
+      "reading": "します［あじが～］",
+      "meaning": "尝到（味道），有（味道）",
+      "part_of_speech": "动词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "します［においが～］",
+      "reading": "します［においが～］",
+      "meaning": "闻到（气味），有（气味）",
+      "part_of_speech": "动词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "厳しい",
+      "reading": "きびしい",
+      "meaning": "严格的，严厉的",
+      "part_of_speech": "い形容词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ひどい",
+      "reading": "ひどい",
+      "meaning": "糟糕的，严重的",
+      "part_of_speech": "い形容词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "怖い",
+      "reading": "こわい",
+      "meaning": "可怕的，令人害怕的",
+      "part_of_speech": "い形容词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "実験",
+      "reading": "じっけん",
+      "meaning": "实验",
+      "part_of_speech": "名词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "データ",
+      "reading": "データ",
+      "meaning": "数据",
+      "part_of_speech": "名词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "人口",
+      "reading": "じんこう",
+      "meaning": "人口",
+      "part_of_speech": "名词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "におい",
+      "reading": "におい",
+      "meaning": "气味",
+      "part_of_speech": "名词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "科学",
+      "reading": "かがく",
+      "meaning": "科学",
+      "part_of_speech": "名词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "医学",
+      "reading": "いがく",
+      "meaning": "医学",
+      "part_of_speech": "名词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "文学",
+      "reading": "ぶんがく",
+      "meaning": "文学",
+      "part_of_speech": "名词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "パトカー",
+      "reading": "パトカー",
+      "meaning": "警车",
+      "part_of_speech": "名词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "救急車",
+      "reading": "きゅうきゅうしゃ",
+      "meaning": "救护车",
+      "part_of_speech": "名词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "賛成",
+      "reading": "さんせい",
+      "meaning": "赞成，同意",
+      "part_of_speech": "名词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "反対",
+      "reading": "はんたい",
+      "meaning": "反对，反对意见",
+      "part_of_speech": "名词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "大統領",
+      "reading": "だいとうりょう",
+      "meaning": "总统",
+      "part_of_speech": "名词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～に よると",
+      "reading": "～に よると",
+      "meaning": "根据～（指出信息来源）",
+      "part_of_speech": "词组",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "婚約します",
+      "reading": "こんやくします",
+      "meaning": "订婚",
+      "part_of_speech": "动词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "どうも",
+      "reading": "どうも",
+      "meaning": "好像，总觉着（用于试探性判断）",
+      "part_of_speech": "副词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "恋人",
+      "reading": "こいびと",
+      "meaning": "恋人",
+      "part_of_speech": "名词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "相手",
+      "reading": "あいて",
+      "meaning": "对方",
+      "part_of_speech": "名词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "知り合います",
+      "reading": "しりあいます",
+      "meaning": "认识",
+      "part_of_speech": "动词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "化粧",
+      "reading": "けしょう",
+      "meaning": "化妆",
+      "part_of_speech": "名词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "世話を します",
+      "reading": "せわを します",
+      "meaning": "照顾，照料",
+      "part_of_speech": "词组",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "女性",
+      "reading": "じょせい",
+      "meaning": "女性，女人",
+      "part_of_speech": "名词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "男性",
+      "reading": "だんせい",
+      "meaning": "男性，男人",
+      "part_of_speech": "名词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "長生き",
+      "reading": "ながいき",
+      "meaning": "长寿",
+      "part_of_speech": "名词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "理由",
+      "reading": "りゆう",
+      "meaning": "理由",
+      "part_of_speech": "名词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "関係",
+      "reading": "かんけい",
+      "meaning": "关系",
+      "part_of_speech": "名词",
+      "lesson": "047",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "～そうです（传闻）",
+      "pattern": "普通形＋そうです；な形容词／名词现在肯定用「だ＋そうです」",
+      "explanation": "把从别人那里得到的信息直接转述给听话人，可加上「～によると」说明出处。与第43课表示征兆或外观的「そうです」在意思和接续上都不同。",
+      "examples": [
+        "天気予報によると、あしたは寒くなるそうです。",
+        "新聞で読んだんですが、1月に日本語のスピーチ大会があるそうですよ。",
+        "クララさんは子どものとき、フランスに住んでいたそうです。",
+        "ワット先生は厳しい先生だそうですね。",
+        "ワットさんの結婚式で知り合ったそうですよ。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "047"
+    },
+    {
+      "label": "～ようです（状况判断）",
+      "pattern": "动词／い形容词普通形＋ようです；な形容词词干＋な＋ようです；名词＋の＋ようです",
+      "explanation": "根据现场状况或其他线索作出判断，表示“好像”。它与仅描述外观的「～そうです」不同。",
+      "examples": [
+        "ええ。パーティーでもしているようですね。",
+        "事故のようですね。パトカーと救急車が来ていますよ。",
+        "どうも恋人ができたようですね。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "047"
+    },
+    {
+      "label": "～がします",
+      "pattern": "声／音／におい／味＋がします",
+      "explanation": "表示通过听觉、嗅觉、味觉等感官捕捉到声音、气味或味道。",
+      "examples": [
+        "にぎやかな声がしますね。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "047"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "天気予報によると、あしたは寒くなるそうです。",
+      "meaning": "据天气预报说，明天会变冷。",
+      "label": "～そうです（传闻）",
+      "pattern": "普通形＋そうです",
+      "lesson": "047",
+      "source_section": "文型",
+      "source_page": 284,
+      "ocr_evidence_coverage": 0.85
+    },
+    {
+      "sentence": "新聞で読んだんですが、1月に日本語のスピーチ大会があるそうですよ。",
+      "meaning": "我在报纸上读到，1月有日语演讲大会呢。",
+      "label": "～そうです（传闻）",
+      "pattern": "普通形＋そうです",
+      "lesson": "047",
+      "source_section": "例文",
+      "source_page": 284,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "ワット先生は厳しい先生だそうですね。",
+      "meaning": "听说瓦特老师是一位严厉的老师。",
+      "label": "～そうです（传闻）",
+      "pattern": "名词＋だ＋そうです",
+      "lesson": "047",
+      "source_section": "例文",
+      "source_page": 284,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "人が大勢集まっていますね。",
+      "meaning": "聚集了好多人啊。",
+      "label": "例文",
+      "pattern": "～ています",
+      "lesson": "047",
+      "source_section": "例文",
+      "source_page": 284,
+      "ocr_evidence_coverage": 0.917
+    },
+    {
+      "sentence": "事故のようですね。パトカーと救急車が来ていますよ。",
+      "meaning": "好像发生了事故，警车和救护车都来了。",
+      "label": "～ようです",
+      "pattern": "名词＋の＋ようです",
+      "lesson": "047",
+      "source_section": "例文",
+      "source_page": 284,
+      "ocr_evidence_coverage": 0.826
+    },
+    {
+      "sentence": "どうも恋人ができたようですね。",
+      "meaning": "他好像交恋人了。",
+      "label": "～ようです",
+      "pattern": "普通形＋ようです",
+      "lesson": "047",
+      "source_section": "会话",
+      "source_page": 285,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "あ、知らないんですか。この間婚約したそうですよ。",
+      "meaning": "啊，你不知道吗？听说他前些时候订婚了。",
+      "label": "～そうです（传闻）",
+      "pattern": "普通形＋そうです",
+      "lesson": "047",
+      "source_section": "会话",
+      "source_page": 285,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "クララさんは子どものとき、フランスに住んでいたそうです。",
+      "meaning": "听说克拉拉小时候住在法国。",
+      "label": "～そうです（传闻）",
+      "pattern": "普通形＋そうです",
+      "lesson": "047",
+      "source_section": "例文",
+      "source_page": 284,
+      "ocr_evidence_coverage": 0.962
+    },
+    {
+      "sentence": "パワー電気の新しい電子辞書はとても使いやすくて、いいそうですよ。",
+      "meaning": "听说Power电气的新电子词典很好用，很不错。",
+      "label": "～そうです（传闻）",
+      "pattern": "普通形＋そうです",
+      "lesson": "047",
+      "source_section": "例文",
+      "source_page": 284,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "にぎやかな声がしますね。",
+      "meaning": "传来热闹的声音呢。",
+      "label": "～がします",
+      "pattern": "声／音／におい／味＋がします",
+      "lesson": "047",
+      "source_section": "例文",
+      "source_page": 284,
+      "ocr_evidence_coverage": 0.909
+    },
+    {
+      "sentence": "ええ。パーティーでもしているようですね。",
+      "meaning": "是啊，好像在举行聚会之类的活动。",
+      "label": "～ようです",
+      "pattern": "普通形＋ようです",
+      "lesson": "047",
+      "source_section": "例文",
+      "source_page": 284,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "ワットさんの結婚式で知り合ったそうですよ。",
+      "meaning": "听说他们是在瓦特的婚礼上认识的。",
+      "label": "～そうです（传闻）",
+      "pattern": "普通形＋そうです",
+      "lesson": "047",
+      "source_section": "会话",
+      "source_page": 285,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "僕は仕事が恋人です。",
+      "meaning": "工作就是我的恋人。",
+      "label": "会话",
+      "pattern": "",
+      "lesson": "047",
+      "source_section": "会话",
+      "source_page": 285,
+      "ocr_evidence_coverage": 1.0
+    }
+  ],
+  "dialogues": [
+    {
+      "text": "どうも恋人ができたようですね。",
+      "lesson": "047",
+      "source_section": "会话"
+    },
+    {
+      "text": "あ、知らないんですか。この間婚約したそうですよ。",
+      "lesson": "047",
+      "source_section": "会话"
+    },
+    {
+      "text": "ワットさんの結婚式で知り合ったそうですよ。",
+      "lesson": "047",
+      "source_section": "会话"
+    },
+    {
+      "text": "僕は仕事が恋人です。",
+      "lesson": "047",
+      "source_section": "会话"
+    }
+  ],
+  "exercises": [],
+  "training_candidates": [
+    {
+      "text": "天気予報によると、あしたは寒くなるそうです。",
+      "label": "～そうです（传闻）",
+      "pattern": "普通形＋そうです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "047",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "新聞で読んだんですが、1月に日本語のスピーチ大会があるそうですよ。",
+      "label": "～そうです（传闻）",
+      "pattern": "普通形＋そうです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "047",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ワット先生は厳しい先生だそうですね。",
+      "label": "～そうです（传闻）",
+      "pattern": "名词＋だ＋そうです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "047",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "人が大勢集まっていますね。",
+      "label": "例文",
+      "pattern": "～ています",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "047",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "事故のようですね。パトカーと救急車が来ていますよ。",
+      "label": "～ようです",
+      "pattern": "名词＋の＋ようです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "047",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "どうも恋人ができたようですね。",
+      "label": "～ようです",
+      "pattern": "普通形＋ようです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "047",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "あ、知らないんですか。この間婚約したそうですよ。",
+      "label": "～そうです（传闻）",
+      "pattern": "普通形＋そうです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "047",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "クララさんは子どものとき、フランスに住んでいたそうです。",
+      "label": "～そうです（传闻）",
+      "pattern": "普通形＋そうです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "047",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "パワー電気の新しい電子辞書はとても使いやすくて、いいそうですよ。",
+      "label": "～そうです（传闻）",
+      "pattern": "普通形＋そうです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "047",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "にぎやかな声がしますね。",
+      "label": "～がします",
+      "pattern": "声／音／におい／味＋がします",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "047",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ええ。パーティーでもしているようですね。",
+      "label": "～ようです",
+      "pattern": "普通形＋ようです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "047",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ワットさんの結婚式で知り合ったそうですよ。",
+      "label": "～そうです（传闻）",
+      "pattern": "普通形＋そうです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "047",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "僕は仕事が恋人です。",
+      "label": "会话",
+      "pattern": "",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "047",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    }
+  ],
+  "notes": [
+    "Local OCR + local Gemma first pass; review before teacher approval or ANN training.",
+    "Main textbook PDF pages 284-295.",
+    "Examples are limited to core pages and require at least 0.68 ordered OCR character coverage.",
+    "Rejected 9 ungrounded or non-core model example candidates."
+  ]
+}

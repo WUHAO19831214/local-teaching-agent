@@ -1,0 +1,758 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "028",
+  "title": "第28課 语法点与例句整理",
+  "source_files": [
+    "data/imports/minna2/main/page_0046.txt",
+    "data/imports/minna2/main/page_0047.txt",
+    "data/imports/minna2/main/page_0048.txt",
+    "data/imports/minna2/main/page_0049.txt",
+    "data/imports/minna2/main/page_0050.txt",
+    "data/imports/minna2/main/page_0051.txt",
+    "data/imports/minna2/main/page_0052.txt",
+    "data/imports/minna2/main/page_0053.txt",
+    "data/imports/minna2/main/page_0054.txt",
+    "data/imports/minna2/main/page_0055.txt",
+    "data/imports/minna2/main/page_0056.txt",
+    "data/imports/minna2/main/page_0057.txt",
+    "reference/MinnaNoDS/minna-no-ds.yaml"
+  ],
+  "vocabulary": [
+    {
+      "word": "売れます［パンが～］",
+      "reading": "うれます［パンが～］",
+      "meaning": "卖，被卖",
+      "part_of_speech": "动词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "踊ります",
+      "reading": "おどります",
+      "meaning": "跳舞",
+      "part_of_speech": "动词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "かみます",
+      "reading": "かみます",
+      "meaning": "嚼，咬",
+      "part_of_speech": "动词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "選びます",
+      "reading": "えらびます",
+      "meaning": "选择",
+      "part_of_speech": "动词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "通います［大学に～］",
+      "reading": "かよいます［だいがくに～］",
+      "meaning": "上学，通学",
+      "part_of_speech": "动词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "メモします",
+      "reading": "メモします",
+      "meaning": "做笔记",
+      "part_of_speech": "动词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "まじめ［な］",
+      "reading": "まじめ［な］",
+      "meaning": "认真",
+      "part_of_speech": "な形容词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "熱心［な］",
+      "reading": "ねっしん［な］",
+      "meaning": "热心",
+      "part_of_speech": "な形容词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "偉い",
+      "reading": "えらい",
+      "meaning": "了不起的，优秀的",
+      "part_of_speech": "い形容词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ちょうど いい",
+      "reading": "ちょうど いい",
+      "meaning": "恰到好处的",
+      "part_of_speech": "词组",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "景色",
+      "reading": "けしき",
+      "meaning": "景色，风景",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "美容院",
+      "reading": "びよういん",
+      "meaning": "美容院",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "台所",
+      "reading": "だいどころ",
+      "meaning": "厨房",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "経験",
+      "reading": "けいけん",
+      "meaning": "经验",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "力",
+      "reading": "ちから",
+      "meaning": "力量，力气",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "人気",
+      "reading": "にんき",
+      "meaning": "人气",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "形",
+      "reading": "かたち",
+      "meaning": "形状",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "色",
+      "reading": "いろ",
+      "meaning": "颜色",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "味",
+      "reading": "あじ",
+      "meaning": "味道",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ガム",
+      "reading": "ガム",
+      "meaning": "口香糖",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "品物",
+      "reading": "しなもの",
+      "meaning": "商品",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "値段",
+      "reading": "ねだん",
+      "meaning": "价格",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "給料",
+      "reading": "きゅうりょう",
+      "meaning": "工资",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ボーナス",
+      "reading": "ボーナス",
+      "meaning": "奖金",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ゲーム",
+      "reading": "ゲーム",
+      "meaning": "游戏",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "番組",
+      "reading": "ばんぐみ",
+      "meaning": "节目",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ドラマ",
+      "reading": "ドラマ",
+      "meaning": "电视剧",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "歌手",
+      "reading": "かしゅ",
+      "meaning": "歌手",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "小説",
+      "reading": "しょうせつ",
+      "meaning": "小说",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "小説家",
+      "reading": "しょうせつか",
+      "meaning": "小说家",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～家",
+      "reading": "～か",
+      "meaning": "-家，-师等职业后缀",
+      "part_of_speech": "接尾词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～機",
+      "reading": "～き",
+      "meaning": "-机，机器",
+      "part_of_speech": "接尾词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "息子",
+      "reading": "むすこ",
+      "meaning": "(我的)儿子",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "息子さん",
+      "reading": "むすこさん",
+      "meaning": "(别人的)儿子",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "娘",
+      "reading": "むすめ",
+      "meaning": "(我的)女儿",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "娘さん",
+      "reading": "むすめさん",
+      "meaning": "(别人的)女儿",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "自分",
+      "reading": "じぶん",
+      "meaning": "自己",
+      "part_of_speech": "代词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "将来",
+      "reading": "しょうらい",
+      "meaning": "将来",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "しばらく",
+      "reading": "しばらく",
+      "meaning": "一段时间",
+      "part_of_speech": "时间副词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "たいてい",
+      "reading": "たいてい",
+      "meaning": "通常，一般地",
+      "part_of_speech": "副词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "それに",
+      "reading": "それに",
+      "meaning": "此外，而且",
+      "part_of_speech": "接续词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "それで",
+      "reading": "それで",
+      "meaning": "然后，于是",
+      "part_of_speech": "接续词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "［ちょっと］お願いが あるんですが。",
+      "reading": "［ちょっと］おねがいが あるんですが。",
+      "meaning": "我有一个[小]请求。",
+      "part_of_speech": "寒暄语",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "実は",
+      "reading": "じつは",
+      "meaning": "实际上，其实",
+      "part_of_speech": "副词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "会話",
+      "reading": "かいわ",
+      "meaning": "谈话，对话",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "うーん",
+      "reading": "うーん",
+      "meaning": "嗯，让我看看，嗯...",
+      "part_of_speech": "感叹词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "お知らせ",
+      "reading": "おしらせ",
+      "meaning": "通知",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "参加します",
+      "reading": "さんかします",
+      "meaning": "参加",
+      "part_of_speech": "动词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "日にち",
+      "reading": "ひにち",
+      "meaning": "日期",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "土",
+      "reading": "ど",
+      "meaning": "周六",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "体育館",
+      "reading": "たいいくかん",
+      "meaning": "体育馆",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "無料",
+      "reading": "むりょう",
+      "meaning": "免费的",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "誘います",
+      "reading": "さそいます",
+      "meaning": "邀请，请某人加入",
+      "part_of_speech": "动词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "イベント",
+      "reading": "イベント",
+      "meaning": "活动，聚会",
+      "part_of_speech": "名词",
+      "lesson": "028",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "V-ながら",
+      "pattern": "V-ながら V",
+      "explanation": "表示在进行某个动作的同时，还进行另一个动作。两个动作同时发生。",
+      "examples": [
+        "音楽を聞きながら食事します。",
+        "ガムをかみながら運転します。",
+        "お暇なとき、お茶でも飲みながら……。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "028"
+    },
+    {
+      "label": "A/N/V-し、～し",
+      "pattern": "A/N/V-し、A/N/V-し、...",
+      "explanation": "用于列举两个或两个以上相似的优点、缺点或理由。句末常接「から」表示原因。",
+      "examples": [
+        "地下鉄は速いし、安いし、地下鉄で行きましょう。",
+        "富士大学は有名だし、いい先生も多いし、寮もありますから。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "028"
+    },
+    {
+      "label": "V-て いただけませんか",
+      "pattern": "V-て いただけませんか",
+      "explanation": "委婉地请求对方为自己做某事，非常礼貌的请求方式。",
+      "examples": [
+        "ミラーさん、会話の先生になっていただけませんか。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "028"
+    },
+    {
+      "label": "～んですが",
+      "pattern": "～んですが",
+      "explanation": "用于委婉地提出话题、请求或说明情况，使语气更柔和，常用于对话的开头。",
+      "examples": [
+        "それで今友達と英語を勉強しているんですが……。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "028"
+    },
+    {
+      "label": "～ています（习惯）",
+      "pattern": "动词て形＋ています",
+      "explanation": "表示习惯性、反复进行的动作。",
+      "examples": [
+        "毎朝ジョギングをしています。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "028"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "音楽を聞きながら食事します。",
+      "meaning": "一边听音乐一边吃饭。",
+      "label": "V-ながら",
+      "pattern": "V-ながら",
+      "lesson": "028",
+      "source_section": "例文",
+      "source_page": 46,
+      "ocr_evidence_coverage": 0.923
+    },
+    {
+      "sentence": "ガムをかみながら運転します。",
+      "meaning": "一边嚼口香糖一边开车。",
+      "label": "V-ながら",
+      "pattern": "V-ながら",
+      "lesson": "028",
+      "source_section": "例文",
+      "source_page": 46,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "彼は働きながら大学で勉強しています。",
+      "meaning": "他一边工作一边在大学学习。",
+      "label": "V-ながら",
+      "pattern": "V-ながら",
+      "lesson": "028",
+      "source_section": "例文",
+      "source_page": 46,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "富士大学は有名だし、いい先生も多いし、寮もありますから。",
+      "meaning": "富士大学很有名，好老师也很多，还有宿舍，所以我选择了它。",
+      "label": "A/N/V-し、～し",
+      "pattern": "A/N/V-し、～し",
+      "lesson": "028",
+      "source_section": "例文",
+      "source_page": 46,
+      "ocr_evidence_coverage": 0.92
+    },
+    {
+      "sentence": "地下鉄は速いし、安いし、地下鉄で行きましょう。",
+      "meaning": "地铁又快又便宜，我们坐地铁去吧。",
+      "label": "A/N/V-し、～し",
+      "pattern": "A/N/V-し、～し",
+      "lesson": "028",
+      "source_section": "例文",
+      "source_page": 46,
+      "ocr_evidence_coverage": 0.95
+    },
+    {
+      "sentence": "実は8月にオーストラリアへホームステイに行くんです。",
+      "meaning": "实际上，我八月要去澳大利亚做短期寄宿生活。",
+      "label": "～んですが",
+      "pattern": "～んですが",
+      "lesson": "028",
+      "source_section": "会话",
+      "source_page": 47,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "それで今友達と英語を勉強しているんですが……。",
+      "meaning": "所以现在我正在和朋友一起学习英语……。",
+      "label": "～んですが",
+      "pattern": "～んですが",
+      "lesson": "028",
+      "source_section": "会话",
+      "source_page": 47,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "ミラーさん、会話の先生になっていただけませんか。",
+      "meaning": "米勒先生，您能当我的会话老师吗？",
+      "label": "V-て いただけませんか",
+      "pattern": "V-て いただけませんか",
+      "lesson": "028",
+      "source_section": "会话",
+      "source_page": 47,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "お暇なとき、お茶でも飲みながら……。",
+      "meaning": "有空的时候，一边喝茶……。",
+      "label": "V-ながら",
+      "pattern": "V-ながら",
+      "lesson": "028",
+      "source_section": "会话",
+      "source_page": 47,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "毎朝ジョギングをしています。",
+      "meaning": "我每天早上都跑步。",
+      "label": "～ています（习惯）",
+      "pattern": "～ています",
+      "lesson": "028",
+      "source_section": "文型",
+      "source_page": 46,
+      "ocr_evidence_coverage": 0.923
+    }
+  ],
+  "dialogues": [
+    {
+      "text": "実は8月にオーストラリアへホームステイに行くんです。",
+      "lesson": "028",
+      "source_section": "会话"
+    },
+    {
+      "text": "それで今友達と英語を勉強しているんですが……。",
+      "lesson": "028",
+      "source_section": "会话"
+    },
+    {
+      "text": "ミラーさん、会話の先生になっていただけませんか。",
+      "lesson": "028",
+      "source_section": "会话"
+    },
+    {
+      "text": "お暇なとき、お茶でも飲みながら……。",
+      "lesson": "028",
+      "source_section": "会话"
+    }
+  ],
+  "exercises": [],
+  "training_candidates": [
+    {
+      "text": "音楽を聞きながら食事します。",
+      "label": "V-ながら",
+      "pattern": "V-ながら",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "028",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ガムをかみながら運転します。",
+      "label": "V-ながら",
+      "pattern": "V-ながら",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "028",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "彼は働きながら大学で勉強しています。",
+      "label": "V-ながら",
+      "pattern": "V-ながら",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "028",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "富士大学は有名だし、いい先生も多いし、寮もありますから。",
+      "label": "A/N/V-し、～し",
+      "pattern": "A/N/V-し、～し",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "028",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "地下鉄は速いし、安いし、地下鉄で行きましょう。",
+      "label": "A/N/V-し、～し",
+      "pattern": "A/N/V-し、～し",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "028",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "実は8月にオーストラリアへホームステイに行くんです。",
+      "label": "～んですが",
+      "pattern": "～んですが",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "028",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "それで今友達と英語を勉強しているんですが……。",
+      "label": "～んですが",
+      "pattern": "～んですが",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "028",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ミラーさん、会話の先生になっていただけませんか。",
+      "label": "V-て いただけませんか",
+      "pattern": "V-て いただけませんか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "028",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "お暇なとき、お茶でも飲みながら……。",
+      "label": "V-ながら",
+      "pattern": "V-ながら",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "028",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "毎朝ジョギングをしています。",
+      "label": "～ています（习惯）",
+      "pattern": "～ています",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "028",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    }
+  ],
+  "notes": [
+    "Local OCR + local Gemma first pass; review before teacher approval or ANN training.",
+    "Main textbook PDF pages 46-57.",
+    "Examples are limited to core pages and require at least 0.68 ordered OCR character coverage.",
+    "Rejected 2 ungrounded or non-core model example candidates."
+  ]
+}

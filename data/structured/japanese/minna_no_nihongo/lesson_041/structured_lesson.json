@@ -1,0 +1,888 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "041",
+  "title": "大家的日语 初级2 第二版 第41课 知识点整理",
+  "source_files": [
+    "data/imports/minna2/main/page_0210.txt",
+    "data/imports/minna2/main/page_0211.txt",
+    "data/imports/minna2/main/page_0212.txt",
+    "data/imports/minna2/main/page_0213.txt",
+    "data/imports/minna2/main/page_0214.txt",
+    "data/imports/minna2/main/page_0215.txt",
+    "data/imports/minna2/main/page_0216.txt",
+    "data/imports/minna2/main/page_0217.txt",
+    "data/imports/minna2/main/page_0218.txt",
+    "data/imports/minna2/main/page_0219.txt",
+    "data/imports/minna2/main/page_0220.txt",
+    "data/imports/minna2/main/page_0221.txt",
+    "reference/MinnaNoDS/minna-no-ds.yaml"
+  ],
+  "vocabulary": [
+    {
+      "word": "いただきます",
+      "reading": "いただきます",
+      "meaning": "接受（谦让语，相当于 もらいます）",
+      "part_of_speech": "动词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "くださいます",
+      "reading": "くださいます",
+      "meaning": "给予（尊敬语，相当于 くれます）",
+      "part_of_speech": "动词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "やります",
+      "reading": "やります",
+      "meaning": "给（给年幼者、下级、动物或植物）",
+      "part_of_speech": "动词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "上げます",
+      "reading": "あげます",
+      "meaning": "举起，提高；给（あげます）",
+      "part_of_speech": "动词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "下げます",
+      "reading": "さげます",
+      "meaning": "降低，拉下",
+      "part_of_speech": "动词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "親切に します",
+      "reading": "しんせつに します",
+      "meaning": "亲切对待，关照",
+      "part_of_speech": "词组",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "かわいい",
+      "reading": "かわいい",
+      "meaning": "可爱的",
+      "part_of_speech": "い形容词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "珍しい",
+      "reading": "めずらしい",
+      "meaning": "稀有的，罕见的",
+      "part_of_speech": "い形容词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "お祝い",
+      "reading": "おいわい",
+      "meaning": "祝贺，庆祝；贺礼",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "お年玉",
+      "reading": "おとしだま",
+      "meaning": "新年礼物",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "［お］見舞い",
+      "reading": "［お］みまい",
+      "meaning": "慰问，探望（对生病的人）",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "興味",
+      "reading": "きょうみ",
+      "meaning": "兴趣",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "情報",
+      "reading": "じょうほう",
+      "meaning": "信息",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "文法",
+      "reading": "ぶんぽう",
+      "meaning": "语法",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "発音",
+      "reading": "はつおん",
+      "meaning": "发音",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "猿",
+      "reading": "さる",
+      "meaning": "猿猴",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "えさ",
+      "reading": "えさ",
+      "meaning": "饲料；诱饵",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "おもちゃ",
+      "reading": "おもちゃ",
+      "meaning": "玩具",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "絵本",
+      "reading": "えほん",
+      "meaning": "绘本",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "絵はがき",
+      "reading": "えはがき",
+      "meaning": "绘有图案的明信片",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ドライバー",
+      "reading": "ドライバー",
+      "meaning": "螺丝刀",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ハンカチ",
+      "reading": "ハンカチ",
+      "meaning": "手帕",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "靴下",
+      "reading": "くつした",
+      "meaning": "袜子",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "手袋",
+      "reading": "てぶくろ",
+      "meaning": "手套",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "幼稚園",
+      "reading": "ようちえん",
+      "meaning": "幼儿园",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "暖房",
+      "reading": "だんぼう",
+      "meaning": "暖气",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "冷房",
+      "reading": "れいぼう",
+      "meaning": "冷气，制冷",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "温度",
+      "reading": "おんど",
+      "meaning": "温度",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "祖父",
+      "reading": "そふ",
+      "meaning": "（自己的）祖父，外祖父",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "祖母",
+      "reading": "そぼ",
+      "meaning": "（自己的）祖母，外祖母",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "孫",
+      "reading": "まご",
+      "meaning": "（自己的）孙子，孙女",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "お孫さん",
+      "reading": "おまごさん",
+      "meaning": "（别人的）孙子，孙女",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "おじ",
+      "reading": "おじ",
+      "meaning": "（自己的）叔叔，伯伯，舅舅",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "おじさん",
+      "reading": "おじさん",
+      "meaning": "（别人的）叔叔，伯伯，舅舅",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "おば",
+      "reading": "おば",
+      "meaning": "（自己的）姑姑，阿姨，伯母，舅母",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "おばさん",
+      "reading": "おばさん",
+      "meaning": "（别人的）姑姑，阿姨，伯母，舅母",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "管理人",
+      "reading": "かんりにん",
+      "meaning": "管理员",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～さん",
+      "reading": "～さん",
+      "meaning": "接在人名、称谓等后面表示礼貌或尊敬",
+      "part_of_speech": "接尾词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "この間",
+      "reading": "このあいだ",
+      "meaning": "前些天，上次",
+      "part_of_speech": "时间词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ひとこと",
+      "reading": "ひとこと",
+      "meaning": "一句话，简短的几句话",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～ずつ",
+      "reading": "～ずつ",
+      "meaning": "每～，各～",
+      "part_of_speech": "接尾词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "二人",
+      "reading": "ふたり",
+      "meaning": "两个人",
+      "part_of_speech": "数词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "お宅",
+      "reading": "おたく",
+      "meaning": "府上，您的家（尊敬语）",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "どうぞ お幸せに。",
+      "reading": "どうぞ おしあわせに。",
+      "meaning": "祝你幸福。",
+      "part_of_speech": "寒暄语",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "昔話",
+      "reading": "むかしばなし",
+      "meaning": "古老的故事，民间传说",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ある ～",
+      "reading": "ある ～",
+      "meaning": "某一～，某个～",
+      "part_of_speech": "连体词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "男",
+      "reading": "おとこ",
+      "meaning": "男人",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "子どもたち",
+      "reading": "こどもたち",
+      "meaning": "孩子们",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "いじめます",
+      "reading": "いじめます",
+      "meaning": "欺负，虐待，不好对待",
+      "part_of_speech": "动词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "かめ",
+      "reading": "かめ",
+      "meaning": "乌龟",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "助けます",
+      "reading": "たすけます",
+      "meaning": "拯救，帮助",
+      "part_of_speech": "动词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "優しい",
+      "reading": "やさしい",
+      "meaning": "温柔的，和善的",
+      "part_of_speech": "い形容词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "お姫様",
+      "reading": "おひめさま",
+      "meaning": "公主",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "暮らします",
+      "reading": "くらします",
+      "meaning": "生活，居住",
+      "part_of_speech": "动词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "陸",
+      "reading": "りく",
+      "meaning": "陆地",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "すると",
+      "reading": "すると",
+      "meaning": "然后，接着",
+      "part_of_speech": "接续词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "煙",
+      "reading": "けむり",
+      "meaning": "烟雾",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "真っ白［な］",
+      "reading": "まっしろ［な］",
+      "meaning": "纯白色",
+      "part_of_speech": "な形容词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "中身",
+      "reading": "なかみ",
+      "meaning": "里面的东西，内容",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "浦島太郎",
+      "reading": "うらしまたろう",
+      "meaning": "浦岛太郎（民间故事主角名）",
+      "part_of_speech": "名词",
+      "lesson": "041",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "～をいただきます",
+      "pattern": "名词（人）＋に＋名词＋をいただきます",
+      "explanation": "从上司、长辈等处接受物品时，用「いただきます」代替「もらいます」，表示对给予者的敬意。",
+      "examples": [
+        "わたしはワット先生に本をいただきました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "041"
+    },
+    {
+      "label": "～をくださいます",
+      "pattern": "名词（人）＋が＋名词＋をくださいます",
+      "explanation": "上司、长辈等给说话人物品时，用「くださいます」代替「くれます」。",
+      "examples": [
+        "ええ。結婚のお祝いに田中さんがくださいました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "041"
+    },
+    {
+      "label": "～をやります",
+      "pattern": "名词（人／动植物）＋に＋名词＋をやります",
+      "explanation": "给部下、晚辈或动植物物品时使用；为避免显得失礼，现代日语中对人也常用「あげます」。",
+      "examples": [
+        "お母さん、猿にお菓子をやってもいい？"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "041"
+    },
+    {
+      "label": "～ていただきます",
+      "pattern": "名词（人）＋に＋动词て形＋いただきます",
+      "explanation": "表示承蒙上司、长辈等为自己做某事，是「～てもらいます」的谦让表达。",
+      "examples": [
+        "わたしは先生に漢字のまちがいを直していただきました。",
+        "ええ。この間部長に連れて行っていただきました。",
+        "わたしは去年の夏のクラスでワット先生に英語を教えていただきました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "041"
+    },
+    {
+      "label": "～てくださいます",
+      "pattern": "名词（人）＋が＋动词て形＋くださいます",
+      "explanation": "表示上司、长辈等为自己做某事，是「～てくれます」的尊敬表达。",
+      "examples": [
+        "部長の奥さんがお茶を教えてくださいました。",
+        "楽しかったです。家族の皆さんがとても親切にしてくださいました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "041"
+    },
+    {
+      "label": "～てやります",
+      "pattern": "名词（人／动植物）＋に＋动词て形＋やります",
+      "explanation": "表示为部下、晚辈或动植物做某事；对人使用时应留意与对方的关系和场合。",
+      "examples": [
+        "わたしは息子に紙飛行機を作ってやりました。",
+        "子どもをディズニーランドへ連れて行ってやります。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "041"
+    },
+    {
+      "label": "～てくださいませんか",
+      "pattern": "动词て形＋くださいませんか",
+      "explanation": "比「～てください」更礼貌地请求对方做某事，但礼貌程度低于第26课的「～ていただけませんか」。",
+      "examples": [
+        "新しいコピー機の使い方がよくわからないんですが、ちょっと教えてくださいませんか。",
+        "ワットさん、今度は『すてきな人と結婚する方法』という本を書いてくださいませんか。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "041"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "わたしはワット先生に本をいただきました。",
+      "meaning": "瓦特老师送给了我一本书。",
+      "label": "～をいただきます",
+      "pattern": "名词（人）＋に＋名词＋をいただきます",
+      "lesson": "041",
+      "source_section": "文型",
+      "source_page": 210,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "わたしは先生に漢字のまちがいを直していただきました。",
+      "meaning": "我请老师帮我改正了汉字的错误。",
+      "label": "～ていただきます",
+      "pattern": "名词（人）＋に＋动词て形＋いただきます",
+      "lesson": "041",
+      "source_section": "文型",
+      "source_page": 210,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "部長の奥さんがお茶を教えてくださいました。",
+      "meaning": "部长夫人教了我茶道。",
+      "label": "～てくださいます",
+      "pattern": "名词（人）＋が＋动词て形＋くださいます",
+      "lesson": "041",
+      "source_section": "文型",
+      "source_page": 210,
+      "ocr_evidence_coverage": 0.9
+    },
+    {
+      "sentence": "わたしは息子に紙飛行機を作ってやりました。",
+      "meaning": "我给儿子做了一架纸飞机。",
+      "label": "～てやります",
+      "pattern": "名词（人）＋に＋动词て形＋やります",
+      "lesson": "041",
+      "source_section": "文型",
+      "source_page": 210,
+      "ocr_evidence_coverage": 0.95
+    },
+    {
+      "sentence": "ええ。結婚のお祝いに田中さんがくださいました。",
+      "meaning": "是的，田中作为结婚贺礼送给我的。",
+      "label": "～をくださいます",
+      "pattern": "名词（人）＋が＋名词＋をくださいます",
+      "lesson": "041",
+      "source_section": "例文",
+      "source_page": 210,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "ええ。この間部長に連れて行っていただきました。",
+      "meaning": "有，前些时候部长带我去了。",
+      "label": "～ていただきます",
+      "pattern": "名词（人）＋に＋动词て形＋いただきます",
+      "lesson": "041",
+      "source_section": "例文",
+      "source_page": 210,
+      "ocr_evidence_coverage": 0.952
+    },
+    {
+      "sentence": "楽しかったです。家族の皆さんがとても親切にしてくださいました。",
+      "meaning": "很开心，寄宿家庭的各位对我非常亲切。",
+      "label": "～てくださいます",
+      "pattern": "名词（人）＋が＋动词て形＋くださいます",
+      "lesson": "041",
+      "source_section": "例文",
+      "source_page": 210,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "子どもをディズニーランドへ連れて行ってやります。",
+      "meaning": "我要带孩子去迪士尼乐园。",
+      "label": "～てやります",
+      "pattern": "名词（人）＋に＋动词て形＋やります",
+      "lesson": "041",
+      "source_section": "例文",
+      "source_page": 210,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "わたしは去年の夏のクラスでワット先生に英語を教えていただきました。",
+      "meaning": "去年夏天的课上，瓦特老师教过我英语。",
+      "label": "～ていただきます",
+      "pattern": "名词（人）＋に＋动词て形＋いただきます",
+      "lesson": "041",
+      "source_section": "会话",
+      "source_page": 211,
+      "ocr_evidence_coverage": 0.844
+    },
+    {
+      "sentence": "わたしは先生に『上手な整理の方法』という本をいただきました。",
+      "meaning": "老师送给了我一本《高明的整理方法》。",
+      "label": "～をいただきます",
+      "pattern": "名词（人）＋に＋名词＋をいただきます",
+      "lesson": "041",
+      "source_section": "会话",
+      "source_page": 211,
+      "ocr_evidence_coverage": 0.963
+    },
+    {
+      "sentence": "お母さん、猿にお菓子をやってもいい？",
+      "meaning": "妈妈，我可以给猴子喂点心吗？",
+      "label": "～をやります",
+      "pattern": "名词（动物）＋に＋名词＋をやります",
+      "lesson": "041",
+      "source_section": "例文",
+      "source_page": 210,
+      "ocr_evidence_coverage": 0.875
+    },
+    {
+      "sentence": "新しいコピー機の使い方がよくわからないんですが、ちょっと教えてくださいませんか。",
+      "meaning": "我不太清楚这台新复印机的用法，能教我一下吗？",
+      "label": "～てくださいませんか",
+      "pattern": "动词て形＋くださいませんか",
+      "lesson": "041",
+      "source_section": "例文",
+      "source_page": 210,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "ワットさん、今度は『すてきな人と結婚する方法』という本を書いてくださいませんか。",
+      "meaning": "瓦特先生，下次您能写一本《与出色的人结婚的方法》吗？",
+      "label": "～てくださいませんか",
+      "pattern": "动词て形＋くださいませんか",
+      "lesson": "041",
+      "source_section": "会话",
+      "source_page": 211,
+      "ocr_evidence_coverage": 0.972
+    }
+  ],
+  "dialogues": [
+    {
+      "text": "わたしは去年の夏のクラスでワット先生に英語を教えていただきました。",
+      "lesson": "041",
+      "source_section": "会话"
+    },
+    {
+      "text": "わたしは先生に『上手な整理の方法』という本をいただきました。",
+      "lesson": "041",
+      "source_section": "会话"
+    },
+    {
+      "text": "ワットさん、今度は『すてきな人と結婚する方法』という本を書いてくださいませんか。",
+      "lesson": "041",
+      "source_section": "会话"
+    }
+  ],
+  "exercises": [],
+  "training_candidates": [
+    {
+      "text": "わたしはワット先生に本をいただきました。",
+      "label": "～をいただきます",
+      "pattern": "名词（人）＋に＋名词＋をいただきます",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "041",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "わたしは先生に漢字のまちがいを直していただきました。",
+      "label": "～ていただきます",
+      "pattern": "名词（人）＋に＋动词て形＋いただきます",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "041",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "部長の奥さんがお茶を教えてくださいました。",
+      "label": "～てくださいます",
+      "pattern": "名词（人）＋が＋动词て形＋くださいます",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "041",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "わたしは息子に紙飛行機を作ってやりました。",
+      "label": "～てやります",
+      "pattern": "名词（人）＋に＋动词て形＋やります",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "041",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ええ。結婚のお祝いに田中さんがくださいました。",
+      "label": "～をくださいます",
+      "pattern": "名词（人）＋が＋名词＋をくださいます",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "041",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ええ。この間部長に連れて行っていただきました。",
+      "label": "～ていただきます",
+      "pattern": "名词（人）＋に＋动词て形＋いただきます",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "041",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "楽しかったです。家族の皆さんがとても親切にしてくださいました。",
+      "label": "～てくださいます",
+      "pattern": "名词（人）＋が＋动词て形＋くださいます",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "041",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "子どもをディズニーランドへ連れて行ってやります。",
+      "label": "～てやります",
+      "pattern": "名词（人）＋に＋动词て形＋やります",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "041",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "わたしは去年の夏のクラスでワット先生に英語を教えていただきました。",
+      "label": "～ていただきます",
+      "pattern": "名词（人）＋に＋动词て形＋いただきます",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "041",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "わたしは先生に『上手な整理の方法』という本をいただきました。",
+      "label": "～をいただきます",
+      "pattern": "名词（人）＋に＋名词＋をいただきます",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "041",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "お母さん、猿にお菓子をやってもいい？",
+      "label": "～をやります",
+      "pattern": "名词（动物）＋に＋名词＋をやります",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "041",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "新しいコピー機の使い方がよくわからないんですが、ちょっと教えてくださいませんか。",
+      "label": "～てくださいませんか",
+      "pattern": "动词て形＋くださいませんか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "041",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ワットさん、今度は『すてきな人と結婚する方法』という本を書いてくださいませんか。",
+      "label": "～てくださいませんか",
+      "pattern": "动词て形＋くださいませんか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "041",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    }
+  ],
+  "notes": [
+    "Local OCR + local Gemma first pass; review before teacher approval or ANN training.",
+    "Main textbook PDF pages 210-221.",
+    "Examples are limited to core pages and require at least 0.68 ordered OCR character coverage.",
+    "Rejected 16 ungrounded or non-core model example candidates."
+  ]
+}

@@ -1,0 +1,654 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "026",
+  "title": "大家的日语 初级2 第二版 第26课 整理",
+  "source_files": [
+    "data/imports/minna2/main/page_0022.txt",
+    "data/imports/minna2/main/page_0023.txt",
+    "data/imports/minna2/main/page_0024.txt",
+    "data/imports/minna2/main/page_0025.txt",
+    "data/imports/minna2/main/page_0026.txt",
+    "data/imports/minna2/main/page_0027.txt",
+    "data/imports/minna2/main/page_0028.txt",
+    "data/imports/minna2/main/page_0029.txt",
+    "data/imports/minna2/main/page_0030.txt",
+    "data/imports/minna2/main/page_0031.txt",
+    "data/imports/minna2/main/page_0032.txt",
+    "data/imports/minna2/main/page_0033.txt",
+    "reference/MinnaNoDS/minna-no-ds.yaml"
+  ],
+  "vocabulary": [
+    {
+      "word": "見ます、診ます",
+      "reading": "みます",
+      "meaning": "查看，检查",
+      "part_of_speech": "动词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "探します、捜します",
+      "reading": "さがします",
+      "meaning": "寻找，查找",
+      "part_of_speech": "动词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "遅れます［時間に～］",
+      "reading": "おくれます［じかんに～］",
+      "meaning": "迟到",
+      "part_of_speech": "动词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "間に 合います［時間に～］",
+      "reading": "まに あいます［じかんに～］",
+      "meaning": "赶上，及时到达",
+      "part_of_speech": "动词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "やります",
+      "reading": "やります",
+      "meaning": "做",
+      "part_of_speech": "动词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "拾います",
+      "reading": "ひろいます",
+      "meaning": "捡起",
+      "part_of_speech": "动词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "連絡します",
+      "reading": "れんらくします",
+      "meaning": "联络，联系",
+      "part_of_speech": "动词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "気分が いい",
+      "reading": "きぶんが いい",
+      "meaning": "感觉好",
+      "part_of_speech": "词组",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "気分が 悪い",
+      "reading": "きぶんが わるい",
+      "meaning": "感觉不舒服",
+      "part_of_speech": "词组",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "運動会",
+      "reading": "うんどうかい",
+      "meaning": "运动会",
+      "part_of_speech": "名词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "盆踊り",
+      "reading": "ぼんおどり",
+      "meaning": "盆踊",
+      "part_of_speech": "名词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "フリーマーケット",
+      "reading": "フリーマーケット",
+      "meaning": "跳蚤市场",
+      "part_of_speech": "名词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "場所",
+      "reading": "ばしょ",
+      "meaning": "地方，场所",
+      "part_of_speech": "名词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ボランティア",
+      "reading": "ボランティア",
+      "meaning": "志愿者",
+      "part_of_speech": "名词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "財布",
+      "reading": "さいふ",
+      "meaning": "钱包",
+      "part_of_speech": "名词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ごみ",
+      "reading": "ごみ",
+      "meaning": "垃圾",
+      "part_of_speech": "名词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "国会議事堂",
+      "reading": "こっかいぎじどう",
+      "meaning": "国会议事堂",
+      "part_of_speech": "名词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "平日",
+      "reading": "へいじつ",
+      "meaning": "平日",
+      "part_of_speech": "名词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～弁",
+      "reading": "～べん",
+      "meaning": "~方言",
+      "part_of_speech": "接尾词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "今度",
+      "reading": "こんど",
+      "meaning": "这次；下次",
+      "part_of_speech": "副词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ずいぶん",
+      "reading": "ずいぶん",
+      "meaning": "非常，相当",
+      "part_of_speech": "副词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "直接",
+      "reading": "ちょくせつ",
+      "meaning": "直接地",
+      "part_of_speech": "副词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "いつでも",
+      "reading": "いつでも",
+      "meaning": "任何时候",
+      "part_of_speech": "副词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "どこでも",
+      "reading": "どこでも",
+      "meaning": "任何地方",
+      "part_of_speech": "副词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "だれでも",
+      "reading": "だれでも",
+      "meaning": "任何人",
+      "part_of_speech": "副词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "何でも",
+      "reading": "なんでも",
+      "meaning": "任何东西",
+      "part_of_speech": "副词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "こんな ～",
+      "reading": "こんな ～",
+      "meaning": "~这样的",
+      "part_of_speech": "词组",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "そんな ～",
+      "reading": "そんな ～",
+      "meaning": "那样的（指听话人附近）",
+      "part_of_speech": "词组",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "あんな ～",
+      "reading": "あんな ～",
+      "meaning": "那样的（指说话人和听话人都远离的事物）",
+      "part_of_speech": "词组",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "エドヤストア",
+      "reading": "エドヤストア",
+      "meaning": "江户屋商店（虚构的商店名）",
+      "part_of_speech": "名词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "片づきます［荷物が～］",
+      "reading": "かたづきます［にもつが～］",
+      "meaning": "整理好，收拾",
+      "part_of_speech": "动词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "出します［ごみを～］",
+      "reading": "だします［ごみを～］",
+      "meaning": "拿出，扔出",
+      "part_of_speech": "动词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "燃える ごみ",
+      "reading": "もえる ごみ",
+      "meaning": "可燃垃圾",
+      "part_of_speech": "名词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "置き場",
+      "reading": "おきば",
+      "meaning": "放置处",
+      "part_of_speech": "名词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "横",
+      "reading": "よこ",
+      "meaning": "侧面，旁边",
+      "part_of_speech": "名词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "瓶",
+      "reading": "びん",
+      "meaning": "瓶子",
+      "part_of_speech": "名词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "缶",
+      "reading": "かん",
+      "meaning": "罐子",
+      "part_of_speech": "名词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ガス",
+      "reading": "ガス",
+      "meaning": "燃气",
+      "part_of_speech": "名词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～会社",
+      "reading": "～がいしゃ",
+      "meaning": "~公司",
+      "part_of_speech": "接尾词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "宇宙",
+      "reading": "うちゅう",
+      "meaning": "宇宙",
+      "part_of_speech": "名词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～様",
+      "reading": "～さま",
+      "meaning": "～先生/女士（尊敬称谓）",
+      "part_of_speech": "接尾词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "宇宙船",
+      "reading": "うちゅうせん",
+      "meaning": "宇宙飞船",
+      "part_of_speech": "名词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "怖い",
+      "reading": "こわい",
+      "meaning": "可怕的，害怕的",
+      "part_of_speech": "い形容词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "宇宙ステーション",
+      "reading": "うちゅうステーション",
+      "meaning": "空间站",
+      "part_of_speech": "名词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "違います",
+      "reading": "ちがいます",
+      "meaning": "不同，错误",
+      "part_of_speech": "动词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "宇宙飛行士",
+      "reading": "うちゅうひこうし",
+      "meaning": "宇航员",
+      "part_of_speech": "名词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "星出彰彦",
+      "reading": "ほしであきひこ",
+      "meaning": "星出彰彦（宇航员）",
+      "part_of_speech": "名词",
+      "lesson": "026",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "～んですか",
+      "pattern": "～んですか",
+      "explanation": "用于确认或要求对方说明自己所看到、听到的事情，表示疑问或惊讶。",
+      "examples": [
+        "大阪に住んでいたんですか。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "026"
+    },
+    {
+      "label": "～んです",
+      "pattern": "～んです",
+      "explanation": "用于说明自己所知道的背景信息、原因或理由，起到解释说明的作用。",
+      "examples": [
+        "あしたから旅行なんです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "026"
+    },
+    {
+      "label": "～んですが",
+      "pattern": "～んですが",
+      "explanation": "用于提出话题、引出话题，后面通常接续请求、委托或询问许可等。",
+      "examples": [
+        "生け花を習いたいんですが、いい先生を紹介していただけませんか。",
+        "国会議事堂を見学したいんですが、どうしたらいいですか。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "026"
+    },
+    {
+      "label": "～ていただけませんか",
+      "pattern": "～ていただけませんか",
+      "explanation": "比「～てください」更礼貌的请求方式，用于请求对方帮助或做某事。",
+      "examples": [
+        "ガス会社に教えていただけませんか。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "026"
+    },
+    {
+      "label": "～たらいいですか",
+      "pattern": "～たらいいですか",
+      "explanation": "用于询问对方的建议、意见或最佳做法。",
+      "examples": [
+        "ごみはどこに出したらいいですか。",
+        "国会議事堂を見学したいんですが、どうしたらいいですか。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "026"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "あしたから旅行なんです。",
+      "meaning": "从明天开始我要去旅行。",
+      "label": "～んです",
+      "pattern": "～んです",
+      "lesson": "026",
+      "source_section": "例文",
+      "source_page": 22,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "生け花を習いたいんですが、いい先生を紹介していただけませんか。",
+      "meaning": "我想学插花，您能帮我介绍一位好老师吗？",
+      "label": "～んですが / ～ていただけませんか",
+      "pattern": "～んですが / ～ていただけませんか",
+      "lesson": "026",
+      "source_section": "例文",
+      "source_page": 22,
+      "ocr_evidence_coverage": 0.931
+    },
+    {
+      "sentence": "大阪に住んでいたんですか。",
+      "meaning": "您以前住在大阪吗？",
+      "label": "～んですか",
+      "pattern": "～んですか",
+      "lesson": "026",
+      "source_section": "例文",
+      "source_page": 22,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "おもしろいデザインの靴ですね。どこで買ったんですか。",
+      "meaning": "真是一双样式很别致的鞋子啊，在哪儿买的？",
+      "label": "～んですか",
+      "pattern": "～んですか",
+      "lesson": "026",
+      "source_section": "例文",
+      "source_page": 22,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "国会議事堂を見学したいんですが、どうしたらいいですか。",
+      "meaning": "我想去参观国会议事堂，应该怎么做呢？",
+      "label": "～んですが / ～たらいいですか",
+      "pattern": "～んですが / ～たらいいですか",
+      "lesson": "026",
+      "source_section": "例文",
+      "source_page": 22,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "ごみはどこに出したらいいですか。",
+      "meaning": "垃圾应该扔到哪里呢？",
+      "label": "～たらいいですか",
+      "pattern": "～たらいいですか",
+      "lesson": "026",
+      "source_section": "会话",
+      "source_page": 23,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "ガス会社に教えていただけませんか。",
+      "meaning": "能请您告诉我燃气公司的联系方式吗？",
+      "label": "～ていただけませんか",
+      "pattern": "～ていただけませんか",
+      "lesson": "026",
+      "source_section": "会话",
+      "source_page": 23,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "瓶や缶はいつですか。",
+      "meaning": "瓶子和罐子是什么时候（收集）？",
+      "label": "情報交換",
+      "pattern": "情報交換",
+      "lesson": "026",
+      "source_section": "会话",
+      "source_page": 23,
+      "ocr_evidence_coverage": 1.0
+    }
+  ],
+  "dialogues": [
+    {
+      "text": "ごみはどこに出したらいいですか。",
+      "lesson": "026",
+      "source_section": "会话"
+    },
+    {
+      "text": "ガス会社に教えていただけませんか。",
+      "lesson": "026",
+      "source_section": "会话"
+    },
+    {
+      "text": "瓶や缶はいつですか。",
+      "lesson": "026",
+      "source_section": "会话"
+    }
+  ],
+  "exercises": [],
+  "training_candidates": [
+    {
+      "text": "あしたから旅行なんです。",
+      "label": "～んです",
+      "pattern": "～んです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "026",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "生け花を習いたいんですが、いい先生を紹介していただけませんか。",
+      "label": "～んですが / ～ていただけませんか",
+      "pattern": "～んですが / ～ていただけませんか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "026",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "大阪に住んでいたんですか。",
+      "label": "～んですか",
+      "pattern": "～んですか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "026",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "おもしろいデザインの靴ですね。どこで買ったんですか。",
+      "label": "～んですか",
+      "pattern": "～んですか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "026",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "国会議事堂を見学したいんですが、どうしたらいいですか。",
+      "label": "～んですが / ～たらいいですか",
+      "pattern": "～んですが / ～たらいいですか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "026",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ごみはどこに出したらいいですか。",
+      "label": "～たらいいですか",
+      "pattern": "～たらいいですか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "026",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ガス会社に教えていただけませんか。",
+      "label": "～ていただけませんか",
+      "pattern": "～ていただけませんか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "026",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "瓶や缶はいつですか。",
+      "label": "情報交換",
+      "pattern": "情報交換",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "026",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    }
+  ],
+  "notes": [
+    "Local OCR + local Gemma first pass; review before teacher approval or ANN training.",
+    "Main textbook PDF pages 22-33.",
+    "Examples are limited to core pages and require at least 0.68 ordered OCR character coverage.",
+    "Rejected 4 ungrounded or non-core model example candidates."
+  ]
+}

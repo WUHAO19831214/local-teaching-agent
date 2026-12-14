@@ -1,0 +1,545 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "043",
+  "title": "大家的日语 初级2 第二版 第43课",
+  "source_files": [
+    "data/imports/minna2/main/page_0234.txt",
+    "data/imports/minna2/main/page_0235.txt",
+    "data/imports/minna2/main/page_0236.txt",
+    "data/imports/minna2/main/page_0237.txt",
+    "data/imports/minna2/main/page_0238.txt",
+    "data/imports/minna2/main/page_0239.txt",
+    "data/imports/minna2/main/page_0240.txt",
+    "data/imports/minna2/main/page_0241.txt",
+    "data/imports/minna2/main/page_0242.txt",
+    "data/imports/minna2/main/page_0243.txt",
+    "data/imports/minna2/main/page_0244.txt",
+    "data/imports/minna2/main/page_0245.txt",
+    "reference/MinnaNoDS/minna-no-ds.yaml"
+  ],
+  "vocabulary": [
+    {
+      "word": "増えます［輸出が～］",
+      "reading": "ふえます［ゆしゅつが～］",
+      "meaning": "（出口）增加",
+      "part_of_speech": "动词",
+      "lesson": "043",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "減ります［輸出が～］",
+      "reading": "へります［ゆしゅつが～］",
+      "meaning": "（出口）减少",
+      "part_of_speech": "动词",
+      "lesson": "043",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "上がります［値段が～］",
+      "reading": "あがります［ねだんが～］",
+      "meaning": "（价格）上涨",
+      "part_of_speech": "动词",
+      "lesson": "043",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "下がります［値段が～］",
+      "reading": "さがります［ねだんが～］",
+      "meaning": "（价格）下跌，下降",
+      "part_of_speech": "动词",
+      "lesson": "043",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "切れます［ひもが～］",
+      "reading": "きれます［ひもが～］",
+      "meaning": "（绳子）断",
+      "part_of_speech": "动词",
+      "lesson": "043",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "とれます［ボタンが～］",
+      "reading": "とれます［ボタンが～］",
+      "meaning": "（纽扣）脱落",
+      "part_of_speech": "动词",
+      "lesson": "043",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "落ちます［荷物が～］",
+      "reading": "おちます［にもつが～］",
+      "meaning": "（行李）掉落",
+      "part_of_speech": "动词",
+      "lesson": "043",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "なくなります［ガソリンが～］",
+      "reading": "なくなります［ガソリンが～］",
+      "meaning": "（汽油）用完，耗尽",
+      "part_of_speech": "动词",
+      "lesson": "043",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "変［な］",
+      "reading": "へん［な］",
+      "meaning": "奇怪的，奇特的",
+      "part_of_speech": "な形容词",
+      "lesson": "043",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "幸せ［な］",
+      "reading": "しあわせ［な］",
+      "meaning": "幸福的",
+      "part_of_speech": "な形容词",
+      "lesson": "043",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "楽［な］",
+      "reading": "らく［な］",
+      "meaning": "轻松的，舒适的",
+      "part_of_speech": "な形容词",
+      "lesson": "043",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "うまい",
+      "reading": "うまい",
+      "meaning": "好吃的；擅长的",
+      "part_of_speech": "い形容词",
+      "lesson": "043",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "まずい",
+      "reading": "まずい",
+      "meaning": "难吃的",
+      "part_of_speech": "い形容词",
+      "lesson": "043",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "つまらない",
+      "reading": "つまらない",
+      "meaning": "无聊的，没意思的",
+      "part_of_speech": "い形容词",
+      "lesson": "043",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "優しい",
+      "reading": "やさしい",
+      "meaning": "温柔的，善良的",
+      "part_of_speech": "い形容词",
+      "lesson": "043",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ガソリン",
+      "reading": "ガソリン",
+      "meaning": "汽油",
+      "part_of_speech": "名词",
+      "lesson": "043",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "火",
+      "reading": "ひ",
+      "meaning": "火",
+      "part_of_speech": "名词",
+      "lesson": "043",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "パンフレット",
+      "reading": "パンフレット",
+      "meaning": "宣传册",
+      "part_of_speech": "名词",
+      "lesson": "043",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "今にも",
+      "reading": "いまにも",
+      "meaning": "眼看就要，马上就要",
+      "part_of_speech": "副词",
+      "lesson": "043",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "わあ",
+      "reading": "わあ",
+      "meaning": "哇！",
+      "part_of_speech": "感叹词",
+      "lesson": "043",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ばら",
+      "reading": "ばら",
+      "meaning": "玫瑰",
+      "part_of_speech": "名词",
+      "lesson": "043",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ドライブ",
+      "reading": "ドライブ",
+      "meaning": "驾车兜风",
+      "part_of_speech": "名词",
+      "lesson": "043",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "理由",
+      "reading": "りゆう",
+      "meaning": "理由",
+      "part_of_speech": "名词",
+      "lesson": "043",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "謝ります",
+      "reading": "あやまります",
+      "meaning": "道歉",
+      "part_of_speech": "动词",
+      "lesson": "043",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "知り合います",
+      "reading": "しりあいます",
+      "meaning": "认识",
+      "part_of_speech": "动词",
+      "lesson": "043",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "～そうです（征兆）",
+      "pattern": "动词ます词干＋そうです",
+      "explanation": "表示有迹象表明某动作或变化即将发生，可与「今にも」「もうすぐ」「これから」等副词搭配。",
+      "examples": [
+        "今にも雨が降りそうです。",
+        "上着のボタンがとれそうですよ。",
+        "ええ、もうすぐ桜が咲きそうですね。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "043"
+    },
+    {
+      "label": "～そうです（外观推测）",
+      "pattern": "い形容词去い＋そうです；な形容词词干＋そうです",
+      "explanation": "未实际确认，仅根据外观推测性质。描述他人的感情时也常使用这一形式；「いい」接「そう」时用「よさそう」。",
+      "examples": [
+        "わあ、おいしそうですね。いただきます。",
+        "このアルバイト、よさそうですね。給料もいいし、仕事も楽そうだし。",
+        "元気そうですね。",
+        "日本の小学校にも慣れて、友達もできて、毎日楽しそうです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "043"
+    },
+    {
+      "label": "～て来ます",
+      "pattern": "动词て形＋来ます；名词（场所）＋へ＋行って来ます",
+      "explanation": "表示去某处做某事后返回原处；「出かけて来ます」表示出去一下再回来，不必特意说明地点和目的。",
+      "examples": [
+        "ちょっと切符を買って来ます。",
+        "すぐコピーして来ます。",
+        "ちょっと出かけて来ます。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "043"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "今にも雨が降りそうです。",
+      "meaning": "好像马上就要下雨了。",
+      "label": "～そうです（征兆）",
+      "pattern": "动词ます词干＋そうです",
+      "lesson": "043",
+      "source_section": "文型",
+      "source_page": 234,
+      "ocr_evidence_coverage": 0.818
+    },
+    {
+      "sentence": "上着のボタンがとれそうですよ。",
+      "meaning": "外套的纽扣好像要脱落了哦。",
+      "label": "～そうです（征兆）",
+      "pattern": "动词ます词干＋そうです",
+      "lesson": "043",
+      "source_section": "例文",
+      "source_page": 234,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "このアルバイト、よさそうですね。給料もいいし、仕事も楽そうだし。",
+      "meaning": "这份兼职看起来不错，工资也好，工作也轻松。",
+      "label": "～そうです（外观）",
+      "pattern": "い形容词／な形容词词干＋そうです",
+      "lesson": "043",
+      "source_section": "例文",
+      "source_page": 234,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "元気そうですね。",
+      "meaning": "看起来很有精神呢。",
+      "label": "～そうです（外观）",
+      "pattern": "な形容词词干＋そうです",
+      "lesson": "043",
+      "source_section": "会话",
+      "source_page": 235,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "ちょっと切符を買って来ます。",
+      "meaning": "我去买票回来。",
+      "label": "～て来ます",
+      "pattern": "动词て形＋来ます",
+      "lesson": "043",
+      "source_section": "文型",
+      "source_page": 234,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "ええ、もうすぐ桜が咲きそうですね。",
+      "meaning": "是啊，樱花好像马上就要开了。",
+      "label": "～そうです（征兆）",
+      "pattern": "动词ます词干＋そうです",
+      "lesson": "043",
+      "source_section": "例文",
+      "source_page": 234,
+      "ocr_evidence_coverage": 0.867
+    },
+    {
+      "sentence": "わあ、おいしそうですね。いただきます。",
+      "meaning": "哇，看起来很好吃。我开动了。",
+      "label": "～そうです（外观）",
+      "pattern": "い形容词词干＋そうです",
+      "lesson": "043",
+      "source_section": "例文",
+      "source_page": 234,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "資料が足りませんね。",
+      "meaning": "资料不够呢。",
+      "label": "例文",
+      "pattern": "",
+      "lesson": "043",
+      "source_section": "例文",
+      "source_page": 234,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "すぐコピーして来ます。",
+      "meaning": "我马上去复印回来。",
+      "label": "～て来ます",
+      "pattern": "动词て形＋来ます",
+      "lesson": "043",
+      "source_section": "例文",
+      "source_page": 234,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "ちょっと出かけて来ます。",
+      "meaning": "我出去一下就回来。",
+      "label": "出かけて来ます",
+      "pattern": "出かけて＋来ます",
+      "lesson": "043",
+      "source_section": "例文",
+      "source_page": 234,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "日本の小学校にも慣れて、友達もできて、毎日楽しそうです。",
+      "meaning": "他习惯了日本的小学，也交到了朋友，每天都过得很开心。",
+      "label": "～そうです（外观）",
+      "pattern": "い形容词词干＋そうです",
+      "lesson": "043",
+      "source_section": "会话",
+      "source_page": 235,
+      "ocr_evidence_coverage": 0.96
+    },
+    {
+      "sentence": "特に歴史が好きで、時間があれば、古い町を歩いています。",
+      "meaning": "她特别喜欢历史，有时间就去古老的街区散步。",
+      "label": "会话",
+      "pattern": "",
+      "lesson": "043",
+      "source_section": "会话",
+      "source_page": 235,
+      "ocr_evidence_coverage": 0.917
+    }
+  ],
+  "dialogues": [
+    {
+      "text": "元気そうですね。",
+      "lesson": "043",
+      "source_section": "会话"
+    },
+    {
+      "text": "日本の小学校にも慣れて、友達もできて、毎日楽しそうです。",
+      "lesson": "043",
+      "source_section": "会话"
+    },
+    {
+      "text": "特に歴史が好きで、時間があれば、古い町を歩いています。",
+      "lesson": "043",
+      "source_section": "会话"
+    }
+  ],
+  "exercises": [],
+  "training_candidates": [
+    {
+      "text": "今にも雨が降りそうです。",
+      "label": "～そうです（征兆）",
+      "pattern": "动词ます词干＋そうです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "043",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "上着のボタンがとれそうですよ。",
+      "label": "～そうです（征兆）",
+      "pattern": "动词ます词干＋そうです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "043",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "このアルバイト、よさそうですね。給料もいいし、仕事も楽そうだし。",
+      "label": "～そうです（外观）",
+      "pattern": "い形容词／な形容词词干＋そうです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "043",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "元気そうですね。",
+      "label": "～そうです（外观）",
+      "pattern": "な形容词词干＋そうです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "043",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ちょっと切符を買って来ます。",
+      "label": "～て来ます",
+      "pattern": "动词て形＋来ます",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "043",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ええ、もうすぐ桜が咲きそうですね。",
+      "label": "～そうです（征兆）",
+      "pattern": "动词ます词干＋そうです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "043",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "わあ、おいしそうですね。いただきます。",
+      "label": "～そうです（外观）",
+      "pattern": "い形容词词干＋そうです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "043",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "資料が足りませんね。",
+      "label": "例文",
+      "pattern": "",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "043",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "すぐコピーして来ます。",
+      "label": "～て来ます",
+      "pattern": "动词て形＋来ます",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "043",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ちょっと出かけて来ます。",
+      "label": "出かけて来ます",
+      "pattern": "出かけて＋来ます",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "043",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "日本の小学校にも慣れて、友達もできて、毎日楽しそうです。",
+      "label": "～そうです（外观）",
+      "pattern": "い形容词词干＋そうです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "043",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "特に歴史が好きで、時間があれば、古い町を歩いています。",
+      "label": "会话",
+      "pattern": "",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "043",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    }
+  ],
+  "notes": [
+    "Local OCR + local Gemma first pass; review before teacher approval or ANN training.",
+    "Main textbook PDF pages 234-245.",
+    "Examples are limited to core pages and require at least 0.68 ordered OCR character coverage.",
+    "Rejected 10 ungrounded or non-core model example candidates."
+  ]
+}

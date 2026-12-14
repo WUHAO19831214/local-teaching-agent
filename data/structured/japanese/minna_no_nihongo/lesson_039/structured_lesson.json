@@ -1,0 +1,752 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "039",
+  "title": "大家的日语 初级2 第二版 第39课 知识点整理",
+  "source_files": [
+    "data/imports/minna2/main/page_0184.txt",
+    "data/imports/minna2/main/page_0185.txt",
+    "data/imports/minna2/main/page_0186.txt",
+    "data/imports/minna2/main/page_0187.txt",
+    "data/imports/minna2/main/page_0188.txt",
+    "data/imports/minna2/main/page_0189.txt",
+    "data/imports/minna2/main/page_0190.txt",
+    "data/imports/minna2/main/page_0191.txt",
+    "data/imports/minna2/main/page_0192.txt",
+    "data/imports/minna2/main/page_0193.txt",
+    "data/imports/minna2/main/page_0194.txt",
+    "data/imports/minna2/main/page_0195.txt",
+    "reference/MinnaNoDS/minna-no-ds.yaml"
+  ],
+  "vocabulary": [
+    {
+      "word": "答えます［質問に～］",
+      "reading": "こたえます［しつもんに～］",
+      "meaning": "回答（问题）",
+      "part_of_speech": "动词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "倒れます［ビルが～］",
+      "reading": "たおれます［ビルが～］",
+      "meaning": "（建筑物）倒塌",
+      "part_of_speech": "动词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "通ります［道を～］",
+      "reading": "とおります［みちを～］",
+      "meaning": "经过（道路）",
+      "part_of_speech": "动词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "死にます",
+      "reading": "しにます",
+      "meaning": "死",
+      "part_of_speech": "动词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "びっくりします",
+      "reading": "びっくりします",
+      "meaning": "感到惊讶",
+      "part_of_speech": "动词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "がっかりします",
+      "reading": "がっかりします",
+      "meaning": "感到失望",
+      "part_of_speech": "动词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "安心します",
+      "reading": "あんしんします",
+      "meaning": "感到安心",
+      "part_of_speech": "动词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "けんかします",
+      "reading": "けんかします",
+      "meaning": "吵架，打架",
+      "part_of_speech": "动词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "離婚します",
+      "reading": "りこんします",
+      "meaning": "离婚",
+      "part_of_speech": "动词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "太ります",
+      "reading": "ふとります",
+      "meaning": "发胖，增重",
+      "part_of_speech": "动词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "やせます",
+      "reading": "やせます",
+      "meaning": "变瘦，减重",
+      "part_of_speech": "动词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "複雑［な］",
+      "reading": "ふくざつ［な］",
+      "meaning": "复杂的",
+      "part_of_speech": "な形容词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "邪魔［な］",
+      "reading": "じゃま［な］",
+      "meaning": "妨碍的，碍事的",
+      "part_of_speech": "な形容词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "硬い",
+      "reading": "かたい",
+      "meaning": "硬的，坚硬的",
+      "part_of_speech": "い形容词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "軟らかい",
+      "reading": "やわらかい",
+      "meaning": "软的，柔软的",
+      "part_of_speech": "い形容词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "汚い",
+      "reading": "きたない",
+      "meaning": "脏的",
+      "part_of_speech": "い形容词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "うれしい",
+      "reading": "うれしい",
+      "meaning": "开心的",
+      "part_of_speech": "い形容词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "悲しい",
+      "reading": "かなしい",
+      "meaning": "伤心的",
+      "part_of_speech": "い形容词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "恥ずかしい",
+      "reading": "はずかしい",
+      "meaning": "感到羞耻的，难为情的",
+      "part_of_speech": "い形容词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "首相",
+      "reading": "しゅしょう",
+      "meaning": "首相",
+      "part_of_speech": "名词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "地震",
+      "reading": "じしん",
+      "meaning": "地震",
+      "part_of_speech": "名词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "津波",
+      "reading": "つなみ",
+      "meaning": "海啸",
+      "part_of_speech": "名词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "台風",
+      "reading": "たいふう",
+      "meaning": "台风",
+      "part_of_speech": "名词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "雷",
+      "reading": "かみなり",
+      "meaning": "雷",
+      "part_of_speech": "名词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "火事",
+      "reading": "かじ",
+      "meaning": "火灾",
+      "part_of_speech": "名词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "事故",
+      "reading": "じこ",
+      "meaning": "事故",
+      "part_of_speech": "名词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ハイキング",
+      "reading": "ハイキング",
+      "meaning": "远足",
+      "part_of_speech": "名词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "［お］見合い",
+      "reading": "［お］みあい",
+      "meaning": "（为结婚而进行的）相亲",
+      "part_of_speech": "名词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "操作",
+      "reading": "そうさ",
+      "meaning": "操作",
+      "part_of_speech": "名词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "会場",
+      "reading": "かいじょう",
+      "meaning": "会场",
+      "part_of_speech": "名词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～代",
+      "reading": "～だい",
+      "meaning": "费用，费率",
+      "part_of_speech": "接尾词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～屋",
+      "reading": "～や",
+      "meaning": "-店，-行",
+      "part_of_speech": "接尾词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "フロント",
+      "reading": "フロント",
+      "meaning": "前台",
+      "part_of_speech": "名词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "－号室",
+      "reading": "－ごうしつ",
+      "meaning": "～号房间",
+      "part_of_speech": "接尾词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "タオル",
+      "reading": "タオル",
+      "meaning": "毛巾",
+      "part_of_speech": "名词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "せっけん",
+      "reading": "せっけん",
+      "meaning": "肥皂",
+      "part_of_speech": "名词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "大勢",
+      "reading": "おおぜい",
+      "meaning": "许多人，很多人",
+      "part_of_speech": "寒暄语",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "お疲れ様でした。",
+      "reading": "おつかれさまでした。",
+      "meaning": "辛苦了。",
+      "part_of_speech": "寒暄语",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "伺います。",
+      "reading": "うかがいます。",
+      "meaning": "去，拜访（谦让语）",
+      "part_of_speech": "动词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "途中で",
+      "reading": "とちゅうで",
+      "meaning": "在途中，在路上",
+      "part_of_speech": "词组",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "トラック",
+      "reading": "トラック",
+      "meaning": "卡车，货车",
+      "part_of_speech": "动词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ぶつかります",
+      "reading": "ぶつかります",
+      "meaning": "相撞，碰撞",
+      "part_of_speech": "名词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "大人",
+      "reading": "おとな",
+      "meaning": "成年人，大人",
+      "part_of_speech": "接续词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "しかし",
+      "reading": "しかし",
+      "meaning": "但是，然而",
+      "part_of_speech": "接续词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "また",
+      "reading": "また",
+      "meaning": "又，也",
+      "part_of_speech": "名词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "洋服",
+      "reading": "ようふく",
+      "meaning": "西式服装",
+      "part_of_speech": "动词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "西洋化します",
+      "reading": "せいようかします",
+      "meaning": "西化",
+      "part_of_speech": "动词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "合います",
+      "reading": "あいます",
+      "meaning": "合适，合身",
+      "part_of_speech": "副词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "今では",
+      "reading": "いまでは",
+      "meaning": "现在，如今",
+      "part_of_speech": "词组",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "成人式",
+      "reading": "せいじんしき",
+      "meaning": "成人礼，成人仪式",
+      "part_of_speech": "な形容词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "伝統的［な］",
+      "reading": "でんとうてき［な］",
+      "meaning": "传统的",
+      "part_of_speech": "な形容词",
+      "lesson": "039",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "～て／で（原因・理由）",
+      "pattern": "动词／い形容词て形；な形容词词干＋で；名词＋で",
+      "explanation": "前半句表示原因或理由，后半句使用与说话人意志无关的结果或状态。名词表示原因时用「名词＋で」，如「地震で」。",
+      "examples": [
+        "ニュースを聞いて、びっくりしました。",
+        "会って、がっかりしました。",
+        "地震でビルが倒れました。",
+        "交差点でトラックと車がぶつかって、バスが動かなかったんです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "039"
+    },
+    {
+      "label": "～ので",
+      "pattern": "动词／い形容词普通形＋ので；な形容词词干＋な＋ので；名词＋な＋ので",
+      "explanation": "较委婉地陈述原因或理由，常用于解释情况或提出请求。",
+      "examples": [
+        "体の調子が悪いので、病院へ行きます。",
+        "連絡がないので、みんな心配していたんですよ。",
+        "すみません。用事があるので、お先に失礼します。",
+        "部屋が狭くて、邪魔なので、友達にあげました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "039"
+    },
+    {
+      "label": "～途中で",
+      "pattern": "动词字典形／名词＋の＋途中で",
+      "explanation": "表示在做某事或前往某处的途中发生另一件事。",
+      "examples": [
+        "実は来る途中で事故があって、バスが遅れてしまったんです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "039"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "ニュースを聞いて、びっくりしました。",
+      "meaning": "听到新闻后，我感到非常惊讶。",
+      "label": "～て（原因）",
+      "pattern": "动词て形＋结果／状态",
+      "lesson": "039",
+      "source_section": "文型",
+      "source_page": 184,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "地震でビルが倒れました。",
+      "meaning": "因为地震，大楼倒塌了。",
+      "label": "～で（原因）",
+      "pattern": "名词＋で",
+      "lesson": "039",
+      "source_section": "文型",
+      "source_page": 184,
+      "ocr_evidence_coverage": 0.909
+    },
+    {
+      "sentence": "体の調子が悪いので、病院へ行きます。",
+      "meaning": "因为身体不舒服，我要去医院。",
+      "label": "～ので",
+      "pattern": "普通形＋ので",
+      "lesson": "039",
+      "source_section": "文型",
+      "source_page": 184,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "会って、がっかりしました。",
+      "meaning": "见面后，我很失望。",
+      "label": "～て（原因）",
+      "pattern": "动词て形＋结果／状态",
+      "lesson": "039",
+      "source_section": "例文",
+      "source_page": 184,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "土曜日はちょっと都合が悪くて、行けないんです。",
+      "meaning": "星期六我有点不方便，去不了。",
+      "label": "～て（原因）",
+      "pattern": "い形容词て形＋结果／状态",
+      "lesson": "039",
+      "source_section": "例文",
+      "source_page": 184,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "事故でバスが遅れたんです。",
+      "meaning": "因为事故，公交车晚点了。",
+      "label": "～で（原因）",
+      "pattern": "名词＋で",
+      "lesson": "039",
+      "source_section": "例文",
+      "source_page": 184,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "実は来る途中で事故があって、バスが遅れてしまったんです。",
+      "meaning": "其实是在来的路上出了事故，所以巴士晚点了。",
+      "label": "～とちゅうで",
+      "pattern": "会话",
+      "lesson": "039",
+      "source_section": "会话",
+      "source_page": 185,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "交差点でトラックと車がぶつかって、バスが動かなかったんです。",
+      "meaning": "十字路口有卡车和汽车相撞，公交车动不了了。",
+      "label": "～て（原因）",
+      "pattern": "动词て形＋结果／状态",
+      "lesson": "039",
+      "source_section": "会话",
+      "source_page": 185,
+      "ocr_evidence_coverage": 0.929
+    },
+    {
+      "sentence": "連絡がないので、みんな心配していたんですよ。",
+      "meaning": "因为没有联系，大家都在担心呢。",
+      "label": "～ので",
+      "pattern": "会话",
+      "lesson": "039",
+      "source_section": "会话",
+      "source_page": 185,
+      "ocr_evidence_coverage": 0.95
+    },
+    {
+      "sentence": "最近、布団で寝ているんですが、便利ですね。",
+      "meaning": "最近我睡在被褥上，挺方便的。",
+      "label": "～んですが",
+      "pattern": "普通形＋んですが",
+      "lesson": "039",
+      "source_section": "例文",
+      "source_page": 184,
+      "ocr_evidence_coverage": 0.944
+    },
+    {
+      "sentence": "すみません。用事があるので、お先に失礼します。",
+      "meaning": "抱歉，我有点事，先失陪了。",
+      "label": "～ので",
+      "pattern": "普通形＋ので",
+      "lesson": "039",
+      "source_section": "例文",
+      "source_page": 184,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "部屋が狭くて、邪魔なので、友達にあげました。",
+      "meaning": "房间小，床又碍事，所以送给朋友了。",
+      "label": "～ので",
+      "pattern": "な形容词词干＋な＋ので",
+      "lesson": "039",
+      "source_section": "例文",
+      "source_page": 184,
+      "ocr_evidence_coverage": 0.947
+    }
+  ],
+  "dialogues": [
+    {
+      "text": "実は来る途中で事故があって、バスが遅れてしまったんです。",
+      "lesson": "039",
+      "source_section": "会话"
+    },
+    {
+      "text": "交差点でトラックと車がぶつかって、バスが動かなかったんです。",
+      "lesson": "039",
+      "source_section": "会话"
+    },
+    {
+      "text": "連絡がないので、みんな心配していたんですよ。",
+      "lesson": "039",
+      "source_section": "会话"
+    }
+  ],
+  "exercises": [],
+  "training_candidates": [
+    {
+      "text": "ニュースを聞いて、びっくりしました。",
+      "label": "～て（原因）",
+      "pattern": "动词て形＋结果／状态",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "039",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "地震でビルが倒れました。",
+      "label": "～で（原因）",
+      "pattern": "名词＋で",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "039",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "体の調子が悪いので、病院へ行きます。",
+      "label": "～ので",
+      "pattern": "普通形＋ので",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "039",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "会って、がっかりしました。",
+      "label": "～て（原因）",
+      "pattern": "动词て形＋结果／状态",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "039",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "土曜日はちょっと都合が悪くて、行けないんです。",
+      "label": "～て（原因）",
+      "pattern": "い形容词て形＋结果／状态",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "039",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "事故でバスが遅れたんです。",
+      "label": "～で（原因）",
+      "pattern": "名词＋で",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "039",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "実は来る途中で事故があって、バスが遅れてしまったんです。",
+      "label": "～とちゅうで",
+      "pattern": "会话",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "039",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "交差点でトラックと車がぶつかって、バスが動かなかったんです。",
+      "label": "～て（原因）",
+      "pattern": "动词て形＋结果／状态",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "039",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "連絡がないので、みんな心配していたんですよ。",
+      "label": "～ので",
+      "pattern": "会话",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "039",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "最近、布団で寝ているんですが、便利ですね。",
+      "label": "～んですが",
+      "pattern": "普通形＋んですが",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "039",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "すみません。用事があるので、お先に失礼します。",
+      "label": "～ので",
+      "pattern": "普通形＋ので",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "039",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "部屋が狭くて、邪魔なので、友達にあげました。",
+      "label": "～ので",
+      "pattern": "な形容词词干＋な＋ので",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "039",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    }
+  ],
+  "notes": [
+    "Local OCR + local Gemma first pass; review before teacher approval or ANN training.",
+    "Main textbook PDF pages 184-195.",
+    "Examples are limited to core pages and require at least 0.68 ordered OCR character coverage.",
+    "Rejected 3 ungrounded or non-core model example candidates."
+  ]
+}

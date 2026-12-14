@@ -1,0 +1,721 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "029",
+  "title": "第29課 语法点与例句整理",
+  "source_files": [
+    "data/imports/minna2/main/page_0058.txt",
+    "data/imports/minna2/main/page_0059.txt",
+    "data/imports/minna2/main/page_0060.txt",
+    "data/imports/minna2/main/page_0061.txt",
+    "data/imports/minna2/main/page_0062.txt",
+    "data/imports/minna2/main/page_0063.txt",
+    "data/imports/minna2/main/page_0064.txt",
+    "data/imports/minna2/main/page_0065.txt",
+    "data/imports/minna2/main/page_0066.txt",
+    "data/imports/minna2/main/page_0067.txt",
+    "data/imports/minna2/main/page_0068.txt",
+    "data/imports/minna2/main/page_0069.txt",
+    "reference/MinnaNoDS/minna-no-ds.yaml"
+  ],
+  "vocabulary": [
+    {
+      "word": "開きます［ドアが～］",
+      "reading": "あきます［ドアが～］",
+      "meaning": "（门）开",
+      "part_of_speech": "动词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "閉まります［ドアが～］",
+      "reading": "しまります［ドアが～］",
+      "meaning": "（门）关，关闭",
+      "part_of_speech": "动词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "つきます［電気が～］",
+      "reading": "つきます［でんきが～］",
+      "meaning": "（灯）亮，打开",
+      "part_of_speech": "动词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "消えます［電気が～］",
+      "reading": "きえます［でんきが～］",
+      "meaning": "（灯）灭，熄灭",
+      "part_of_speech": "动词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "壊れます［いすが～］",
+      "reading": "こわれます［いすが～］",
+      "meaning": "（椅子）坏",
+      "part_of_speech": "动词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "割れます［コップが～］",
+      "reading": "われます［コップが～］",
+      "meaning": "（杯子等）碎，破裂",
+      "part_of_speech": "动词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "折れます［木が～］",
+      "reading": "おれます［きが～］",
+      "meaning": "（木头）断，折断",
+      "part_of_speech": "动词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "破れます［紙が～］",
+      "reading": "やぶれます［かみが～］",
+      "meaning": "（纸）撕裂",
+      "part_of_speech": "动词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "汚れます［服が～］",
+      "reading": "よごれます［ふくが～］",
+      "meaning": "（衣服）弄脏",
+      "part_of_speech": "动词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "付きます［ポケットが～］",
+      "reading": "つきます［ポケットが～］",
+      "meaning": "（口袋）附着",
+      "part_of_speech": "动词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "外れます［ボタンが～］",
+      "reading": "はずれます［ボタンが～］",
+      "meaning": "（纽扣）脱落",
+      "part_of_speech": "动词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "止まります［車が～］",
+      "reading": "とまります［くるまが～］",
+      "meaning": "（车）停，停车",
+      "part_of_speech": "动词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "まちがえます",
+      "reading": "まちがえます",
+      "meaning": "犯错",
+      "part_of_speech": "动词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "落とします",
+      "reading": "おとします",
+      "meaning": "弄掉；丢失",
+      "part_of_speech": "动词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "掛かります［かぎが～］",
+      "reading": "かかります［かぎが～］",
+      "meaning": "被锁上",
+      "part_of_speech": "动词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ふきます",
+      "reading": "ふきます",
+      "meaning": "擦",
+      "part_of_speech": "动词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "取り替えます",
+      "reading": "とりかえます",
+      "meaning": "更换",
+      "part_of_speech": "动词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "片付けます",
+      "reading": "かたづけます",
+      "meaning": "整理，收拾",
+      "part_of_speech": "动词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "［お］皿",
+      "reading": "［お］さら",
+      "meaning": "盘子，碟子",
+      "part_of_speech": "名词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "［お］ちゃわん",
+      "reading": "［お］ちゃわん",
+      "meaning": "（饭）碗",
+      "part_of_speech": "名词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "コップ",
+      "reading": "コップ",
+      "meaning": "玻璃杯",
+      "part_of_speech": "名词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ガラス",
+      "reading": "ガラス",
+      "meaning": "玻璃",
+      "part_of_speech": "名词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "袋",
+      "reading": "ふくろ",
+      "meaning": "袋子",
+      "part_of_speech": "名词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "書類",
+      "reading": "しょるい",
+      "meaning": "文件，资料",
+      "part_of_speech": "名词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "枝",
+      "reading": "えだ",
+      "meaning": "枝，小树枝",
+      "part_of_speech": "名词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "駅員",
+      "reading": "えきいん",
+      "meaning": "车站工作人员",
+      "part_of_speech": "名词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "交番",
+      "reading": "こうばん",
+      "meaning": "派出所",
+      "part_of_speech": "名词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "スピーチ",
+      "reading": "スピーチ",
+      "meaning": "演讲",
+      "part_of_speech": "名词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "返事",
+      "reading": "へんじ",
+      "meaning": "回复，回答",
+      "part_of_speech": "名词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "お先に どうぞ。",
+      "reading": "おさきに どうぞ。",
+      "meaning": "请您先。",
+      "part_of_speech": "寒暄语",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "源氏物語",
+      "reading": "げんじものがたり",
+      "meaning": "《源氏物语》",
+      "part_of_speech": "名词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "今の 電車",
+      "reading": "いまの でんしゃ",
+      "meaning": "刚离开的电车",
+      "part_of_speech": "名词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "忘れ物",
+      "reading": "わすれもの",
+      "meaning": "遗失物",
+      "part_of_speech": "名词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "このくらい",
+      "reading": "このくらい",
+      "meaning": "大约这个（大）",
+      "part_of_speech": "副词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～側",
+      "reading": "～がわ",
+      "meaning": "～方",
+      "part_of_speech": "接尾词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ポケット",
+      "reading": "ポケット",
+      "meaning": "口袋",
+      "part_of_speech": "名词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～ 辺",
+      "reading": "～ へん",
+      "meaning": "～附近，～周围",
+      "part_of_speech": "接尾词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "覚えて いません。",
+      "reading": "おぼえて いません。",
+      "meaning": "我不记得了。",
+      "part_of_speech": "寒暄语",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "網棚",
+      "reading": "あみだな",
+      "meaning": "置物架",
+      "part_of_speech": "名词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "確か",
+      "reading": "たしか",
+      "meaning": "确实；（回忆时）好像",
+      "part_of_speech": "副词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "［ああ、］よかった。",
+      "reading": "［ああ、］よかった。",
+      "meaning": "（啊，）太好了！/谢天谢地！",
+      "part_of_speech": "寒暄语",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "新宿",
+      "reading": "しんじゅく",
+      "meaning": "东京的一个车站/地区名称",
+      "part_of_speech": "名词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "地震",
+      "reading": "じしん",
+      "meaning": "地震",
+      "part_of_speech": "名词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "壁",
+      "reading": "かべ",
+      "meaning": "墙壁",
+      "part_of_speech": "名词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "針",
+      "reading": "はり",
+      "meaning": "时钟的指针",
+      "part_of_speech": "名词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "指します",
+      "reading": "さします",
+      "meaning": "指；指向",
+      "part_of_speech": "动词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "駅前",
+      "reading": "えきまえ",
+      "meaning": "车站前",
+      "part_of_speech": "名词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "倒れます",
+      "reading": "たおれます",
+      "meaning": "倒下",
+      "part_of_speech": "动词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "西",
+      "reading": "にし",
+      "meaning": "西边",
+      "part_of_speech": "名词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～の 方",
+      "reading": "～の ほう",
+      "meaning": "～的方向",
+      "part_of_speech": "词组",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "燃えます",
+      "reading": "もえます",
+      "meaning": "燃烧",
+      "part_of_speech": "动词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "レポーター",
+      "reading": "レポーター",
+      "meaning": "记者",
+      "part_of_speech": "名词",
+      "lesson": "029",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "V-て います",
+      "pattern": "动词て形 + います",
+      "explanation": "表示动作发生后，其结果状态持续到现在。用于描述眼前的状态（如：窗户是开着的，灯是亮着的）。",
+      "examples": [
+        "窓が閉まっています。",
+        "それは故障していますから、あちらのを使ってください。",
+        "外側に大きいポケットが付いています。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "029"
+    },
+    {
+      "label": "V-て しまう/て しまいます",
+      "pattern": "动词て形 + しまう/しまいます",
+      "explanation": "表示动作完成；过去形也可表达遗憾或后悔。非过去形可表示在某一时间前完成动作，不能一律解释为遗憾。",
+      "examples": [
+        "電車に傘を忘れてしまいました。",
+        "みんなで飲んでしまいました。",
+        "すみません。このメールを書いてしまいますから、お先にどうぞ。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "029"
+    },
+    {
+      "label": "V-て しまったんです",
+      "pattern": "动词て形 + しまったんです",
+      "explanation": "用于解释自己发生的事情，强调动作的完成和遗憾，常用于对话中。",
+      "examples": [
+        "今の電車に忘れ物をしてしまったんですが……。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "029"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "窓が閉まっています。",
+      "meaning": "窗户关着。",
+      "label": "V-て います",
+      "pattern": "V-て います",
+      "lesson": "029",
+      "source_section": "文型",
+      "source_page": 58,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "このパソコン、使ってもいいですか。",
+      "meaning": "这台电脑可以用吗？",
+      "label": "会话",
+      "pattern": "许可请求",
+      "lesson": "029",
+      "source_section": "例文",
+      "source_page": 58,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "みんなで飲んでしまいました。",
+      "meaning": "大家把葡萄酒喝完了。",
+      "label": "V-て しまう",
+      "pattern": "V-て しまう",
+      "lesson": "029",
+      "source_section": "例文",
+      "source_page": 58,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "すみません。このメールを書いてしまいますから、お先にどうぞ。",
+      "meaning": "抱歉，我写完这封邮件再走，您先请。",
+      "label": "V-て しまう",
+      "pattern": "V-て しまう",
+      "lesson": "029",
+      "source_section": "例文",
+      "source_page": 58,
+      "ocr_evidence_coverage": 0.889
+    },
+    {
+      "sentence": "今の電車に忘れ物をしてしまったんですが……。",
+      "meaning": "我把东西落在刚才那班电车上了……",
+      "label": "V-て しまったんです",
+      "pattern": "V-て しまったんです",
+      "lesson": "029",
+      "source_section": "会话",
+      "source_page": 59,
+      "ocr_evidence_coverage": 0.947
+    },
+    {
+      "sentence": "外側に大きいポケットが付いています。",
+      "meaning": "外侧有一个大口袋。",
+      "label": "V-て います",
+      "pattern": "V-て います",
+      "lesson": "029",
+      "source_section": "会话",
+      "source_page": 59,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "よく覚えていません。でも、網棚の上に置きました。",
+      "meaning": "我不太记得了。但是，我放在了置物架上。",
+      "label": "会话",
+      "pattern": "信息回忆",
+      "lesson": "029",
+      "source_section": "会话",
+      "source_page": 59,
+      "ocr_evidence_coverage": 0.952
+    },
+    {
+      "sentence": "新宿駅の事務所に行ってください。",
+      "meaning": "请去新宿站的办公室。",
+      "label": "会话",
+      "pattern": "指示/请求",
+      "lesson": "029",
+      "source_section": "会话",
+      "source_page": 59,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "電車に傘を忘れてしまいました。",
+      "meaning": "我把伞忘在电车上了。",
+      "label": "V-て しまう",
+      "pattern": "V-て しまう",
+      "lesson": "029",
+      "source_section": "文型",
+      "source_page": 58,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "それは故障していますから、あちらのを使ってください。",
+      "meaning": "那台电脑坏了，请用那边的。",
+      "label": "V-て います",
+      "pattern": "V-て います",
+      "lesson": "029",
+      "source_section": "例文",
+      "source_page": 58,
+      "ocr_evidence_coverage": 0.917
+    }
+  ],
+  "dialogues": [
+    {
+      "text": "今の電車に忘れ物をしてしまったんですが……。",
+      "lesson": "029",
+      "source_section": "会话"
+    },
+    {
+      "text": "外側に大きいポケットが付いています。",
+      "lesson": "029",
+      "source_section": "会话"
+    },
+    {
+      "text": "よく覚えていません。でも、網棚の上に置きました。",
+      "lesson": "029",
+      "source_section": "会话"
+    },
+    {
+      "text": "新宿駅の事務所に行ってください。",
+      "lesson": "029",
+      "source_section": "会话"
+    }
+  ],
+  "exercises": [],
+  "training_candidates": [
+    {
+      "text": "窓が閉まっています。",
+      "label": "V-て います",
+      "pattern": "V-て います",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "029",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "このパソコン、使ってもいいですか。",
+      "label": "会话",
+      "pattern": "许可请求",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "029",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "みんなで飲んでしまいました。",
+      "label": "V-て しまう",
+      "pattern": "V-て しまう",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "029",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "すみません。このメールを書いてしまいますから、お先にどうぞ。",
+      "label": "V-て しまう",
+      "pattern": "V-て しまう",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "029",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "今の電車に忘れ物をしてしまったんですが……。",
+      "label": "V-て しまったんです",
+      "pattern": "V-て しまったんです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "029",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "外側に大きいポケットが付いています。",
+      "label": "V-て います",
+      "pattern": "V-て います",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "029",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "よく覚えていません。でも、網棚の上に置きました。",
+      "label": "会话",
+      "pattern": "信息回忆",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "029",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "新宿駅の事務所に行ってください。",
+      "label": "会话",
+      "pattern": "指示/请求",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "029",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "電車に傘を忘れてしまいました。",
+      "label": "V-て しまう",
+      "pattern": "V-て しまう",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "029",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "それは故障していますから、あちらのを使ってください。",
+      "label": "V-て います",
+      "pattern": "V-て います",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "029",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    }
+  ],
+  "notes": [
+    "Local OCR + local Gemma first pass; review before teacher approval or ANN training.",
+    "Main textbook PDF pages 58-69.",
+    "Examples are limited to core pages and require at least 0.68 ordered OCR character coverage.",
+    "Rejected 2 ungrounded or non-core model example candidates."
+  ]
+}

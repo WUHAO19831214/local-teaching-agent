@@ -1,0 +1,861 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "044",
+  "title": "大家的日语 初级2 第二版 第44课 知识点整理",
+  "source_files": [
+    "data/imports/minna2/main/page_0246.txt",
+    "data/imports/minna2/main/page_0247.txt",
+    "data/imports/minna2/main/page_0248.txt",
+    "data/imports/minna2/main/page_0249.txt",
+    "data/imports/minna2/main/page_0250.txt",
+    "data/imports/minna2/main/page_0251.txt",
+    "data/imports/minna2/main/page_0252.txt",
+    "data/imports/minna2/main/page_0253.txt",
+    "data/imports/minna2/main/page_0254.txt",
+    "data/imports/minna2/main/page_0255.txt",
+    "data/imports/minna2/main/page_0256.txt",
+    "data/imports/minna2/main/page_0257.txt",
+    "reference/MinnaNoDS/minna-no-ds.yaml"
+  ],
+  "vocabulary": [
+    {
+      "word": "泣きます",
+      "reading": "なきます",
+      "meaning": "哭",
+      "part_of_speech": "动词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "笑います",
+      "reading": "わらいます",
+      "meaning": "笑，微笑",
+      "part_of_speech": "动词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "眠ります",
+      "reading": "ねむります",
+      "meaning": "睡觉",
+      "part_of_speech": "动词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "乾きます［シャツが～］",
+      "reading": "かわきます［シャツが～］",
+      "meaning": "（衬衫）干",
+      "part_of_speech": "动词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ぬれます［シャツが～］",
+      "reading": "ぬれます［シャツが～］",
+      "meaning": "（衬衫）湿",
+      "part_of_speech": "动词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "滑ります",
+      "reading": "すべります",
+      "meaning": "滑",
+      "part_of_speech": "动词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "起きます［事故が～］",
+      "reading": "おきます［じこが～］",
+      "meaning": "（事故）发生",
+      "part_of_speech": "动词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "調節します",
+      "reading": "ちょうせつします",
+      "meaning": "调整",
+      "part_of_speech": "动词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "安全［な］",
+      "reading": "あんぜん［な］",
+      "meaning": "安全",
+      "part_of_speech": "な形容词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "危険［な］",
+      "reading": "きけん［な］",
+      "meaning": "危险",
+      "part_of_speech": "な形容词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "濃い",
+      "reading": "こい",
+      "meaning": "浓的（味道），深的（颜色），浓稠的（液体）",
+      "part_of_speech": "い形容词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "薄い",
+      "reading": "うすい",
+      "meaning": "淡的（味道），浅的（颜色），薄的",
+      "part_of_speech": "い形容词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "厚い",
+      "reading": "あつい",
+      "meaning": "厚的",
+      "part_of_speech": "い形容词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "太い",
+      "reading": "ふとい",
+      "meaning": "粗的（直径大的）",
+      "part_of_speech": "い形容词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "細い",
+      "reading": "ほそい",
+      "meaning": "细的（直径小的）",
+      "part_of_speech": "い形容词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "空気",
+      "reading": "くうき",
+      "meaning": "空气",
+      "part_of_speech": "名词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "涙",
+      "reading": "なみだ",
+      "meaning": "眼泪",
+      "part_of_speech": "名词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "和食",
+      "reading": "わしょく",
+      "meaning": "日本料理",
+      "part_of_speech": "名词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "洋食",
+      "reading": "ようしょく",
+      "meaning": "西式料理",
+      "part_of_speech": "名词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "おかず",
+      "reading": "おかず",
+      "meaning": "小菜，副食",
+      "part_of_speech": "名词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "量",
+      "reading": "りょう",
+      "meaning": "数量",
+      "part_of_speech": "名词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "－倍",
+      "reading": "－ばい",
+      "meaning": "～倍",
+      "part_of_speech": "量词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "シングル",
+      "reading": "シングル",
+      "meaning": "单人房",
+      "part_of_speech": "名词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ツイン",
+      "reading": "ツイン",
+      "meaning": "双人房",
+      "part_of_speech": "名词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "洗濯物",
+      "reading": "せんたくもの",
+      "meaning": "洗衣物",
+      "part_of_speech": "名词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "DVD",
+      "reading": "DVD",
+      "meaning": "DVD光盘",
+      "part_of_speech": "名词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ホテルひろしま",
+      "reading": "ホテルひろしま",
+      "meaning": "广岛宾馆（虚构的酒店名）",
+      "part_of_speech": "名词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "どう なさいますか。",
+      "reading": "どう なさいますか。",
+      "meaning": "您要怎么做？（尊敬语）",
+      "part_of_speech": "词组",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "カット",
+      "reading": "カット",
+      "meaning": "剪发",
+      "part_of_speech": "名词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "シャンプー",
+      "reading": "シャンプー",
+      "meaning": "洗发；洗发水（～をします：洗发）",
+      "part_of_speech": "名词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "どういうふうに なさいますか。",
+      "reading": "どういうふうに なさいますか。",
+      "meaning": "您想怎么做？（尊敬语）",
+      "part_of_speech": "词组",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ショート",
+      "reading": "ショート",
+      "meaning": "短发",
+      "part_of_speech": "名词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～みたいに して ください。",
+      "reading": "～みたいに して ください。",
+      "meaning": "请做成像～的样子。",
+      "part_of_speech": "句型",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "これで よろしいでしょうか。",
+      "reading": "これで よろしいでしょうか。",
+      "meaning": "这样可以了吗？（礼貌）",
+      "part_of_speech": "寒暄语",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "［どうも］お疲れさまでした。",
+      "reading": "［どうも］おつかれさまでした。",
+      "meaning": "（店员对顾客）辛苦了。",
+      "part_of_speech": "寒暄语",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "嫌がります",
+      "reading": "いやがります",
+      "meaning": "讨厌，不愿意",
+      "part_of_speech": "动词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "また",
+      "reading": "また",
+      "meaning": "还，更；又",
+      "part_of_speech": "接续词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "うまく",
+      "reading": "うまく",
+      "meaning": "顺利地，巧妙地",
+      "part_of_speech": "副词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "順序",
+      "reading": "じゅんじょ",
+      "meaning": "顺序",
+      "part_of_speech": "名词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "安心［な］",
+      "reading": "あんしん［な］",
+      "meaning": "安心的",
+      "part_of_speech": "な形容词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "表現",
+      "reading": "ひょうげん",
+      "meaning": "表达",
+      "part_of_speech": "名词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "例えば",
+      "reading": "たとえば",
+      "meaning": "例如",
+      "part_of_speech": "副词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "別れます",
+      "reading": "わかれます",
+      "meaning": "分别，分离；分手",
+      "part_of_speech": "动词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "これら",
+      "reading": "これら",
+      "meaning": "这些",
+      "part_of_speech": "代词",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "縁起が 悪い",
+      "reading": "えんぎが わるい",
+      "meaning": "不吉利",
+      "part_of_speech": "词组",
+      "lesson": "044",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "〜みたいに",
+      "pattern": "名词＋みたいに",
+      "explanation": "表示模仿或比拟，即“像～那样”。本课用于请理发师按照片中的发型修剪。",
+      "examples": [
+        "この写真みたいにしてください。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "044"
+    },
+    {
+      "label": "～すぎます",
+      "pattern": "动词ます词干／い形容词词干／な形容词词干＋すぎます",
+      "explanation": "表示动作、状态或性质超过适当程度，即“太……、过度……”。",
+      "examples": [
+        "ゆうべお酒を飲みすぎました。",
+        "いいえ、笑いすぎて、涙が出たんです。",
+        "ええ。でも、簡単すぎて、運転がおもしろくないです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "044"
+    },
+    {
+      "label": "～やすいです／～にくいです",
+      "pattern": "动词ます词干＋やすいです／にくいです",
+      "explanation": "表示某动作容易进行或难以进行，所构成的词作为い形容词活用。",
+      "examples": [
+        "このパソコンは使いやすいです。",
+        "田舎のほうが住みやすいと思います。",
+        "このコップは丈夫で割れにくいですよ。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "044"
+    },
+    {
+      "label": "～く／にします（改变）",
+      "pattern": "い形容词词干＋くします；な形容词词干／名词＋にします",
+      "explanation": "表示人为地改变某物的状态或性质。",
+      "examples": [
+        "ズボンを短くしてください。",
+        "もう少し短くしてください。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "044"
+    },
+    {
+      "label": "～にします（选择）",
+      "pattern": "名词＋にします",
+      "explanation": "表示从若干选项中决定选择某物。",
+      "examples": [
+        "ビールにします。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "044"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "泣いているんですか。",
+      "meaning": "你在哭吗？",
+      "label": "～んですか",
+      "pattern": "普通形＋んですか",
+      "lesson": "044",
+      "source_section": "例文",
+      "source_page": 246,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "いいえ、笑いすぎて、涙が出たんです。",
+      "meaning": "不，因为笑得太厉害，眼泪流出来了。",
+      "label": "～すぎます",
+      "pattern": "动词ます词干＋すぎます",
+      "lesson": "044",
+      "source_section": "例文",
+      "source_page": 246,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "田舎と町とどちらが住みやすいですか。",
+      "meaning": "乡下和城市，哪个更适合居住呢？",
+      "label": "～やすいです",
+      "pattern": "动词ます词干＋やすいです",
+      "lesson": "044",
+      "source_section": "例文",
+      "source_page": 246,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "もう夜遅いですから、静かにしていただけませんか。",
+      "meaning": "已经很晚了，能请您保持安静一点吗？",
+      "label": "～ていただけませんか",
+      "pattern": "动词て形＋いただけませんか",
+      "lesson": "044",
+      "source_section": "例文",
+      "source_page": 246,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "飲み物は何にしますか。",
+      "meaning": "饮料您要点什么？",
+      "label": "～にします（选择）",
+      "pattern": "名词＋にします",
+      "lesson": "044",
+      "source_section": "例文",
+      "source_page": 246,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "この写真みたいにしてください。",
+      "meaning": "请照这张照片的样子剪。",
+      "label": "～みたいに",
+      "pattern": "名词＋みたいに",
+      "lesson": "044",
+      "source_section": "会话",
+      "source_page": 247,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "カットはどういうふうになさいますか。",
+      "meaning": "您想怎么剪发呢？",
+      "label": "会话",
+      "pattern": "どういうふうに なさいますか。",
+      "lesson": "044",
+      "source_section": "会话",
+      "source_page": 247,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "ショートにしたいんですけど……",
+      "meaning": "我想剪短发……",
+      "label": "会话",
+      "pattern": "〜にしたい",
+      "lesson": "044",
+      "source_section": "会话",
+      "source_page": 247,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "前の長さはこれでよろしいでしょうか。",
+      "meaning": "前面头发的长度这样可以吗？",
+      "label": "会话",
+      "pattern": "これで よろしいでしょうか。",
+      "lesson": "044",
+      "source_section": "会话",
+      "source_page": 247,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "ゆうべお酒を飲みすぎました。",
+      "meaning": "昨晚酒喝多了。",
+      "label": "～すぎます",
+      "pattern": "动词ます词干＋すぎます",
+      "lesson": "044",
+      "source_section": "文型",
+      "source_page": 246,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "このパソコンは使いやすいです。",
+      "meaning": "这台电脑很好用。",
+      "label": "～やすいです",
+      "pattern": "动词ます词干＋やすいです",
+      "lesson": "044",
+      "source_section": "文型",
+      "source_page": 246,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "ズボンを短くしてください。",
+      "meaning": "请把裤子改短。",
+      "label": "～くします",
+      "pattern": "い形容词词干＋くします",
+      "lesson": "044",
+      "source_section": "文型",
+      "source_page": 246,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "ええ。でも、簡単すぎて、運転がおもしろくないです。",
+      "meaning": "是啊。不过太简单了，开车就没意思了。",
+      "label": "～すぎます",
+      "pattern": "な形容词词干＋すぎます",
+      "lesson": "044",
+      "source_section": "例文",
+      "source_page": 246,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "田舎のほうが住みやすいと思います。",
+      "meaning": "我觉得乡下更适合居住。",
+      "label": "～やすいです",
+      "pattern": "动词ます词干＋やすいです",
+      "lesson": "044",
+      "source_section": "例文",
+      "source_page": 246,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "このコップは丈夫で割れにくいですよ。",
+      "meaning": "这个杯子结实，不容易碎。",
+      "label": "～にくいです",
+      "pattern": "动词ます词干＋にくいです",
+      "lesson": "044",
+      "source_section": "例文",
+      "source_page": 246,
+      "ocr_evidence_coverage": 0.941
+    },
+    {
+      "sentence": "子どもが使うのに安全で、いいですね。",
+      "meaning": "孩子用也安全，很好。",
+      "label": "例文",
+      "pattern": "",
+      "lesson": "044",
+      "source_section": "例文",
+      "source_page": 246,
+      "ocr_evidence_coverage": 0.938
+    },
+    {
+      "sentence": "ビールにします。",
+      "meaning": "我要啤酒。",
+      "label": "～にします（选择）",
+      "pattern": "名词＋にします",
+      "lesson": "044",
+      "source_section": "例文",
+      "source_page": 246,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "もう少し短くしてください。",
+      "meaning": "请再剪短一点。",
+      "label": "～くしてください",
+      "pattern": "い形容词词干＋くしてください",
+      "lesson": "044",
+      "source_section": "会话",
+      "source_page": 247,
+      "ocr_evidence_coverage": 0.75
+    }
+  ],
+  "dialogues": [
+    {
+      "text": "この写真みたいにしてください。",
+      "lesson": "044",
+      "source_section": "会话"
+    },
+    {
+      "text": "カットはどういうふうになさいますか。",
+      "lesson": "044",
+      "source_section": "会话"
+    },
+    {
+      "text": "ショートにしたいんですけど……",
+      "lesson": "044",
+      "source_section": "会话"
+    },
+    {
+      "text": "前の長さはこれでよろしいでしょうか。",
+      "lesson": "044",
+      "source_section": "会话"
+    },
+    {
+      "text": "もう少し短くしてください。",
+      "lesson": "044",
+      "source_section": "会话"
+    }
+  ],
+  "exercises": [],
+  "training_candidates": [
+    {
+      "text": "泣いているんですか。",
+      "label": "～んですか",
+      "pattern": "普通形＋んですか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "044",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "いいえ、笑いすぎて、涙が出たんです。",
+      "label": "～すぎます",
+      "pattern": "动词ます词干＋すぎます",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "044",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "田舎と町とどちらが住みやすいですか。",
+      "label": "～やすいです",
+      "pattern": "动词ます词干＋やすいです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "044",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "もう夜遅いですから、静かにしていただけませんか。",
+      "label": "～ていただけませんか",
+      "pattern": "动词て形＋いただけませんか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "044",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "飲み物は何にしますか。",
+      "label": "～にします（选择）",
+      "pattern": "名词＋にします",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "044",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "この写真みたいにしてください。",
+      "label": "～みたいに",
+      "pattern": "名词＋みたいに",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "044",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "カットはどういうふうになさいますか。",
+      "label": "会话",
+      "pattern": "どういうふうに なさいますか。",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "044",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ショートにしたいんですけど……",
+      "label": "会话",
+      "pattern": "〜にしたい",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "044",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "前の長さはこれでよろしいでしょうか。",
+      "label": "会话",
+      "pattern": "これで よろしいでしょうか。",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "044",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ゆうべお酒を飲みすぎました。",
+      "label": "～すぎます",
+      "pattern": "动词ます词干＋すぎます",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "044",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "このパソコンは使いやすいです。",
+      "label": "～やすいです",
+      "pattern": "动词ます词干＋やすいです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "044",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ズボンを短くしてください。",
+      "label": "～くします",
+      "pattern": "い形容词词干＋くします",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "044",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ええ。でも、簡単すぎて、運転がおもしろくないです。",
+      "label": "～すぎます",
+      "pattern": "な形容词词干＋すぎます",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "044",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "田舎のほうが住みやすいと思います。",
+      "label": "～やすいです",
+      "pattern": "动词ます词干＋やすいです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "044",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "このコップは丈夫で割れにくいですよ。",
+      "label": "～にくいです",
+      "pattern": "动词ます词干＋にくいです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "044",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "子どもが使うのに安全で、いいですね。",
+      "label": "例文",
+      "pattern": "",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "044",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ビールにします。",
+      "label": "～にします（选择）",
+      "pattern": "名词＋にします",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "044",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "もう少し短くしてください。",
+      "label": "～くしてください",
+      "pattern": "い形容词词干＋くしてください",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "044",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    }
+  ],
+  "notes": [
+    "Local OCR + local Gemma first pass; review before teacher approval or ANN training.",
+    "Main textbook PDF pages 246-257.",
+    "Examples are limited to core pages and require at least 0.68 ordered OCR character coverage.",
+    "Rejected 7 ungrounded or non-core model example candidates."
+  ]
+}

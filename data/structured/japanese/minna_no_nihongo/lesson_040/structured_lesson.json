@@ -1,0 +1,844 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "040",
+  "title": "大家的日语 初级2 第二版 第40课 知识点整理",
+  "source_files": [
+    "data/imports/minna2/main/page_0196.txt",
+    "data/imports/minna2/main/page_0197.txt",
+    "data/imports/minna2/main/page_0198.txt",
+    "data/imports/minna2/main/page_0199.txt",
+    "data/imports/minna2/main/page_0200.txt",
+    "data/imports/minna2/main/page_0201.txt",
+    "data/imports/minna2/main/page_0202.txt",
+    "data/imports/minna2/main/page_0203.txt",
+    "data/imports/minna2/main/page_0204.txt",
+    "data/imports/minna2/main/page_0205.txt",
+    "data/imports/minna2/main/page_0206.txt",
+    "data/imports/minna2/main/page_0207.txt",
+    "data/imports/minna2/main/page_0208.txt",
+    "data/imports/minna2/main/page_0209.txt",
+    "reference/MinnaNoDS/minna-no-ds.yaml"
+  ],
+  "vocabulary": [
+    {
+      "word": "数えます",
+      "reading": "かぞえます",
+      "meaning": "数，计算",
+      "part_of_speech": "动词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "測ります、量ります",
+      "reading": "はかります",
+      "meaning": "测量，称量",
+      "part_of_speech": "动词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "確かめます",
+      "reading": "たしかめます",
+      "meaning": "确认，确定",
+      "part_of_speech": "动词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "合います［サイズが～］",
+      "reading": "あいます［サイズが～］",
+      "meaning": "（尺寸）合适",
+      "part_of_speech": "动词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "出発します",
+      "reading": "しゅっぱつします",
+      "meaning": "出发",
+      "part_of_speech": "动词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "到着します",
+      "reading": "とうちゃくします",
+      "meaning": "到达",
+      "part_of_speech": "动词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "酔います",
+      "reading": "よいます",
+      "meaning": "醉酒",
+      "part_of_speech": "动词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "うまく いきます",
+      "reading": "うまく いきます",
+      "meaning": "顺利，成功",
+      "part_of_speech": "词组",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "出ます［問題が～］",
+      "reading": "でます［もんだいが～］",
+      "meaning": "（问题）出现，出题",
+      "part_of_speech": "动词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "相談します",
+      "reading": "そうだんします",
+      "meaning": "咨询，商量",
+      "part_of_speech": "动词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "必要［な］",
+      "reading": "ひつよう［な］",
+      "meaning": "必要的",
+      "part_of_speech": "な形容词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "天気予報",
+      "reading": "てんきよほう",
+      "meaning": "天气预报",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "忘年会",
+      "reading": "ぼうねんかい",
+      "meaning": "年终派对",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "新年会",
+      "reading": "しんねんかい",
+      "meaning": "新年派对",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "二次会",
+      "reading": "にじかい",
+      "meaning": "第二场聚会，续摊",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "発表会",
+      "reading": "はっぴょうかい",
+      "meaning": "发表会",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "大会",
+      "reading": "たいかい",
+      "meaning": "大会",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "マラソン",
+      "reading": "マラソン",
+      "meaning": "马拉松",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "コンテスト",
+      "reading": "コンテスト",
+      "meaning": "比赛",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "表",
+      "reading": "おもて",
+      "meaning": "正面，表面",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "裏",
+      "reading": "うら",
+      "meaning": "背面，反面",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "まちがい",
+      "reading": "まちがい",
+      "meaning": "错误，差错",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "傷",
+      "reading": "きず",
+      "meaning": "伤，伤痕，瑕疵",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ズボン",
+      "reading": "ズボン",
+      "meaning": "裤子",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "［お］年寄り",
+      "reading": "［お］としより",
+      "meaning": "年长者",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "長さ",
+      "reading": "ながさ",
+      "meaning": "长度",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "重さ",
+      "reading": "おもさ",
+      "meaning": "重量",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "高さ",
+      "reading": "たかさ",
+      "meaning": "高度",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "大きさ",
+      "reading": "おおきさ",
+      "meaning": "大小，规模",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "［－］便",
+      "reading": "［－］びん",
+      "meaning": "～航班",
+      "part_of_speech": "接尾词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "－個",
+      "reading": "－こ",
+      "meaning": "～个（小物品的计量单位）",
+      "part_of_speech": "量词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "－本",
+      "reading": "－ほん（－ぽん、－ぼん）",
+      "meaning": "～支，～根，～瓶（细长物品的量词）",
+      "part_of_speech": "量词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "－杯",
+      "reading": "－はい（－ぱい、－ばい）",
+      "meaning": "～杯，～碗",
+      "part_of_speech": "量词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "－センチ",
+      "reading": "－センチ",
+      "meaning": "～厘米",
+      "part_of_speech": "单位",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "－ミリ",
+      "reading": "－ミリ",
+      "meaning": "～毫米",
+      "part_of_speech": "单位",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "－グラム",
+      "reading": "－グラム",
+      "meaning": "～克",
+      "part_of_speech": "单位",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～以上",
+      "reading": "～いじょう",
+      "meaning": "～以上，不少于～",
+      "part_of_speech": "接尾词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～以下",
+      "reading": "～いか",
+      "meaning": "～以下，不超过～",
+      "part_of_speech": "接尾词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "長崎",
+      "reading": "ながさき",
+      "meaning": "长崎（地名）",
+      "part_of_speech": "地名",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "仙台",
+      "reading": "せんだい",
+      "meaning": "仙台（地名）",
+      "part_of_speech": "地名",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "JL",
+      "reading": "JL",
+      "meaning": "日本航空",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "七夕祭り",
+      "reading": "たなばたまつり",
+      "meaning": "七夕节",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "東照宮",
+      "reading": "とうしょうぐう",
+      "meaning": "东照宫",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "どうでしょうか。",
+      "reading": "どうでしょうか。",
+      "meaning": "怎么样？（委婉询问）",
+      "part_of_speech": "寒暄语",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "テスト",
+      "reading": "テスト",
+      "meaning": "测试，考试",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "成績",
+      "reading": "せいせき",
+      "meaning": "成绩",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ところで",
+      "reading": "ところで",
+      "meaning": "顺便，对了",
+      "part_of_speech": "接续词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "いらっしゃいます",
+      "reading": "いらっしゃいます",
+      "meaning": "来（尊敬语）",
+      "part_of_speech": "动词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "様子",
+      "reading": "ようす",
+      "meaning": "情况，样子",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "事件",
+      "reading": "じけん",
+      "meaning": "事件，案件",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "オートバイ",
+      "reading": "オートバイ",
+      "meaning": "摩托车",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "爆弾",
+      "reading": "ばくだん",
+      "meaning": "炸弹",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "積みます",
+      "reading": "つみます",
+      "meaning": "装载，堆积",
+      "part_of_speech": "动词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "運転手",
+      "reading": "うんてんしゅ",
+      "meaning": "司机",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "離れた",
+      "reading": "はなれた",
+      "meaning": "远离的，偏远的",
+      "part_of_speech": "词组",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "急に",
+      "reading": "きゅうに",
+      "meaning": "突然地",
+      "part_of_speech": "副词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "動かします",
+      "reading": "うごかします",
+      "meaning": "使移动，开动",
+      "part_of_speech": "动词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "一生懸命",
+      "reading": "いっしょうけんめい",
+      "meaning": "非常努力地",
+      "part_of_speech": "副词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "犯人",
+      "reading": "はんにん",
+      "meaning": "犯人",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "男",
+      "reading": "おとこ",
+      "meaning": "男人",
+      "part_of_speech": "名词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "手に 入れます",
+      "reading": "てに いれます",
+      "meaning": "获得，得到",
+      "part_of_speech": "词组",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "今でも",
+      "reading": "いまでも",
+      "meaning": "即使现在也",
+      "part_of_speech": "副词",
+      "lesson": "040",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "疑问词＋～か",
+      "pattern": "含有疑问词的疑问句普通形＋か",
+      "explanation": "把含有疑问词的疑问句嵌入另一个句子。疑问词为名词时，也使用「疑问词＋か」的形式。",
+      "examples": [
+        "JL107便は何時に到着するか、調べてください。",
+        "山の高さはどうやって測るか、知っていますか。",
+        "わたしたちが初めて会ったのはいつか、覚えていますか。",
+        "ハンス君が学校でどんな様子か、ぜひ見てください。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "040"
+    },
+    {
+      "label": "～かどうか",
+      "pattern": "动词／い形容词普通形＋かどうか；な形容词词干／名词＋かどうか",
+      "explanation": "把不含疑问词的是非疑问句嵌入另一个句子，表示“是否”。な形容词和名词后不加「だ」。",
+      "examples": [
+        "台風9号は東京へ来るかどうか、まだわかりません。",
+        "忘年会に出席できるかどうか、メールで返事をください。",
+        "大学に出す書類なんですが、まちがいがないかどうか、見ていただけませんか。",
+        "友達ができたかどうか、心配なんですが……。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "040"
+    },
+    {
+      "label": "～てみます",
+      "pattern": "动词て形＋みます",
+      "explanation": "表示试着做某事。「～てみたいです」比「～たいです」更委婉地表达想尝试的愿望。",
+      "examples": [
+        "この服を着てみてもいいですか。",
+        "まだありません。ぜひ一度行ってみたいです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "040"
+    },
+    {
+      "label": "い形容词＋さ",
+      "pattern": "い形容词去い＋さ",
+      "explanation": "把い形容词的词尾「い」改为「さ」，可构成表示程度或性质的名词，如「高い→高さ」「長い→長さ」。",
+      "examples": [
+        "山の高さはどうやって測るか、知っていますか。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "040"
+    },
+    {
+      "label": "～でしょうか（委婉提问）",
+      "pattern": "普通形＋でしょうか",
+      "explanation": "用于疑问句时，比直接询问更委婉，并不要求对方一定给出确切回答。",
+      "examples": [
+        "先生、ハンスは学校でどうでしょうか。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "040"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "JL107便は何時に到着するか、調べてください。",
+      "meaning": "请帮我查一下 JL107 航班几点到达。",
+      "label": "疑问词＋～か",
+      "pattern": "疑问词疑问句普通形＋か",
+      "lesson": "040",
+      "source_section": "文型",
+      "source_page": 196,
+      "ocr_evidence_coverage": 0.909
+    },
+    {
+      "sentence": "この服を着てみてもいいですか。",
+      "meaning": "我可以试穿一下这件衣服吗？",
+      "label": "～てみます",
+      "pattern": "动词て形＋みます",
+      "lesson": "040",
+      "source_section": "文型",
+      "source_page": 196,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "わたしたちが初めて会ったのはいつか、覚えていますか。",
+      "meaning": "你还记得我们第一次见面是什么时候吗？",
+      "label": "疑问词＋～か",
+      "pattern": "疑问词疑问句普通形＋か",
+      "lesson": "040",
+      "source_section": "例文",
+      "source_page": 196,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "忘年会に出席できるかどうか、メールで返事をください。",
+      "meaning": "能否出席年终派对，请通过邮件回复。",
+      "label": "～かどうか",
+      "pattern": "普通形＋かどうか",
+      "lesson": "040",
+      "source_section": "例文",
+      "source_page": 196,
+      "ocr_evidence_coverage": 0.917
+    },
+    {
+      "sentence": "友達ができたかどうか、心配なんですが……。",
+      "meaning": "我担心他是否交到了朋友……。",
+      "label": "～かどうか",
+      "pattern": "普通形＋かどうか",
+      "lesson": "040",
+      "source_section": "会话",
+      "source_page": 197,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "ハンス君が学校でどんな様子か、ぜひ見てください。",
+      "meaning": "请务必看看汉斯在学校是什么样子。",
+      "label": "疑问词＋～か",
+      "pattern": "疑问词疑问句普通形＋か",
+      "lesson": "040",
+      "source_section": "会话",
+      "source_page": 197,
+      "ocr_evidence_coverage": 0.955
+    },
+    {
+      "sentence": "台風9号は東京へ来るかどうか、まだわかりません。",
+      "meaning": "还不知道9号台风会不会来东京。",
+      "label": "～かどうか",
+      "pattern": "普通形＋かどうか",
+      "lesson": "040",
+      "source_section": "文型",
+      "source_page": 196,
+      "ocr_evidence_coverage": 0.955
+    },
+    {
+      "sentence": "山の高さはどうやって測るか、知っていますか。",
+      "meaning": "你知道山的高度是怎样测量的吗？",
+      "label": "い形容词＋さ",
+      "pattern": "い形容词词干＋さ",
+      "lesson": "040",
+      "source_section": "例文",
+      "source_page": 196,
+      "ocr_evidence_coverage": 0.95
+    },
+    {
+      "sentence": "大学に出す書類なんですが、まちがいがないかどうか、見ていただけませんか。",
+      "meaning": "这是要交给大学的材料，能请您看看有没有错误吗？",
+      "label": "～かどうか",
+      "pattern": "普通形＋かどうか",
+      "lesson": "040",
+      "source_section": "例文",
+      "source_page": 196,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "まだありません。ぜひ一度行ってみたいです。",
+      "meaning": "还没有。我很想去一次看看。",
+      "label": "～てみたいです",
+      "pattern": "动词て形＋みたいです",
+      "lesson": "040",
+      "source_section": "例文",
+      "source_page": 196,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "先生、ハンスは学校でどうでしょうか。",
+      "meaning": "老师，汉斯在学校里怎么样？",
+      "label": "～でしょうか（委婉提问）",
+      "pattern": "普通形＋でしょうか",
+      "lesson": "040",
+      "source_section": "会话",
+      "source_page": 197,
+      "ocr_evidence_coverage": 1.0
+    }
+  ],
+  "dialogues": [
+    {
+      "text": "友達ができたかどうか、心配なんですが……。",
+      "lesson": "040",
+      "source_section": "会话"
+    },
+    {
+      "text": "ハンス君が学校でどんな様子か、ぜひ見てください。",
+      "lesson": "040",
+      "source_section": "会话"
+    },
+    {
+      "text": "先生、ハンスは学校でどうでしょうか。",
+      "lesson": "040",
+      "source_section": "会话"
+    }
+  ],
+  "exercises": [],
+  "training_candidates": [
+    {
+      "text": "JL107便は何時に到着するか、調べてください。",
+      "label": "疑问词＋～か",
+      "pattern": "疑问词疑问句普通形＋か",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "040",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "この服を着てみてもいいですか。",
+      "label": "～てみます",
+      "pattern": "动词て形＋みます",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "040",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "わたしたちが初めて会ったのはいつか、覚えていますか。",
+      "label": "疑问词＋～か",
+      "pattern": "疑问词疑问句普通形＋か",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "040",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "忘年会に出席できるかどうか、メールで返事をください。",
+      "label": "～かどうか",
+      "pattern": "普通形＋かどうか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "040",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "友達ができたかどうか、心配なんですが……。",
+      "label": "～かどうか",
+      "pattern": "普通形＋かどうか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "040",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ハンス君が学校でどんな様子か、ぜひ見てください。",
+      "label": "疑问词＋～か",
+      "pattern": "疑问词疑问句普通形＋か",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "040",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "台風9号は東京へ来るかどうか、まだわかりません。",
+      "label": "～かどうか",
+      "pattern": "普通形＋かどうか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "040",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "山の高さはどうやって測るか、知っていますか。",
+      "label": "い形容词＋さ",
+      "pattern": "い形容词词干＋さ",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "040",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "大学に出す書類なんですが、まちがいがないかどうか、見ていただけませんか。",
+      "label": "～かどうか",
+      "pattern": "普通形＋かどうか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "040",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "まだありません。ぜひ一度行ってみたいです。",
+      "label": "～てみたいです",
+      "pattern": "动词て形＋みたいです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "040",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "先生、ハンスは学校でどうでしょうか。",
+      "label": "～でしょうか（委婉提问）",
+      "pattern": "普通形＋でしょうか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "040",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    }
+  ],
+  "notes": [
+    "Local OCR + local Gemma first pass; review before teacher approval or ANN training.",
+    "Main textbook PDF pages 196-209.",
+    "Examples are limited to core pages and require at least 0.68 ordered OCR character coverage.",
+    "Rejected 11 ungrounded or non-core model example candidates."
+  ]
+}

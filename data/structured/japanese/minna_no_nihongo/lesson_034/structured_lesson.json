@@ -1,0 +1,753 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "034",
+  "title": "大家的日语 初级2 第二版 第34课 整理",
+  "source_files": [
+    "data/imports/minna2/main/page_0120.txt",
+    "data/imports/minna2/main/page_0121.txt",
+    "data/imports/minna2/main/page_0122.txt",
+    "data/imports/minna2/main/page_0123.txt",
+    "data/imports/minna2/main/page_0124.txt",
+    "data/imports/minna2/main/page_0125.txt",
+    "data/imports/minna2/main/page_0126.txt",
+    "data/imports/minna2/main/page_0127.txt",
+    "data/imports/minna2/main/page_0128.txt",
+    "data/imports/minna2/main/page_0129.txt",
+    "data/imports/minna2/main/page_0130.txt",
+    "data/imports/minna2/main/page_0131.txt",
+    "reference/MinnaNoDS/minna-no-ds.yaml"
+  ],
+  "vocabulary": [
+    {
+      "word": "磨きます［歯を～］",
+      "reading": "みがきます［はを～］",
+      "meaning": "刷（牙齿），抛光",
+      "part_of_speech": "动词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "組み立てます",
+      "reading": "くみたてます",
+      "meaning": "组装",
+      "part_of_speech": "动词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "折ります",
+      "reading": "おります",
+      "meaning": "折，弯，折断",
+      "part_of_speech": "动词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "気が つきます［忘れ物に～］",
+      "reading": "きが つきます［わすれものに～］",
+      "meaning": "注意到，意识到（遗失物）",
+      "part_of_speech": "词组",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "つけます［しょうゆを～］",
+      "reading": "つけます［しょうゆを～］",
+      "meaning": "放上（酱油）",
+      "part_of_speech": "动词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "見つかります［かぎが～］",
+      "reading": "みつかります［かぎが～］",
+      "meaning": "（钥匙）找到",
+      "part_of_speech": "动词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "質問します",
+      "reading": "しつもんします",
+      "meaning": "提问",
+      "part_of_speech": "动词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "さします［傘を～］",
+      "reading": "さします［かさを～］",
+      "meaning": "撑起（伞）",
+      "part_of_speech": "动词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "スポーツクラブ",
+      "reading": "スポーツクラブ",
+      "meaning": "体育俱乐部",
+      "part_of_speech": "名词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "［お］城",
+      "reading": "［お］しろ",
+      "meaning": "（御）城",
+      "part_of_speech": "名词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "説明書",
+      "reading": "せつめいしょ",
+      "meaning": "说明书",
+      "part_of_speech": "名词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "図",
+      "reading": "ず",
+      "meaning": "图，图画",
+      "part_of_speech": "名词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "線",
+      "reading": "せん",
+      "meaning": "线",
+      "part_of_speech": "名词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "矢印",
+      "reading": "やじるし",
+      "meaning": "箭头（符号）",
+      "part_of_speech": "名词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "黒",
+      "reading": "くろ",
+      "meaning": "黑色",
+      "part_of_speech": "名词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "白",
+      "reading": "しろ",
+      "meaning": "白色",
+      "part_of_speech": "名词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "赤",
+      "reading": "あか",
+      "meaning": "红色",
+      "part_of_speech": "名词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "青",
+      "reading": "あお",
+      "meaning": "蓝色",
+      "part_of_speech": "名词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "紺",
+      "reading": "こん",
+      "meaning": "深蓝色，藏青色",
+      "part_of_speech": "名词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "黄色",
+      "reading": "きいろ",
+      "meaning": "黄色",
+      "part_of_speech": "名词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "茶色",
+      "reading": "ちゃいろ",
+      "meaning": "棕色",
+      "part_of_speech": "名词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "しょうゆ",
+      "reading": "しょうゆ",
+      "meaning": "酱油",
+      "part_of_speech": "名词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ソース",
+      "reading": "ソース",
+      "meaning": "酱汁，伍斯特酱",
+      "part_of_speech": "名词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "お客［さん］",
+      "reading": "おきゃく［さん］",
+      "meaning": "客人，访客，顾客",
+      "part_of_speech": "名词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～か ～",
+      "reading": "～か ～",
+      "meaning": "~或~",
+      "part_of_speech": "接续词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ゆうべ",
+      "reading": "ゆうべ",
+      "meaning": "昨晚",
+      "part_of_speech": "时间副词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "さっき",
+      "reading": "さっき",
+      "meaning": "刚才",
+      "part_of_speech": "时间副词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "茶道",
+      "reading": "さどう",
+      "meaning": "茶道",
+      "part_of_speech": "名词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "お茶を たてます",
+      "reading": "おちゃを たてます",
+      "meaning": "沏（绿茶），点茶",
+      "part_of_speech": "词组",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "先に",
+      "reading": "さきに",
+      "meaning": "首先，事先",
+      "part_of_speech": "副词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "載せます",
+      "reading": "のせます",
+      "meaning": "放置在，装载到",
+      "part_of_speech": "动词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "これで いいですか。",
+      "reading": "これで いいですか。",
+      "meaning": "这样可以吗？",
+      "part_of_speech": "寒暄语",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "苦い",
+      "reading": "にがい",
+      "meaning": "苦的",
+      "part_of_speech": "い形容词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "親子どんぶり",
+      "reading": "おやこどんぶり",
+      "meaning": "鸡肉鸡蛋盖浇饭",
+      "part_of_speech": "名词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "材料",
+      "reading": "ざいりょう",
+      "meaning": "材料，原料",
+      "part_of_speech": "名词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～分",
+      "reading": "～ぶん",
+      "meaning": "（用于表示数量的）份",
+      "part_of_speech": "接尾词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "－グラム",
+      "reading": "－グラム",
+      "meaning": "（-）克",
+      "part_of_speech": "量词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ー個",
+      "reading": "ーこ",
+      "meaning": "（小物品的）个",
+      "part_of_speech": "量词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "たまねぎ",
+      "reading": "たまねぎ",
+      "meaning": "洋葱",
+      "part_of_speech": "名词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "４分の１（１／４）",
+      "reading": "よんぶんのいち（１／４）",
+      "meaning": "四分之一",
+      "part_of_speech": "数量词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "調味料",
+      "reading": "ちょうみりょう",
+      "meaning": "调味料",
+      "part_of_speech": "名词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "適当な 大きさに",
+      "reading": "てきとうな おおきさに",
+      "meaning": "切成适当的大小",
+      "part_of_speech": "词组",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "なべ",
+      "reading": "なべ",
+      "meaning": "锅，盆",
+      "part_of_speech": "名词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "火",
+      "reading": "ひ",
+      "meaning": "火，加热",
+      "part_of_speech": "名词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "火に かけます",
+      "reading": "ひに かけます",
+      "meaning": "放在火上加热",
+      "part_of_speech": "词组",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "煮ます",
+      "reading": "にます",
+      "meaning": "煮，炖",
+      "part_of_speech": "动词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "煮えます",
+      "reading": "にえます",
+      "meaning": "煮熟，炖熟",
+      "part_of_speech": "动词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "どんぶり",
+      "reading": "どんぶり",
+      "meaning": "碗",
+      "part_of_speech": "名词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "経ちます［時間が～］",
+      "reading": "たちます［じかんが～］",
+      "meaning": "过（时间）",
+      "part_of_speech": "动词",
+      "lesson": "034",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "～とおりに",
+      "pattern": "动词た形／名词＋の＋とおりに",
+      "explanation": "表示按照某动作呈现的方式，或按照名词所提示的标准做另一动作。也可说「このとおりに」。",
+      "examples": [],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "034"
+    },
+    {
+      "label": "～あとで",
+      "pattern": "动词た形／名词＋の＋あとで",
+      "explanation": "表示在某动作或某事之后发生另一动作，强调时间上的先后关系。",
+      "examples": [
+        "ごはんを食べたあとで、歯を磨きます。",
+        "仕事のあとで、飲みに行きませんか。",
+        "甘いお菓子を食べたあとで、お茶を飲むと、おいしいんですよ。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "034"
+    },
+    {
+      "label": "～ないで",
+      "pattern": "动词ない形＋ないで",
+      "explanation": "表示在不做前一动作的状态下做后一动作，也可表示从两个不能同时进行的动作中选择后者。",
+      "examples": [
+        "コーヒーは砂糖を入れないで飲みます。",
+        "何もつけないで食べてください。",
+        "最近エレベーターに乗らないで、階段を使っているんです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "034"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "先生が言ったとおりに、書きます。",
+      "meaning": "按照老师说的，写。",
+      "label": "Vたとおりに",
+      "pattern": "Vたとおりに",
+      "lesson": "034",
+      "source_section": "例文",
+      "source_page": 120,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "ごはんを食べたあとで、歯を磨きます。",
+      "meaning": "吃完饭之后，刷牙。",
+      "label": "Vたあとで",
+      "pattern": "动词た形＋あとで",
+      "lesson": "034",
+      "source_section": "例文",
+      "source_page": 120,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "人がしたとおりに、何でもするんです。",
+      "meaning": "按照人做的方式，什么都能做到。",
+      "label": "Vたとおりに",
+      "pattern": "Vたとおりに",
+      "lesson": "034",
+      "source_section": "例文",
+      "source_page": 120,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "説明書のとおりに、組み立ててください。",
+      "meaning": "请按照说明书组装。",
+      "label": "Nのとおりに",
+      "pattern": "名词＋の＋とおりに",
+      "lesson": "034",
+      "source_section": "例文",
+      "source_page": 120,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "仕事のあとで、飲みに行きませんか。",
+      "meaning": "工作之后，不一起去喝一杯吗？",
+      "label": "Nのあとで",
+      "pattern": "Nのあとで",
+      "lesson": "034",
+      "source_section": "例文",
+      "source_page": 120,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "友達の結婚式に何を着て行ったらいいですか。",
+      "meaning": "去婚礼应该穿什么比较好呢？",
+      "label": "Vて",
+      "pattern": "Vて",
+      "lesson": "034",
+      "source_section": "例文",
+      "source_page": 120,
+      "ocr_evidence_coverage": 0.95
+    },
+    {
+      "sentence": "日本では男の人は黒か紺のスーツを着て、白いネクタイをして行きます。",
+      "meaning": "在日本，男性会穿黑色或藏青色西装，系白色领带去参加。",
+      "label": "VかV",
+      "pattern": "VかV",
+      "lesson": "034",
+      "source_section": "例文",
+      "source_page": 120,
+      "ocr_evidence_coverage": 0.968
+    },
+    {
+      "sentence": "何もつけないで食べてください。",
+      "meaning": "请什么都不要加，直接吃。",
+      "label": "Vないで",
+      "pattern": "Vないで",
+      "lesson": "034",
+      "source_section": "例文",
+      "source_page": 120,
+      "ocr_evidence_coverage": 0.929
+    },
+    {
+      "sentence": "最近エレベーターに乗らないで、階段を使っているんです。",
+      "meaning": "最近没有坐电梯，而是使用楼梯。",
+      "label": "Vないで",
+      "pattern": "Vないで",
+      "lesson": "034",
+      "source_section": "例文",
+      "source_page": 120,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "甘いお菓子を食べたあとで、お茶を飲むと、おいしいんですよ。",
+      "meaning": "在吃了甜点之后喝茶，会很美味的哦。",
+      "label": "Vたあとで",
+      "pattern": "动词た形＋あとで",
+      "lesson": "034",
+      "source_section": "会话",
+      "source_page": 121,
+      "ocr_evidence_coverage": 0.962
+    },
+    {
+      "sentence": "まず右手でお茶碗を取って、左手に載せます。",
+      "meaning": "首先，用右手拿起茶碗，放在左手上。",
+      "label": "Vて",
+      "pattern": "Vて",
+      "lesson": "034",
+      "source_section": "会话",
+      "source_page": 121,
+      "ocr_evidence_coverage": 0.842
+    },
+    {
+      "sentence": "じゃ、私がしたとおりに、してください。",
+      "meaning": "那么，请按照我做的方式来做。",
+      "label": "Vたとおりに",
+      "pattern": "Vたとおりに",
+      "lesson": "034",
+      "source_section": "会话",
+      "source_page": 121,
+      "ocr_evidence_coverage": 0.812
+    },
+    {
+      "sentence": "コーヒーは砂糖を入れないで飲みます。",
+      "meaning": "喝咖啡不加糖。",
+      "label": "Vないで",
+      "pattern": "动词ない形＋ないで",
+      "lesson": "034",
+      "source_section": "文型",
+      "source_page": 120,
+      "ocr_evidence_coverage": 0.882
+    }
+  ],
+  "dialogues": [
+    {
+      "text": "甘いお菓子を食べたあとで、お茶を飲むと、おいしいんですよ。",
+      "lesson": "034",
+      "source_section": "会话"
+    },
+    {
+      "text": "まず右手でお茶碗を取って、左手に載せます。",
+      "lesson": "034",
+      "source_section": "会话"
+    },
+    {
+      "text": "じゃ、私がしたとおりに、してください。",
+      "lesson": "034",
+      "source_section": "会话"
+    }
+  ],
+  "exercises": [],
+  "training_candidates": [
+    {
+      "text": "先生が言ったとおりに、書きます。",
+      "label": "Vたとおりに",
+      "pattern": "Vたとおりに",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "034",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ごはんを食べたあとで、歯を磨きます。",
+      "label": "Vたあとで",
+      "pattern": "动词た形＋あとで",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "034",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "人がしたとおりに、何でもするんです。",
+      "label": "Vたとおりに",
+      "pattern": "Vたとおりに",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "034",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "説明書のとおりに、組み立ててください。",
+      "label": "Nのとおりに",
+      "pattern": "名词＋の＋とおりに",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "034",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "仕事のあとで、飲みに行きませんか。",
+      "label": "Nのあとで",
+      "pattern": "Nのあとで",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "034",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "友達の結婚式に何を着て行ったらいいですか。",
+      "label": "Vて",
+      "pattern": "Vて",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "034",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "日本では男の人は黒か紺のスーツを着て、白いネクタイをして行きます。",
+      "label": "VかV",
+      "pattern": "VかV",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "034",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "何もつけないで食べてください。",
+      "label": "Vないで",
+      "pattern": "Vないで",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "034",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "最近エレベーターに乗らないで、階段を使っているんです。",
+      "label": "Vないで",
+      "pattern": "Vないで",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "034",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "甘いお菓子を食べたあとで、お茶を飲むと、おいしいんですよ。",
+      "label": "Vたあとで",
+      "pattern": "动词た形＋あとで",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "034",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "まず右手でお茶碗を取って、左手に載せます。",
+      "label": "Vて",
+      "pattern": "Vて",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "034",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "じゃ、私がしたとおりに、してください。",
+      "label": "Vたとおりに",
+      "pattern": "Vたとおりに",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "034",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "コーヒーは砂糖を入れないで飲みます。",
+      "label": "Vないで",
+      "pattern": "动词ない形＋ないで",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "034",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    }
+  ],
+  "notes": [
+    "Local OCR + local Gemma first pass; review before teacher approval or ANN training.",
+    "Main textbook PDF pages 120-131.",
+    "Examples are limited to core pages and require at least 0.68 ordered OCR character coverage.",
+    "Rejected 0 ungrounded or non-core model example candidates."
+  ]
+}

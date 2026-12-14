@@ -27,3 +27,4 @@ data/materials/**/source.json
 /data/reports/curriculum_audit_*/
 /data/reports/model_compare/
 /data/review/model_compare_samples_*.csv
+evidence/minna2-page*.png

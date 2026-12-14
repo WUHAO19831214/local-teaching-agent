@@ -1,0 +1,565 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "048",
+  "title": "大家的日语 初级2 第二版 第48课 知识点整理",
+  "source_files": [
+    "data/imports/minna2/main/page_0296.txt",
+    "data/imports/minna2/main/page_0297.txt",
+    "data/imports/minna2/main/page_0298.txt",
+    "data/imports/minna2/main/page_0299.txt",
+    "data/imports/minna2/main/page_0300.txt",
+    "data/imports/minna2/main/page_0301.txt",
+    "data/imports/minna2/main/page_0302.txt",
+    "data/imports/minna2/main/page_0303.txt",
+    "data/imports/minna2/main/page_0304.txt",
+    "data/imports/minna2/main/page_0305.txt",
+    "data/imports/minna2/main/page_0306.txt",
+    "data/imports/minna2/main/page_0307.txt",
+    "reference/MinnaNoDS/minna-no-ds.yaml"
+  ],
+  "vocabulary": [
+    {
+      "word": "降ろします、下ろします",
+      "reading": "おろします",
+      "meaning": "放下，降低，卸下",
+      "part_of_speech": "动词",
+      "lesson": "048",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "届けます",
+      "reading": "とどけます",
+      "meaning": "交付，送达",
+      "part_of_speech": "动词",
+      "lesson": "048",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "世話を します",
+      "reading": "せわを します",
+      "meaning": "照顾，照料",
+      "part_of_speech": "词组",
+      "lesson": "048",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "録音します",
+      "reading": "ろくおんします",
+      "meaning": "录音",
+      "part_of_speech": "动词",
+      "lesson": "048",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "嫌［な］",
+      "reading": "いや［な］",
+      "meaning": "讨厌的，不愿意的",
+      "part_of_speech": "な形容词",
+      "lesson": "048",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "塾",
+      "reading": "じゅく",
+      "meaning": "补习班",
+      "part_of_speech": "名词",
+      "lesson": "048",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "生徒",
+      "reading": "せいと",
+      "meaning": "学生，学员",
+      "part_of_speech": "名词",
+      "lesson": "048",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ファイル",
+      "reading": "ファイル",
+      "meaning": "文件，文件夹，档案",
+      "part_of_speech": "名词",
+      "lesson": "048",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "自由に",
+      "reading": "じゆうに",
+      "meaning": "自由地",
+      "part_of_speech": "副词",
+      "lesson": "048",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～間",
+      "reading": "～かん",
+      "meaning": "～期间（时间段）",
+      "part_of_speech": "接尾词",
+      "lesson": "048",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "いい ことですね。",
+      "reading": "いい ことですね。",
+      "meaning": "那真是件好事啊。",
+      "part_of_speech": "寒暄语",
+      "lesson": "048",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "お忙しいですか。",
+      "reading": "おいそがしいですか。",
+      "meaning": "您忙吗？（对年长或地位高的人）",
+      "part_of_speech": "寒暄语",
+      "lesson": "048",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "営業",
+      "reading": "えいぎょう",
+      "meaning": "营业，销售",
+      "part_of_speech": "名词",
+      "lesson": "048",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "それまでに",
+      "reading": "それまでに",
+      "meaning": "在那之前",
+      "part_of_speech": "词组",
+      "lesson": "048",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "かまいません。",
+      "reading": "かまいません。",
+      "meaning": "没关系，可以。",
+      "part_of_speech": "寒暄语",
+      "lesson": "048",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "楽しみます",
+      "reading": "たのしみます",
+      "meaning": "享受，玩乐",
+      "part_of_speech": "动词",
+      "lesson": "048",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "親",
+      "reading": "おや",
+      "meaning": "父母，家长",
+      "part_of_speech": "名词",
+      "lesson": "048",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "小学生",
+      "reading": "しょうがくせい",
+      "meaning": "小学生",
+      "part_of_speech": "名词",
+      "lesson": "048",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "－パーセント",
+      "reading": "－パーセント",
+      "meaning": "～百分比",
+      "part_of_speech": "量词",
+      "lesson": "048",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "その 次",
+      "reading": "その つぎ",
+      "meaning": "下一次，接下来",
+      "part_of_speech": "词组",
+      "lesson": "048",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "習字",
+      "reading": "しゅうじ",
+      "meaning": "书法",
+      "part_of_speech": "名词",
+      "lesson": "048",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "普通の",
+      "reading": "ふつうの",
+      "meaning": "普通的，一般的",
+      "part_of_speech": "连体词",
+      "lesson": "048",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "使役",
+      "pattern": "五段动词：ます词干尾音改为同行あ段＋せます；一段动词：去ます＋させます",
+      "explanation": "表示让、命令或允许某人做某事。自动词使役句的动作主体通常用「を」，他动词使役句的动作主体用「に」；具体助词也受动词和句意影响。",
+      "examples": [
+        "息子をアメリカに留学させます。",
+        "娘にピアノを習わせます。",
+        "ええ、毎日子どもたちを1キロ走らせています。",
+        "ええ、柔道をしたいと言ったので、柔道教室に行かせています。",
+        "いい先生ですよ。生徒に好きな本を読ませて、自由に意見を言わせるんです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "048"
+    },
+    {
+      "label": "～させていただけませんか",
+      "pattern": "使役动词て形＋いただけませんか",
+      "explanation": "用使役的谦让形式请求对方允许自己做某事，是礼貌的许可请求表达。",
+      "examples": [
+        "すみません。しばらくここに車を止めさせていただけませんか。",
+        "あのう、来月7日から10日ほど休みを取らせていただけませんか。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "048"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "息子をアメリカに留学させます。",
+      "meaning": "我让儿子去美国留学。",
+      "label": "使役",
+      "pattern": "名词（人）＋を＋使役动词",
+      "lesson": "048",
+      "source_section": "文型",
+      "source_page": 296,
+      "ocr_evidence_coverage": 0.714
+    },
+    {
+      "sentence": "娘にピアノを習わせます。",
+      "meaning": "我让女儿学钢琴。",
+      "label": "使役",
+      "pattern": "名词（人）＋に＋名词＋を＋使役动词",
+      "lesson": "048",
+      "source_section": "文型",
+      "source_page": 296,
+      "ocr_evidence_coverage": 0.909
+    },
+    {
+      "sentence": "ええ、毎日子どもたちを1キロ走らせています。",
+      "meaning": "是的，每天让孩子们跑一公里。",
+      "label": "使役",
+      "pattern": "名词（人）＋を＋使役动词",
+      "lesson": "048",
+      "source_section": "例文",
+      "source_page": 296,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "あ、ちょっと待ってください。息子に駅まで送らせますから。",
+      "meaning": "啊，请稍等，我让儿子送您到车站。",
+      "label": "使役",
+      "pattern": "名词（人）＋に＋使役动词",
+      "lesson": "048",
+      "source_section": "例文",
+      "source_page": 296,
+      "ocr_evidence_coverage": 0.8
+    },
+    {
+      "sentence": "ハンス君は学校の勉強のほかに、何か習っていますか。",
+      "meaning": "汉斯除了学校的功课之外，还在学什么吗？",
+      "label": "例文",
+      "pattern": "使役形",
+      "lesson": "048",
+      "source_section": "例文",
+      "source_page": 296,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "ええ、柔道をしたいと言ったので、柔道教室に行かせています。",
+      "meaning": "是的，因为他说想学柔道，所以让他去柔道教室。",
+      "label": "使役",
+      "pattern": "名词（人）＋に＋使役动词",
+      "lesson": "048",
+      "source_section": "例文",
+      "source_page": 296,
+      "ocr_evidence_coverage": 0.923
+    },
+    {
+      "sentence": "いい先生ですよ。生徒に好きな本を読ませて、自由に意見を言わせるんです。",
+      "meaning": "是位好老师，让学生读喜欢的书，自由发表意见。",
+      "label": "使役",
+      "pattern": "名词（人）＋に＋名词＋を＋使役动词",
+      "lesson": "048",
+      "source_section": "例文",
+      "source_page": 296,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "すみません。しばらくここに車を止めさせていただけませんか。",
+      "meaning": "抱歉，能允许我把车在这里停一会儿吗？",
+      "label": "～させていただけませんか",
+      "pattern": "使役动词て形＋いただけませんか",
+      "lesson": "048",
+      "source_section": "例文",
+      "source_page": 296,
+      "ocr_evidence_coverage": 0.963
+    },
+    {
+      "sentence": "課長、今お忙しいですか。",
+      "meaning": "科长，您现在忙吗？",
+      "label": "お忙しいですか",
+      "pattern": "お＋い形容词词干＋です",
+      "lesson": "048",
+      "source_section": "会话",
+      "source_page": 297,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "あのう、来月7日から10日ほど休みを取らせていただけませんか。",
+      "meaning": "请问，能允许我从下个月7日起休息十天左右吗？",
+      "label": "～させていただけませんか",
+      "pattern": "使役动词て形＋いただけませんか",
+      "lesson": "048",
+      "source_section": "会话",
+      "source_page": 297,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "それまでに帰れますね。",
+      "meaning": "在那之前能回来吧。",
+      "label": "时间状语",
+      "pattern": "それまでに",
+      "lesson": "048",
+      "source_section": "会话",
+      "source_page": 297,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "じゃ、かまいませんよ。楽しんで来てください。",
+      "meaning": "那没关系，祝你玩得开心。",
+      "label": "会话",
+      "pattern": "かまいません。",
+      "lesson": "048",
+      "source_section": "会话",
+      "source_page": 297,
+      "ocr_evidence_coverage": 0.947
+    },
+    {
+      "sentence": "ちょっとお願いがあるんですが……。",
+      "meaning": "我有点事想拜托您……",
+      "label": "会话",
+      "pattern": "",
+      "lesson": "048",
+      "source_section": "会话",
+      "source_page": 297,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "実はアメリカの友達が結婚するんです。",
+      "meaning": "其实是我美国的朋友要结婚。",
+      "label": "会话",
+      "pattern": "",
+      "lesson": "048",
+      "source_section": "会话",
+      "source_page": 297,
+      "ocr_evidence_coverage": 1.0
+    }
+  ],
+  "dialogues": [
+    {
+      "text": "課長、今お忙しいですか。",
+      "lesson": "048",
+      "source_section": "会话"
+    },
+    {
+      "text": "あのう、来月7日から10日ほど休みを取らせていただけませんか。",
+      "lesson": "048",
+      "source_section": "会话"
+    },
+    {
+      "text": "それまでに帰れますね。",
+      "lesson": "048",
+      "source_section": "会话"
+    },
+    {
+      "text": "じゃ、かまいませんよ。楽しんで来てください。",
+      "lesson": "048",
+      "source_section": "会话"
+    },
+    {
+      "text": "ちょっとお願いがあるんですが……。",
+      "lesson": "048",
+      "source_section": "会话"
+    },
+    {
+      "text": "実はアメリカの友達が結婚するんです。",
+      "lesson": "048",
+      "source_section": "会话"
+    }
+  ],
+  "exercises": [],
+  "training_candidates": [
+    {
+      "text": "息子をアメリカに留学させます。",
+      "label": "使役",
+      "pattern": "名词（人）＋を＋使役动词",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "048",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "娘にピアノを習わせます。",
+      "label": "使役",
+      "pattern": "名词（人）＋に＋名词＋を＋使役动词",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "048",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ええ、毎日子どもたちを1キロ走らせています。",
+      "label": "使役",
+      "pattern": "名词（人）＋を＋使役动词",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "048",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "あ、ちょっと待ってください。息子に駅まで送らせますから。",
+      "label": "使役",
+      "pattern": "名词（人）＋に＋使役动词",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "048",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ハンス君は学校の勉強のほかに、何か習っていますか。",
+      "label": "例文",
+      "pattern": "使役形",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "048",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ええ、柔道をしたいと言ったので、柔道教室に行かせています。",
+      "label": "使役",
+      "pattern": "名词（人）＋に＋使役动词",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "048",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "いい先生ですよ。生徒に好きな本を読ませて、自由に意見を言わせるんです。",
+      "label": "使役",
+      "pattern": "名词（人）＋に＋名词＋を＋使役动词",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "048",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "すみません。しばらくここに車を止めさせていただけませんか。",
+      "label": "～させていただけませんか",
+      "pattern": "使役动词て形＋いただけませんか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "048",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "課長、今お忙しいですか。",
+      "label": "お忙しいですか",
+      "pattern": "お＋い形容词词干＋です",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "048",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "あのう、来月7日から10日ほど休みを取らせていただけませんか。",
+      "label": "～させていただけませんか",
+      "pattern": "使役动词て形＋いただけませんか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "048",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "それまでに帰れますね。",
+      "label": "时间状语",
+      "pattern": "それまでに",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "048",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "じゃ、かまいませんよ。楽しんで来てください。",
+      "label": "会话",
+      "pattern": "かまいません。",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "048",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ちょっとお願いがあるんですが……。",
+      "label": "会话",
+      "pattern": "",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "048",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "実はアメリカの友達が結婚するんです。",
+      "label": "会话",
+      "pattern": "",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "048",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    }
+  ],
+  "notes": [
+    "Local OCR + local Gemma first pass; review before teacher approval or ANN training.",
+    "Main textbook PDF pages 296-307.",
+    "Examples are limited to core pages and require at least 0.68 ordered OCR character coverage.",
+    "Rejected 12 ungrounded or non-core model example candidates."
+  ]
+}

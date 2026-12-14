@@ -1,0 +1,680 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "036",
+  "title": "第36課 语法点与例句整理",
+  "source_files": [
+    "data/imports/minna2/main/page_0148.txt",
+    "data/imports/minna2/main/page_0149.txt",
+    "data/imports/minna2/main/page_0150.txt",
+    "data/imports/minna2/main/page_0151.txt",
+    "data/imports/minna2/main/page_0152.txt",
+    "data/imports/minna2/main/page_0153.txt",
+    "data/imports/minna2/main/page_0154.txt",
+    "data/imports/minna2/main/page_0155.txt",
+    "data/imports/minna2/main/page_0156.txt",
+    "data/imports/minna2/main/page_0157.txt",
+    "data/imports/minna2/main/page_0158.txt",
+    "data/imports/minna2/main/page_0159.txt",
+    "reference/MinnaNoDS/minna-no-ds.yaml"
+  ],
+  "vocabulary": [
+    {
+      "word": "あいます［事故に～］",
+      "reading": "あいます［じこに～］",
+      "meaning": "遭遇（事故）",
+      "part_of_speech": "动词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "貯金します",
+      "reading": "ちょきんします",
+      "meaning": "存钱；储蓄",
+      "part_of_speech": "动词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "過ぎます［７時を～］",
+      "reading": "すぎます［７じを～］",
+      "meaning": "超过；过（时间）",
+      "part_of_speech": "动词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "慣れます［仕事に～］",
+      "reading": "なれます［しごとに～］",
+      "meaning": "习惯；适应",
+      "part_of_speech": "动词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "腐ります［食べ物が～］",
+      "reading": "くさります［たべものが～］",
+      "meaning": "腐烂",
+      "part_of_speech": "动词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "剣道",
+      "reading": "けんどう",
+      "meaning": "剑道",
+      "part_of_speech": "名词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "柔道",
+      "reading": "じゅうどう",
+      "meaning": "柔道",
+      "part_of_speech": "名词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ラッシュ",
+      "reading": "ラッシュ",
+      "meaning": "高峰时段",
+      "part_of_speech": "名词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "宇宙",
+      "reading": "うちゅう",
+      "meaning": "宇宙",
+      "part_of_speech": "名词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "曲",
+      "reading": "きょく",
+      "meaning": "曲子",
+      "part_of_speech": "名词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "毎週",
+      "reading": "まいしゅう",
+      "meaning": "每周",
+      "part_of_speech": "时间副词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "毎月",
+      "reading": "まいつき",
+      "meaning": "每月",
+      "part_of_speech": "时间副词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "毎年",
+      "reading": "まいとし（まいねん）",
+      "meaning": "每年",
+      "part_of_speech": "时间副词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "このごろ",
+      "reading": "このごろ",
+      "meaning": "最近；这段时间",
+      "part_of_speech": "时间副词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "やっと",
+      "reading": "やっと",
+      "meaning": "终于",
+      "part_of_speech": "副词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "かなり",
+      "reading": "かなり",
+      "meaning": "相当；颇为",
+      "part_of_speech": "副词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "必ず",
+      "reading": "かならず",
+      "meaning": "务必；一定",
+      "part_of_speech": "副词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "絶対に",
+      "reading": "ぜったいに",
+      "meaning": "绝对地",
+      "part_of_speech": "副词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "上手に",
+      "reading": "じょうずに",
+      "meaning": "熟练地；巧妙地",
+      "part_of_speech": "副词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "できるだけ",
+      "reading": "できるだけ",
+      "meaning": "尽可能地",
+      "part_of_speech": "副词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ほとんど",
+      "reading": "ほとんど",
+      "meaning": "几乎全部（肯定句）；很少（否定句）",
+      "part_of_speech": "副词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ショパン",
+      "reading": "ショパン",
+      "meaning": "肖邦（波兰音乐家）",
+      "part_of_speech": "专有名词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "お客様",
+      "reading": "おきゃくさま",
+      "meaning": "客人；顾客",
+      "part_of_speech": "名词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "特別［な］",
+      "reading": "とくべつ［な］",
+      "meaning": "特别的",
+      "part_of_speech": "な形容词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "して いらっしゃいます",
+      "reading": "して いらっしゃいます",
+      "meaning": "正在做（尊敬语）",
+      "part_of_speech": "词组",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "水泳",
+      "reading": "すいえい",
+      "meaning": "游泳",
+      "part_of_speech": "名词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "違います",
+      "reading": "ちがいます",
+      "meaning": "不同",
+      "part_of_speech": "动词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "使って いらっしゃるんですね。",
+      "reading": "つかって いらっしゃるんですね。",
+      "meaning": "正在使用（尊敬语）",
+      "part_of_speech": "词组",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "チャレンジします",
+      "reading": "チャレンジします",
+      "meaning": "挑战",
+      "part_of_speech": "动词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "気持ち",
+      "reading": "きもち",
+      "meaning": "心情；精神",
+      "part_of_speech": "名词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "乗り物",
+      "reading": "のりもの",
+      "meaning": "交通工具",
+      "part_of_speech": "名词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ー世紀",
+      "reading": "ーせいき",
+      "meaning": "-世纪",
+      "part_of_speech": "接尾词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "遠く",
+      "reading": "とおく",
+      "meaning": "远处",
+      "part_of_speech": "名词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "珍しい",
+      "reading": "めずらしい",
+      "meaning": "稀有的；罕见的",
+      "part_of_speech": "い形容词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "汽車",
+      "reading": "きしゃ",
+      "meaning": "火车",
+      "part_of_speech": "名词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "汽船",
+      "reading": "きせん",
+      "meaning": "蒸汽船",
+      "part_of_speech": "名词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "大勢の ～",
+      "reading": "おおぜいの ～",
+      "meaning": "许多（人）",
+      "part_of_speech": "词组",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "運びます",
+      "reading": "はこびます",
+      "meaning": "搬运；运输",
+      "part_of_speech": "动词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "利用します",
+      "reading": "りようします",
+      "meaning": "利用；使用",
+      "part_of_speech": "动词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "自由に",
+      "reading": "じゆうに",
+      "meaning": "自由地",
+      "part_of_speech": "副词",
+      "lesson": "036",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "〜ように なります",
+      "pattern": "动词字典形／ない形＋ようになります",
+      "explanation": "表示状态变化。接可能动词、「わかります」「見えます」等时，表示从不能变为能；也可表示养成以前没有的习惯。",
+      "examples": [
+        "やっと自転車に乗れるようになりました。",
+        "ショパンの曲が弾けるようになりましたか。",
+        "最近500メートル泳げるようになりました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "036"
+    },
+    {
+      "label": "〜ように して います",
+      "pattern": "动词字典形／ない形＋ようにしています",
+      "explanation": "表示注意坚持不断地进行或避免某一行动。",
+      "examples": [
+        "毎日日記を書くようにしています。",
+        "できるだけ食べないようにしているんです。",
+        "毎日運動するようにしています。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "036"
+    },
+    {
+      "label": "～ようにしてください",
+      "pattern": "动词字典形／ない形＋ようにしてください",
+      "explanation": "请求对方注意使某行动得以进行或避免某行动，属于间接、较礼貌的请求；不用于要求对方当场做某事。",
+      "examples": [
+        "絶対に遅れないようにしてください。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "036"
+    },
+    {
+      "label": "～ように（目的）",
+      "pattern": "非意志动词字典形／可能动词字典形／动词ない形＋ように",
+      "explanation": "表示以前面的状态为目标，进行后面的动作。「ように」前使用可能动词等非意志动词的字典形或动词否定形。",
+      "examples": [
+        "速く泳げるように、毎日練習しています。",
+        "知らないことばがあったら、すぐ調べられるように、持っているんです。",
+        "ごみの日です。忘れないように、付けてあるんです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "036"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "速く泳げるように、毎日練習しています。",
+      "meaning": "为了能游得快，我每天都在练习。",
+      "label": "～ように（目的）",
+      "pattern": "动词字典形／ない形＋ように",
+      "lesson": "036",
+      "source_section": "文型",
+      "source_page": 148,
+      "ocr_evidence_coverage": 0.824
+    },
+    {
+      "sentence": "やっと自転車に乗れるようになりました。",
+      "meaning": "我终于会骑自行车了。",
+      "label": "〜ように なります",
+      "pattern": "文型",
+      "lesson": "036",
+      "source_section": "文型",
+      "source_page": 148,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "毎日日記を書くようにしています。",
+      "meaning": "我注意坚持每天写日记。",
+      "label": "〜ように して います",
+      "pattern": "文型",
+      "lesson": "036",
+      "source_section": "文型",
+      "source_page": 148,
+      "ocr_evidence_coverage": 0.933
+    },
+    {
+      "sentence": "ショパンの曲が弾けるようになりましたか。",
+      "meaning": "你学会弹肖邦的曲子了吗？",
+      "label": "〜ように なります",
+      "pattern": "例文",
+      "lesson": "036",
+      "source_section": "例文",
+      "source_page": 148,
+      "ocr_evidence_coverage": 0.947
+    },
+    {
+      "sentence": "できるだけ食べないようにしているんです。",
+      "meaning": "我尽量注意不吃甜食。",
+      "label": "〜ないように して います",
+      "pattern": "例文",
+      "lesson": "036",
+      "source_section": "例文",
+      "source_page": 148,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "絶対に遅れないようにしてください。",
+      "meaning": "请务必注意不要迟到。",
+      "label": "〜ように して ください",
+      "pattern": "例文",
+      "lesson": "036",
+      "source_section": "例文",
+      "source_page": 148,
+      "ocr_evidence_coverage": 0.875
+    },
+    {
+      "sentence": "何か特別なことをしていらっしゃいますか。",
+      "meaning": "您正在做什么特别的事情吗？",
+      "label": "〜て いらっしゃいます",
+      "pattern": "会话",
+      "lesson": "036",
+      "source_section": "会话",
+      "source_page": 149,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "毎日運動するようにしています。",
+      "meaning": "我注意坚持每天运动。",
+      "label": "〜ように して います",
+      "pattern": "会话",
+      "lesson": "036",
+      "source_section": "会话",
+      "source_page": 149,
+      "ocr_evidence_coverage": 0.714
+    },
+    {
+      "sentence": "最近500メートル泳げるようになりました。",
+      "meaning": "最近我能游500米了。",
+      "label": "〜ように なります",
+      "pattern": "会话",
+      "lesson": "036",
+      "source_section": "会话",
+      "source_page": 149,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "毎日違う料理を作るようにしています。",
+      "meaning": "我注意每天做不同的菜。",
+      "label": "〜ように して います",
+      "pattern": "会话",
+      "lesson": "036",
+      "source_section": "会话",
+      "source_page": 149,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "知らないことばがあったら、すぐ調べられるように、持っているんです。",
+      "meaning": "为了遇到不认识的词时能马上查，我带着它。",
+      "label": "～ように（目的）",
+      "pattern": "动词字典形＋ように",
+      "lesson": "036",
+      "source_section": "例文",
+      "source_page": 148,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "ごみの日です。忘れないように、付けてあるんです。",
+      "meaning": "是扔垃圾的日子。为了不忘记，我做了记号。",
+      "label": "～ように（目的）",
+      "pattern": "动词ない形＋ように",
+      "lesson": "036",
+      "source_section": "例文",
+      "source_page": 148,
+      "ocr_evidence_coverage": 1.0
+    }
+  ],
+  "dialogues": [
+    {
+      "text": "何か特別なことをしていらっしゃいますか。",
+      "lesson": "036",
+      "source_section": "会话"
+    },
+    {
+      "text": "毎日運動するようにしています。",
+      "lesson": "036",
+      "source_section": "会话"
+    },
+    {
+      "text": "最近500メートル泳げるようになりました。",
+      "lesson": "036",
+      "source_section": "会话"
+    },
+    {
+      "text": "毎日違う料理を作るようにしています。",
+      "lesson": "036",
+      "source_section": "会话"
+    }
+  ],
+  "exercises": [],
+  "training_candidates": [
+    {
+      "text": "速く泳げるように、毎日練習しています。",
+      "label": "～ように（目的）",
+      "pattern": "动词字典形／ない形＋ように",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "036",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "やっと自転車に乗れるようになりました。",
+      "label": "〜ように なります",
+      "pattern": "文型",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "036",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "毎日日記を書くようにしています。",
+      "label": "〜ように して います",
+      "pattern": "文型",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "036",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ショパンの曲が弾けるようになりましたか。",
+      "label": "〜ように なります",
+      "pattern": "例文",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "036",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "できるだけ食べないようにしているんです。",
+      "label": "〜ないように して います",
+      "pattern": "例文",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "036",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "絶対に遅れないようにしてください。",
+      "label": "〜ように して ください",
+      "pattern": "例文",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "036",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "何か特別なことをしていらっしゃいますか。",
+      "label": "〜て いらっしゃいます",
+      "pattern": "会话",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "036",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "毎日運動するようにしています。",
+      "label": "〜ように して います",
+      "pattern": "会话",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "036",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "最近500メートル泳げるようになりました。",
+      "label": "〜ように なります",
+      "pattern": "会话",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "036",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "毎日違う料理を作るようにしています。",
+      "label": "〜ように して います",
+      "pattern": "会话",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "036",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "知らないことばがあったら、すぐ調べられるように、持っているんです。",
+      "label": "～ように（目的）",
+      "pattern": "动词字典形＋ように",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "036",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ごみの日です。忘れないように、付けてあるんです。",
+      "label": "～ように（目的）",
+      "pattern": "动词ない形＋ように",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "036",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    }
+  ],
+  "notes": [
+    "Local OCR + local Gemma first pass; review before teacher approval or ANN training.",
+    "Main textbook PDF pages 148-159.",
+    "Examples are limited to core pages and require at least 0.68 ordered OCR character coverage.",
+    "Rejected 2 ungrounded or non-core model example candidates."
+  ]
+}

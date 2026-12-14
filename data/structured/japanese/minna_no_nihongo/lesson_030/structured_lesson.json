@@ -1,0 +1,691 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "030",
+  "title": "大家的日语 初级2 第二版 第30课 学习内容整理",
+  "source_files": [
+    "data/imports/minna2/main/page_0070.txt",
+    "data/imports/minna2/main/page_0071.txt",
+    "data/imports/minna2/main/page_0072.txt",
+    "data/imports/minna2/main/page_0073.txt",
+    "data/imports/minna2/main/page_0074.txt",
+    "data/imports/minna2/main/page_0075.txt",
+    "data/imports/minna2/main/page_0076.txt",
+    "data/imports/minna2/main/page_0077.txt",
+    "data/imports/minna2/main/page_0078.txt",
+    "data/imports/minna2/main/page_0079.txt",
+    "data/imports/minna2/main/page_0080.txt",
+    "data/imports/minna2/main/page_0081.txt",
+    "data/imports/minna2/main/page_0082.txt",
+    "data/imports/minna2/main/page_0083.txt",
+    "reference/MinnaNoDS/minna-no-ds.yaml"
+  ],
+  "vocabulary": [
+    {
+      "word": "はります",
+      "reading": "はります",
+      "meaning": "张贴，粘贴",
+      "part_of_speech": "动词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "掛けます",
+      "reading": "かけます",
+      "meaning": "挂，悬挂",
+      "part_of_speech": "动词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "飾ります",
+      "reading": "かざります",
+      "meaning": "展示，装饰",
+      "part_of_speech": "动词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "並べます",
+      "reading": "ならべます",
+      "meaning": "排列，摆放",
+      "part_of_speech": "动词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "植えます",
+      "reading": "うえます",
+      "meaning": "种植",
+      "part_of_speech": "动词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "戻します",
+      "reading": "もどします",
+      "meaning": "归还，放回",
+      "part_of_speech": "动词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "まとめます",
+      "reading": "まとめます",
+      "meaning": "整理，收纳",
+      "part_of_speech": "动词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "しまいます",
+      "reading": "しまいます",
+      "meaning": "收起来，放好",
+      "part_of_speech": "动词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "決めます",
+      "reading": "きめます",
+      "meaning": "决定",
+      "part_of_speech": "动词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "予習します",
+      "reading": "よしゅうします",
+      "meaning": "预习",
+      "part_of_speech": "动词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "復習します",
+      "reading": "ふくしゅうします",
+      "meaning": "复习",
+      "part_of_speech": "动词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "そのままに します",
+      "reading": "そのままに します",
+      "meaning": "保持原样",
+      "part_of_speech": "动词词组",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "授業",
+      "reading": "じゅぎょう",
+      "meaning": "课程",
+      "part_of_speech": "名词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "講義",
+      "reading": "こうぎ",
+      "meaning": "讲座",
+      "part_of_speech": "名词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ミーティング",
+      "reading": "ミーティング",
+      "meaning": "会议",
+      "part_of_speech": "名词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "予定",
+      "reading": "よてい",
+      "meaning": "计划，日程",
+      "part_of_speech": "名词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "お知らせ",
+      "reading": "おしらせ",
+      "meaning": "通知",
+      "part_of_speech": "名词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ガイドブック",
+      "reading": "ガイドブック",
+      "meaning": "旅游指南",
+      "part_of_speech": "名词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "カレンダー",
+      "reading": "カレンダー",
+      "meaning": "日历",
+      "part_of_speech": "名词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ポスター",
+      "reading": "ポスター",
+      "meaning": "海报",
+      "part_of_speech": "名词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "予定表",
+      "reading": "よていひょう",
+      "meaning": "日程表",
+      "part_of_speech": "名词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ごみ箱",
+      "reading": "ごみばこ",
+      "meaning": "垃圾桶",
+      "part_of_speech": "名词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "人形",
+      "reading": "にんぎょう",
+      "meaning": "人偶",
+      "part_of_speech": "名词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "花瓶",
+      "reading": "かびん",
+      "meaning": "花瓶",
+      "part_of_speech": "名词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "鏡",
+      "reading": "かがみ",
+      "meaning": "镜子",
+      "part_of_speech": "名词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "引き出し",
+      "reading": "ひきだし",
+      "meaning": "抽屉",
+      "part_of_speech": "名词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "玄関",
+      "reading": "げんかん",
+      "meaning": "玄关，入口",
+      "part_of_speech": "名词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "廊下",
+      "reading": "ろうか",
+      "meaning": "走廊",
+      "part_of_speech": "名词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "壁",
+      "reading": "かべ",
+      "meaning": "墙壁",
+      "part_of_speech": "名词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "池",
+      "reading": "いけ",
+      "meaning": "池塘",
+      "part_of_speech": "名词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "元の 所",
+      "reading": "もとの ところ",
+      "meaning": "原来的地方",
+      "part_of_speech": "名词词组",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "周り",
+      "reading": "まわり",
+      "meaning": "周围，附近",
+      "part_of_speech": "名词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "真ん中",
+      "reading": "まんなか",
+      "meaning": "中央",
+      "part_of_speech": "名词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "隅",
+      "reading": "すみ",
+      "meaning": "角落",
+      "part_of_speech": "名词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "まだ",
+      "reading": "まだ",
+      "meaning": "仍然，还",
+      "part_of_speech": "副词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "リュック",
+      "reading": "リュック",
+      "meaning": "背包",
+      "part_of_speech": "名词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "非常袋",
+      "reading": "ひじょうぶくろ",
+      "meaning": "应急包",
+      "part_of_speech": "名词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "非常時",
+      "reading": "ひじょうじ",
+      "meaning": "紧急情况",
+      "part_of_speech": "名词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "生活します",
+      "reading": "せいかつします",
+      "meaning": "生活",
+      "part_of_speech": "动词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "懐中電灯",
+      "reading": "かいちゅうでんとう",
+      "meaning": "手电筒",
+      "part_of_speech": "名词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～とか、～とか",
+      "reading": "～とか、～とか",
+      "meaning": "等等，之类的",
+      "part_of_speech": "助词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "丸い",
+      "reading": "まるい",
+      "meaning": "圆形的",
+      "part_of_speech": "い形容词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ある ～",
+      "reading": "ある ～",
+      "meaning": "某个～",
+      "part_of_speech": "连体词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "夢を 見ます",
+      "reading": "ゆめを みます",
+      "meaning": "做梦",
+      "part_of_speech": "词组",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "うれしい",
+      "reading": "うれしい",
+      "meaning": "高兴的，开心的",
+      "part_of_speech": "い形容词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "嫌［な］",
+      "reading": "いや［な］",
+      "meaning": "令人讨厌的，不愉快的",
+      "part_of_speech": "な形容词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "すると",
+      "reading": "すると",
+      "meaning": "然后，接着",
+      "part_of_speech": "接续词",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "目が 覚めます",
+      "reading": "めが さめます",
+      "meaning": "醒来",
+      "part_of_speech": "词组",
+      "lesson": "030",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "Vてあります",
+      "pattern": "动词て形 + あります",
+      "explanation": "表示某行为的结果仍然存在。用于他动词，强调状态的持续存在。",
+      "examples": [
+        "交番に町の地図がはってあります。",
+        "壁に花や動物の絵がかいてあるんです。",
+        "大きいリュックが置いてありますね。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "030"
+    },
+    {
+      "label": "Vておきます",
+      "pattern": "动词て形 + おきます",
+      "explanation": "表示为了将来某个时间点或目的，提前完成必要的动作或采取的措施。",
+      "examples": [
+        "旅行のまえに、インターネットでいろいろ調べておきます。",
+        "はさみを使ったら、元の所に戻しておいてください。",
+        "わたしも準備しておかないと。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "030"
+    },
+    {
+      "label": "まだ〜ています",
+      "pattern": "まだ + 动词て形 + います",
+      "explanation": "表示动作或状态仍在继续，强调“还”在进行。",
+      "examples": [
+        "まだ使っていますから。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "030"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "交番に町の地図がはってあります。",
+      "meaning": "派出所里贴着街区地图。",
+      "label": "Vてあります",
+      "pattern": "Vてあります",
+      "lesson": "030",
+      "source_section": "文型",
+      "source_page": 70,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "旅行のまえに、インターネットでいろいろ調べておきます。",
+      "meaning": "去旅行之前，我先在互联网上查阅一些资料。",
+      "label": "Vておきます",
+      "pattern": "Vておきます",
+      "lesson": "030",
+      "source_section": "文型",
+      "source_page": 70,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "はさみを使ったら、元の所に戻しておいてください。",
+      "meaning": "剪刀用完之后，请放回原处。",
+      "label": "Vておきます",
+      "pattern": "Vておきます",
+      "lesson": "030",
+      "source_section": "例文",
+      "source_page": 70,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "資料を片づけてもいいですか。",
+      "meaning": "我可以把资料收拾一下吗？",
+      "label": "许可请求",
+      "pattern": "～てもいいですか",
+      "lesson": "030",
+      "source_section": "例文",
+      "source_page": 70,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "大きいリュックが置いてありますね。",
+      "meaning": "放着一个大的背包呢。",
+      "label": "Vてあります",
+      "pattern": "Vてあります",
+      "lesson": "030",
+      "source_section": "会话",
+      "source_page": 71,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "非常時に使う物を入れておく袋です。",
+      "meaning": "是装入紧急时期用品的袋子。",
+      "label": "非常袋",
+      "pattern": "～ておく",
+      "lesson": "030",
+      "source_section": "会话",
+      "source_page": 71,
+      "ocr_evidence_coverage": 0.938
+    },
+    {
+      "sentence": "わたしも準備しておかないと。",
+      "meaning": "我也得事先准备一下。",
+      "label": "Vておきます",
+      "pattern": "～ておく",
+      "lesson": "030",
+      "source_section": "会话",
+      "source_page": 71,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "電気やガスが止まっても、3日ぐらい生活できる物が入れてあるんです。",
+      "meaning": "里面装着即使停电停气，也能维持三天左右生活的物品。",
+      "label": "Vてあります",
+      "pattern": "Vてあります",
+      "lesson": "030",
+      "source_section": "会话",
+      "source_page": 71,
+      "ocr_evidence_coverage": 0.968
+    },
+    {
+      "sentence": "壁に花や動物の絵がかいてあるんです。",
+      "meaning": "墙上画着花和动物。",
+      "label": "Vてあります",
+      "pattern": "Vてあります",
+      "lesson": "030",
+      "source_section": "例文",
+      "source_page": 70,
+      "ocr_evidence_coverage": 0.941
+    },
+    {
+      "sentence": "まだ使っていますから。",
+      "meaning": "还在用呢。",
+      "label": "まだ～ています",
+      "pattern": "まだ～ています",
+      "lesson": "030",
+      "source_section": "例文",
+      "source_page": 70,
+      "ocr_evidence_coverage": 1.0
+    }
+  ],
+  "dialogues": [
+    {
+      "text": "大きいリュックが置いてありますね。",
+      "lesson": "030",
+      "source_section": "会话"
+    },
+    {
+      "text": "非常時に使う物を入れておく袋です。",
+      "lesson": "030",
+      "source_section": "会话"
+    },
+    {
+      "text": "わたしも準備しておかないと。",
+      "lesson": "030",
+      "source_section": "会话"
+    },
+    {
+      "text": "電気やガスが止まっても、3日ぐらい生活できる物が入れてあるんです。",
+      "lesson": "030",
+      "source_section": "会话"
+    }
+  ],
+  "exercises": [],
+  "training_candidates": [
+    {
+      "text": "交番に町の地図がはってあります。",
+      "label": "Vてあります",
+      "pattern": "Vてあります",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "030",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "旅行のまえに、インターネットでいろいろ調べておきます。",
+      "label": "Vておきます",
+      "pattern": "Vておきます",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "030",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "はさみを使ったら、元の所に戻しておいてください。",
+      "label": "Vておきます",
+      "pattern": "Vておきます",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "030",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "資料を片づけてもいいですか。",
+      "label": "许可请求",
+      "pattern": "～てもいいですか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "030",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "大きいリュックが置いてありますね。",
+      "label": "Vてあります",
+      "pattern": "Vてあります",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "030",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "非常時に使う物を入れておく袋です。",
+      "label": "非常袋",
+      "pattern": "～ておく",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "030",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "わたしも準備しておかないと。",
+      "label": "Vておきます",
+      "pattern": "～ておく",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "030",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "電気やガスが止まっても、3日ぐらい生活できる物が入れてあるんです。",
+      "label": "Vてあります",
+      "pattern": "Vてあります",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "030",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "壁に花や動物の絵がかいてあるんです。",
+      "label": "Vてあります",
+      "pattern": "Vてあります",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "030",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "まだ使っていますから。",
+      "label": "まだ～ています",
+      "pattern": "まだ～ています",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "030",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    }
+  ],
+  "notes": [
+    "Local OCR + local Gemma first pass; review before teacher approval or ANN training.",
+    "Main textbook PDF pages 70-83.",
+    "Examples are limited to core pages and require at least 0.68 ordered OCR character coverage.",
+    "Rejected 3 ungrounded or non-core model example candidates."
+  ]
+}

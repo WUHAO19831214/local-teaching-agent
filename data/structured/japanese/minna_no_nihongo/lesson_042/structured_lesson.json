@@ -1,0 +1,884 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "042",
+  "title": "第42課 语法点与例句整理",
+  "source_files": [
+    "data/imports/minna2/main/page_0222.txt",
+    "data/imports/minna2/main/page_0223.txt",
+    "data/imports/minna2/main/page_0224.txt",
+    "data/imports/minna2/main/page_0225.txt",
+    "data/imports/minna2/main/page_0226.txt",
+    "data/imports/minna2/main/page_0227.txt",
+    "data/imports/minna2/main/page_0228.txt",
+    "data/imports/minna2/main/page_0229.txt",
+    "data/imports/minna2/main/page_0230.txt",
+    "data/imports/minna2/main/page_0231.txt",
+    "data/imports/minna2/main/page_0232.txt",
+    "data/imports/minna2/main/page_0233.txt",
+    "reference/MinnaNoDS/minna-no-ds.yaml"
+  ],
+  "vocabulary": [
+    {
+      "word": "包みます",
+      "reading": "つつみます",
+      "meaning": "包裹，包起来",
+      "part_of_speech": "动词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "沸かします",
+      "reading": "わかします",
+      "meaning": "煮沸",
+      "part_of_speech": "动词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "混ぜます",
+      "reading": "まぜます",
+      "meaning": "混合，搅拌",
+      "part_of_speech": "动词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "計算します",
+      "reading": "けいさんします",
+      "meaning": "计算",
+      "part_of_speech": "动词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "並びます",
+      "reading": "ならびます",
+      "meaning": "排队，排列",
+      "part_of_speech": "动词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "丈夫［な］",
+      "reading": "じょうぶ［な］",
+      "meaning": "结实的，耐用的；健康的",
+      "part_of_speech": "な形容词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "アパート",
+      "reading": "アパート",
+      "meaning": "公寓",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "弁護士",
+      "reading": "べんごし",
+      "meaning": "律师",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "音楽家",
+      "reading": "おんがくか",
+      "meaning": "音乐家",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "子どもたち",
+      "reading": "こどもたち",
+      "meaning": "孩子们",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "自然",
+      "reading": "しぜん",
+      "meaning": "自然",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "教育",
+      "reading": "きょういく",
+      "meaning": "教育",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "文化",
+      "reading": "ぶんか",
+      "meaning": "文化",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "社会",
+      "reading": "しゃかい",
+      "meaning": "社会",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "政治",
+      "reading": "せいじ",
+      "meaning": "政治",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "法律",
+      "reading": "ほうりつ",
+      "meaning": "法律",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "戦争",
+      "reading": "せんそう",
+      "meaning": "战争",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "平和",
+      "reading": "へいわ",
+      "meaning": "和平",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "目的",
+      "reading": "もくてき",
+      "meaning": "目的",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "論文",
+      "reading": "ろんぶん",
+      "meaning": "论文",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "楽しみ",
+      "reading": "たのしみ",
+      "meaning": "乐趣，期待",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ミキサー",
+      "reading": "ミキサー",
+      "meaning": "搅拌机，料理机",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "やかん",
+      "reading": "やかん",
+      "meaning": "水壶",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ふた",
+      "reading": "ふた",
+      "meaning": "盖子，锅盖",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "栓抜き",
+      "reading": "せんぬき",
+      "meaning": "开瓶器",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "缶切",
+      "reading": "かんきり",
+      "meaning": "开罐器",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "缶詰",
+      "reading": "かんづめ",
+      "meaning": "罐头",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "のし袋",
+      "reading": "のしぶくろ",
+      "meaning": "礼金袋，礼签信封",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ふろしき",
+      "reading": "ふろしき",
+      "meaning": "包袱皮，包裹布",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "そろばん",
+      "reading": "そろばん",
+      "meaning": "算盘",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "体温計",
+      "reading": "たいおんけい",
+      "meaning": "体温计",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "材料",
+      "reading": "ざいりょう",
+      "meaning": "材料，原料",
+      "part_of_speech": "词组",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ある ～",
+      "reading": "ある ～",
+      "meaning": "某一～，某个～",
+      "part_of_speech": "连体词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "一生懸命",
+      "reading": "いっしょうけんめい",
+      "meaning": "努力地，拼命地",
+      "part_of_speech": "副词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "なぜ",
+      "reading": "なぜ",
+      "meaning": "为什么",
+      "part_of_speech": "副词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "どのくらい",
+      "reading": "どのくらい",
+      "meaning": "多少，多久，多大程度",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "国連",
+      "reading": "こくれん",
+      "meaning": "联合国",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "エリーゼの ために",
+      "reading": "エリーゼの ために",
+      "meaning": "《致爱丽丝》",
+      "part_of_speech": "曲名",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ベートーベン",
+      "reading": "ベートーベン",
+      "meaning": "贝多芬",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "こどもニュース",
+      "reading": "こどもニュース",
+      "meaning": "儿童新闻（节目）",
+      "part_of_speech": "动词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "出ます［ボーナスが～］",
+      "reading": "でます［ボーナスが～］",
+      "meaning": "发放（奖金）",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "半分",
+      "reading": "はんぶん",
+      "meaning": "一半",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ローン",
+      "reading": "ローン",
+      "meaning": "贷款",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "カップめん",
+      "reading": "カップめん",
+      "meaning": "杯面，方便面",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "世界初",
+      "reading": "せかいはつ",
+      "meaning": "世界首创，世界首次",
+      "part_of_speech": "接续词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～に よって",
+      "reading": "～に よって",
+      "meaning": "由～（表示被动句的行为者）；根据～",
+      "part_of_speech": "词组",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "どんぶり",
+      "reading": "どんぶり",
+      "meaning": "大碗，海碗",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "めん",
+      "reading": "めん",
+      "meaning": "面条",
+      "part_of_speech": "动词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "広めます",
+      "reading": "ひろめます",
+      "meaning": "推广，普及",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "市場調査",
+      "reading": "しじょうちょうさ",
+      "meaning": "市场调查",
+      "part_of_speech": "动词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "割ります",
+      "reading": "わります",
+      "meaning": "打碎，弄破；切开",
+      "part_of_speech": "动词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "注ぎます",
+      "reading": "そそぎます",
+      "meaning": "倒入，注入",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "チキンラーメン",
+      "reading": "チキンラーメン",
+      "meaning": "鸡肉拉面（产品名）",
+      "part_of_speech": "名词",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "安藤百福",
+      "reading": "あんどうももふく",
+      "meaning": "安藤百福（人名）",
+      "part_of_speech": "词汇",
+      "lesson": "042",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "～ために（目的・利益）",
+      "pattern": "意志动词字典形＋ために；名词＋の＋ために",
+      "explanation": "表示有意识的目的，前接意志动词字典形；「名词＋の＋ために」也可表示为了某人或某事的利益。与表示目标的「～ように」相比，「ために」前使用意志动词。",
+      "examples": [
+        "将来自分の店を持つために、貯金しています。",
+        "盆踊りに参加するために、毎日練習しています。",
+        "一人になって考えるために、山に行くんです。",
+        "健康のために、何かしていますか。",
+        "わたしは家のローンを払って、子どもの教育のために、貯金したら、ほとんど残りませんよ。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "042"
+    },
+    {
+      "label": "～のに（用途・目的）",
+      "pattern": "动词字典形＋のに",
+      "explanation": "与「使います」「いいです」「便利です」「時間がかかります」等搭配，表示物品的用途或做某事所需的目的、条件。",
+      "examples": [
+        "この靴は歩くのにいいです。",
+        "ワインを開けるのに使います。",
+        "この橋を造るのに何年かかりましたか。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "042"
+    },
+    {
+      "label": "数量词＋は／も",
+      "pattern": "数量词＋は；数量词＋も",
+      "explanation": "「数量词＋は」表示说话人估算的最低限度；「数量词＋も」表示说话人觉得数量很多。",
+      "examples": [
+        "わたしは半分は貯金するつもりです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "042"
+    },
+    {
+      "label": "～によって（被动行为者）",
+      "pattern": "创造物／发现物＋は＋人＋によって＋被动动词",
+      "explanation": "「書きます」「発明します」「発見します」等创造、发现类动词用于被动句时，行为者通常用「によって」而不是「に」表示。",
+      "examples": [],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "042"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "将来自分の店を持つために、貯金しています。",
+      "meaning": "为了将来有一家自己的店铺，正在存钱。",
+      "label": "～ために（目的）",
+      "pattern": "意志动词字典形＋ために",
+      "lesson": "042",
+      "source_section": "文型",
+      "source_page": 222,
+      "ocr_evidence_coverage": 0.947
+    },
+    {
+      "sentence": "この靴は歩くのにいいです。",
+      "meaning": "这双鞋适合走路。",
+      "label": "～のに（用途）",
+      "pattern": "动词字典形＋のに",
+      "lesson": "042",
+      "source_section": "文型",
+      "source_page": 222,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "健康のために、何かしていますか。",
+      "meaning": "为了健康，你在做些什么吗？",
+      "label": "～ために（目的）",
+      "pattern": "名词＋の＋ために",
+      "lesson": "042",
+      "source_section": "例文",
+      "source_page": 222,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "「エリーゼのために」ですよ。ベートーベンがある女の人のために、作った曲です。",
+      "meaning": "是《致爱丽丝》，贝多芬为一位女性创作的曲子。",
+      "label": "～ために（利益）",
+      "pattern": "名词＋の＋ために",
+      "lesson": "042",
+      "source_section": "例文",
+      "source_page": 222,
+      "ocr_evidence_coverage": 0.879
+    },
+    {
+      "sentence": "これは何に使うんですか。",
+      "meaning": "这是用来做什么的呢？",
+      "label": "用途询问",
+      "pattern": "例文",
+      "lesson": "042",
+      "source_section": "例文",
+      "source_page": 222,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "2、3日の出張にいいかばんがありますか。",
+      "meaning": "有没有适合2、3日出差的包？",
+      "label": "用途询问",
+      "pattern": "例文",
+      "lesson": "042",
+      "source_section": "例文",
+      "source_page": 222,
+      "ocr_evidence_coverage": 0.944
+    },
+    {
+      "sentence": "この橋を造るのに何年かかりましたか。",
+      "meaning": "这座桥建造花了多少年时间呢？",
+      "label": "〜のに",
+      "pattern": "例文",
+      "lesson": "042",
+      "source_section": "例文",
+      "source_page": 222,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "ボーナスは何に使いますか。",
+      "meaning": "奖金你打算用做什么呢？",
+      "label": "对话",
+      "pattern": "会话",
+      "lesson": "042",
+      "source_section": "会话",
+      "source_page": 223,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "林さん、ボーナスはいつ出るんですか。",
+      "meaning": "小林，奖金什么时候发？",
+      "label": "会话",
+      "pattern": "会话",
+      "lesson": "042",
+      "source_section": "会话",
+      "source_page": 223,
+      "ocr_evidence_coverage": 0.812
+    },
+    {
+      "sentence": "わたしは半分は貯金するつもりです。",
+      "meaning": "我打算至少把一半存起来。",
+      "label": "～つもりです",
+      "pattern": "动词字典形＋つもりです",
+      "lesson": "042",
+      "source_section": "会话",
+      "source_page": 223,
+      "ocr_evidence_coverage": 0.938
+    },
+    {
+      "sentence": "わたしは家のローンを払って、子どもの教育のために、貯金したら、ほとんど残りませんよ。",
+      "meaning": "我要还房贷，还要为孩子教育存钱，几乎剩不下什么。",
+      "label": "～ために（利益）",
+      "pattern": "名词＋の＋ために",
+      "lesson": "042",
+      "source_section": "会话",
+      "source_page": 223,
+      "ocr_evidence_coverage": 0.947
+    },
+    {
+      "sentence": "盆踊りに参加するために、毎日練習しています。",
+      "meaning": "为了参加盂兰盆舞，每天都在练习。",
+      "label": "～ために（目的）",
+      "pattern": "意志动词字典形＋ために",
+      "lesson": "042",
+      "source_section": "例文",
+      "source_page": 222,
+      "ocr_evidence_coverage": 0.95
+    },
+    {
+      "sentence": "一人になって考えるために、山に行くんです。",
+      "meaning": "为了独自思考，我去山里。",
+      "label": "～ために（目的）",
+      "pattern": "意志动词字典形＋ために",
+      "lesson": "042",
+      "source_section": "例文",
+      "source_page": 222,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "ワインを開けるのに使います。",
+      "meaning": "这是用来开葡萄酒的。",
+      "label": "～のに（用途）",
+      "pattern": "动词字典形＋のに＋使います",
+      "lesson": "042",
+      "source_section": "例文",
+      "source_page": 222,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "僕はあまり考えたこと、ありませんね。",
+      "meaning": "我没怎么考虑过呢。",
+      "label": "会话",
+      "pattern": "",
+      "lesson": "042",
+      "source_section": "会话",
+      "source_page": 223,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "え、いつかイギリスへ留学しようと思っているんです。",
+      "meaning": "因为我打算以后去英国留学。",
+      "label": "～ようと思っています",
+      "pattern": "动词意向形＋と思っています",
+      "lesson": "042",
+      "source_section": "会话",
+      "source_page": 223,
+      "ocr_evidence_coverage": 1.0
+    }
+  ],
+  "dialogues": [
+    {
+      "text": "ボーナスは何に使いますか。",
+      "lesson": "042",
+      "source_section": "会话"
+    },
+    {
+      "text": "林さん、ボーナスはいつ出るんですか。",
+      "lesson": "042",
+      "source_section": "会话"
+    },
+    {
+      "text": "わたしは半分は貯金するつもりです。",
+      "lesson": "042",
+      "source_section": "会话"
+    },
+    {
+      "text": "わたしは家のローンを払って、子どもの教育のために、貯金したら、ほとんど残りませんよ。",
+      "lesson": "042",
+      "source_section": "会话"
+    },
+    {
+      "text": "僕はあまり考えたこと、ありませんね。",
+      "lesson": "042",
+      "source_section": "会话"
+    },
+    {
+      "text": "え、いつかイギリスへ留学しようと思っているんです。",
+      "lesson": "042",
+      "source_section": "会话"
+    }
+  ],
+  "exercises": [],
+  "training_candidates": [
+    {
+      "text": "将来自分の店を持つために、貯金しています。",
+      "label": "～ために（目的）",
+      "pattern": "意志动词字典形＋ために",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "042",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "この靴は歩くのにいいです。",
+      "label": "～のに（用途）",
+      "pattern": "动词字典形＋のに",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "042",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "健康のために、何かしていますか。",
+      "label": "～ために（目的）",
+      "pattern": "名词＋の＋ために",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "042",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "「エリーゼのために」ですよ。ベートーベンがある女の人のために、作った曲です。",
+      "label": "～ために（利益）",
+      "pattern": "名词＋の＋ために",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "042",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "これは何に使うんですか。",
+      "label": "用途询问",
+      "pattern": "例文",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "042",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "2、3日の出張にいいかばんがありますか。",
+      "label": "用途询问",
+      "pattern": "例文",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "042",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "この橋を造るのに何年かかりましたか。",
+      "label": "〜のに",
+      "pattern": "例文",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "042",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ボーナスは何に使いますか。",
+      "label": "对话",
+      "pattern": "会话",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "042",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "林さん、ボーナスはいつ出るんですか。",
+      "label": "会话",
+      "pattern": "会话",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "042",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "わたしは半分は貯金するつもりです。",
+      "label": "～つもりです",
+      "pattern": "动词字典形＋つもりです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "042",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "わたしは家のローンを払って、子どもの教育のために、貯金したら、ほとんど残りませんよ。",
+      "label": "～ために（利益）",
+      "pattern": "名词＋の＋ために",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "042",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "盆踊りに参加するために、毎日練習しています。",
+      "label": "～ために（目的）",
+      "pattern": "意志动词字典形＋ために",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "042",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "一人になって考えるために、山に行くんです。",
+      "label": "～ために（目的）",
+      "pattern": "意志动词字典形＋ために",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "042",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ワインを開けるのに使います。",
+      "label": "～のに（用途）",
+      "pattern": "动词字典形＋のに＋使います",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "042",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "僕はあまり考えたこと、ありませんね。",
+      "label": "会话",
+      "pattern": "",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "042",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "え、いつかイギリスへ留学しようと思っているんです。",
+      "label": "～ようと思っています",
+      "pattern": "动词意向形＋と思っています",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "042",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    }
+  ],
+  "notes": [
+    "Local OCR + local Gemma first pass; review before teacher approval or ANN training.",
+    "Main textbook PDF pages 222-233.",
+    "Examples are limited to core pages and require at least 0.68 ordered OCR character coverage.",
+    "Rejected 10 ungrounded or non-core model example candidates."
+  ]
+}

@@ -1,0 +1,714 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "050",
+  "title": "大家的日语 初级2 第二版 第50课 知识点整理",
+  "source_files": [
+    "data/imports/minna2/main/page_0320.txt",
+    "data/imports/minna2/main/page_0321.txt",
+    "data/imports/minna2/main/page_0322.txt",
+    "data/imports/minna2/main/page_0323.txt",
+    "data/imports/minna2/main/page_0324.txt",
+    "data/imports/minna2/main/page_0325.txt",
+    "data/imports/minna2/main/page_0326.txt",
+    "data/imports/minna2/main/page_0327.txt",
+    "data/imports/minna2/main/page_0328.txt",
+    "data/imports/minna2/main/page_0329.txt",
+    "data/imports/minna2/main/page_0330.txt",
+    "data/imports/minna2/main/page_0331.txt",
+    "data/imports/minna2/main/page_0332.txt",
+    "data/imports/minna2/main/page_0333.txt",
+    "reference/MinnaNoDS/minna-no-ds.yaml"
+  ],
+  "vocabulary": [
+    {
+      "word": "参ります",
+      "reading": "まいります",
+      "meaning": "去，来（行きます／来ます的谦让语）",
+      "part_of_speech": "动词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "おります",
+      "reading": "おります",
+      "meaning": "在（います的谦让语）",
+      "part_of_speech": "动词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "いただきます",
+      "reading": "いただきます",
+      "meaning": "吃，喝，收到 (谦让语，たべます/のみます/もらいます的谦让形式)",
+      "part_of_speech": "动词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "申します",
+      "reading": "もうします",
+      "meaning": "叫～；说（言います的谦让语）",
+      "part_of_speech": "动词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "いたします",
+      "reading": "いたします",
+      "meaning": "做 (谦让语，します的谦让形式)",
+      "part_of_speech": "动词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "拝見します",
+      "reading": "はいけんします",
+      "meaning": "看 (谦让语，みます的谦让形式)",
+      "part_of_speech": "动词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "存じます",
+      "reading": "ぞんじます",
+      "meaning": "知道 (谦让语，しります的谦让形式)",
+      "part_of_speech": "动词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "伺います",
+      "reading": "うかがいます",
+      "meaning": "询问，听，拜访 (谦让语，ききます/いきます的谦让形式)",
+      "part_of_speech": "动词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "お目に かかります",
+      "reading": "おめに かかります",
+      "meaning": "见面（会います的谦让语）",
+      "part_of_speech": "动词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "いれます［コーヒーを～］",
+      "reading": "いれます［コーヒーを～］",
+      "meaning": "沏，泡（咖啡）",
+      "part_of_speech": "动词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "用意します",
+      "reading": "よういします",
+      "meaning": "准备",
+      "part_of_speech": "动词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "私",
+      "reading": "わたくし",
+      "meaning": "我 (谦让语，わたし)",
+      "part_of_speech": "代词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ガイド",
+      "reading": "ガイド",
+      "meaning": "向导",
+      "part_of_speech": "名词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "メールアドレス",
+      "reading": "メールアドレス",
+      "meaning": "电子邮箱地址",
+      "part_of_speech": "名词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "スケジュール",
+      "reading": "スケジュール",
+      "meaning": "日程",
+      "part_of_speech": "名词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "さ来週",
+      "reading": "さらいしゅう",
+      "meaning": "下下周",
+      "part_of_speech": "时间词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "さ来月",
+      "reading": "さらいげつ",
+      "meaning": "下下月",
+      "part_of_speech": "时间词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "さ来年",
+      "reading": "さらいねん",
+      "meaning": "后年",
+      "part_of_speech": "时间词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "初めに",
+      "reading": "はじめに",
+      "meaning": "首先",
+      "part_of_speech": "副词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "江戸東京博物館",
+      "reading": "えどとうきょうはくぶつかん",
+      "meaning": "江户东京博物馆",
+      "part_of_speech": "名词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "緊張します",
+      "reading": "きんちょうします",
+      "meaning": "紧张，感到压力",
+      "part_of_speech": "动词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "賞金",
+      "reading": "しょうきん",
+      "meaning": "奖金",
+      "part_of_speech": "名词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "きりん",
+      "reading": "きりん",
+      "meaning": "长颈鹿",
+      "part_of_speech": "名词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ころ",
+      "reading": "ころ",
+      "meaning": "时候",
+      "part_of_speech": "名词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "かないます［夢が～］",
+      "reading": "かないます［ゆめが～］",
+      "meaning": "（梦想）实现，成真",
+      "part_of_speech": "动词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "応援します",
+      "reading": "おうえんします",
+      "meaning": "声援，支持",
+      "part_of_speech": "动词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "心から",
+      "reading": "こころから",
+      "meaning": "衷心地，从心底",
+      "part_of_speech": "词组",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "感謝します",
+      "reading": "かんしゃします",
+      "meaning": "感谢，感激",
+      "part_of_speech": "动词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "お礼",
+      "reading": "おれい",
+      "meaning": "致谢，感谢（表达谢意的寒暄语）",
+      "part_of_speech": "名词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "お元気で いらっしゃいますか。",
+      "reading": "おげんきで いらっしゃいますか。",
+      "meaning": "您好吗？ (尊敬语)",
+      "part_of_speech": "寒暄语",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "迷惑を かけます",
+      "reading": "めいわくを かけます",
+      "meaning": "添麻烦",
+      "part_of_speech": "词组",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "生かします",
+      "reading": "いかします",
+      "meaning": "发挥，有效地利用",
+      "part_of_speech": "动词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ミュンヘン",
+      "reading": "ミュンヘン",
+      "meaning": "慕尼黑 (德国)",
+      "part_of_speech": "名词",
+      "lesson": "050",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "お／ご～します（谦让语Ⅰ）",
+      "pattern": "お＋动词ます词干＋します；ご＋部分サ变动词名词＋します",
+      "explanation": "说话人低调陈述自己面向听话人或话题对象所做的行为，以此向对方表示敬意。ます词干只有一个音拍的动词不能使用这一形式。",
+      "examples": [
+        "今月のスケジュールをお送りします。",
+        "重そうですね。お持ちしましょうか。",
+        "江戸東京博物館へご案内します。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "050"
+    },
+    {
+      "label": "特殊谦让语Ⅰ",
+      "pattern": "伺います／拝見します／参ります／お目にかかります等",
+      "explanation": "部分动词有固定的特殊谦让语Ⅰ，用来低调描述自己面向他人的行为。具体词形应根据行きます、来ます、見ます等原词分别记忆。",
+      "examples": [
+        "あした3時に伺います。",
+        "はい、私が参ります。",
+        "ちょっと切符を拝見します。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "050"
+    },
+    {
+      "label": "谦让语Ⅱ",
+      "pattern": "参ります／おります／申します／～いたします等",
+      "explanation": "礼貌地向听话人陈述自己或自己一方的动作、状态；谦让语Ⅱ不一定要求动作直接面向某个被抬高的人。",
+      "examples": [
+        "私はアメリカから参りました。",
+        "ニューヨークにおります。",
+        "はい、とても緊張いたしました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "050"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "重そうですね。お持ちしましょうか。",
+      "meaning": "看起来挺重的，我来帮您拿吧。",
+      "label": "お～します",
+      "pattern": "お＋动词ます词干＋します",
+      "lesson": "050",
+      "source_section": "例文",
+      "source_page": 320,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "江戸東京博物館へご案内します。",
+      "meaning": "我带您去江户东京博物馆。",
+      "label": "ご～します",
+      "pattern": "ご＋サ变动词名词＋します",
+      "lesson": "050",
+      "source_section": "例文",
+      "source_page": 320,
+      "ocr_evidence_coverage": 0.714
+    },
+    {
+      "sentence": "はい、私が参ります。",
+      "meaning": "好的，我去。",
+      "label": "特殊谦让语Ⅰ",
+      "pattern": "参ります（行きます的谦让语）",
+      "lesson": "050",
+      "source_section": "例文",
+      "source_page": 320,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "ちょっと切符を拝見します。",
+      "meaning": "请让我看一下票。",
+      "label": "特殊谦让语Ⅰ",
+      "pattern": "拝見します（見ます的谦让语）",
+      "lesson": "050",
+      "source_section": "例文",
+      "source_page": 320,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "ご家族はどちらにいらっしゃいますか。",
+      "meaning": "您的家人在哪里？",
+      "label": "特殊尊敬语",
+      "pattern": "いらっしゃいます（います的尊敬语）",
+      "lesson": "050",
+      "source_section": "例文",
+      "source_page": 320,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "ニューヨークにおります。",
+      "meaning": "我的家人在纽约。",
+      "label": "谦让语Ⅱ",
+      "pattern": "おります（います的谦让语）",
+      "lesson": "050",
+      "source_section": "例文",
+      "source_page": 320,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "優勝おめでとうございます。",
+      "meaning": "恭喜你获得冠军。",
+      "label": "会话",
+      "pattern": "N/A",
+      "lesson": "050",
+      "source_section": "会话",
+      "source_page": 321,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "はい、とても緊張いたしました。",
+      "meaning": "是的，我非常紧张。",
+      "label": "谦让语Ⅱ",
+      "pattern": "动词ます词干＋いたしました",
+      "lesson": "050",
+      "source_section": "会话",
+      "source_page": 321,
+      "ocr_evidence_coverage": 0.923
+    },
+    {
+      "sentence": "練習は大変でしたか。",
+      "meaning": "练习辛苦吗？",
+      "label": "会话",
+      "pattern": "N/A",
+      "lesson": "050",
+      "source_section": "会话",
+      "source_page": 321,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "わたしは動物が好きで、子どものときからアフリカへ行くのが夢でした。",
+      "meaning": "我喜欢动物，从儿时起，去非洲一直是我的梦想。",
+      "label": "会话",
+      "pattern": "N/A",
+      "lesson": "050",
+      "source_section": "会话",
+      "source_page": 321,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "アフリカの自然の中でキリンや象を見たいと思います。",
+      "meaning": "我想在非洲的自然中看到长颈鹿和大象。",
+      "label": "会话",
+      "pattern": "N/A",
+      "lesson": "050",
+      "source_section": "会话",
+      "source_page": 321,
+      "ocr_evidence_coverage": 0.833
+    },
+    {
+      "sentence": "今月のスケジュールをお送りします。",
+      "meaning": "我把这个月的日程发给您。",
+      "label": "お～します",
+      "pattern": "お＋动词ます词干＋します",
+      "lesson": "050",
+      "source_section": "文型",
+      "source_page": 320,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "あした3時に伺います。",
+      "meaning": "我明天三点去拜访您。",
+      "label": "特殊谦让语Ⅰ",
+      "pattern": "伺います（行きます的谦让语）",
+      "lesson": "050",
+      "source_section": "文型",
+      "source_page": 320,
+      "ocr_evidence_coverage": 0.9
+    },
+    {
+      "sentence": "私はアメリカから参りました。",
+      "meaning": "我来自美国。",
+      "label": "谦让语Ⅱ",
+      "pattern": "参ります（来ました的谦让语）",
+      "lesson": "050",
+      "source_section": "文型",
+      "source_page": 320,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "緊張なさいましたか。",
+      "meaning": "您紧张吗？",
+      "label": "特殊尊敬语",
+      "pattern": "なさいます（します的尊敬语）",
+      "lesson": "050",
+      "source_section": "会话",
+      "source_page": 321,
+      "ocr_evidence_coverage": 0.889
+    },
+    {
+      "sentence": "賞金は何にお使いになりますか。",
+      "meaning": "您打算把奖金用在什么地方？",
+      "label": "お～になります",
+      "pattern": "お＋动词ます词干＋になります",
+      "lesson": "050",
+      "source_section": "会话",
+      "source_page": 321,
+      "ocr_evidence_coverage": 1.0
+    }
+  ],
+  "dialogues": [
+    {
+      "text": "優勝おめでとうございます。",
+      "lesson": "050",
+      "source_section": "会话"
+    },
+    {
+      "text": "はい、とても緊張いたしました。",
+      "lesson": "050",
+      "source_section": "会话"
+    },
+    {
+      "text": "練習は大変でしたか。",
+      "lesson": "050",
+      "source_section": "会话"
+    },
+    {
+      "text": "わたしは動物が好きで、子どものときからアフリカへ行くのが夢でした。",
+      "lesson": "050",
+      "source_section": "会话"
+    },
+    {
+      "text": "アフリカの自然の中でキリンや象を見たいと思います。",
+      "lesson": "050",
+      "source_section": "会话"
+    },
+    {
+      "text": "緊張なさいましたか。",
+      "lesson": "050",
+      "source_section": "会话"
+    },
+    {
+      "text": "賞金は何にお使いになりますか。",
+      "lesson": "050",
+      "source_section": "会话"
+    }
+  ],
+  "exercises": [],
+  "training_candidates": [
+    {
+      "text": "重そうですね。お持ちしましょうか。",
+      "label": "お～します",
+      "pattern": "お＋动词ます词干＋します",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "050",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "江戸東京博物館へご案内します。",
+      "label": "ご～します",
+      "pattern": "ご＋サ变动词名词＋します",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "050",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "はい、私が参ります。",
+      "label": "特殊谦让语Ⅰ",
+      "pattern": "参ります（行きます的谦让语）",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "050",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ちょっと切符を拝見します。",
+      "label": "特殊谦让语Ⅰ",
+      "pattern": "拝見します（見ます的谦让语）",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "050",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ご家族はどちらにいらっしゃいますか。",
+      "label": "特殊尊敬语",
+      "pattern": "いらっしゃいます（います的尊敬语）",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "050",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ニューヨークにおります。",
+      "label": "谦让语Ⅱ",
+      "pattern": "おります（います的谦让语）",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "050",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "優勝おめでとうございます。",
+      "label": "会话",
+      "pattern": "N/A",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "050",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "はい、とても緊張いたしました。",
+      "label": "谦让语Ⅱ",
+      "pattern": "动词ます词干＋いたしました",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "050",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "練習は大変でしたか。",
+      "label": "会话",
+      "pattern": "N/A",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "050",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "わたしは動物が好きで、子どものときからアフリカへ行くのが夢でした。",
+      "label": "会话",
+      "pattern": "N/A",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "050",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "アフリカの自然の中でキリンや象を見たいと思います。",
+      "label": "会话",
+      "pattern": "N/A",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "050",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "今月のスケジュールをお送りします。",
+      "label": "お～します",
+      "pattern": "お＋动词ます词干＋します",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "050",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "あした3時に伺います。",
+      "label": "特殊谦让语Ⅰ",
+      "pattern": "伺います（行きます的谦让语）",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "050",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "私はアメリカから参りました。",
+      "label": "谦让语Ⅱ",
+      "pattern": "参ります（来ました的谦让语）",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "050",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "緊張なさいましたか。",
+      "label": "特殊尊敬语",
+      "pattern": "なさいます（します的尊敬语）",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "050",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "賞金は何にお使いになりますか。",
+      "label": "お～になります",
+      "pattern": "お＋动词ます词干＋になります",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "050",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    }
+  ],
+  "notes": [
+    "Local OCR + local Gemma first pass; review before teacher approval or ANN training.",
+    "Main textbook PDF pages 320-333.",
+    "Examples are limited to core pages and require at least 0.68 ordered OCR character coverage.",
+    "Rejected 9 ungrounded or non-core model example candidates."
+  ]
+}

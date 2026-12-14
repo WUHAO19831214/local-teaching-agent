@@ -1,0 +1,718 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "031",
+  "title": "大家的日语 初级2 第二版 第31课 知识点整理",
+  "source_files": [
+    "data/imports/minna2/main/page_0084.txt",
+    "data/imports/minna2/main/page_0085.txt",
+    "data/imports/minna2/main/page_0086.txt",
+    "data/imports/minna2/main/page_0087.txt",
+    "data/imports/minna2/main/page_0088.txt",
+    "data/imports/minna2/main/page_0089.txt",
+    "data/imports/minna2/main/page_0090.txt",
+    "data/imports/minna2/main/page_0091.txt",
+    "data/imports/minna2/main/page_0092.txt",
+    "data/imports/minna2/main/page_0093.txt",
+    "data/imports/minna2/main/page_0094.txt",
+    "data/imports/minna2/main/page_0095.txt",
+    "reference/MinnaNoDS/minna-no-ds.yaml"
+  ],
+  "vocabulary": [
+    {
+      "word": "続けます",
+      "reading": "つづけます",
+      "meaning": "继续，持续",
+      "part_of_speech": "动词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "見つけます",
+      "reading": "みつけます",
+      "meaning": "找到，发现",
+      "part_of_speech": "动词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "取ります［休みを～］",
+      "reading": "とります［やすみを～］",
+      "meaning": "请（假），休（假）",
+      "part_of_speech": "动词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "受けます［試験を～］",
+      "reading": "うけます［しけんを～］",
+      "meaning": "参加（考试），接受（考试）",
+      "part_of_speech": "动词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "申し込みます",
+      "reading": "もうしこみます",
+      "meaning": "申请，报名",
+      "part_of_speech": "动词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "休憩します",
+      "reading": "きゅうけいします",
+      "meaning": "休息，休假",
+      "part_of_speech": "动词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "連休",
+      "reading": "れんきゅう",
+      "meaning": "连假",
+      "part_of_speech": "名词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "作文",
+      "reading": "さくぶん",
+      "meaning": "作文",
+      "part_of_speech": "名词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "発表",
+      "reading": "はっぴょう",
+      "meaning": "发表，展示",
+      "part_of_speech": "名词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "展覧会",
+      "reading": "てんらんかい",
+      "meaning": "展览会",
+      "part_of_speech": "名词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "結婚式",
+      "reading": "けっこんしき",
+      "meaning": "婚礼",
+      "part_of_speech": "名词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "［お］葬式",
+      "reading": "［お］そうしき",
+      "meaning": "葬礼",
+      "part_of_speech": "名词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "式",
+      "reading": "しき",
+      "meaning": "仪式",
+      "part_of_speech": "名词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "本社",
+      "reading": "ほんしゃ",
+      "meaning": "总公司",
+      "part_of_speech": "名词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "支店",
+      "reading": "してん",
+      "meaning": "分店",
+      "part_of_speech": "名词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "教会",
+      "reading": "きょうかい",
+      "meaning": "教会",
+      "part_of_speech": "名词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "大学院",
+      "reading": "だいがくいん",
+      "meaning": "研究生院",
+      "part_of_speech": "名词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "動物園",
+      "reading": "どうぶつえん",
+      "meaning": "动物园",
+      "part_of_speech": "名词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "温泉",
+      "reading": "おんせん",
+      "meaning": "温泉",
+      "part_of_speech": "名词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "帰り",
+      "reading": "かえり",
+      "meaning": "回程，返回",
+      "part_of_speech": "名词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "お子さん",
+      "reading": "おこさん",
+      "meaning": "（他人的）孩子",
+      "part_of_speech": "名词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "－号",
+      "reading": "－ごう",
+      "meaning": "（列车、台风等）编号",
+      "part_of_speech": "接尾词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～の 方",
+      "reading": "～の ほう",
+      "meaning": "往～方向，～方向",
+      "part_of_speech": "词组",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ずっと",
+      "reading": "ずっと",
+      "meaning": "一直，整个时间",
+      "part_of_speech": "副词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "バリ",
+      "reading": "バリ",
+      "meaning": "巴厘岛",
+      "part_of_speech": "名词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ピカソ",
+      "reading": "ピカソ",
+      "meaning": "毕加索（西班牙画家）",
+      "part_of_speech": "名词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "のぞみ",
+      "reading": "のぞみ",
+      "meaning": "新干线列车名",
+      "part_of_speech": "名词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "新神戸",
+      "reading": "しんこうべ",
+      "meaning": "新神户（车站名）",
+      "part_of_speech": "名词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "残ります",
+      "reading": "のこります",
+      "meaning": "剩下，剩余",
+      "part_of_speech": "动词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "入学試験",
+      "reading": "にゅうがくしけん",
+      "meaning": "入学考试",
+      "part_of_speech": "名词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "月に",
+      "reading": "つきに",
+      "meaning": "每月",
+      "part_of_speech": "词组",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "村",
+      "reading": "むら",
+      "meaning": "村庄",
+      "part_of_speech": "名词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "卒業します",
+      "reading": "そつぎょうします",
+      "meaning": "毕业",
+      "part_of_speech": "动词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "映画館",
+      "reading": "えいがかん",
+      "meaning": "电影院",
+      "part_of_speech": "名词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "嫌［な］",
+      "reading": "いや［な］",
+      "meaning": "讨厌的，不喜欢的",
+      "part_of_speech": "な形容词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "空",
+      "reading": "そら",
+      "meaning": "天空",
+      "part_of_speech": "名词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "閉じます",
+      "reading": "とじます",
+      "meaning": "关上",
+      "part_of_speech": "动词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "都会",
+      "reading": "とかい",
+      "meaning": "城市",
+      "part_of_speech": "名词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "子どもたち",
+      "reading": "こどもたち",
+      "meaning": "孩子们",
+      "part_of_speech": "名词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "自由に",
+      "reading": "じゆうに",
+      "meaning": "自由地",
+      "part_of_speech": "副词",
+      "lesson": "031",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "意向形",
+      "pattern": "动词意向形",
+      "explanation": "意向形可作为「～ましょう」的普通形，用于简体句中的提议、邀请或主动帮助；也可接「と思います／と思っています」表示意志。",
+      "examples": [
+        "料理を習おうと思っています。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "031"
+    },
+    {
+      "label": "〜つもりです",
+      "pattern": "动词字典形／ない形＋つもりです",
+      "explanation": "表示说话人的打算或决定，否定通常用「ない形＋ないつもりです」。与「意向形＋と思っています」相比，更常用于表达较确定的意志和决心。",
+      "examples": [
+        "はい、続けるつもりです。",
+        "大学院の試験を受けますから、今年は帰らないつもりです。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "031"
+    },
+    {
+      "label": "〜予定です",
+      "pattern": "动词字典形／名词＋の＋予定です",
+      "explanation": "表示预定的计划或日程。",
+      "examples": [
+        "来週の金曜日に帰る予定です。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "031"
+    },
+    {
+      "label": "〜ようと思っています",
+      "pattern": "动词意向形＋と思っています",
+      "explanation": "表示说话人已经持续一段时间的意志；也可表示第三者的意志。",
+      "examples": [
+        "来月、家族と温泉に行こうと思っています。",
+        "料理を習おうと思っています。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "031"
+    },
+    {
+      "label": "まだ～ていません",
+      "pattern": "まだ＋动词て形＋いません",
+      "explanation": "表示到说话时，某事态还没有发生或某行为还没有完成。",
+      "examples": [
+        "いいえ、まだ書いていません。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "031"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "来月、家族と温泉に行こうと思っています。",
+      "meaning": "打算下个月和家人去温泉。",
+      "label": "意向形/〜と思っています",
+      "pattern": "文型",
+      "lesson": "031",
+      "source_section": "例文",
+      "source_page": 84,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "金曜日までにまとめようと思っています。",
+      "meaning": "我打算在周五之前整理完。",
+      "label": "意向形/〜と思っています",
+      "pattern": "文型",
+      "lesson": "031",
+      "source_section": "例文",
+      "source_page": 84,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "国へ帰っても、日本語の勉強を続けますか。",
+      "meaning": "即使回国，你会继续学习日语吗？",
+      "label": "疑问句",
+      "pattern": "会话",
+      "lesson": "031",
+      "source_section": "例文",
+      "source_page": 84,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "はい、続けるつもりです。",
+      "meaning": "是的，我打算继续。",
+      "label": "〜つもりです",
+      "pattern": "会话",
+      "lesson": "031",
+      "source_section": "例文",
+      "source_page": 84,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "大学院の試験を受けますから、今年は帰らないつもりです。",
+      "meaning": "因为要参加研究生院的考试，今年不打算回国。",
+      "label": "〜つもりです",
+      "pattern": "会话",
+      "lesson": "031",
+      "source_section": "例文",
+      "source_page": 84,
+      "ocr_evidence_coverage": 0.92
+    },
+    {
+      "sentence": "来週の金曜日に帰る予定です。",
+      "meaning": "我预定下周五回来。",
+      "label": "〜予定です",
+      "pattern": "会话",
+      "lesson": "031",
+      "source_section": "例文",
+      "source_page": 84,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "来月から独身です。",
+      "meaning": "我从下个月开始要过单身生活了。",
+      "label": "状态持续/〜です",
+      "pattern": "会话",
+      "lesson": "031",
+      "source_section": "会话",
+      "source_page": 85,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "実は大阪の本社に転勤なんです。",
+      "meaning": "其实是调到大阪总公司的。",
+      "label": "状态持续/〜なんです",
+      "pattern": "会话",
+      "lesson": "031",
+      "source_section": "会话",
+      "source_page": 85,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "妻と子どもは東京に残るんです。",
+      "meaning": "妻子和孩子会留在东京。",
+      "label": "状态持续/〜んです",
+      "pattern": "会话",
+      "lesson": "031",
+      "source_section": "会话",
+      "source_page": 85,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "息子は来年大学の入学試験があるから、東京に残ると言うし、私も今の会社を辞めたくないと言うんです。",
+      "meaning": "儿子说明年有大学入学考试，要留在东京，我也说不想辞现在的公司。",
+      "label": "会话/引用",
+      "pattern": "会话",
+      "lesson": "031",
+      "source_section": "会话",
+      "source_page": 85,
+      "ocr_evidence_coverage": 0.956
+    },
+    {
+      "sentence": "でも、月に2、3回週末に帰るつもりです。",
+      "meaning": "不过，我打算每月利用周末回来两三次。",
+      "label": "〜つもりです",
+      "pattern": "会话",
+      "lesson": "031",
+      "source_section": "会话",
+      "source_page": 85,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "料理を習おうと思っています。",
+      "meaning": "打算学做饭。",
+      "label": "意向形/〜と思っています",
+      "pattern": "会话",
+      "lesson": "031",
+      "source_section": "会话",
+      "source_page": 85,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "いいえ、まだ書いていません。",
+      "meaning": "没有，还没写。",
+      "label": "まだ～ていません",
+      "pattern": "まだ＋动词て形＋いません",
+      "lesson": "031",
+      "source_section": "例文",
+      "source_page": 84,
+      "ocr_evidence_coverage": 0.917
+    }
+  ],
+  "dialogues": [
+    {
+      "text": "来月から独身です。",
+      "lesson": "031",
+      "source_section": "会话"
+    },
+    {
+      "text": "実は大阪の本社に転勤なんです。",
+      "lesson": "031",
+      "source_section": "会话"
+    },
+    {
+      "text": "妻と子どもは東京に残るんです。",
+      "lesson": "031",
+      "source_section": "会话"
+    },
+    {
+      "text": "息子は来年大学の入学試験があるから、東京に残ると言うし、私も今の会社を辞めたくないと言うんです。",
+      "lesson": "031",
+      "source_section": "会话"
+    },
+    {
+      "text": "でも、月に2、3回週末に帰るつもりです。",
+      "lesson": "031",
+      "source_section": "会话"
+    },
+    {
+      "text": "料理を習おうと思っています。",
+      "lesson": "031",
+      "source_section": "会话"
+    }
+  ],
+  "exercises": [],
+  "training_candidates": [
+    {
+      "text": "来月、家族と温泉に行こうと思っています。",
+      "label": "意向形/〜と思っています",
+      "pattern": "文型",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "031",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "金曜日までにまとめようと思っています。",
+      "label": "意向形/〜と思っています",
+      "pattern": "文型",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "031",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "国へ帰っても、日本語の勉強を続けますか。",
+      "label": "疑问句",
+      "pattern": "会话",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "031",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "はい、続けるつもりです。",
+      "label": "〜つもりです",
+      "pattern": "会话",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "031",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "大学院の試験を受けますから、今年は帰らないつもりです。",
+      "label": "〜つもりです",
+      "pattern": "会话",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "031",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "来週の金曜日に帰る予定です。",
+      "label": "〜予定です",
+      "pattern": "会话",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "031",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "来月から独身です。",
+      "label": "状态持续/〜です",
+      "pattern": "会话",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "031",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "実は大阪の本社に転勤なんです。",
+      "label": "状态持续/〜なんです",
+      "pattern": "会话",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "031",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "妻と子どもは東京に残るんです。",
+      "label": "状态持续/〜んです",
+      "pattern": "会话",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "031",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "息子は来年大学の入学試験があるから、東京に残ると言うし、私も今の会社を辞めたくないと言うんです。",
+      "label": "会话/引用",
+      "pattern": "会话",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "031",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "でも、月に2、3回週末に帰るつもりです。",
+      "label": "〜つもりです",
+      "pattern": "会话",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "031",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "料理を習おうと思っています。",
+      "label": "意向形/〜と思っています",
+      "pattern": "会话",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "031",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "いいえ、まだ書いていません。",
+      "label": "まだ～ていません",
+      "pattern": "まだ＋动词て形＋いません",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "031",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    }
+  ],
+  "notes": [
+    "Local OCR + local Gemma first pass; review before teacher approval or ANN training.",
+    "Main textbook PDF pages 84-95.",
+    "Examples are limited to core pages and require at least 0.68 ordered OCR character coverage.",
+    "Rejected 2 ungrounded or non-core model example candidates."
+  ]
+}

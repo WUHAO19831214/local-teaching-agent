@@ -1,0 +1,815 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "033",
+  "title": "大家的日语 初级2 第二版 第33课 知识点整理",
+  "source_files": [
+    "data/imports/minna2/main/page_0108.txt",
+    "data/imports/minna2/main/page_0109.txt",
+    "data/imports/minna2/main/page_0110.txt",
+    "data/imports/minna2/main/page_0111.txt",
+    "data/imports/minna2/main/page_0112.txt",
+    "data/imports/minna2/main/page_0113.txt",
+    "data/imports/minna2/main/page_0114.txt",
+    "data/imports/minna2/main/page_0115.txt",
+    "data/imports/minna2/main/page_0116.txt",
+    "data/imports/minna2/main/page_0117.txt",
+    "data/imports/minna2/main/page_0118.txt",
+    "data/imports/minna2/main/page_0119.txt",
+    "reference/MinnaNoDS/minna-no-ds.yaml"
+  ],
+  "vocabulary": [
+    {
+      "word": "逃げます",
+      "reading": "にげます",
+      "meaning": "逃跑",
+      "part_of_speech": "动词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "騒ぎます",
+      "reading": "さわぎます",
+      "meaning": "制造喧闹声",
+      "part_of_speech": "动词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "あきらめます",
+      "reading": "あきらめます",
+      "meaning": "放弃",
+      "part_of_speech": "动词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "投げます",
+      "reading": "なげます",
+      "meaning": "扔",
+      "part_of_speech": "动词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "守ります",
+      "reading": "まもります",
+      "meaning": "遵守，守护",
+      "part_of_speech": "动词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "始まります［式が～］",
+      "reading": "はじまります［しきが～］",
+      "meaning": "[仪式]开始，启动",
+      "part_of_speech": "动词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "出席します［会議に～］",
+      "reading": "しゅっせきします［かいぎに～］",
+      "meaning": "出席[会议]",
+      "part_of_speech": "动词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "伝えます",
+      "reading": "つたえます",
+      "meaning": "传达",
+      "part_of_speech": "动词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "注意します［車に～］",
+      "reading": "ちゅういします［くるまに～］",
+      "meaning": "注意[汽车]",
+      "part_of_speech": "动词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "外します［席を～］",
+      "reading": "はずします［せきを～］",
+      "meaning": "离开[座位]",
+      "part_of_speech": "动词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "戻ります",
+      "reading": "もどります",
+      "meaning": "回来，返回",
+      "part_of_speech": "动词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "あります［電話が～］",
+      "reading": "あります［でんわが～］",
+      "meaning": "有[电话]",
+      "part_of_speech": "动词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "リサイクルします",
+      "reading": "リサイクルします",
+      "meaning": "回收",
+      "part_of_speech": "动词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "だめ［な］",
+      "reading": "だめ［な］",
+      "meaning": "不行，不被允许，不可能",
+      "part_of_speech": "な形容词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "同じ",
+      "reading": "おなじ",
+      "meaning": "相同的",
+      "part_of_speech": "连体词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "警察",
+      "reading": "けいさつ",
+      "meaning": "警察（局）",
+      "part_of_speech": "名词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "席",
+      "reading": "せき",
+      "meaning": "座位",
+      "part_of_speech": "名词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "マーク",
+      "reading": "マーク",
+      "meaning": "标记，符号",
+      "part_of_speech": "名词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ボール",
+      "reading": "ボール",
+      "meaning": "球",
+      "part_of_speech": "名词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "締め切り",
+      "reading": "しめきり",
+      "meaning": "截止日期",
+      "part_of_speech": "名词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "規則",
+      "reading": "きそく",
+      "meaning": "规则",
+      "part_of_speech": "名词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "危険",
+      "reading": "きけん",
+      "meaning": "危险",
+      "part_of_speech": "な形容词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "使用禁止",
+      "reading": "しようきんし",
+      "meaning": "使用禁止",
+      "part_of_speech": "名词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "立入禁止",
+      "reading": "たちいりきんし",
+      "meaning": "禁止进入",
+      "part_of_speech": "名词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "徐行",
+      "reading": "じょこう",
+      "meaning": "慢行",
+      "part_of_speech": "名词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "入口",
+      "reading": "いりぐち",
+      "meaning": "入口",
+      "part_of_speech": "名词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "出口",
+      "reading": "でぐち",
+      "meaning": "出口",
+      "part_of_speech": "名词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "非常口",
+      "reading": "ひじょうぐち",
+      "meaning": "紧急出口",
+      "part_of_speech": "名词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "無料",
+      "reading": "むりょう",
+      "meaning": "免费",
+      "part_of_speech": "名词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "割引",
+      "reading": "わりびき",
+      "meaning": "折扣",
+      "part_of_speech": "名词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "飲み放題",
+      "reading": "のみほうだい",
+      "meaning": "畅饮",
+      "part_of_speech": "名词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "使用中",
+      "reading": "しようちゅう",
+      "meaning": "使用中",
+      "part_of_speech": "名词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "募集中",
+      "reading": "ぼしゅうちゅう",
+      "meaning": "招募中",
+      "part_of_speech": "名词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～中",
+      "reading": "～ちゅう",
+      "meaning": "正在～，～中",
+      "part_of_speech": "接尾词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "どういう ～",
+      "reading": "どういう ～",
+      "meaning": "什么样的～",
+      "part_of_speech": "词组",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "いくら［～でも］",
+      "reading": "いくら［～でも］",
+      "meaning": "无论怎么～也～",
+      "part_of_speech": "词组",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "もう",
+      "reading": "もう",
+      "meaning": "已经；（与否定形搭配）不再",
+      "part_of_speech": "副词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "あと ～",
+      "reading": "あと ～",
+      "meaning": "还剩～",
+      "part_of_speech": "词组",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "～ほど",
+      "reading": "～ほど",
+      "meaning": "大约～",
+      "part_of_speech": "助词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "駐車違反",
+      "reading": "ちゅうしゃいはん",
+      "meaning": "停车违规",
+      "part_of_speech": "名词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "罰金",
+      "reading": "ばっきん",
+      "meaning": "罚金",
+      "part_of_speech": "名词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "地震",
+      "reading": "じしん",
+      "meaning": "地震",
+      "part_of_speech": "名词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "起きます［地震が～］",
+      "reading": "おきます［じしんが～］",
+      "meaning": "发生",
+      "part_of_speech": "动词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "助け合います",
+      "reading": "たすけあいます",
+      "meaning": "互相帮助",
+      "part_of_speech": "动词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "もともと",
+      "reading": "もともと",
+      "meaning": "原本",
+      "part_of_speech": "副词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "悲しい",
+      "reading": "かなしい",
+      "meaning": "悲伤的",
+      "part_of_speech": "い形容词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "もっと",
+      "reading": "もっと",
+      "meaning": "更",
+      "part_of_speech": "副词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "あいさつ",
+      "reading": "あいさつ",
+      "meaning": "寒暄，问候；致辞",
+      "part_of_speech": "名词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "相手",
+      "reading": "あいて",
+      "meaning": "对方",
+      "part_of_speech": "名词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "気持ち",
+      "reading": "きもち",
+      "meaning": "心情，感受",
+      "part_of_speech": "名词",
+      "lesson": "033",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "〜と いう 意味です",
+      "pattern": "〜という意味です",
+      "explanation": "用于解释标志、符号或词语的含义，表示“意思是……”。",
+      "examples": [
+        "立入禁止は入るなという意味です。",
+        "このマークはどういう意味ですか。",
+        "洗濯機で洗えるという意味です。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "033"
+    },
+    {
+      "label": "〜と 書いて あります",
+      "pattern": "〜と書いてあります",
+      "explanation": "用于说明在书面材料（如告示、标志）上写着什么内容，表示“写着……”。",
+      "examples": [
+        "あそこに「入るな」と書いてありますよ。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "033"
+    },
+    {
+      "label": "〜と 伝えて いただけませんか",
+      "pattern": "〜と伝えていただけませんか",
+      "explanation": "非常礼貌地请求对方代为转达某信息，表示“能不能帮我转告……”。",
+      "examples": [
+        "すみませんが、渡辺さんに明日のパーティーは6時からだと伝えていただけませんか。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "033"
+    },
+    {
+      "label": "〜と いって いました",
+      "pattern": "〜と言っていました",
+      "explanation": "用于转述第三人说过的话，表示“说过……”。",
+      "examples": [
+        "田中さんは来週大阪へ出張すると言っていました。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "033"
+    },
+    {
+      "label": "命令形／禁止形",
+      "pattern": "动词命令形；动词字典形＋な",
+      "explanation": "命令形强行要求对方做某事，禁止形命令对方不要做某事，语气强烈，常用于紧急指示、体育号令、标语等特定场合；日常应注意使用对象和场合。",
+      "examples": [
+        "頑張れ。あと500メートルだ。",
+        "まだ1分ある。あきらめるな。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "033"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "立入禁止は入るなという意味です。",
+      "meaning": "“立入禁止”就是“禁止入内”的意思。",
+      "label": "〜という意味です",
+      "pattern": "〜という意味です",
+      "lesson": "033",
+      "source_section": "文型",
+      "source_page": 108,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "このマークはどういう意味ですか。",
+      "meaning": "这个标记是什么意思呢？",
+      "label": "〜という意味ですか",
+      "pattern": "〜という意味ですか",
+      "lesson": "033",
+      "source_section": "文型",
+      "source_page": 108,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "すみませんが、渡辺さんに明日のパーティーは6時からだと伝えていただけませんか。",
+      "meaning": "不好意思，能请您转告渡边，明天的聚会六点开始吗？",
+      "label": "〜と伝えていただけませんか",
+      "pattern": "〜と伝えていただけませんか",
+      "lesson": "033",
+      "source_section": "例文",
+      "source_page": 108,
+      "ocr_evidence_coverage": 0.946
+    },
+    {
+      "sentence": "これはどういう意味ですか。",
+      "meaning": "这是什么意思呢？",
+      "label": "〜という意味ですか",
+      "pattern": "〜という意味ですか",
+      "lesson": "033",
+      "source_section": "会话",
+      "source_page": 109,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "この漢字は何と読むんですか。",
+      "meaning": "这个汉字怎么读呢？",
+      "label": "〜は何と読むんですか",
+      "pattern": "〜は何と読むんですか",
+      "lesson": "033",
+      "source_section": "会话",
+      "source_page": 109,
+      "ocr_evidence_coverage": 0.923
+    },
+    {
+      "sentence": "止めてはいけない場所に車を止めたという意味です。",
+      "meaning": "意思是把车停在了不应该停的地方。",
+      "label": "〜という意味です",
+      "pattern": "〜という意味です",
+      "lesson": "033",
+      "source_section": "会话",
+      "source_page": 109,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "駅の前だったら、10分でもだめですよ。",
+      "meaning": "如果是车站前的话，哪怕只有10分钟也是不行的哦。",
+      "label": "〜でもだめです",
+      "pattern": "〜でもだめです",
+      "lesson": "033",
+      "source_section": "会话",
+      "source_page": 109,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "罰金を払わなければなりませんか。",
+      "meaning": "我需要支付罚金吗？",
+      "label": "〜なければなりませんか",
+      "pattern": "〜なければなりませんか",
+      "lesson": "033",
+      "source_section": "会话",
+      "source_page": 109,
+      "ocr_evidence_coverage": 0.933
+    },
+    {
+      "sentence": "あの漢字は何と読むんですか。",
+      "meaning": "那个汉字怎么读？",
+      "label": "何と読みますか",
+      "pattern": "～は何と読むんですか",
+      "lesson": "033",
+      "source_section": "例文",
+      "source_page": 108,
+      "ocr_evidence_coverage": 0.846
+    },
+    {
+      "sentence": "あそこに「入るな」と書いてありますよ。",
+      "meaning": "那里写着“不许进哦”。",
+      "label": "〜と書いてあります",
+      "pattern": "〜と書いてあります",
+      "lesson": "033",
+      "source_section": "例文",
+      "source_page": 108,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "田中さんは来週大阪へ出張すると言っていました。",
+      "meaning": "田中说他下周去大阪出差。",
+      "label": "〜と言っていました",
+      "pattern": "〜と言っていました",
+      "lesson": "033",
+      "source_section": "文型",
+      "source_page": 108,
+      "ocr_evidence_coverage": 0.909
+    },
+    {
+      "sentence": "洗濯機で洗えるという意味です。",
+      "meaning": "意思是可以用洗衣机洗。",
+      "label": "～という意味です",
+      "pattern": "～という意味です",
+      "lesson": "033",
+      "source_section": "例文",
+      "source_page": 108,
+      "ocr_evidence_coverage": 0.929
+    },
+    {
+      "sentence": "頑張れ。あと500メートルだ。",
+      "meaning": "加油，还有五百米。",
+      "label": "命令形",
+      "pattern": "动词命令形",
+      "lesson": "033",
+      "source_section": "例文",
+      "source_page": 108,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "まだ1分ある。あきらめるな。",
+      "meaning": "还有一分钟，别放弃。",
+      "label": "禁止形",
+      "pattern": "动词字典形＋な",
+      "lesson": "033",
+      "source_section": "例文",
+      "source_page": 108,
+      "ocr_evidence_coverage": 1.0
+    }
+  ],
+  "dialogues": [
+    {
+      "text": "これはどういう意味ですか。",
+      "lesson": "033",
+      "source_section": "会话"
+    },
+    {
+      "text": "この漢字は何と読むんですか。",
+      "lesson": "033",
+      "source_section": "会话"
+    },
+    {
+      "text": "止めてはいけない場所に車を止めたという意味です。",
+      "lesson": "033",
+      "source_section": "会话"
+    },
+    {
+      "text": "駅の前だったら、10分でもだめですよ。",
+      "lesson": "033",
+      "source_section": "会话"
+    },
+    {
+      "text": "罰金を払わなければなりませんか。",
+      "lesson": "033",
+      "source_section": "会话"
+    }
+  ],
+  "exercises": [],
+  "training_candidates": [
+    {
+      "text": "立入禁止は入るなという意味です。",
+      "label": "〜という意味です",
+      "pattern": "〜という意味です",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "033",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "このマークはどういう意味ですか。",
+      "label": "〜という意味ですか",
+      "pattern": "〜という意味ですか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "033",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "すみませんが、渡辺さんに明日のパーティーは6時からだと伝えていただけませんか。",
+      "label": "〜と伝えていただけませんか",
+      "pattern": "〜と伝えていただけませんか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "033",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "これはどういう意味ですか。",
+      "label": "〜という意味ですか",
+      "pattern": "〜という意味ですか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "033",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "この漢字は何と読むんですか。",
+      "label": "〜は何と読むんですか",
+      "pattern": "〜は何と読むんですか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "033",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "止めてはいけない場所に車を止めたという意味です。",
+      "label": "〜という意味です",
+      "pattern": "〜という意味です",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "033",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "駅の前だったら、10分でもだめですよ。",
+      "label": "〜でもだめです",
+      "pattern": "〜でもだめです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "033",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "罰金を払わなければなりませんか。",
+      "label": "〜なければなりませんか",
+      "pattern": "〜なければなりませんか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "033",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "あの漢字は何と読むんですか。",
+      "label": "何と読みますか",
+      "pattern": "～は何と読むんですか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "033",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "あそこに「入るな」と書いてありますよ。",
+      "label": "〜と書いてあります",
+      "pattern": "〜と書いてあります",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "033",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "田中さんは来週大阪へ出張すると言っていました。",
+      "label": "〜と言っていました",
+      "pattern": "〜と言っていました",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "033",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "洗濯機で洗えるという意味です。",
+      "label": "～という意味です",
+      "pattern": "～という意味です",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "033",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "頑張れ。あと500メートルだ。",
+      "label": "命令形",
+      "pattern": "动词命令形",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "033",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "まだ1分ある。あきらめるな。",
+      "label": "禁止形",
+      "pattern": "动词字典形＋な",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "033",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    }
+  ],
+  "notes": [
+    "Local OCR + local Gemma first pass; review before teacher approval or ANN training.",
+    "Main textbook PDF pages 108-119.",
+    "Examples are limited to core pages and require at least 0.68 ordered OCR character coverage.",
+    "Rejected 0 ungrounded or non-core model example candidates."
+  ]
+}

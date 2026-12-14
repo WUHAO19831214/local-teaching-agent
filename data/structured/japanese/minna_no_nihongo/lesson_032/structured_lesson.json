@@ -1,0 +1,869 @@
+{
+  "subject": "japanese",
+  "course": "minna_no_nihongo",
+  "lesson": "032",
+  "title": "第32課 まいにち うんどう",
+  "source_files": [
+    "data/imports/minna2/main/page_0096.txt",
+    "data/imports/minna2/main/page_0097.txt",
+    "data/imports/minna2/main/page_0098.txt",
+    "data/imports/minna2/main/page_0099.txt",
+    "data/imports/minna2/main/page_0100.txt",
+    "data/imports/minna2/main/page_0101.txt",
+    "data/imports/minna2/main/page_0102.txt",
+    "data/imports/minna2/main/page_0103.txt",
+    "data/imports/minna2/main/page_0104.txt",
+    "data/imports/minna2/main/page_0105.txt",
+    "data/imports/minna2/main/page_0106.txt",
+    "data/imports/minna2/main/page_0107.txt",
+    "reference/MinnaNoDS/minna-no-ds.yaml"
+  ],
+  "vocabulary": [
+    {
+      "word": "運動します",
+      "reading": "うんどうします",
+      "meaning": "运动（做）",
+      "part_of_speech": "动词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "成功します",
+      "reading": "せいこうします",
+      "meaning": "成功",
+      "part_of_speech": "动词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "失敗します［試験に～］",
+      "reading": "しっぱいします［しけんに～］",
+      "meaning": "失败（考试等）",
+      "part_of_speech": "动词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "合格します［試験に～］",
+      "reading": "ごうかくします［しけんに～］",
+      "meaning": "合格（考试等）",
+      "part_of_speech": "动词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "やみます［雨が～］",
+      "reading": "やみます［あめが～］",
+      "meaning": "（雨等）停止",
+      "part_of_speech": "动词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "晴れます",
+      "reading": "はれます",
+      "meaning": "晴朗",
+      "part_of_speech": "动词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "曇ります",
+      "reading": "くもります",
+      "meaning": "变阴天",
+      "part_of_speech": "动词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "続きます［熱が～］",
+      "reading": "つづきます［ねつが～］",
+      "meaning": "（体温等）持续",
+      "part_of_speech": "动词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ひきます［かぜを～］",
+      "reading": "ひきます［かぜを～］",
+      "meaning": "患（感冒）",
+      "part_of_speech": "动词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "冷やします",
+      "reading": "ひやします",
+      "meaning": "冷却",
+      "part_of_speech": "动词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "込みます［道が～］",
+      "reading": "こみます［みちが～］",
+      "meaning": "（道路等）拥挤",
+      "part_of_speech": "动词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "すきます［道が～］",
+      "reading": "すきます［みちが～］",
+      "meaning": "（道路等）不拥挤",
+      "part_of_speech": "动词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "出ます［試合に～］",
+      "reading": "でます［しあいに～］",
+      "meaning": "参加（比赛等）",
+      "part_of_speech": "动词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "出ます［パーティーに～］",
+      "reading": "でます［パーティーに～］",
+      "meaning": "出席（派对等）",
+      "part_of_speech": "动词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "無理を します",
+      "reading": "むりを します",
+      "meaning": "勉强，过度",
+      "part_of_speech": "词组",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "十分［な］",
+      "reading": "じゅうぶん［な］",
+      "meaning": "足够的；充分的",
+      "part_of_speech": "な形容词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "おかしい",
+      "reading": "おかしい",
+      "meaning": "奇怪的；可疑的",
+      "part_of_speech": "い形容词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "うるさい",
+      "reading": "うるさい",
+      "meaning": "吵闹的",
+      "part_of_speech": "い形容词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "先生",
+      "reading": "せんせい",
+      "meaning": "医生",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "やけど",
+      "reading": "やけど",
+      "meaning": "烧伤",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "けが",
+      "reading": "けが",
+      "meaning": "伤势",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "せき",
+      "reading": "せき",
+      "meaning": "咳嗽",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "インフルエンザ",
+      "reading": "インフルエンザ",
+      "meaning": "流感",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "空",
+      "reading": "そら",
+      "meaning": "天空",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "太陽",
+      "reading": "たいよう",
+      "meaning": "太阳",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "星",
+      "reading": "ほし",
+      "meaning": "星星",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "風",
+      "reading": "かぜ",
+      "meaning": "风",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "東",
+      "reading": "ひがし",
+      "meaning": "东",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "西",
+      "reading": "にし",
+      "meaning": "西",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "南",
+      "reading": "みなみ",
+      "meaning": "南",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "北",
+      "reading": "きた",
+      "meaning": "北",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "国際～",
+      "reading": "こくさい～",
+      "meaning": "国际～",
+      "part_of_speech": "接尾词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "水道",
+      "reading": "すいどう",
+      "meaning": "自来水",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "エンジン",
+      "reading": "エンジン",
+      "meaning": "引擎",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "チーム",
+      "reading": "チーム",
+      "meaning": "团队",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "今夜",
+      "reading": "こんや",
+      "meaning": "今晚",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "夕方",
+      "reading": "ゆうがた",
+      "meaning": "傍晚",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "まえ",
+      "reading": "まえ",
+      "meaning": "以前",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "遅く",
+      "reading": "おそく",
+      "meaning": "晚，迟",
+      "part_of_speech": "副词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "こんなに",
+      "reading": "こんなに",
+      "meaning": "如此（程度）",
+      "part_of_speech": "副词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "そんなに",
+      "reading": "そんなに",
+      "meaning": "那样（程度）（针对听话人）",
+      "part_of_speech": "副词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "あんなに",
+      "reading": "あんなに",
+      "meaning": "那样（程度）（不针对说话人或听话人）",
+      "part_of_speech": "副词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ヨーロッパ",
+      "reading": "ヨーロッパ",
+      "meaning": "欧洲",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "元気",
+      "reading": "げんき",
+      "meaning": "精神，健康",
+      "part_of_speech": "な形容词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "胃",
+      "reading": "い",
+      "meaning": "胃",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ストレス",
+      "reading": "ストレス",
+      "meaning": "压力",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "それは いけませんね。",
+      "reading": "それは いけませんね。",
+      "meaning": "那可不行啊。",
+      "part_of_speech": "寒暄语",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "星占い",
+      "reading": "ほしうらない",
+      "meaning": "占星，星象占卜",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "牡牛座",
+      "reading": "おうしざ",
+      "meaning": "金牛座",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "働きすぎ",
+      "reading": "はたらきすぎ",
+      "meaning": "过度工作",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "困ります",
+      "reading": "こまります",
+      "meaning": "麻烦；有困难",
+      "part_of_speech": "动词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "宝くじ",
+      "reading": "たからくじ",
+      "meaning": "彩票",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "当たります［宝くじが～］",
+      "reading": "あたります［たからくじが～］",
+      "meaning": "中奖",
+      "part_of_speech": "动词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "健康",
+      "reading": "けんこう",
+      "meaning": "健康",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "恋愛",
+      "reading": "れんあい",
+      "meaning": "恋爱",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "恋人",
+      "reading": "こいびと",
+      "meaning": "恋人",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "ラッキーアイテム",
+      "reading": "ラッキーアイテム",
+      "meaning": "幸运物",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    },
+    {
+      "word": "石",
+      "reading": "いし",
+      "meaning": "石头",
+      "part_of_speech": "名词",
+      "lesson": "032",
+      "source_text": "MinnaNoDS second-edition wordlist + local textbook OCR"
+    }
+  ],
+  "grammar_points": [
+    {
+      "label": "〜たほうがいいです",
+      "pattern": "动词た形／ない形＋ほうがいいです",
+      "explanation": "表示建议或忠告，含有比较两种行为后选择其一的意思，有时语气较强；单纯建议做某事也可用「～たらいいです」。",
+      "examples": [
+        "毎日運動したほうがいいです。",
+        "無理をしないほうがいいですよ。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "032"
+    },
+    {
+      "label": "〜でしょう",
+      "pattern": "动词／い形容词普通形；な形容词词干／名词＋でしょう",
+      "explanation": "表示说话人对未来或不确定事情的推断，判断的把握比「～かもしれません」高。",
+      "examples": [
+        "あしたは雨が降るでしょう。",
+        "日本の経済はどうなるでしょうか。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "032"
+    },
+    {
+      "label": "～かもしれません",
+      "pattern": "动词／い形容词普通形；な形容词词干／名词＋かもしれません",
+      "explanation": "表示某事有一定的可能性，即“也许、可能”。",
+      "examples": [
+        "約束の時間に間に合わないかもしれません。",
+        "2、3日高い熱が続くかもしれませんが、心配しなくてもいいですよ。",
+        "故障かもしれません。ちょっと調べましょう。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "032"
+    },
+    {
+      "label": "～ましょう（积极提议）",
+      "pattern": "动词ます形＋ましょう",
+      "explanation": "表示说话人主动向听话人传达自己要采取某行动的意志，比单纯邀请更强调说话人的积极行动。",
+      "examples": [
+        "故障かもしれません。ちょっと調べましょう。"
+      ],
+      "negative_examples": [],
+      "common_errors": [],
+      "lesson": "032"
+    }
+  ],
+  "examples": [
+    {
+      "sentence": "毎日運動したほうがいいです。",
+      "meaning": "每天运动比较好。",
+      "label": "〜たほうがいいです",
+      "pattern": "〜たほうがいいです",
+      "lesson": "032",
+      "source_section": "文型",
+      "source_page": 96,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "約束の時間に間に合わないかもしれません。",
+      "meaning": "或许会赶不上约定的时间。",
+      "label": "〜かも しれません",
+      "pattern": "〜かも しれません",
+      "lesson": "032",
+      "source_section": "文型",
+      "source_page": 96,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "学生のアルバイトについてどう思いますか。",
+      "meaning": "您对学生打工的事情有什么想法吗？",
+      "label": "提问/讨论",
+      "pattern": "〜についてどう思いますか",
+      "lesson": "032",
+      "source_section": "例文",
+      "source_page": 96,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "日本の経済はどうなるでしょうか。",
+      "meaning": "日本的经济会变成什么样呢？",
+      "label": "推测/疑问",
+      "pattern": "〜でしょうか",
+      "lesson": "032",
+      "source_section": "例文",
+      "source_page": 96,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "先生、ハンスはインフルエンザですか。",
+      "meaning": "医生，汉斯得的是流感吗？",
+      "label": "提问",
+      "pattern": "〜ですか",
+      "lesson": "032",
+      "source_section": "例文",
+      "source_page": 96,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "2、3日高い熱が続くかもしれませんが、心配しなくてもいいですよ。",
+      "meaning": "可能会持续两三天高烧，不过不用担心。",
+      "label": "〜かも しれません",
+      "pattern": "〜かも しれません",
+      "lesson": "032",
+      "source_section": "例文",
+      "source_page": 96,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "エンジンの音がおかしいですね。",
+      "meaning": "引擎的声音有点奇怪呢。",
+      "label": "〜ですね",
+      "pattern": "〜ですね",
+      "lesson": "032",
+      "source_section": "例文",
+      "source_page": 96,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "故障かもしれません。ちょっと調べましょう。",
+      "meaning": "可能是出故障了，我检查一下。",
+      "label": "推测/建议",
+      "pattern": "〜かもしれません",
+      "lesson": "032",
+      "source_section": "例文",
+      "source_page": 96,
+      "ocr_evidence_coverage": 0.895
+    },
+    {
+      "sentence": "無理をしないほうがいいですよ。",
+      "meaning": "最好不要勉强自己哦。",
+      "label": "〜たほうがいいです",
+      "pattern": "〜たほうがいいです",
+      "lesson": "032",
+      "source_section": "会话",
+      "source_page": 97,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "元気がありませんね。",
+      "meaning": "您没有精神呢。",
+      "label": "状态描述",
+      "pattern": "〜がありません",
+      "lesson": "032",
+      "source_section": "会话",
+      "source_page": 97,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "体の調子が良くないんです。",
+      "meaning": "我的身体状况不太好。",
+      "label": "〜んです",
+      "pattern": "〜んです",
+      "lesson": "032",
+      "source_section": "会话",
+      "source_page": 97,
+      "ocr_evidence_coverage": 0.917
+    },
+    {
+      "sentence": "ストレスかもしれませんね。",
+      "meaning": "可能是压力造成的呢。",
+      "label": "推测/建议",
+      "pattern": "〜かもしれません",
+      "lesson": "032",
+      "source_section": "会话",
+      "source_page": 97,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "病院で診てもらったほうがいいですよ。",
+      "meaning": "最好去医院让医生看看哦。",
+      "label": "〜たほうがいいです",
+      "pattern": "〜たほうがいいです",
+      "lesson": "032",
+      "source_section": "会话",
+      "source_page": 97,
+      "ocr_evidence_coverage": 1.0
+    },
+    {
+      "sentence": "あしたは雨が降るでしょう。",
+      "meaning": "明天会下雨吧。",
+      "label": "～でしょう",
+      "pattern": "～でしょう",
+      "lesson": "032",
+      "source_section": "文型",
+      "source_page": 96,
+      "ocr_evidence_coverage": 0.917
+    }
+  ],
+  "dialogues": [
+    {
+      "text": "無理をしないほうがいいですよ。",
+      "lesson": "032",
+      "source_section": "会话"
+    },
+    {
+      "text": "元気がありませんね。",
+      "lesson": "032",
+      "source_section": "会话"
+    },
+    {
+      "text": "体の調子が良くないんです。",
+      "lesson": "032",
+      "source_section": "会话"
+    },
+    {
+      "text": "ストレスかもしれませんね。",
+      "lesson": "032",
+      "source_section": "会话"
+    },
+    {
+      "text": "病院で診てもらったほうがいいですよ。",
+      "lesson": "032",
+      "source_section": "会话"
+    }
+  ],
+  "exercises": [],
+  "training_candidates": [
+    {
+      "text": "毎日運動したほうがいいです。",
+      "label": "〜たほうがいいです",
+      "pattern": "〜たほうがいいです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "032",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "約束の時間に間に合わないかもしれません。",
+      "label": "〜かも しれません",
+      "pattern": "〜かも しれません",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "032",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "学生のアルバイトについてどう思いますか。",
+      "label": "提问/讨论",
+      "pattern": "〜についてどう思いますか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "032",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "日本の経済はどうなるでしょうか。",
+      "label": "推测/疑问",
+      "pattern": "〜でしょうか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "032",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "先生、ハンスはインフルエンザですか。",
+      "label": "提问",
+      "pattern": "〜ですか",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "032",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "2、3日高い熱が続くかもしれませんが、心配しなくてもいいですよ。",
+      "label": "〜かも しれません",
+      "pattern": "〜かも しれません",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "032",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "エンジンの音がおかしいですね。",
+      "label": "〜ですね",
+      "pattern": "〜ですね",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "032",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "故障かもしれません。ちょっと調べましょう。",
+      "label": "推测/建议",
+      "pattern": "〜かもしれません",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "032",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "無理をしないほうがいいですよ。",
+      "label": "〜たほうがいいです",
+      "pattern": "〜たほうがいいです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "032",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "元気がありませんね。",
+      "label": "状态描述",
+      "pattern": "〜がありません",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "032",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "体の調子が良くないんです。",
+      "label": "〜んです",
+      "pattern": "〜んです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "032",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "ストレスかもしれませんね。",
+      "label": "推测/建议",
+      "pattern": "〜かもしれません",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "032",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "病院で診てもらったほうがいいですよ。",
+      "label": "〜たほうがいいです",
+      "pattern": "〜たほうがいいです",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "032",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    },
+    {
+      "text": "あしたは雨が降るでしょう。",
+      "label": "～でしょう",
+      "pattern": "～でしょう",
+      "explanation": "第二册教材 OCR 初稿，需教师审核。",
+      "lesson": "032",
+      "subject": "japanese",
+      "course": "minna_no_nihongo",
+      "source": "minna2 OCR first pass",
+      "status": "pending"
+    }
+  ],
+  "notes": [
+    "Local OCR + local Gemma first pass; review before teacher approval or ANN training.",
+    "Main textbook PDF pages 96-107.",
+    "Examples are limited to core pages and require at least 0.68 ordered OCR character coverage.",
+    "Rejected 1 ungrounded or non-core model example candidates."
+  ]
+}
